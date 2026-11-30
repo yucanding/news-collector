@@ -1,16 +1,124 @@
 {
- "updated_utc": "2026-11-30T10:50:51.558197Z",
+ "updated_utc": "2026-11-30T11:02:00.767748Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 647,
-  "new": 4,
-  "candidates": 50,
-  "judged": 2,
-  "pushed": 0
+  "fetched": 552,
+  "new": 6,
+  "candidates": 55,
+  "judged": 4,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "cdc1e4bd7a969116",
+   "title": "Merit Financial Advisors Acquires San Francisco Wealth Management Firm, Establishing Flagship Office in the City",
+   "summary": "Long-established RIA Roof Eidam Maycock Peralta LLC joins Merit, bringing deep planning expertise, multi-generational client relationships and nine professionals ATLANTA, Nov. 30, 2026 /PRNewswire/ -- Merit Financial Advisors (\"Merit\"), a Georgia-based financial advisory firm specializing...",
+   "link": "https://www.prnewswire.com/news-releases/merit-financial-advisors-acquires-san-francisco-wealth-management-firm-establishing-flagship-office-in-the-city-302950879.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-11-30T11:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "132588f5e5fee916",
+   "title": "Brad Jacobs Names New Venture JXO",
+   "summary": "Previously announced $1 billion investment in CKX Lands expected to close in early 2027 Jacobs to serve as Chairman and CEO of JXO Jacobs to continue as Chairman and CEO of QXO GREENWICH, Conn., Nov. 30, 2026 /PRNewswire/ -- Brad Jacobs today announced that his new venture will be called...",
+   "link": "https://www.prnewswire.com/news-releases/brad-jacobs-names-new-venture-jxo-302952488.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-11-30T11:00:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ba3a6c2ec9fda3bb",
+   "title": "IDEAYA Biosciences Announces FDA Acceptance of New Drug Application for Darovasertib in Combination with Crizotinib for Patients with Metastatic Uveal Melanoma",
+   "summary": "FDA grants priority review and assigns a PDUFA target action date of May 30, 2027 SOUTH SAN FRANCISCO, Calif., Nov. 30, 2026 /PRNewswire/ -- IDEAYA Biosciences, Inc. (Nasdaq: IDYA), a precision medicine oncology company developing targeted cancer therapies, today announced that the U.S....",
+   "link": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-fda-acceptance-of-new-drug-application-for-darovasertib-in-combination-with-crizotinib-for-patients-with-metastatic-uveal-melanoma-302952133.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-11-30T11:00:00Z",
+   "tickers": [
+    "IDYA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "737cd05a53169c16",
+   "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
+   "summary": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.",
+   "link": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-11-30T10:58:37Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c7876220ed5c0e81",
+   "title": "The Future of Work Is Flat, According to ServiceNow’s CEO",
+   "summary": "",
+   "link": "https://www.wsj.com/articles/the-future-of-work-is-flat-according-to-servicenows-ceo-3deb2509?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-11-30T10:55:00Z",
+   "tickers": [
+    "NOW"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ba414b902e1a73cf",
+   "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
+   "summary": "Plus, conservatives win in Spain’s elections, and we look at the board ties complicating a potential SpaceX-Tesla merger.",
+   "link": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-11-30T10:54:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "94b5f192de148a1d",
    "title": "量子计算初创公司 Riverlane 完成 1.4 亿美元 D 轮融资，估值超 12 亿美元",
@@ -60,6 +168,22 @@
    ],
    "score": 6,
    "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "18c962363f29fa1e",
+   "title": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
+   "summary": "The board of Tata Sons Pvt. on Monday approved the plan for listing the company, according to a person familiar with the matter, despite objections from its majority shareholder who has escalated this power struggle atop the $185-billion conglomerate into a legal wrangle.",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-11-30T10:46:06Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -195,6 +319,22 @@
    "sec_filing": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "亚马逊 签下Decart优化团队 降低AI推理成本",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261130185051a4c0609b&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-11-30T10:28:04Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "5a3ef337265d4802",
    "title": "Iraq's SOMO delays some Basra crude loading to December from November due to over-allocation",
    "summary": "",
@@ -321,22 +461,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "737cd05a53169c16",
-   "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
-   "summary": "Thanks to lower tariffs, Chinese manufacturers are selling plenty of hybrid and electric cars in Argentina, where consumers previously paid a lot for cars without many frills.",
-   "link": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-11-30T10:02:02Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -471,7 +595,7 @@
   {
    "id": "44d7a6c9c28439c1",
    "title": "Singapore PM Vows to Contest ‘Misguided’ US Tariff Claims",
-   "summary": "Singapore Prime Minister Lawrence Wong pushed back against Donald Trump’s plan to hike tariffs, calling the US’ claims “misguided and wrong” and the reasons for doing so keep changing.",
+   "summary": "Singapore Prime Minister Lawrence Wong pushed back against Donald Trump’s plan to hike tariffs, calling the US’ claims “misguided and wrong” while saying the rationale for levies keep changing.",
    "link": "https://www.bloomberg.com/news/articles/2026-11-30/singapore-pm-wong-vows-to-contest-misguided-us-tariff-claims",
    "source": "BBG",
    "tier": 1,
@@ -944,22 +1068,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "事关回款！ 亚马逊 FBM卖家的退货规则将变动",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261130172123a715aff2&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-11-30T08:30:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -2810,54 +2918,6 @@
     "reg"
    ],
    "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "d853345fc65ab074",
-   "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
-   "summary": "Almost 3.7 million investors sought shares in Africa’s biggest initial public offering to date, prompting Dangote Petroleum Refinery and Petrochemicals FZE to expand the deal by 30% and raise 2.798 trillion naira ($2.04 billion) for the continent’s largest refinery.",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-29/dangote-refinery-raises-2-04-billion-in-africa-s-biggest-ipo",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-11-29T23:00:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1ba9d070d1f1e79f",
-   "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHNSME54YTRJenFVNTFFbUlMcGpscVdmTmlZQ096QmJ4U2RydVdoaVVIQWozamFEN2tzbF9qbDBXQjg4WW4zZDVscHNQeW5rSTl5ZTFxVjd6bzI2VlRYUnJnejhpTGlBaDBLSzlZVmcxSlNJOVdIeHgxcHFfUTdSb1ctNVp0SlplbF9pb3FzcEhaV3NvbmFBMDdDUUtKQVUwQldVSUh1c0RYYm5NN09Idw?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-11-29T23:00:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "13c497f98429eda2",
-   "title": "General Purpose Acquisition Corp (GPACU.OQ) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56NUJGT05GSjRXZWl2Q1BRd3lCdllDVkxkN1VNUS1SZXBTZ0NJamJUbndKZTFfOUkzazlxTEpaOVdRU3hJZmZzNlZxVVVJVzVyOWNVOVY2LXRNN0diRm1EX2NDaXRiOU5wSHJNLU9R?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-11-29T22:51:38Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
    "link_is_redirect": true,
    "sec_filing": false
   }
