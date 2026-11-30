@@ -1,16 +1,40 @@
 {
- "updated_utc": "2026-11-30T06:20:48.873936Z",
+ "updated_utc": "2026-11-30T06:31:47.507881Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 634,
-  "new": 1,
-  "candidates": 23,
+  "fetched": 554,
+  "new": 2,
+  "candidates": 22,
   "judged": 1,
-  "pushed": 1
+  "pushed": 0
  },
  "items": [
+  {
+   "id": "f6cf120a52f1d09c",
+   "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+   "summary": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+   "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-11-30T06:23:26Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "a78789a59d611926",
    "title": "Clariant’s $4.7 Billion Ashland Deal Brings CD&R as New Investor",
@@ -41,6 +65,22 @@
    ],
    "score": 5,
    "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "efc19790cc85bbc3",
+   "title": "Ex-McKinsey partner’s $500bn empire",
+   "summary": "Plus, Qube seeks options, China’s debt paydown and a new collection in Florence honours Renaissance arts patron Lorenzo de’ Medici",
+   "link": "https://www.ft.com/content/5b6121c0-5108-40d4-9c4a-b9fc1ade57db?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-11-30T06:00:08Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -95,7 +135,7 @@
   },
   {
    "id": "43b9d97beca9eefb",
-   "title": "野村上调 英伟达 2027年AI机架出货预测，SpaceX(SPCX.US)成最大变量：新增10吉瓦算力的钱从哪来？",
+   "title": "野村上调英伟达2027年AI机架出货预测，SpaceX( SPCX .US)成最大变量：新增10吉瓦算力的钱从哪来？",
    "summary": "",
    "link": "https://news.futunn.com/post/1005942907?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -257,6 +297,22 @@
    "sec_filing": false
   },
   {
+   "id": "a728ac99fc73530b",
+   "title": "Gold industry calls for crackdown on $90bn illicit trade",
+   "summary": "Letter complains of money laundering, sanctions evasion, financing of conflicts and fraud",
+   "link": "https://www.ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-11-30T05:00:17Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "ac5b27336b2d0982",
    "title": "Great Men Are Back in Fashion But There Is a Limit",
    "summary": "Last week, President Donald Trump proved that the Great Man Theory of History still has potency by cajoling a spineless Nvidia Corp. board into recalling Jensen Huang as their chief executive officer. “We have to protect our geniuses, and he’s certainly a genius,” declared the self-styled genius of the White House. The rules for lesser mortals don’t apply to tech bros, just as they don’t for the current White House ruler.",
@@ -282,22 +338,6 @@
    "source": "FT",
    "tier": 1,
    "published_utc": "2026-11-30T05:00:08Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f6cf120a52f1d09c",
-   "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
-   "summary": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
-   "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-11-30T04:58:39Z",
    "tickers": [],
    "cats": [
     "deal"
@@ -1135,7 +1175,7 @@
   },
   {
    "id": "b4fd54606e0b5baf",
-   "title": "十年磨一剑！亚马逊推进自研AI芯片外售，欲撼动 英伟达 霸主地位",
+   "title": "十年磨一剑！ 亚马逊 推进自研AI芯片外售，欲撼动英伟达霸主地位",
    "summary": "",
    "link": "https://news.futunn.com/post/1005921214?futusource=news_search_searchnews&src=39",
    "source": "futu",
