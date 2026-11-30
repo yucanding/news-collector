@@ -1,24 +1,32 @@
 {
- "updated_utc": "2026-11-30T06:31:47.507881Z",
+ "updated_utc": "2026-11-30T06:40:52.489810Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 554,
-  "new": 2,
-  "candidates": 22,
-  "judged": 1,
+  "fetched": 630,
+  "new": 5,
+  "candidates": 26,
+  "judged": 4,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "d844b31478501749",
+   "title": "宇树机器人“上岗”在即、 特斯拉 加速Optimus量产 汽车主机厂全面拥抱“具身化”",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1005944701?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-11-30T06:26:42Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "f6cf120a52f1d09c",
    "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
@@ -33,6 +41,38 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d897e2d90563362e",
+   "title": "Clariant to buy Ashland in a $4.7 billion deal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOGFTeGtTVjRyUHhLaGxiaHZtTm5nSENoek9ZOFFzbDM2cF81bS15dGNKVmQzcnVJczJrYXg1cEVQdVY1a21uUndfcHFFaFlRMVlyM2Q4RWhkLUNkTl9ZMkNNTldoWGtWSmFzZjJyWFpfTU5ISnprMjA0Nkt3UHktd2d1QmVEeU9VczlNdTl6WFdzckdmVkFpMHNxcWFMRmd1cjJsS1ptc1BkTjAwQUlvczNpcEdBVHln?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-11-30T06:19:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "00011adcde9c0e1a",
+   "title": "Chile's Codelco reports $1.4 billion nine-month loss after asset write-downs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSG5kM3dxbU1aOWRPZ19zYW9ydzNQRmNpT2F2WDJkNVFtSUtmZXNfVjRUQ1V1aUxnNnB0UFVhU216bU04dTZfREMwRlo1ejFrRW1QbGtLdThxM1VwWVRzUldwb0JsOFpKQ3NKVS0xcFlHNkpFeDZvSjB3V25KVUZEM0t5VzFORXAxTWZidGRMalRGeGdKdW5yX1dPWXFnWDRZcXptbUdPU1Q3c0tHcTg1aXlTQVF5d1ZzS3V1ZnZHaGk3eFE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-11-30T06:19:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -135,7 +175,7 @@
   },
   {
    "id": "43b9d97beca9eefb",
-   "title": "野村上调英伟达2027年AI机架出货预测，SpaceX( SPCX .US)成最大变量：新增10吉瓦算力的钱从哪来？",
+   "title": "野村上调 英伟达 2027年AI机架出货预测，SpaceX(SPCX.US)成最大变量：新增10吉瓦算力的钱从哪来？",
    "summary": "",
    "link": "https://news.futunn.com/post/1005942907?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -344,6 +384,38 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ecfa5bb8cf5ca21a",
+   "title": "Elis announces an agreement to acquire Blycolin, a European textile services provider",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUxmZm1feXBpWkdONThxOXFxSnBCSUMtZUdyYWJzWUNRLWJoZ19STE5qSXItOE5tLTgxZWpSRGRneE9vZ0hjYmRHV25EZ3VtWWpubnhOb1Q5Tkg3LUpwV19aQkpEMzY2UmpfVUNfYlBEMGcyOVBQMkc1c1BsWUVOOERYeHIwNTIzR1hNTnBpRHJvY2ZLZGFHTEZSRQ?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-11-30T05:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "546f6deee570154d",
+   "title": "Clariant to become a global Consumer Solutions leader through the acquisition of Ashland and the divestment of Adsorbents – Company Announcement - FT.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXlmYVN3RDkySlkwNC1iS3czNkk1eDNadmp5RzRvTW9ZTVM5MEVvWmZzX0RlMk1xbnlhNkVUY3F5MFdBZnRCajk5d0d6cmgwZE5FeDdQWHM0LUxUYTBvRFhPVHhGSW4xMUVJX1Q1SVE0dmt5NWczN2ViZzBBZnJRY08wUHVPUFJaYjVwdzJwLTNad1lrN1VtU3g1WQ?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-11-30T05:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -1175,7 +1247,7 @@
   },
   {
    "id": "b4fd54606e0b5baf",
-   "title": "十年磨一剑！ 亚马逊 推进自研AI芯片外售，欲撼动英伟达霸主地位",
+   "title": "十年磨一剑！亚马逊推进自研AI芯片外售，欲撼动 英伟达 霸主地位",
    "summary": "",
    "link": "https://news.futunn.com/post/1005921214?futusource=news_search_searchnews&src=39",
    "source": "futu",
