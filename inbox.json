@@ -1,13 +1,21 @@
 {
- "updated_utc": "2026-12-01T03:50:49.093293Z",
+ "updated_utc": "2026-12-01T04:01:48.919192Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 744,
-  "new": 2,
-  "candidates": 31,
-  "judged": 1,
+  "fetched": 657,
+  "new": 0,
+  "candidates": 30,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
@@ -5822,205 +5830,6 @@
     "NVDA"
    ],
    "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "41e174aa145bd933",
-   "title": "NVIDIA WEIGHING SWEEPING CHANGES TO BOARD: SEMAFOR",
-   "summary": "*NVIDIA WEIGHING SWEEPING CHANGES TO BOARD: SEMAFOR $NVDA @trad_fin",
-   "link": "https://t.me/trad_fin/4984",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-11-30T16:01:34Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c4393a0dec73a190",
-   "title": "$NVDA semafor : Nvidia weighing sweeping changes to board, either expanding or replacing current board members, as response to criticism about company's handling of Jensen's ouster, return, and extramarital affair — sources",
-   "summary": "$NVDA semafor : Nvidia weighing sweeping changes to board, either expanding or replacing current board members, as response to criticism about company's handling of Jensen's ouster, return, and extramarital affair — sources",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2127432860743397821#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-11-30T16:01:34Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "99d7ebc0d464e854",
-   "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-   "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
-   "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-11-30T16:01:13Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d341f8157f104b5d",
-   "title": "Dow Jones Top Company Headlines at 11 AM ET: Nvidia Expands National Security, Export Controls Compliance Programs | Conde ...",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1005996444?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-11-30T16:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3696f5ceeb872b28",
-   "title": "Capstone Partners Reports: Facility & Site Services M&A: The Momentum of New Theses Building on Proven Strategies",
-   "summary": "BOSTON, Nov. 30, 2026 /PRNewswire/ -- Capstone Partners, a leading middle market investment banking firm, released its 2027 Facilities & Site Services M&A Report, which shares insights into key sector trends, the market landscape, mergers and acquisitions (M&A), and an outlook for sector...",
-   "link": "https://www.prnewswire.com/news-releases/capstone-partners-reports-facility--site-services-ma-the-momentum-of-new-theses-building-on-proven-strategies-302950812.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-11-30T16:00:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "53ee0ffe887e89f0",
-   "title": "PwC to Establish New Intelligent Cloud Group with AWS Through Expanded Three-Year Collaboration",
-   "summary": "Helping organizations close the gap between AI investment and AI value by putting agentic AI to work across their business NEW YORK, Nov. 30, 2026 /PRNewswire/ -- PwC today announced a three-year strategic collaboration agreement with Amazon Web Services (AWS) designed to help enterprises...",
-   "link": "https://www.prnewswire.com/news-releases/pwc-to-establish-new-intelligent-cloud-group-with-aws-through-expanded-three-year-collaboration-302950864.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-11-30T16:00:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "598b21d19e4dd60b",
-   "title": "DeepLumen Reports Early Sales Results for Shopify Merchants as Business-to-Agent Commerce Takes Shape",
-   "summary": "More than 2,000 merchants have adopted Agentic Page. Among a sample of merchants using it on an ongoing basis, the median share of gross merchandise value attributed to AI assistants such as ChatGPT rose from less than 1% before deployment to more than 5%. SAN FRANCISCO, Nov. 30, 2026...",
-   "link": "https://www.prnewswire.com/news-releases/deeplumen-reports-early-sales-results-for-shopify-merchants-as-business-to-agent-commerce-takes-shape-302952210.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-11-30T16:00:00Z",
-   "tickers": [
-    "SHOP"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f5968af7832fbe35",
-   "title": "California Probes Private Equity’s Role in Rising Cost of Youth Sports",
-   "summary": "State calls for public input on how companies owned by buyout firms drive up the price of participation.",
-   "link": "https://www.wsj.com/pro/private-equity/california-probes-private-equitys-role-in-rising-cost-of-youth-sports-b0aede4e?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-11-30T16:00:00Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "31a17921f0b07404",
-   "title": "Candel shares sink as FDA flags missing biopsy data in prostate cancer drug application",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSFRnYXR1S1V5UTF0ZW1leTlNU0MzYk54ZWQ4X3NNbkRqMzdxWHNZbUtEUzg1cHM1QjMxc25IckJQVWF6bjkzbnFYV2xtaWkwREQ4VGNnY0I5QVlhNm1taXlSWmtERFZzd3ZKRlR3SmlfWXJCWk5uYkFwWUs0Z1hMeE56UkhHLV9mOWZ3d2xyamxBZjZQSUplUUdoSC1scmRvdEV0UEdYck9Kemc3TU4wZnhtLW5WTUNXUnBrcEJzdUZkZw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-11-30T15:59:04Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "ba1d1092f10b23a3",
-   "title": "苹果与多家出版商达成协议，改善 Siri AI 新闻回答",
-   "summary": "深潮 TechFlow 消息，11 月 30 日，据 The Information 报道，苹果宣布与多家新闻出版商达成协议，允许 Siri AI 在回答中使用这些出版商的报道。苹果通过收入池向出版商支付费用，以改善 Siri AI 的新闻回答。",
-   "link": "https://www.techflowpost.com/newsletter/147551/apple-reaches-deal-with-publishers-to-improve-siri-ai-news-answers",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-11-30T15:55:32Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3457f245e6473a7f",
-   "title": "台积电 盘中涨4.5%，拟斥资216.55亿美元在德州建厂",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1005996228?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-11-30T15:53:51Z",
-   "tickers": [
-    "TSM"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "ea5845ac76a221ee",
-   "title": "Five Retail Reports Land in 48 Hours as Holiday Shopping Kicks Off",
-   "summary": "MIAMI, Nov. 30, 2026 /PRNewswire/ -- Stock Preachers News Commentary - The holiday shopping season is off to a fast start, and retail stocks have a packed calendar this week. According to Reuters, shoppers spent $13.1 billion online on Black Friday, up 11.1% from last year and ahead of...",
-   "link": "https://www.prnewswire.com/news-releases/five-retail-reports-land-in-48-hours-as-holiday-shopping-kicks-off-302952781.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-11-30T15:51:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
    "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
