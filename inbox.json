@@ -1,16 +1,40 @@
 {
- "updated_utc": "2026-12-01T02:31:05.132730Z",
+ "updated_utc": "2026-12-01T02:40:41.880387Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 752,
-  "new": 2,
-  "candidates": 26,
-  "judged": 2,
+  "fetched": 757,
+  "new": 1,
+  "candidates": 25,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b4ec85a527efa4e7",
+   "title": "摩根士丹利研报：北美 AI 芯片需求稳固但基建瓶颈显现，博通升至行业首选",
+   "summary": "深潮 TechFlow 消息，11 月 30 日，据潮向研究，摩根士丹利北美半导体团队发布产业链调研报告，维持行业「具吸引力」评级，并采取「重算力、轻存储」的防御配置，将博通（AVGO.O）调升为行业首选，目标价 505.00 美元；同时重申英伟达（NVDA.O，目标价 260.00 美元）、美光科技（MU.O，目标价 1,200.00 美元）及闪迪（SNDK.O，目标价 218.00 美元）的「增持」评级。 报告指出，数据中心短期需求仍将延至 2027 年之后，但土地、电力、机房外壳及 BIS 出口审批正成为最大潜在逆风。大摩认为博通绑定谷歌与 Meta 等客户，几乎不受中国及开源模型监管扰动；英伟达与美光前瞻市盈率分别不足 10 倍和 4 倍，已反映风险；闪迪则小幅下调 2027 及 2028 年盈利预测以消化消费级 NAND 疲软。",
+   "link": "https://www.techflowpost.com/newsletter/147609/morgan-stanley-avgo-top-pick-ai-infrastructure-bottlenecks",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-01T02:34:08Z",
+   "tickers": [
+    "AVGO",
+    "GOOGL",
+    "META",
+    "MS",
+    "MU",
+    "NVDA",
+    "SNDK"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "a0803711cb4146b1",
    "title": "TIER IV unveils agentic AI-driven development for autonomous driving",
@@ -29,7 +53,7 @@
   },
   {
    "id": "cb63d0099ae6445f",
-   "title": "追踪账号称 Michael Burry 做空苹果等十只安全股",
+   "title": "“大空头”Michael Burry 正做空苹果等十只安全股",
    "summary": "深潮 TechFlow 消息，12 月 1 日，Michael Burry 持仓追踪账号 @burrytracker 发文称，「大空头」Michael Burry 正做空市场中被视为最安全的一批股票，并将其称为「Generals」。 该账号列出的十只股票分别为苹果、Costco、摩根大通、可口可乐、GE Aerospace、摩根士丹利、Apollo、Ares、Cintas 和 Waste Connections。其称 Burry 的理由是，即便是最安全的股票，在长期熊市中也会下跌。 稍早前，该账号还称 Burry 已建立苹果看跌仓位，相关看跌期权将于 2027 年夏季到期。截至发稿，Burry 本人暂未就此公开发布说明。",
    "link": "https://www.techflowpost.com/newsletter/147608/burry-tracker-generals-safest-stocks-short",
    "source": "TechFlow",
@@ -46,6 +70,22 @@
     "short"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "微软 重塑 PC 底层安全，Win11 27H2 首次引入后量子安全启动支持",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261201103103a716d439&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T02:28:59Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -132,22 +172,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "“手搓代码时代已结束”： 微软 Copilot 负责人称未来编程会“说人话”就行，推荐试用 Claude Code 等",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261201095445a716c522&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-01T01:54:02Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -6584,177 +6608,6 @@
     "NBIS",
     "NVDA",
     "PLTR"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "cc9790b465e67923",
-   "title": "UK's PM Burnham: More AI-assisted cyber attacks in November vs prior 6 months.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9872931/UKs-PM-Burnham-More-AI-assisted-cyber-attacks-in-November-vs-prior-6-months.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:39:30Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7d71da08ddd8c318",
-   "title": "UK's PM Burnham: More AI-assisted cyber attacks in November vs prior 6 months.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9872931/UKs-PM-Burnham-More-AI-assisted-cyber-attacks-in-November-vs-prior-6-months.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:39:30Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7a3f5c4bc9af1391",
-   "title": "UK's PM Burnham: More AI-assisted cyber attacks in November vs prior 6 months.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9872931/UKs-PM-Burnham-More-AI-assisted-cyber-attacks-in-November-vs-prior-6-months.aspx?xy=rss.",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:39:30Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8255470d93ec6db7",
-   "title": "美股开盘，加密概念股涨跌互现",
-   "summary": "深潮 TechFlow 消息，11 月 30 日，据 Bitget 行情，美股开盘后，加密概念股涨跌互现：American Bitcoin（ABTC）涨 7.35%，MARA Holdings（MARA）涨 3.40%，Coinbase（COIN）涨 1.02%，Robinhood（HOOD）涨 0.60%，Tron（TRON）涨 0.34%，Circle（CRCL）涨 0.28%；Solana（HSDT）跌 2.72%，BNB Standard（BNC）跌 1.46%，Strategy（MSTR）跌 1.34%，BitMine Immersion（BMNR）跌 0.94%，Sharplink（SBET）跌 0.21%。",
-   "link": "https://www.techflowpost.com/newsletter/147541/us-stock-market-opens-crypto-concept-stocks-mixed",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-11-30T14:38:51Z",
-   "tickers": [
-    "COIN",
-    "HOOD",
-    "MARA",
-    "MSTR"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "019162fa129fa7fc",
-   "title": "慧荣科技通过与 Nvidia MGX的合作拓展其在AI基础设施领域的布局",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1005989329?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:35:46Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "320b8264bd284e6b",
-   "title": "UKMTO: Explosion of an oil tanker near Al Khasab port in Oman",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9872924/UKMTO-Explosion-of-an-oil-tanker-near-Al-Khasab-port-in-Oman.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:34:22Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "43975646f68816c0",
-   "title": "UKMTO: Explosion of an oil tanker near Al Khasab port in Oman",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9872924/UKMTO-Explosion-of-an-oil-tanker-near-Al-Khasab-port-in-Oman.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:34:22Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1a05908f1fbb6465",
-   "title": "UKMTO: Explosion of an oil tanker near Al Khasab port in Oman",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9872924/UKMTO-Explosion-of-an-oil-tanker-near-Al-Khasab-port-in-Oman.aspx?xy=rss.",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:34:22Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7d09226612ff21e9",
-   "title": "开盘： 特斯拉 和Anthropic领涨纳指，美股延续上周科技股反弹势头",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1005988998?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-11-30T14:33:31Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3a0e9147cfee51a7",
-   "title": "美股开盘，存储板块走强，闪迪涨超 7%",
-   "summary": "深潮 TechFlow 消息，11 月 30 日，据 Bitget 行情，美股开盘，道指涨 0.3%，标普 500 指数涨 0.4%，纳指涨 0.6%。存储板块走强，闪迪涨超 7%，希捷科技、西部数据涨超 6%，海力士涨超 5%，美光科技涨超 4%。 美股“科技七巨头”涨跌不一，苹果股价下跌 0.33%，微软股价上涨 0.23%，英伟达股价下跌 1.75%，谷歌-A 股价上涨 1.6%，亚马逊股价上涨 0.87%，特斯拉股价上涨 3.91%，Meta 股价下跌 0.05%。",
-   "link": "https://www.techflowpost.com/newsletter/147540/us-stocks-open-storage-sector-strong-sandisk-up-7-percent",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-11-30T14:32:31Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "GOOGL",
-    "META",
-    "MSFT",
-    "MU",
-    "NVDA",
-    "SNDK",
-    "TSLA"
    ],
    "cats": [],
    "score": 2,
