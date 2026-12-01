@@ -1,16 +1,200 @@
 {
- "updated_utc": "2026-12-01T10:10:44.756371Z",
+ "updated_utc": "2026-12-01T10:20:46.330217Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gemini": "超出时间预算: ['gemini-3.8-flash HTTP 503 {\\n  \"error\": {\\n    \"code\": 503,\\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\\n    \"status\": \"UNAVAILABLE\"\\n  }\\n}\\n', 'gemini-3.7-flash HTTP 503 {\\n  \"error\": {\\n    \"code\": "
+ },
  "counts": {
-  "fetched": 798,
-  "new": 25,
-  "candidates": 81,
-  "judged": 10,
-  "pushed": 1
+  "fetched": 794,
+  "new": 11,
+  "candidates": 87,
+  "judged": 0,
+  "pushed": 0
  },
  "items": [
+  {
+   "id": "ef8b3f5bee1e483e",
+   "title": "英伟达 ：AI基础设施建设预计2026年为美国GDP贡献4850亿美元 支持超10万个就业岗位",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006096444?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T10:18:41Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c8551db9b019f9e4",
+   "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-01T10:16:56Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "cdd3d432477e4fd3",
+   "title": "英伟达 与SpaceX合作 将Vera Rubin NVL72计算平台引入太空",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006096308?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T10:16:55Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8758894d3e9a49ff",
+   "title": "高盛资产配置展望：维持股债双超配，看高标普 500 至 8700 点、黄金至 4610 美元",
+   "summary": "深潮 TechFlow 消息，12 月 01 日，据潮向研究，高盛全球资产配置主管克里斯蒂安·穆勒-格利斯曼团队在《GOAL：资产配置》报告中指出，随着 AI 资本开支见顶且通胀逐步回落，全球名义经济增长接近峰值，未来 12 个月应转向跨资产均衡配置。 高盛维持股票与 10 年期国债双超配、信用债低配、大宗商品与现金中性，预计未来 12 个月标普 500 指数升至 8700 点（总回报+22.4%），10 年期美债收益率回落至 4.64%（总回报+6.9%），并将 12 个月黄金评级设为超配、目标价看高至 4610 美元/盎司（+28.9%）。高盛同时提示，当前市场风险偏好指数（GSRAII）虽跌至-1 附近但尚未触及-2 以下抄底极值，美股科技权重与负 Beta 个股占比均超 2000 年科网泡沫水平，建议通过风格分散、实物资产及 RSP/FXI 看涨期权优化组合风险收益比。",
+   "link": "https://www.techflowpost.com/newsletter/147659/goldman-sachs-outlook-overweight-stocks-bonds-sp500-8700-gold-4610",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-01T10:13:40Z",
+   "tickers": [
+    "GS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1719628a7d0d75df",
+   "title": "英伟达 与美国东北大学计划建设6G超算测试平台 可服务最多3000名研究人员",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006096067?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T10:13:28Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e30e7228775c4d4c",
+   "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-01T10:12:38Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "d2b2654f8d06beb0",
+   "title": "英伟达 Groq 3 LPX实现量子纠错突破 解码准确率提高5倍、速度提升14倍",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006095948?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T10:12:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "07af8d7ec4f84e09",
+   "title": "Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption",
+   "summary": "Accelerates enterprise AI adoption through Microsoft Copilot, Agentic AI platforms and an embedded engineering program to help clients scale AI from experimentation to production SAN JOSE, Calif. and PUNE, India, Dec. 1, 2026 /PRNewswire/ -- Persistent Systems (BSE: 533179) and (NSE:...",
+   "link": "https://www.prnewswire.com/news-releases/persistent-launches-forward-deployed-engineering-program-integrated-with-microsoft-foundry-to-accelerate-enterprise-agentic-ai-adoption-302953794.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-01T10:12:00Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4e6a074d94c0e5b7",
+   "title": "英伟达 与Cerebras合作加速AI智能体推理 采用双阶段计算架构",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006095947?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T10:11:58Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "89ef95051e8a606b",
+   "title": "英伟达 扩展本地AI系统生态 推动开源模型及智能体在设备端安全运行",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006095988?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T10:11:52Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d7dcf845b7984e9d",
+   "title": "英伟达 ：德州仪器计划投资超600亿美元建设美国芯片工厂",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006095989?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-01T10:11:31Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "8e2be3cfe1edc234",
    "title": "Elastic与 英伟达 宣布推出经验证的架构，支持在本地部署环境中借助Elastic Security运行 英伟达 Nemotron AI模型",
@@ -221,22 +405,6 @@
    ],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e30e7228775c4d4c",
-   "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-01T10:04:13Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -536,6 +704,22 @@
    "sec_filing": false
   },
   {
+   "id": "ebff66f933b4724f",
+   "title": "Ford to end German car production after 100-year history",
+   "summary": "US carmaker expected to say it will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
+   "link": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-01T09:57:33Z",
+   "tickers": [
+    "F"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "319d7051045ed5fa",
    "title": "NVIDIA won't lobby against US chip export restrictions - Politico",
    "summary": "",
@@ -680,24 +864,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c8551db9b019f9e4",
-   "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-01T09:36:05Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -1236,6 +1402,22 @@
     "scoop"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "098c0ba725799676",
+   "title": "Dealmakers Notch Best November Since ’99 on Tech Mega M&A",
+   "summary": "Dealmakers recorded their best November for mergers and acquisitions in more than 25 years after some historic transactions in the technology sector.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/dealmakers-notch-best-november-since-99-on-tech-mega-m-a",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-01T08:31:13Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -4367,38 +4549,6 @@
    ],
    "cats": [
     "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2f6a381290c0590c",
-   "title": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVlPQXdZeFdrQkRZcWl4dXEtd01henFXamZRbXRmSUxiZU5MQVd2NWt3b0ZWR0l3WnU4c1E2cGpUOXhFMV9XamNlUU9OQmNYM3B0Ti1KWEJaZHJ2ZTVFdVZubFZWclBwUFp3R3JJNnMxUVJLSXJHdmFidnY1cDVWbmVIYk83TmF6dGpGak9ZXzhUTmN1MmZPUGlzLWFMMVIyTTJVR081Y2VkZUk?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-11-30T22:17:38Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "5f33ce7b11e7f49a",
-   "title": "SpaceX 旗下 AI 编程工具 Cursor 更名为 Grok Build",
-   "summary": "深潮 TechFlow 消息，12 月 1 日，据 The Information 报道，AI 编程产品 Cursor 正更名为 Grok Build。报道称，SpaceX 今年早些时候以 600 亿美元收购了该产品。",
-   "link": "https://www.techflowpost.com/newsletter/147581/spacex-ai-coding-tool-cursor-renamed-to-grok-build",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-11-30T22:15:46Z",
-   "tickers": [],
-   "cats": [
-    "mna"
    ],
    "score": 4,
    "link_is_redirect": false,
