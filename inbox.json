@@ -1,16 +1,84 @@
 {
- "updated_utc": "2026-12-02T20:50:48.812222Z",
+ "updated_utc": "2026-12-02T21:01:29.703110Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1079,
-  "new": 7,
+  "fetched": 1099,
+  "new": 5,
   "candidates": 97,
   "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "84233ae2c07c6c8f",
+   "title": "Meta 拟签数百亿美元AI芯片租约，外部算力成为AI投入新路径",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006292058?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-02T20:57:33Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1bb58e4f883fa39f",
+   "title": "The US moves drones from some command areas to aid shortage - NYT",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9876995/The-US-moves-drones-from-some-command-areas-to-aid-shortage---NYT.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-02T20:53:21Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d612cc7cd8686ac0",
+   "title": "How Nvidia’s A.I. Chips Were Smuggled Into China",
+   "summary": "How did Nvidia’s A.I. systems get to China, despite the chief executive Jensen Huang’s claim that they were too big to smuggle? Ana Swanson, our trade and international economics reporter, describes what we know.",
+   "link": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-02T20:51:42Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "be80d66bf0c3c877",
+   "title": "Watch Investors Watch For Tesla, SpaceX Merger",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbGtycnYtQ1lIYTJ5bWc5LXIxdXdnaTZmaEl4ckdlUkVsTm02UzJqNi0wamQ2YnVLSHBCeUZQUXJLbkpVeWpoai1DdnBsM28wQW5MNVc4SUZtSWo4Q3dMNElEZ1lGNDRxR2lWWXk0b3MwTU1FMWx0ZHFNZVBhZHRXcVA5X0FpVjZvYVFOTXhnQnB5WmtjZ2NKakdn?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-02T20:50:26Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
   {
    "id": "ff3b81afa29673e7",
    "title": "亚马逊 ：西雅图港卫星工厂预计2028年投入运营",
@@ -60,6 +128,22 @@
    "sec_filing": false
   },
   {
+   "id": "431b2a94c4c517dc",
+   "title": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+   "summary": "Cybersecurity is needed now more than ever, and Wall Street is taking notice.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-02T20:42:27Z",
+   "tickers": [
+    "CRWD"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "a7c5459dbf5edb94",
    "title": "Watch Huang Says Nvidia Chips Diverted to China, Reversing Denials",
    "summary": "",
@@ -76,10 +160,44 @@
    "sec_filing": false
   },
   {
+   "id": "5cbddc029f70430b",
+   "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-02T20:41:06Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "d5f52a174ff52acd",
    "title": "Amazon: Amazon Leo is investing nearly $2 billion in the Puget Sound, supporting more than 1,400 roles $AMZN",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9876971/Amazon-Amazon-Leo-is-investing-nearly-2-billion-in-the-Puget-Sound-supporting-more-than-1400-roles-AMZN.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-02T20:33:44Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "db0ddc99a027bdba",
+   "title": "Amazon: Amazon Leo is investing nearly $2 billion in the Puget Sound, supporting more than 1,400 roles $AMZN",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9876971/Amazon-Amazon-Leo-is-investing-nearly-2-billion-in-the-Puget-Sound-supporting-more-than-1400-roles-AMZN.aspx?xy=rss",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-02T20:33:44Z",
@@ -447,6 +565,22 @@
    "sec_filing": false
   },
   {
+   "id": "6f5e2d8ce5e49239",
+   "title": "Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-02T20:07:49Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "01f71f1ec0d96378",
    "title": "Telehealth platform LifeStance Health discloses data breach",
    "summary": "",
@@ -509,22 +643,6 @@
     "deal"
    ],
    "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "6f5e2d8ce5e49239",
-   "title": "Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-02T20:01:06Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -714,6 +832,22 @@
    "published_utc": "2026-12-02T19:45:54Z",
    "tickers": [
     "GM"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "9eace2f61d3afe64",
+   "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGpYU0lGSW5YUC1kQ2w5RUc5a21YYnRqdHV6WUhVcFFSaWRsbGYxbW1hX21RbWxlZzgwb0Z3OGdDUHRCUENKUTJ3N0FiR1EwNFNLakxtZmVxSlhoNndaUFZCOUptcHQxTGpGVzU4V1FpMGJodW9NdExySEpBelpEeWNiQW1VN1FIT2NOYzBPcHp4WVA3S2VYbkV3V05ERGxsSHlKSWZmb2xwOENk?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-02T19:44:52Z",
+   "tickers": [
+    "ORCL"
    ],
    "cats": [],
    "score": 4,
@@ -1592,22 +1726,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9eace2f61d3afe64",
-   "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGpYU0lGSW5YUC1kQ2w5RUc5a21YYnRqdHV6WUhVcFFSaWRsbGYxbW1hX21RbWxlZzgwb0Z3OGdDUHRCUENKUTJ3N0FiR1EwNFNLakxtZmVxSlhoNndaUFZCOUptcHQxTGpGVzU4V1FpMGJodW9NdExySEpBelpEeWNiQW1VN1FIT2NOYzBPcHp4WVA3S2VYbkV3V05ERGxsSHlKSWZmb2xwOENk?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-02T18:52:24Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -4384,22 +4502,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5cbddc029f70430b",
-   "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-02T15:51:04Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -9432,54 +9534,6 @@
    "tickers": [
     "AMD",
     "HPE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4b5cb2cdcdf13fdb",
-   "title": "A $34 Billion French Dynasty Elevates Fourth-Generation Heir",
-   "summary": "The billionaire French family that owns the world’s largest dairy company, Lactalis, is taking the first steps toward succession to the fourth generation, following in the tracks of some of the country’s richest business clans.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/a-34-billion-french-dairy-dynasty-elevates-its-next-generation",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-02T09:00:24Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4df548fa873e43f5",
-   "title": "The Future of Work Is Flat, According to ServiceNow’s CEO",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcG9oWTBjVlNhNDJybTl2aDBuNTBELS1vTXNpc1dLN25XdGtGdTdGQUJpRTdXYUwtY1FabTYyWnJ3enQ4ejhKZ0kweXd2dkF0MXhOLXhUZjlscXVnLWZ4UUZyXy1LOUF6aU01M3RrLTlUZ002RVZjdGx1R3lnOU00VS1EVGFydmxqV3Bpd1VpWmk4MW5MV1E5LQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-02T08:57:48Z",
-   "tickers": [
-    "NOW"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2674ab66a8298009",
-   "title": "据报道，12月1日， 特斯拉 Robotaxi在社交媒体上发布了一段关于Cybercab迈阿密活动的视频，日期定为12月10日",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006228612?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-02T08:56:08Z",
-   "tickers": [
-    "TSLA"
    ],
    "cats": [],
    "score": 1,
