@@ -1,16 +1,69 @@
 {
- "updated_utc": "2026-12-02T06:20:45.435668Z",
+ "updated_utc": "2026-12-02T06:31:05.454362Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 963,
-  "new": 1,
-  "candidates": 33,
-  "judged": 1,
+  "fetched": 956,
+  "new": 4,
+  "candidates": 34,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "0eb8aa539b53b8fe",
+   "title": "路透社：美国调查人员向英伟达发出传票",
+   "summary": "深潮 TechFlow 消息，12 月 2 日，一名知情人士称，美国有关部门已向英伟达发出传票，要求其协助正在进行的刑事调查。有关部门正在加强审查先进计算机芯片可能被走私至中国的情况。",
+   "link": "https://www.techflowpost.com/newsletter/147807/us-investigators-issue-subpoena-to-nvidia",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-02T06:26:23Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg",
+    "scoop"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ac4a94ffc01821c5",
+   "title": "英伟达 现身国会作证，美股反弹重新站上200日均线",
+   "summary": "",
+   "link": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkatmfk9417890.shtml?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-02T06:24:12Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c9e28971f4d1bbf",
+   "title": "Indonesia awaits clarity after Israel approves limited Gaza force mission, minister says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE4yTDhocmZJdnpUSmhaLWlEemdzQjVNWGlVUnByS2xRZzlTWmxPdTFqb3BIOHZ5NnJONGNjand2TkZSeUY0ODFtcjVMb3hxWmdmaGJzYjVlcVJTQnZGcWZFT1IxTjRsYllRaXl3SU5JYzQtc3FtMG9KV3R3WUNfWVBRLTA5UDg1MmdLZ2s5V2MzODgxaGQwTEtzUFptMmVKcGFwNTQ4UEtIcW5uMkhFOG8yN0VTSEVNLWVSX1kzZ19mX0NscVZF?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-02T06:20:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
   {
    "id": "5f4f604c05c7158d",
    "title": "China restricts exports of humanoid robots — and underlying tech",
@@ -25,6 +78,23 @@
    ],
    "score": 4,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a4d5b1cc2057764d",
+   "title": "CVC, EPF in talks to sell Malaysian KFC, Pizza Hut operator stake to Devyani, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU3FvOThJbkhIbGs5cVlacGE1UWc2aTR1SjdlUGp5cFhoUmUzTi1JR0ZkcUlDckdIbWZESzNiU1RBWGh2dlEtVDlYYmd6eXNKXzZZdXBZa2pMQjdSWGkwdEk3ckEtei1jOXVJbnlDU054M3pnN0Rvbm5wcUdXTUhXWDc0RWVUZUJCNGxIbUZpZmhIVHU5YXNJbEhmUkZRWVhxWHk0QUM1VkZmVExHQjU2cVd0eHZOQ1hvT1BtRkltcWxoX2ZaQnVoSWsybnBGdw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-02T06:16:00Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "scoop"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -342,7 +412,7 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMnNfNTFaZzVYbGtDOFFzS0lSMnZrSW45ZUc2WngwVnVEMzdWbGhFX2E0a0dIc0VQelE0dUhkU0RvZkx3MHdUM2VZb3duRUJZZEV2V21ZVjhNU3Z4ZmY2SEdjUWVYU2lPWXBJT3cxMVNoWE82MklZNmRWZ210aHJBSVlaV3M?oc=5",
    "source": "Financial Times",
    "tier": 1,
-   "published_utc": "2026-12-02T05:00:03Z",
+   "published_utc": "2026-12-02T05:01:05Z",
    "tickers": [],
    "cats": [
     "supply"
@@ -6769,90 +6839,6 @@
    ],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e654f0fee8572b85",
-   "title": "期权异动午盘速睇： AMD 、CBRS等期权交易激增， AMD 成交持仓比达6818.2",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006142972?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-01T18:30:00Z",
-   "tickers": [
-    "AMD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "98fecfcbc57bfd92",
-   "title": "ENVESTNET COMPLETES ACQUISITION OF VESTMARK, EXPANDING TRADING, TAX AND PORTFOLIO MANAGEMENT CAPABILITIES FOR RIAS AND ENTERPRISE FIRMS",
-   "summary": "$10 Trillion in Assets, 27 Million Accounts, Half a Billion Trades per Year BERWYN, Pa., Dec. 1, 2026 /PRNewswire/ -- Envestnet, the leading Adaptive WealthTech company, today announced it has completed its acquisition of Vestmark, a premier provider of portfolio management technology,...",
-   "link": "https://www.prnewswire.com/news-releases/envestnet-completes-acquisition-of-vestmark-expanding-trading-tax-and-portfolio-management-capabilities-for-rias-and-enterprise-firms-302954349.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-01T18:30:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "24afbba27b50a7b7",
-   "title": "Amazon aims to raise $13 billion through convertible bonds sale",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEtvR2lRYlU0ZVNrUUtlbVBEUXptLUVlRDBhZWVGa3VEOFdVMjQ5LXVoMExfVHpyRm8wN005aC0xb0NKbURvcjVvUGJ5TnNxdUlfeVhyN0QzWkdxM0lqUzg2TVVRNjlTZERGVUVDeDJWV1lwR2VIb0ZYV2UycUpQVWpGOF83emxWM1dLVmNQSkp0OTFpWE1yRkNjMXZaSzJXWFllT3JzeEdyU1l5TmhKQWtqUG1Ndw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-01T18:26:06Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "92b3390d7838c275",
-   "title": "Huang denies wrongdoing in couched statement to Congress",
-   "summary": "Hill investigators are focusing on Nvidia’s chip exports to China and the CEO’s affair with an alleged spy.",
-   "link": "https://www.semafor.com/article/12/01/2026/huang-tells-congress-nvidia-followed-export-national-security-laws",
-   "source": "Semafor",
-   "tier": 2,
-   "published_utc": "2026-12-01T18:24:47Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f84b30b27f1170d7",
-   "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-01T18:20:50Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   }
  ]
