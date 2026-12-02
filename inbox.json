@@ -1,16 +1,76 @@
 {
- "updated_utc": "2026-12-02T23:10:50.857874Z",
+ "updated_utc": "2026-12-02T23:21:28.396735Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1129,
+  "fetched": 909,
   "new": 1,
-  "candidates": 120,
+  "candidates": 96,
   "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "9761b1696266fcaf",
+   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-02T23:16:08Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "45ecd26e7165b7b7",
+   "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
+   "summary": "Commerce Secretary Howard Lutnick is set to testify before a Senate committee under oath but behind closed doors on Dec. 17, reversing an earlier refusal.",
+   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-02T23:15:54Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2098a859398d3490",
+   "title": "Boston Scientific receives FDA approval for the SEISMIQ™ 4CE Coronary Intravascular Lithotripsy Catheter",
+   "summary": "Device delivers targeted acoustic pressure waves to fracture calcium and prepare vessels for additional interventions in patients with severely calcified coronary artery disease MARLBOROUGH, Mass., Dec. 2, 2026 /PRNewswire/ -- Boston Scientific Corporation (NYSE: BSX) today announced it...",
+   "link": "https://www.prnewswire.com/news-releases/boston-scientific-receives-fda-approval-for-the-seismiq-4ce-coronary-intravascular-lithotripsy-catheter-302956022.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-02T23:11:00Z",
+   "tickers": [
+    "BSX"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "ea9c30932130a069",
    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
@@ -57,24 +117,6 @@
    ],
    "score": 5,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "9761b1696266fcaf",
-   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-   "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
-   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-02T23:01:25Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -3814,22 +3856,6 @@
    "sec_filing": false
   },
   {
-   "id": "45ecd26e7165b7b7",
-   "title": "Lutnick Plans to Testify on Nvidia as Trump Expresses His Support",
-   "summary": "Commerce Secretary Howard Lutnick will testify before a Senate committee under oath but behind closed doors on Dec. 17, reversing an earlier refusal.",
-   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-02T19:01:26Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "ba4bb414bfda6aa2",
    "title": "Stewart Strengthens Mid-Atlantic Presence by Acquiring Lakeside Title Company",
    "summary": "",
@@ -4610,8 +4636,8 @@
   },
   {
    "id": "78e06ca8aa853569",
-   "title": "Cintas-UniFirst $5.5 Billion Deal to Face FTC Antitrust Suit",
-   "summary": "The US Federal Trade Commission is preparing a lawsuit to challenge the $5.5 billion combination of the two largest makers of uniforms and workplace products, Cintas Corp. and UniFirst Corp., according to people familiar with the agency’s plans.",
+   "title": "FTC Files Lawsuit to Block $5.5 Billion Cintas-UniFirst Deal",
+   "summary": "The US Federal Trade Commission and seven states filed a lawsuit to block the $5.5 billion combination of the two largest makers of uniforms and workplace products, Cintas Corp. and UniFirst Corp.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-02/cintas-unifirst-5-5-billion-deal-to-face-ftc-antitrust-suit",
    "source": "BBG",
    "tier": 1,
@@ -4619,8 +4645,7 @@
    "tickers": [],
    "cats": [
     "reg",
-    "deal",
-    "scoop"
+    "deal"
    ],
    "score": 6,
    "link_is_redirect": false,
@@ -10401,121 +10426,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "59dd048eb362a5c5",
-   "title": "Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0NCU19EbDZ0VERYb2V2WEpPb0VyTW9fd093alBESnNVWmtlVDZSbHV6S1FsOHQ3MEx0Ykc2NzFXMmpBVFZFRllOcDVadG0tSWFHdFc1ejFBRHF3cnpJWVQtcWoxeVY5bmFIcFp5NTdrTEd2U3BCb3BEel9sbEc3T2JaenY2ZDM3WmdIeTBQNGlLMEFrbV95dTY0RFNsRWRhTm8tQ2xCcGFEWVlVX1M0UUF6QQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-02T11:19:13Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "6a1c866cc5417c50",
-   "title": "AMD 预计2027年PC市场出货量下降 内存供应紧张及价格上涨构成压力",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1006245188?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-02T11:18:23Z",
-   "tickers": [
-    "AMD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d08a81ad261a91b7",
-   "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMVVNNTNrZFJSVDU2UTVOSjBSSGc1SUpVNTk1QXdPdWF4RjFVa3IyclNrZ01aWFg5dGVTX0ZxZW5raEFGMVpLS2NZc2xibTR5T3kzcUk5Q3dtWUNZZHVsWllCd2tPZmduNUpXU0ZLWmY4TVhfcHRzNFBxcVpTWGVxbzZqaFI?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-02T11:17:40Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "fd7ff6b9c36f70c9",
-   "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
-   "summary": "Chip group’s general counsel faces questions over Jensen Huang’s affairs and suspected chip smuggling by Nvidia customers",
-   "link": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-02T11:17:40Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d621776e83934b40",
-   "title": "AMD 预计2030年服务器CPU市场规模达2200亿美元 Agentic AI推动需求增长",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1006245148?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-02T11:17:28Z",
-   "tickers": [
-    "AMD"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "20fcfa82a967473b",
-   "title": "Lumelight Appoints Rob Cohen Chief Executive Officer",
-   "summary": "Health care technology leader to build on Lumelight's unified platform for compliance, cost containment and data-driven decisions PIKESVILLE, Md., Dec. 2, 2026 /PRNewswire/ -- Lumelight, a leading integrated provider of benefits compliance, claims and analytics solutions, today announced...",
-   "link": "https://www.prnewswire.com/news-releases/lumelight-appoints-rob-cohen-chief-executive-officer-302954526.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-02T11:17:00Z",
-   "tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d9b96a11d7e18767",
-   "title": "Warren Buffett, America’s legendary investor, dies at 96",
-   "summary": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
-   "link": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-02T11:11:38Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   }
