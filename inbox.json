@@ -1,16 +1,98 @@
 {
- "updated_utc": "2026-12-02T01:20:43.419640Z",
+ "updated_utc": "2026-12-02T01:31:04.462306Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 955,
-  "new": 3,
+  "fetched": 944,
+  "new": 1,
   "candidates": 54,
-  "judged": 2,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "3c9b02a30e39dbc4",
+   "title": "亚马逊 ( AMZN .US)采用科网泡沫时代融资方式为AI扩张筹资",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006175197?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-02T01:27:53Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "945ed3668390defc",
+   "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeU93UkxmWVRVMXpoeDk5S0tFbjAtRzZuZ3NVbUpyV0FaTUtCU2hTanFHM3lIU1kyMkxBZVFFNDlPQTFBVy1wQ0VZalpnLWJxRmtsckxjOVI3NGNXVGJCSGxEUHczYVJFQnY1TkJzXzNBMTg3QjRrRHJXZ3FNS2JMVlRoRjVldnZhOFpjRFNlSXRCVWZGM1dXUVp5TlZlbkNVUGswS2w4dmRJc1gzazluN3VYZ256OU5GRnpmSmt3?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-02T01:27:46Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "45ecd26e7165b7b7",
+   "title": "Lutnick Refuses to Testify Before Senate Committee Investigating Nvidia",
+   "summary": "The commerce secretary was supposed to appear before lawmakers about chip sales to China.",
+   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-02T01:25:23Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a4df90283f9c99e2",
+   "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+   "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
+   "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-02T01:25:07Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a6eacd0e0c085044",
+   "title": "Warren Buffett Remembered as Folksy ‘Oracle’ and Investing Trailblazer",
+   "summary": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
+   "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-02T01:18:58Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "96ddbacdac51ebd1",
    "title": "亚马逊 裁减近1000个白领职位，涉及书籍、Kindle、人力资源部门",
@@ -92,22 +174,6 @@
    "sec_filing": false
   },
   {
-   "id": "a4df90283f9c99e2",
-   "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-   "summary": "Lutnick has come under scrutiny over his handling of Nvidia, which is embroiled in controversy over CEO Jensen Huang's relations with a Megaspeed executive.",
-   "link": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-02T01:01:56Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "4ea19c3cce662b7e",
    "title": "BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar",
    "summary": "Bank of America Corp. has named the yen its “highest conviction long for 2027,” forecasting a rally to 147 per dollar by year-end even as the Japanese currency languishes near 160.",
@@ -117,22 +183,6 @@
    "published_utc": "2026-12-02T00:58:57Z",
    "tickers": [
     "BAC"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a6eacd0e0c085044",
-   "title": "Warren Buffett Remembered as Folksy ‘Oracle’ and Investing Trailblazer",
-   "summary": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
-   "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-02T00:56:24Z",
-   "tickers": [
-    "ORCL"
    ],
    "cats": [],
    "score": 4,
@@ -1175,24 +1225,6 @@
    ],
    "cats": [],
    "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "45ecd26e7165b7b7",
-   "title": "Senator Says Lutnick Refusing to Testify On Chip Exports",
-   "summary": "The commerce secretary was supposed to testify before lawmakers about chip sales to China in the wake of a scandal involving Nvidia.",
-   "link": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-01T23:00:15Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -7467,22 +7499,6 @@
    "sec_filing": false
   },
   {
-   "id": "945ed3668390defc",
-   "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeU93UkxmWVRVMXpoeDk5S0tFbjAtRzZuZ3NVbUpyV0FaTUtCU2hTanFHM3lIU1kyMkxBZVFFNDlPQTFBVy1wQ0VZalpnLWJxRmtsckxjOVI3NGNXVGJCSGxEUHczYVJFQnY1TkJzXzNBMTg3QjRrRHJXZ3FNS2JMVlRoRjVldnZhOFpjRFNlSXRCVWZGM1dXUVp5TlZlbkNVUGswS2w4dmRJc1gzazluN3VYZ256OU5GRnpmSmt3?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-01T16:27:43Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "3d9097b9ddc980ee",
    "title": "Sanofi Weighs $35 Billion Bond Offering to Replace Insmed Loan",
    "summary": "Sanofi SA is considering a jumbo bond sale for as early as the first quarter to replace the $35 billion bridge loan it took out to finance the acquisition of Insmed Inc., according to people with knowledge of the matter.",
@@ -9409,135 +9425,6 @@
    "published_utc": "2026-12-01T13:31:19Z",
    "tickers": [
     "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "109c3de583044cf5",
-   "title": "Second Avenue Capital Partners and Ares Commercial Finance Upsize Backcountry Credit Facility to Support Acquisition of Christy Sports",
-   "summary": "BOSTON, Dec. 1, 2026 /PRNewswire/ -- Second Avenue Capital Partners (SACP), a Schottenstein affiliate, and Ares Commercial Finance (ACF) announced an expanded credit facility for Backcountry, the leading premium specialty retailer of outdoor gear and apparel, to support its acquisition of...",
-   "link": "https://www.prnewswire.com/news-releases/second-avenue-capital-partners-and-ares-commercial-finance-upsize-backcountry-credit-facility-to-support-acquisition-of-christy-sports-302953241.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-01T13:30:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "790971565d372821",
-   "title": "Inaugural Independent Banking Report Details Rise of \"Investment Bank of One,\" As Bankers Use AI to Leave Wall Street and Pursue Middle Market Deals",
-   "summary": "State of Independent Investment Banking by Finalis draws on 1,747 engagement letters from 308 independent firms, representing $87.8 billion in expected transaction value SAN FRANCISCO, Dec. 1, 2026 /PRNewswire/ -- Finalis, the broker-dealer compliance platform for independent investment...",
-   "link": "https://www.prnewswire.com/news-releases/inaugural-independent-banking-report-details-rise-of-investment-bank-of-one-as-bankers-use-ai-to-leave-wall-street-and-pursue-middle-market-deals-302953116.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-01T13:30:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8df77de0ed46662c",
-   "title": "Atossa Therapeutics Reports Improved Motor Performance and Muscle Force With (Z)-Endoxifen in a Duchenne Muscular Dystrophy Mouse Model",
-   "summary": "Preprint describes functional gains in adult dystrophic mice and fewer signs of early muscle injury in juvenile mice SEATTLE, Dec. 1, 2026 /PRNewswire/ -- Atossa Therapeutics, Inc. (Nasdaq: ATOS) (Atossa or the Company), a clinical-stage biopharmaceutical company developing novel...",
-   "link": "https://www.prnewswire.com/news-releases/atossa-therapeutics-reports-improved-motor-performance-and-muscle-force-with-z-endoxifen-in-a-duchenne-muscular-dystrophy-mouse-model-302953498.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-01T13:30:00Z",
-   "tickers": [
-    "ATOS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3a7ef52a433f25ad",
-   "title": "英伟达 CEO黄仁勋抵达美国国会山，准备接受问询",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006116763?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-01T13:29:49Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b1b6f2787f98134b",
-   "title": "Ford to End a Century of Vehicle Production in Germany",
-   "summary": "The U.S. automaker said the cost of production in the country and increased competition meant there was no viable path to profitable vehicle manufacturing.",
-   "link": "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-01T13:28:00Z",
-   "tickers": [
-    "F"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a2b902e55c35c17c",
-   "title": "Jensen Huang arrives on Capitol Hill for questioning $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9874546/Jensen-Huang-arrives-on-Capitol-Hill-for-questioning-NVDA.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-01T13:26:57Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b5e7a949b845651d",
-   "title": "德意志银行称， 亚马逊 和谷歌看到人工智能云需求从人工智能实验室向更广泛领域扩展",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006116548?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-01T13:25:49Z",
-   "tickers": [
-    "AMZN",
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f73299eff5b6de12",
-   "title": "Meta 投资的 Scale AI 聘请 Spotify 前首席财务官",
-   "summary": "深潮 TechFlow 消息，12 月 01 日，据《财富》杂志报道，人工智能初创公司 Scale AI 已任命保罗·沃格尔为首席财务官，任命将于 1月 11 日生效。他将接替丹尼斯·奇内利，成为自首席执行官弗朗西斯·德索萨 8月 10 日上任以来聘请的首位高管团队成员。 Scale AI 最新确认的估值为 290 亿美元。该估值源于 Meta 投资 143 亿美元，并获得 Scale AI 49%的无投票权股权。沃格尔表示，Scale AI 的发展潜力是吸引他加入公司的主要原因。Scale AI 帮助客户训练、改进和测试人工智能模型。其客户既包括开发大型语言模型的企业，也包括部署人工智能技术的公司和政府机构。",
-   "link": "https://www.techflowpost.com/newsletter/147692/meta-backed-scale-ai-hires-former-spotify-cfo",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-01T13:22:49Z",
-   "tickers": [
-    "META"
    ],
    "cats": [],
    "score": 2,
