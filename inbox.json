@@ -1,12 +1,20 @@
 {
- "updated_utc": "2026-12-02T06:40:49.873479Z",
+ "updated_utc": "2026-12-02T06:51:26.478549Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 940,
-  "new": 2,
-  "candidates": 36,
+  "fetched": 813,
+  "new": 0,
+  "candidates": 31,
   "judged": 0,
   "pushed": 0
  },
@@ -6674,38 +6682,6 @@
    ],
    "cats": [],
    "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8609e24516154c4e",
-   "title": "Persistent startet ein Forward-Deployed-Engineering-Programm, das in Microsoft Foundry integriert ist, um die Einführung von agentenbasierter KI in Unternehmen zu beschleunigen",
-   "summary": "Beschleunigt die Einführung von KI in Unternehmen durch Microsoft Copilot, agentenbasierte KI-Plattformen und ein eingebettetes Engineering-Programm, um Kunden dabei zu unterstützen, KI vom Experimentstadium in die Produktion zu überführen SAN JOSE, Kalifornien, und PUNE, Indien, 1....",
-   "link": "https://www.prnewswire.com/news-releases/persistent-startet-ein-forward-deployed-engineering-programm-das-in-microsoft-foundry-integriert-ist-um-die-einfuhrung-von-agentenbasierter-ki-in-unternehmen-zu-beschleunigen-302954418.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-01T18:48:00Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "48667fbdd4fcbcb6",
-   "title": "US to Issue Guidelines on School Meals, Ultra-Processed Food",
-   "summary": "The Trump administration is slated to release the first federal definition of ultra-processed food and new guidance around school meals at a press conference on Wednesday afternoon, according to people familiar with the matter.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/us-to-issue-new-guidelines-on-school-meals-ultra-processed-food",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-01T18:43:43Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   }
