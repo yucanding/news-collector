@@ -1,16 +1,133 @@
 {
- "updated_utc": "2026-12-03T19:50:49.063095Z",
+ "updated_utc": "2026-12-03T20:01:19.551234Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1103,
-  "new": 5,
-  "candidates": 131,
-  "judged": 2,
+  "fetched": 1108,
+  "new": 8,
+  "candidates": 115,
+  "judged": 4,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "bb754a0410fa3812",
+   "title": "Dow Jones Top Company Headlines at 3 PM ET: Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab | Biogen's ...",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006418758?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T20:00:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "27fe676080ae1b7d",
+   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+   "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-03T19:55:57Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "93304e4848129b63",
+   "title": "Meta 股价走低：发生了什么？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006418637?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T19:53:54Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2302c2e166ad14a0",
+   "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T19:53:52Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "38a04461c3383180",
+   "title": "Former NSA and CIA Director, Former U.S. Cyber Command Executive Director, and Palo Alto Networks Principal Architect Join Symmatrics Boards",
+   "summary": "General Michael Hayden, Shawn Turskey and Jim Smid bring decades of national security, intelligence and enterprise cybersecurity leadership to accelerate adoption of Symmatrics' breakthrough AI-resistant, quantum-secure encryption technology. TYSONS, Va., Dec. 3, 2026 /PRNewswire/ --...",
+   "link": "https://www.prnewswire.com/news-releases/former-nsa-and-cia-director-former-us-cyber-command-executive-director-and-palo-alto-networks-principal-architect-join-symmatrics-boards-302957288.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-03T19:52:00Z",
+   "tickers": [
+    "PANW"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5eef2ebe1f8e9b9e",
+   "title": "Here’s What BlackRock Wants Its First ETIFs to Look Like",
+   "summary": "The proposed vehicles underscore the firm’s ambitions for a model that, if approved, could open a new front in Wall Street’s push to bring private assets to retail investors",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/here-s-what-blackrock-wants-its-first-etifs-to-look-like",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-03T19:49:11Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4f70b4e9ae81f043",
+   "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
+   "summary": "FactoryTalk Conductor and a Rockwell fine-tuned NVIDIA Nemotron model generate industrial automation code at the edge, secured by OpenShell MILWAUKEE, Dec. 3, 2026 /PRNewswire/ -- Rockwell Automation, Inc. (NYSE: ROK), the world's largest company dedicated to industrial automation and...",
+   "link": "https://www.prnewswire.com/news-releases/rockwell-automation-demonstrates-secure-fully-offline-agentic-ai-for-industrial-automation-with-nvidia-302957286.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-03T19:49:00Z",
+   "tickers": [
+    "NVDA",
+    "ROK"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "b587e123a9621077",
    "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
@@ -39,6 +156,22 @@
     "NVDA"
    ],
    "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "954acc8ad5d73127",
+   "title": "Authentic Brands Group in exclusive talks to buy True Religion, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVBVc1IzaE9LcUJ4Z21nVGxVMHZkOGlnRnN3RnA3QWNmQURJakU5YWQ4WHFhMWF5TTRaNzFMWHJFY0ZibzR2bkR1bnVqZ1BmWHJnYW5VNHVNdUI5bFVoUXVsRzNVNWxJWVZ1Um5WbWw3dVJXNUhEb3JJQS0zNktIa3p6dnlXT01vbXJ2VzlLUXAtZ05CeXhWdV8yOFNQZUJPXzhtQk0wVzh4QXhCV1k4?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T19:42:55Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
@@ -130,7 +263,7 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclRxMUlaelB4eWJWdUhxVEF1NG10NV92ejJlMHR4cnN0Q2hOVFdTaDNjbWtmRHhGbW42LXc3NFYyRHg4bU5hVTVweVZCTnA2cWVrT2ZDZGE4cy03Rzc5SWNQdzY3VnlJeTlHS0tnWEM4UzQ0MW1zTHNNaWtXcDU3eWFNVGxEck5RV0VSTTExdTR6dWJWLUs0bkxzNDhfQ19EN0IzNWJZbUVDYlE5NkI5OGdNT1VkTy1DNjJnd3JGc1R2VUpjZ09iYTZB?oc=5",
    "source": "WSJ",
    "tier": 1,
-   "published_utc": "2026-12-03T19:38:46Z",
+   "published_utc": "2026-12-03T19:38:43Z",
    "tickers": [
     "NVDA"
    ],
@@ -168,6 +301,24 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0a63b0d2d5d9696d",
+   "title": "$NTWO Mark Cuban Cyber security SPAC circulating MARK CUBAN-BACKED FORT ROBOTICS TARGETS PHYSICAL AI SAFETY AND CYBERSECURITY MARKET WITH NVIDIA HALOS COLLABORATION, 680+ CUSTOMERS INCLUDING GOOGLE DEEPMIND AND DOORDASH - ST",
+   "summary": "$NTWO Mark Cuban Cyber security SPAC circulating MARK CUBAN-BACKED FORT ROBOTICS TARGETS PHYSICAL AI SAFETY AND CYBERSECURITY MARKET WITH NVIDIA HALOS COLLABORATION, 680+ CUSTOMERS INCLUDING GOOGLE DEEPMIND AND DOORDASH - ST",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2128573975366430728#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-03T19:35:57Z",
+   "tickers": [
+    "DASH",
+    "GOOGL",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -252,6 +403,22 @@
    "cats": [
     "scoop"
    ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "66067cc54bf95026",
+   "title": "Nvidia’s Huang: ‘Computers Are Being Smuggled With Our Chips in It’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaV96aVpLNC1HUnl1VFpDcWN0bXZSZ3doOW01cHJBUTRrX2ViV2U1Um41U0xEZVpFSmNkTS1nUEl2bXdqX1JqM0ZkOWdtQWk5ZFhqWmxpMkdnTDdlZUlBV0RNQWRRQlNsU2lPbDBSbHVDaWlQMGZSbmtCN3FXWE5La2VRUHA4T3gwb0tNbVEzWDlIRXJfME9MWmNaUkZFQmNHM09wcDZZbmMwc3hqR1BOMHRDUG9YY19jNzFvdTdqaFJEb3ZU?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-03T19:29:20Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
@@ -357,6 +524,22 @@
    "sec_filing": false
   },
   {
+   "id": "2bac59e3108a3a79",
+   "title": "Jensen Huang: Alice Huang Asked for Nvidia Job, Had ‘Good Ideas’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY25kSHU1YlVBS2tXVDZCYmEzTEIwc2VNdEpuNkNoRjJGT3kxODU5SlZHR2FXWWt6MTM3cEJFQzBwbHlORnM4V3hOMEowOFR4Nmt5aEw0a3Nkd1Nvc3ZRV1U4dE1BRGQwQzRBUWsxQm1uT2o0c2psYmo4clZIVGhZeTdCa1RqUGN2WVZoMmFtMlpFeWYtc1dpcGcyU1pKb3VnTXFkazltaENaM1o5blY5LUtIbDE2TWdfc2ZGeUhQYTI?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-03T19:16:10Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "d5382b1ef8732a52",
    "title": "YouTube TV raises base plan to $89.99/mo from $82.99 - TechCrunch. $GOOGL",
    "summary": "",
@@ -385,24 +568,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "27fe676080ae1b7d",
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-   "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-   "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-03T19:14:35Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -584,6 +749,23 @@
    ],
    "score": 7,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c70c45f2a3ec68d8",
+   "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTliWE5sc2k0R25tcVBRNjNlUjg5OHl1aE1Lc0tfdUhtZmFoUzlxWTdNWEYzbmNybDRGX2MtU1U1MGZRWXBiTGg1b2hia2wwRk9ELTZibVFpUzMyUW1rYzM1U1JlUWk1ajh4R2hoOUpjbHJtcW52X2JVQ1pUcGNxV2JzQWZneDFTODZWdW9RRVBJZkVMYWxqeFY3MUhnLUlqbC12d25R?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T19:05:51Z",
+   "tickers": [],
+   "cats": [
+    "reg",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -782,22 +964,6 @@
    "sec_filing": false
   },
   {
-   "id": "2302c2e166ad14a0",
-   "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T18:54:38Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "f56965c9434af90e",
    "title": "US senators grill Nvidia CEO over affair with alleged Chinese spy, national security risks",
    "summary": "",
@@ -925,22 +1091,6 @@
    "cats": [
     "scoop"
    ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2bac59e3108a3a79",
-   "title": "Jensen Huang: Alice Huang Asked for Nvidia Job, Had ‘Good Ideas’",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY25kSHU1YlVBS2tXVDZCYmEzTEIwc2VNdEpuNkNoRjJGT3kxODU5SlZHR2FXWWt6MTM3cEJFQzBwbHlORnM4V3hOMEowOFR4Nmt5aEw0a3Nkd1Nvc3ZRV1U4dE1BRGQwQzRBUWsxQm1uT2o0c2psYmo4clZIVGhZeTdCa1RqUGN2WVZoMmFtMlpFeWYtc1dpcGcyU1pKb3VnTXFkazltaENaM1o5blY5LUtIbDE2TWdfc2ZGeUhQYTI?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-03T18:25:27Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
@@ -1078,23 +1228,6 @@
    "sec_filing": false
   },
   {
-   "id": "c70c45f2a3ec68d8",
-   "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTliWE5sc2k0R25tcVBRNjNlUjg5OHl1aE1Lc0tfdUhtZmFoUzlxWTdNWEYzbmNybDRGX2MtU1U1MGZRWXBiTGg1b2hia2wwRk9ELTZibVFpUzMyUW1rYzM1U1JlUWk1ajh4R2hoOUpjbHJtcW52X2JVQ1pUcGNxV2JzQWZneDFTODZWdW9RRVBJZkVMYWxqeFY3MUhnLUlqbC12d25R?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T18:19:43Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "52a3b8c3ad72e369",
    "title": "英伟达 对华走私丑闻加剧：Huang承认，卢特尼克面临巨大压力",
    "summary": "",
@@ -1222,6 +1355,22 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5b18ca7372061653",
+   "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTDVLZmdjUFk5ZEJaWTVLTnhNUVRBU0pIaVlFNm9PSVV0VDM2d3EtWlo4cng2N0pNdmp6cndsVnprRVFwVTJqUWI3Um50T2Q3R0VqbmNRMUNJd1BpWERFV3JrVF8ybFdvSS1uVmJuUlVfaGVFVW9XT0FOU3pST0V2UWF4anJEeF8wS1p1MW8yNFhHVnJSb2M3Z0l5RS1JLU5UX3VsM094VUFxMnk4b1E?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:15:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -3464,22 +3613,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "954acc8ad5d73127",
-   "title": "Authentic Brands Group in exclusive talks to buy True Religion, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVBVc1IzaE9LcUJ4Z21nVGxVMHZkOGlnRnN3RnA3QWNmQURJakU5YWQ4WHFhMWF5TTRaNzFMWHJFY0ZibzR2bkR1bnVqZ1BmWHJnYW5VNHVNdUI5bFVoUXVsRzNVNWxJWVZ1Um5WbWw3dVJXNUhEb3JJQS0zNktIa3p6dnlXT01vbXJ2VzlLUXAtZ05CeXhWdV8yOFNQZUJPXzhtQk0wVzh4QXhCV1k4?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T17:06:14Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -7200,7 +7333,7 @@
   },
   {
    "id": "a08b2003e7fbbb81",
-   "title": "Huang’s Bruising Testimony Will Keep Nvidia in Senate Crosshairs",
+   "title": "Nvidia CEO Huang Pledges Cooperation on Chip Diversion Ahead of Senate Hearing",
    "summary": "Jensen Huang’s three hours of public testimony laid bare bipartisan frustration over Nvidia Corp.’s security practices and signaled his leadership of the world’s leading AI-chip company will remain under scrutiny.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-strikes-conciliatory-tone-before-senate-showdown",
    "source": "BBG",
@@ -10817,56 +10950,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "12ad385b98ca55a7",
-   "title": "Heidrick & Struggles and INSEAD Launch The Board Forum: where Europe's Most Experienced Board Leaders Tackle Today's and Tomorrow's Governance Challenges",
-   "summary": "An exclusive, invitation-only initiative will bring together senior Pan-European Chairs and Non-Executive Directors to explore the difficult decisions shaping the future of board leadership. LONDON and FONTAINEBLEAU, France, Dec. 3, 2026 /PRNewswire/ -- Heidrick & Struggles, a premier...",
-   "link": "https://www.prnewswire.com/news-releases/heidrick--struggles-and-insead-launch-the-board-forum-where-europes-most-experienced-board-leaders-tackle-todays-and-tomorrows-governance-challenges-302956286.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-03T08:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "206482f111242fe6",
-   "title": "Slate Asset Management Acquires Pan-European Last-Mile Distribution Portfolio Valued at Over €100 Million",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQS1pGZUczVTZISDNpSkNUcjVvQnJFR1EyeFpielBvNlJNNDVWSnV6X0lWQURFU0Y2eGNJdlhrc1J5ci1ZTHRZWmlLaWNjaTQzZElWMXRnTHpoNGJLbTFTWlZuV052SE9QSGxNd3Vzcy1KMjNGdmJWN2tQUjdYVDBiRWxPM05ZcGZRNzhwSGlsb0dWNTRfS3RncHRacTU4RVp4TmtLZGQxTEpvWldMY1JIWjNhcW0wN0MydzFjOTFpRXdtbW5pUDVKTEhZOTNSd1N4UHJWeUZYTDhxVHNrd1ZER0dSTENYUEw0ODFHQ0Z2ZGRWMzFUUmw2b3pvVU00U1E?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-03T08:00:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "90d331276d1f2dbe",
-   "title": "Vinted in Talks to Fundraise at €16 Billion Value",
-   "summary": "Vinted, a marketplace for selling secondhand clothes and other goods, is in discussions to raise equity funding that would value the online platform at €16 billion ($17.3 billion), according to people familiar with the matter.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/secondhand-app-vinted-in-talks-to-fundraise-at-16-billion-value",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-03T07:54:32Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "deal",
-    "scoop"
-   ],
-   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false
   }
