@@ -1,16 +1,82 @@
 {
- "updated_utc": "2026-12-03T22:50:48.103968Z",
+ "updated_utc": "2026-12-03T23:01:19.811534Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1111,
-  "new": 5,
-  "candidates": 117,
-  "judged": 2,
+  "fetched": 1109,
+  "new": 4,
+  "candidates": 111,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "f2ded904af8681e7",
+   "title": "Morgan Stanley cuts Hong Kong home price growth forecast as headwinds rise",
+   "summary": "Morgan Stanley has slashed its Hong Kong residential property price growth forecast for this year to 9 per cent from the previous estimate of 12 per cent following a soft sales month in November. Beijing’s revised outbound investment rules that took effect this month as well as an expected interest rate increase by the US Federal Reserve are keeping buyers on the sidelines, according to the New York-headquartered investment bank. Knight Frank likewise believes that home prices in Hong Kong are...",
+   "link": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-03T23:00:16Z",
+   "tickers": [
+    "MS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5b724fcca7c1c2ba",
+   "title": "Press Release: Meta Announces Quarterly Cash Dividend",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006430515?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T23:00:00Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5174ce261fa4c7ac",
+   "title": "特斯拉股东大会未达成与 SpaceX 的合并协议",
+   "summary": "深潮 TechFlow 消息，12 月 4 日，据 The Information 报道，特斯拉周四举行的年度股东大会未就与 SpaceX 的合并达成协议。报道摘要称，大会基本未讨论这两家公司的潜在合并。",
+   "link": "https://www.techflowpost.com/newsletter/148167/tesla-shareholder-meeting-no-spacex-merger-agreement",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-03T22:56:49Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1d3ebc01c69039af",
+   "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+   "summary": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+   "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-03T22:52:23Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "6c1810ae474007d1",
    "title": "Correction to Sen. Ricketts Calls for Nvidia Board Members to Testify Article",
@@ -60,19 +126,19 @@
    "sec_filing": false
   },
   {
-   "id": "1d3ebc01c69039af",
-   "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-   "summary": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
-   "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
-   "source": "NYT",
+   "id": "d1cb6a0a44a5c695",
+   "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5",
+   "source": "Reuters",
    "tier": 1,
-   "published_utc": "2026-12-03T22:45:57Z",
-   "tickers": [
-    "NVDA"
+   "published_utc": "2026-12-03T22:45:51Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
    ],
-   "cats": [],
    "score": 4,
-   "link_is_redirect": false,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -224,6 +290,22 @@
    "sec_filing": false
   },
   {
+   "id": "d3ad2e5f8c59a845",
+   "title": "亚马逊 公布欧洲站2027年费率调整方案 家纺地毯类目佣金降至8%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006430192?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T22:25:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "1cab9d38250dd52b",
    "title": "特斯拉 股东支持马斯克薪酬，董事会主席获连任、称不能保证与SpaceX达成合并",
    "summary": "",
@@ -369,6 +451,22 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e729ed778d8aabd5",
+   "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1TekRCSFl5aEpkUFBYU1d5cUtBZTZyMUtZVURBYUQwODVKQmlQMzd0Y01sSktoQzl6ZmFKY1hXMENlZ1Zjc21zM1BUUFBwSUU1ejh5a0JtN25zVHZyaHc5MERKSlZmRXVCeVN3TEcxUGxLeWZIRVVMNHVpblBBMGNLTFE2NWE5RlE3ZGZOY00yZnJPYjZ5QWx5NFdBQzZnak5sdFZvTVl3M2ZlcVFNRk16Y0VOOTlIQjZN?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T22:14:08Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -547,22 +645,6 @@
     "NVDA"
    ],
    "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "d1cb6a0a44a5c695",
-   "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T21:56:12Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
@@ -782,6 +864,22 @@
    ],
    "score": 4,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "954acc8ad5d73127",
+   "title": "Authentic Brands Group in exclusive talks to buy True Religion, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVBVc1IzaE9LcUJ4Z21nVGxVMHZkOGlnRnN3RnA3QWNmQURJakU5YWQ4WHFhMWF5TTRaNzFMWHJFY0ZibzR2bkR1bnVqZ1BmWHJnYW5VNHVNdUI5bFVoUXVsRzNVNWxJWVZ1Um5WbWw3dVJXNUhEb3JJQS0zNktIa3p6dnlXT01vbXJ2VzlLUXAtZ05CeXhWdV8yOFNQZUJPXzhtQk0wVzh4QXhCV1k4?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T21:36:40Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -1891,22 +1989,6 @@
    "sec_filing": false
   },
   {
-   "id": "e729ed778d8aabd5",
-   "title": "Nvidia CEO said he was not 'in love' with Alice Huang during affair",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVU1TekRCSFl5aEpkUFBYU1d5cUtBZTZyMUtZVURBYUQwODVKQmlQMzd0Y01sSktoQzl6ZmFKY1hXMENlZ1Zjc21zM1BUUFBwSUU1ejh5a0JtN25zVHZyaHc5MERKSlZmRXVCeVN3TEcxUGxLeWZIRVVMNHVpblBBMGNLTFE2NWE5RlE3ZGZOY00yZnJPYjZ5QWx5NFdBQzZnak5sdFZvTVl3M2ZlcVFNRk16Y0VOOTlIQjZN?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T20:54:16Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "8e2ea0f9b6c3d6d4",
    "title": "摩根大通：空头回补或推动比特币和黄金回升",
    "summary": "深潮 TechFlow 消息，12 月 4 日，摩根大通表示，随着交易者开始回补空头，比特币和黄金可能很快回升。",
@@ -2808,22 +2890,6 @@
     "NVDA"
    ],
    "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "954acc8ad5d73127",
-   "title": "Authentic Brands Group in exclusive talks to buy True Religion, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVBVc1IzaE9LcUJ4Z21nVGxVMHZkOGlnRnN3RnA3QWNmQURJakU5YWQ4WHFhMWF5TTRaNzFMWHJFY0ZibzR2bkR1bnVqZ1BmWHJnYW5VNHVNdUI5bFVoUXVsRzNVNWxJWVZ1Um5WbWw3dVJXNUhEb3JJQS0zNktIa3p6dnlXT01vbXJ2VzlLUXAtZ05CeXhWdV8yOFNQZUJPXzhtQk0wVzh4QXhCV1k4?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:42:55Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
@@ -12993,152 +13059,6 @@
    ],
    "cats": [],
    "score": -3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "746de5d4f75d337e",
-   "title": "亚马逊 云科技全面选择DuckDB，赋能智能体时代数据分析",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006376786?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T11:00:14Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "905ae264a90debfb",
-   "title": "The Woman at the Center of the Nvidia Spy Saga",
-   "summary": "Our reporter explains what we know about Alice Huang, who U.S. officials believe spied on Jensen Huang during their affair.",
-   "link": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-03T11:00:10Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "77a645ce226e77af",
-   "title": "工会成员将在芝加哥抗议 亚马逊",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006375392?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T11:00:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "196b2bc16d07d76a",
-   "title": "Canadian Solar Reports Third Quarter 2026 Results",
-   "summary": "KITCHENER, ON, Dec. 3, 2026 /PRNewswire/ -- Canadian Solar Inc. (\"Canadian Solar\" or the \"Company\") (NASDAQ: CSIQ) today announced financial results for the third quarter ended September 30, 2026. Third Quarter Highlights Energy storage shipments of 3.6 GWh, in line with guidance of 3.4...",
-   "link": "https://www.prnewswire.com/news-releases/canadian-solar-reports-third-quarter-2026-results-302956686.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-03T11:00:00Z",
-   "tickers": [
-    "CSIQ"
-   ],
-   "cats": [],
-   "score": -2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9b3908db56b4cd4d",
-   "title": "RLX Technology Delivers 10 More Guide Dogs in China, Expanding Mobility Access for the Visually Impaired",
-   "summary": "SHENZHEN, China, Dec. 3, 2026 /PRNewswire/ -- RLX Technology Inc. (NYSE: RLX), the company behind the RELX brand, today announced the placement of 10 newly trained guide dogs with individuals with visual impairments across China. Delivered through the company's Love & Light: Guide Dog...",
-   "link": "https://www.prnewswire.com/news-releases/rlx-technology-delivers-10-more-guide-dogs-in-china-expanding-mobility-access-for-the-visually-impaired-302956651.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-03T11:00:00Z",
-   "tickers": [
-    "RLX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d9a1080f44161865",
-   "title": "Subway® Brings Its Signature Colors to Thor, Black Panther and Magneto Costumes in Marvel Rivals",
-   "summary": "Qualifying purchases at participating U.S. Subway® restaurants come with a code for one of three exclusive Subway-inspired Marvel Rivals in-game looks* MIAMI, Dec. 3, 2026 /PRNewswire/ -- Subway is bringing its signature green and yellow colors to Marvel Rivals in a new partnership...",
-   "link": "https://www.prnewswire.com/news-releases/subway-brings-its-signature-colors-to-thor-black-panther-and-magneto-costumes-in-marvel-rivals-302956235.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-03T11:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "905ccfd198f3e761",
-   "title": "Sycamore Company Launches Sycamore Intelligence, Bringing Proprietary AI-Powered Financial Services Tools to Salesforce-Native Platform",
-   "summary": "New AI capabilities help financial services firms streamline compliance, improve advisor productivity and unlock actionable insights from their data BUFFALO, N.Y., Dec. 3, 2026 /PRNewswire/ -- The Sycamore Company (Sycamore), a provider of Salesforce-native technology solutions for the...",
-   "link": "https://www.prnewswire.com/news-releases/sycamore-company-launches-sycamore-intelligence-bringing-proprietary-ai-powered-financial-services-tools-to-salesforce-native-platform-302956216.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-03T11:00:00Z",
-   "tickers": [
-    "CRM"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "ba0cfda572b16c6c",
-   "title": "EU Escalates Meta Probe Over AI Scams on Facebook, Instagram",
-   "summary": "Meta Platforms Inc. failed to crack down on artificial intelligence-generated advertising scams on Facebook and Instagram, according to preliminary findings by the European Union that could result in a significant fine for the social networking company.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/eu-escalates-meta-probe-over-ai-scams-on-facebook-instagram",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-03T11:00:00Z",
-   "tickers": [
-    "META"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8f261c66af89c2e6",
-   "title": "亚马逊 云科技推出Amazon Greenlight",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006376784?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T10:58:33Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   }
