@@ -1,16 +1,162 @@
 {
- "updated_utc": "2026-12-03T04:50:46.992049Z",
+ "updated_utc": "2026-12-03T05:01:18.265831Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1029,
-  "new": 3,
-  "candidates": 42,
-  "judged": 2,
+  "fetched": 1047,
+  "new": 11,
+  "candidates": 52,
+  "judged": 9,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "9aa8a9db1b483480",
+   "title": "UK pension funds’ exposure to British stocks falls to record low",
+   "summary": "Defined benefit schemes’ allocation to London-listed equities drops to 0.65% of total assets despite government calls for greater domestic investment",
+   "link": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-03T05:00:15Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "96c303fd9b5bb648",
+   "title": "Arm CEO clinches pay deal worth hundreds of millions after Nvidia overtures",
+   "summary": "Rene Haas’s package at chip group could place him among the highest-paid chief executives in the US",
+   "link": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-03T05:00:14Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7f937de00dbfb996",
+   "title": "A Belgian start-up is now Europe’s most valuable private cyber firm",
+   "summary": "Ghent-based Aikido Security is valued at $4bn as small and medium-sized companies seek out its AI-powered defences",
+   "link": "https://www.ft.com/content/c1f4a6d0-dbee-499f-9126-4532ee97cdf8?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-03T05:00:14Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b5362d2249772158",
+   "title": "Mainland Chinese investors shield Hong Kong stocks from AI rout with US$1.5b of dip buying",
+   "summary": "Chinese mainland investors turned into dip-buyers of Hong Kong stocks in November, cushioning a sell-off spurred by a collapse of the artificial-intelligence trade in the US. Onshore traders bought HK$11.7 billion (US$1.5 billion) of the city’s stocks last month through the cross-border Stock Connect programme, after net selling of HK$28 billion the previous month, according to data provider Wind. Mainland buying helped to absorb the pressure from soured sentiment towards risk assets, helping...",
+   "link": "https://www.scmp.com/business/china-business/article/3376655/mainland-chinese-investors-shield-hong-kong-stocks-ai-rout-us15b-dip-buying",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-03T05:00:11Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9fa56b52c590f2bc",
+   "title": "Nigeria Seeks Partners for $1.6 Billion Fiber-Network Expansion",
+   "summary": "Nigeria is partnering with telecommunications companies to build a $1.6 billion fiber-optic network to boost digital infrastructure and connectivity.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/nigeria-seeks-partners-for-1-6-billion-fiber-network-expansion",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-03T04:57:37Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0e39a4adde9253ed",
+   "title": "Walmart names Rohit Bhagat as Flipkart CEO, Bloomberg News reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXh2SVdqT2JpX3daMHFqcmdMN0xDVG5OOXhIeHdETmw2R01zT2VSS25MVlRXcktDY3loaV8wNklOaDQ4WjZrLWgyWW1EOGdvZndqcXZhR1JRM0xuY2dNb0VEa2g3RUxNc1RjSHlzTDBDUk5PS3k5T2xnSExQY3g3cDBuUjdhSXpYMnk1R0h2NzRtUjllRzh4NDhyb2xEZUY5QmNKZTRhODJrWFJPNWc1dGpPR0tfUDhOaWNaQjJ6cms?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T04:53:00Z",
+   "tickers": [
+    "WMT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "44296669d655f8c1",
+   "title": "Convicted Fort Hood shooter Nidal Hasan asks US Supreme Court to temporarily block military execution",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9877524/Convicted-Fort-Hood-shooter-Nidal-Hasan-asks-US-Supreme-Court-to-temporarily-block-military-execution.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T04:50:38Z",
+   "tickers": [
+    "HOOD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d39bf3f66c0f5f09",
+   "title": "TVS Family Heiress Invokes Patriarchy in India’s $10 Billion Inheritance Case",
+   "summary": "For years, the family behind TVS Motor Co., one of India’s richest, appeared to be a model for succession.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/tvs-family-heiress-invokes-patriarchy-in-india-s-10-billion-inheritance-case",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-03T04:43:48Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9235a4dc4e93a397",
+   "title": "Indian Heiress Invokes Patriarchy in $10 Billion Inheritance Feud",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNX2VZSjBKN3JoNkNCUEdzWnh3dV9XN2w2OHpDYVMwV24yeVNtOWZRWmVxR1hGaFlpclJ2N1lDWUpYVWlVcjBCWkJiV1EzQk80RlJrNlJzMS0zRHMxV2F3Vkt5Mk1peFdlZkFjWEh3TmFnTlVLVTlpY0hjNE9uaFhGQkFXRVVHSnppTHlaWEdfZ1FHYkIxQlhrZkRwQWtLazdLWkVHaWJoWDlYbjVJeFNrbmZVMVk0bmdqaXhQYjhsMENaQlFudGc?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-03T04:43:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
   {
    "id": "1589f0c4f5d86ad6",
    "title": "Walmart Installs New CEO at Flipkart in India Control Push",
@@ -57,6 +203,22 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "115e4201ceed2f3a",
+   "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnJmWVBFS20wLXFIdi1SNWE1Yjl6MjhNY2QxdlIwREJlSmdIME5hX1lMb3lra1EtTVdKRFJ5OHExMF9KVVVHTjNuYzcwbGRIcnowVkxCeGZXTk5CVE92WTc4eVI2djZ5c1BwVld5YUNydTRXS1JuN1p3N3ZQOEUyM2ZUdnVEUXQxc19mXzloaW1Wai12Z0VMWDM5S1pDNERGTWxIRjNiZkQ1VDFSTjVCMF9wNE1PclVhYlBCSW9LdWdxUld4?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T04:34:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -244,8 +406,8 @@
   },
   {
    "id": "517f3abd17b1d841",
-   "title": "Japan’s Supply Chain Needs Better Cyberdefense, Trend Micro Says",
-   "summary": "Japan, home to many tech manufacturing linchpins, is vulnerable to cyberattacks due to how interconnected its supply chain is, according to Trend Micro Inc. Chief Executive Officer Eva Chen.",
+   "title": "Japan Must Fix Supply Chain Cyber Gaps, Trend Micro Says",
+   "summary": "Japan’s tech manufacturing sector is vulnerable to cyberattacks due to the links across its vast supply chain, Trend Micro Inc. Chief Executive Officer Eva Chen says.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-supply-chain-needs-better-cyberdefense-trend-micro-says",
    "source": "BBG",
    "tier": 1,
@@ -357,22 +519,6 @@
    "sec_filing": false
   },
   {
-   "id": "51b5eaa8bfce6314",
-   "title": "Transcript: Nvidia CEO Jensen Huang to publicly testify about spy scandal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aeHdOcVVaUVpYUExjQ2xKc3BMcDVQYm92RlF6MUZEbXc4Z2FoNWE4QXZyUTcxZ1Q0MUtrdW9Cam41ZEZycEU0SEtQUGpaWkMyU0YtOWJNa1ViY2lEcExwellMY0p3NDNLM1pWV0R4YjI?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-03T03:29:22Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "2fd528fd87cdcaf2",
    "title": "《大行》招商证券国际： 亚马逊 ( AMZN .US)开源Ergo令开源权重之争再添变数 维持互联网行业「推荐」评级",
    "summary": "",
@@ -386,6 +532,22 @@
    "cats": [],
    "score": -3,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "51b5eaa8bfce6314",
+   "title": "Transcript: Nvidia CEO Jensen Huang to publicly testify about spy scandal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aeHdOcVVaUVpYUExjQ2xKc3BMcDVQYm92RlF6MUZEbXc4Z2FoNWE4QXZyUTcxZ1Q0MUtrdW9Cam41ZEZycEU0SEtQUGpaWkMyU0YtOWJNa1ViY2lEcExwellMY0p3NDNLM1pWV0R4YjI?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-03T03:28:26Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -431,6 +593,22 @@
    "title": "CVC Said to Exit Kobayashi Buyout Plan, NSSK Seeks New Partner",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN0M2ZmZQWUJMOXBWc01LZGRTa2hBNXJOQk95ekdGeVRnOUNoZTNYVWdDdTYybEVDbndBM0pGQVlnYUIxb1haUGxIb1VwRWdTcXNVZUplcmZDdDlwemoxdWU5X1g2Y3F3VUpjcHFiYVZyeW1kaXlmb0tyVWFXXzZVR28xR0FaczMyRHdsS2N5Mk5iUVU5TUgwVHE5akFGbFk2eFNKV0kxenpwUkM1RUxMM1Nn?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-03T03:27:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "c4e9a398374cbdb2",
+   "title": "CVC Said to Exit Kobayashi Buyout Plan, NSSK Seeks New Partner",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcXVrWGFKajZyNXFQbW9YQWphRjk2NVBvM2k2bmZ1SjlXd2F6NnAtOXJZaVRiYy1XVTJoclcydGVXNmxhalNweHZPc2hDeW1wZmdsODJfTWxONGVoamNCX1B4RmhyVE9GSkNpMV96RTZEUDBuXzlNMGxNUVNhVl9mY2s0WjJlUzdYV1pRWjFqTEpTYVNkWVVaLUt6Mm1wTE5fWDVoSy15ZUVGT01wQnkzUHNXLXV4VTB0UzROZWd5SDR5OUVqMlVCWFd5aHhFX0ttdUFucA?oc=5",
    "source": "Bloomberg.com",
    "tier": 1,
    "published_utc": "2026-12-03T03:27:00Z",
@@ -7641,151 +7819,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5b71872736ca2170",
-   "title": "$CBRS competition from $GOOGL GOOGLE SHOWCASES IRONWOOD TPU REACHING 4,997 TOKENS PER SECOND PER CHIP",
-   "summary": "$CBRS competition from $GOOGL GOOGLE SHOWCASES IRONWOOD TPU REACHING 4,997 TOKENS PER SECOND PER CHIP",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2128172606985486407#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-02T17:01:03Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "873baf7a3ff560a6",
-   "title": "EDF Sees Annual Investment Rising to €30 Billion on New French Nuclear Projects",
-   "summary": "Electricite de France SA said it will progressively expand its annual investment to €30 billion ($32.5 billion) as it expects to approve the construction of six atomic plants in the country in the coming days.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/edf-sees-annual-investment-rising-to-30-billion-on-new-french-nuclear-projects",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-02T17:00:03Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "322255af3252fa0c",
-   "title": "Iceland Calls on U.S. Tech Companies to Help Preserve Icelandic",
-   "summary": "On Icelandic Language Day, Iceland companies seek to partner with Apple and other tech companies to incorporate Icelandic into iOS with open source tools REYKJAVIK, Iceland, Dec. 2, 2026 /PRNewswire/ -- Today, Business Iceland and Icelandic nonprofit Almannarómur, also known as AI...",
-   "link": "https://www.prnewswire.com/news-releases/iceland-calls-on-us-tech-companies-to-help-preserve-icelandic-302955720.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-02T17:00:00Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7dbb06f69b1943f2",
-   "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion",
-   "summary": "CoreWeave Inc. has accelerated the deadline for its $4.3 billion loan sale after receiving orders about twice the deal’s size, underscoring the junk-rated firm’s ability to keep raising funds for its AI buildout even as investors worry about its debt load.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/coreweave-speeds-4-3-billion-loan-sale-as-orders-top-8-billion",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-02T16:57:11Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a7e2b4e34e4f0dd6",
-   "title": "CoreWeave Speeds $4.3 Billion Loan Sale as Orders Top $8 Billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOWRybzV0QWl2ZldCZFBTWUtKTG90MGJOUjI1TklwbHNZb2NCeHhxd1BvTWUyQThucTRrLU1FV3ExVExuLWNHQ3BTT0hFXzlEZ2ZqaUg0Z1BPTnNKVlAxSVFKTS02V05wd01RMXJPdXpIaUpsQllPSEhPek04eHdUVlNfZndNWlZrU2dLQ25TOGctMFFPT29kaGV6X0d6ZzJCUXBrVnJXME5MWDRjWTgzUzlOVQ?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-02T16:57:11Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "6133a6cbdf39b82d",
-   "title": "JD.com, Inc. (9618.HK) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRU0p2akI5MnVQWC1qSmRWaVVJZ0JrbmlYV2h6dld5QnhxRTEtcEJhcDdEdlJvNmVjME5EQk9Tbks1eGY3WDc1TktKVmQzcGhkcF96UzlhYWlzOHNrc1ZF?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-02T16:56:56Z",
-   "tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "a72379ee62720efe",
-   "title": "UnitedHealth Says It Will Limit Coverage Changes, Speed Payments",
-   "summary": "UnitedHealth Group Inc. aims to limit how often it changes insurance coverage rules and speed up payments to doctors in an effort to improve its relationship with medical providers, the company’s insurance chief said Wednesday.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/unitedhealth-says-it-will-limit-coverage-changes-speed-payments",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-02T16:54:05Z",
-   "tickers": [
-    "UNH"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2f530ca2587f465a",
-   "title": "$NFLX Claude goes long CLAUDE AI GOES LONG NETFLIX ($NFLX), INITIATES 5.7% PORTFOLIO POSITION, PROJECTS 16.7% UPSIDE OVER NEXT 12 MONTHS — AI FINANCE LABS",
-   "summary": "$NFLX Claude goes long CLAUDE AI GOES LONG NETFLIX ( $NFLX ), INITIATES 5.7% PORTFOLIO POSITION, PROJECTS 16.7% UPSIDE OVER NEXT 12 MONTHS — AI FINANCE LABS",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2128170765430165903#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-02T16:53:44Z",
-   "tickers": [
-    "NFLX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "90442950dc1c484e",
-   "title": "For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’",
-   "summary": "Investors from around the globe flocked to Nebraska for Berkshire Hathaway’s annual meeting each year, seeking wisdom from the Oracle of Omaha — and community.",
-   "link": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-02T16:52:55Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   }
