@@ -1,21 +1,155 @@
 {
- "updated_utc": "2026-12-03T18:20:53.667149Z",
+ "updated_utc": "2026-12-03T18:31:14.927720Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gemini": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rat"
+ },
  "counts": {
   "fetched": 1135,
-  "new": 17,
-  "candidates": 177,
-  "judged": 6,
+  "new": 84,
+  "candidates": 211,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "1c211dadc0f9bd36",
+   "title": "Huang Said Alice Huang Asked for Nvidia Job, Had 'Good Ideas' -- WSJ",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006414602?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:30:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "47aa1f90ba21a61a",
+   "title": "Jensen Huang testimony live updates: Nvidia CEO’s Senate grilling on China, affair ends",
+   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-03T18:28:11Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9da795825e6a2973",
+   "title": "“他们想让我们保持沉默”：芝加哥的Teamsters工会抗议 亚马逊",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006414566?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:28:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "44bbfb8b7de91da8",
+   "title": "YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights to the Oscars - WSJ. $GOOGL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878724/YouTube-will-pay-415-million-over-a-five-year-deal-starting-in-2029-for-exclusive-worldwide-rights-to-the-Oscars---WSJ-GOOGL.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:24:47Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0db5ca449c4699cc",
+   "title": "Exclusive | Why the Oscars Are Taking a $60-Million Pay Cut to Go to YouTube",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0lvbGU1UHJmanNVelBjc0xlcWZKTHQzR0M2ZVB6UDhZRHI3WTFZREtzcXRTNUNzNTlTM1EtVjRRbWZ4Rm13QTRLcjBIbWxhc3E3eGlXR18zaTlhc19ObTRRdHJZQ0ZDVDJSbVNjZG1QYlB4NnpKVnQ1Tk5OR0cwTE5PMmV4STFvb0gzRFMzemI0YWRsdExxc1pYOUJtcF9qR01z?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:23:00Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "413f7e24f85f2767",
+   "title": "SpaceX合并谈判瞄准圣诞节， 特斯拉 股票成为焦点",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006414411?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:22:11Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4bbf3ab8310422f8",
+   "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
+   "summary": "The EV maker is gearing up to mass produce the driverless vehicle, which lacks a steering wheel and pedals, and is only on the road in two states.",
+   "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:22:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "a3db04fd18feecf6",
    "title": "Trump: Senators should do what they need to on Huang - NYT. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878723/Trump-Senators-should-do-what-they-need-to-on-Huang---NYT-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:20:03Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "084b70c49058161a",
+   "title": "Trump: Senators should do what they need to on Huang - NYT. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878723/Trump-Senators-should-do-what-they-need-to-on-Huang---NYT-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T18:20:03Z",
@@ -41,6 +175,23 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c70c45f2a3ec68d8",
+   "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTliWE5sc2k0R25tcVBRNjNlUjg5OHl1aE1Lc0tfdUhtZmFoUzlxWTdNWEYzbmNybDRGX2MtU1U1MGZRWXBiTGg1b2hia2wwRk9ELTZibVFpUzMyUW1rYzM1U1JlUWk1ajh4R2hoOUpjbHJtcW52X2JVQ1pUcGNxV2JzQWZneDFTODZWdW9RRVBJZkVMYWxqeFY3MUhnLUlqbC12d25R?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:19:43Z",
+   "tickers": [],
+   "cats": [
+    "reg",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -76,6 +227,22 @@
    "sec_filing": false
   },
   {
+   "id": "deefd4ef41014688",
+   "title": "Trump continues to support Huang - NYT. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878722/Trump-continues-to-support-Huang---NYT-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:18:55Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "e729ed778d8aabd5",
    "title": "Nvidia CEO said he did not disclose sexual relationship with Alice Huang",
    "summary": "",
@@ -92,21 +259,19 @@
    "sec_filing": false
   },
   {
-   "id": "47aa1f90ba21a61a",
-   "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
-   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-03T18:16:08Z",
+   "id": "67977ed401c997bf",
+   "title": "Nvidia CEO said he did not disclose sexual relationship with Alice Huang",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcnhmMjhMOHJXbzdNYWk1NWdJRVpmajI2RHhjazRQQUw1RHl5M2FXOVNRTFNZczYzTlV5Q0ZEQTJoMl9ZVnJodWRDTWg0aUJzb0JqMlRlS1VUemR6bHEzam83Ty03b1lDbS1DemVYLVhyZXQ3WnJZMm9fN0dFbjljNWpnOWJnVjFvdDMtRmRyYzJiSHpwUVl4MExLQ3Z0VzdfVVVxbmJXWWd5MkhRNGZEY3dBb2U0X25FU2xXaWtMVlRmWEk?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:16:52Z",
    "tickers": [
     "NVDA"
    ],
-   "cats": [
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -144,22 +309,6 @@
    "sec_filing": false
   },
   {
-   "id": "4bbf3ab8310422f8",
-   "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
-   "summary": "The EV maker is gearing up to mass produce the driverless vehicle, which lacks a steering wheel and pedals, and is only on the road in two states.",
-   "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-03T18:15:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "76c9866b02c16574",
    "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab -- WSJ",
    "summary": "",
@@ -176,6 +325,22 @@
    "sec_filing": false
   },
   {
+   "id": "00fb5ff892c7f9df",
+   "title": "ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSURLQklpTy1EazE1bkF4TmNjU3lzM19RU2JxZEtmMFN1VDRCNktYenpkbWtieHNiZHN1dlJLaFJzLWRaUXVKY0xLbk94VmFwSkJmRUxxajdCUXVQR1BRX2N3UUNRbjFJWWZBRmctM3VlUXpSU1FLVEJKUnhjRGlvSHZRRDRNX3Y2ekdlVE5GdXA3NkxQQktNclZKUE1Qb2pKcUFiYTBVaUJBdzZEdTNVVV9wS3pvZE5iRmpJUTViVE8?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:14:09Z",
+   "tickers": [
+    "ASML"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "c8dfa11431ba3942",
    "title": "Nvidia's CEO Huang's hearing with the Senate Banking Panel ends. $NVDA",
    "summary": "",
@@ -188,6 +353,38 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "fa77dfa99b3f37b3",
+   "title": "Nvidia's CEO Huang's hearing with the Senate Banking Panel ends. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878701/Nvidias-CEO-Huangs-hearing-with-the-Senate-Banking-Panel-ends-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:13:11Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b5fd9a8480fb9119",
+   "title": "Nvidia hearing live: Jensen Huang clashes with lawmakers over affairs and chip smuggling in fiery hearing",
+   "summary": "CEO faces questions over relationship with suspected Chinese spy in Senate testimony FT live news",
+   "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:12:57Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -226,6 +423,56 @@
    "sec_filing": false
   },
   {
+   "id": "1b28596bbdea3b72",
+   "title": "Senate Banking Committee votes to authorize subpoena of Commerce Secretary Lutnick if he does not appear for December 17th hearing on Nvidia.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878700/Senate-Banking-Committee-votes-to-authorize-subpoena-of-Commerce-Secretary-Lutnick-if-he-does-not-appear-for-December-17th-hearing-on-Nvidia.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:12:24Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7ab26e086768556e",
+   "title": "Jensen Huang says Trump called him twice while he was not Nvidia's CEO",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lYlZtcjVLX29xUjZaU2Y2UTloTVlScV8ya2hmVlZEWUpGT0xLdWc4dDhkQ2lLZmpUb2drSkRfMklyMEY5QWFqenA5STZxSnJiY1NJeHB3ZHFKRHlnVUtBUUhMUEp4X0Q4T0t5UWN2V3NHU1BMbkM3ZXV2SWhfUQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:10:41Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "bbcbf04988fcd14e",
+   "title": "$U competition from $GOOGL GOOGLE LAUNCHES GEMINI 4-POWERED PILLOWFORT FOR AI GAME CREATION; UNITY SPARK BETA BRINGS PROFESSIONAL 2D/3D GAME MECHANICS AND UNITY RUNTIME TO GOOGLE PLAYGROUND – GOOGLE",
+   "summary": "$U competition from $GOOGL GOOGLE LAUNCHES GEMINI 4-POWERED PILLOWFORT FOR AI GAME CREATION; UNITY SPARK BETA BRINGS PROFESSIONAL 2D/3D GAME MECHANICS AND UNITY RUNTIME TO GOOGLE PLAYGROUND – GOOGLE",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2128552182714638800#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-03T18:09:21Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "2a9ac72ac50ef7b7",
    "title": "US Sen. Tillis calls up a request to subpoena US Commerce Secretary Lutnick.",
    "summary": "",
@@ -242,10 +489,44 @@
    "sec_filing": false
   },
   {
+   "id": "c60ecaad77699f16",
+   "title": "US Sen. Tillis calls up a request to subpoena US Commerce Secretary Lutnick.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878697/US-Sen-Tillis-calls-up-a-request-to-subpoena-US-Commerce-Secretary-Lutnick.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:08:34Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "b3ad3c35e57f318f",
    "title": "Trump: Investigation of Nvidia and its leadership should be strong. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878696/Trump-Investigation-of-Nvidia-and-its-leadership-should-be-strong-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:08:12Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d98f0186097710f9",
+   "title": "Trump: Investigation of Nvidia and its leadership should be strong. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878696/Trump-Investigation-of-Nvidia-and-its-leadership-should-be-strong-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T18:08:12Z",
@@ -311,6 +592,24 @@
    "sec_filing": false
   },
   {
+   "id": "d253e0083c402183",
+   "title": "Nvidia's Huang: We're part of, supporting and doing probes on smuggling. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878695/Nvidias-Huang-Were-part-of-supporting-and-doing-probes-on-smuggling-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:06:27Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "75b6ca2edebbb9e0",
    "title": "Nvidia's Huang: We're in communications with the DOJ and SEC. $NVDA",
    "summary": "",
@@ -341,6 +640,24 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9fd6f2bb7c92d3bd",
+   "title": "Nvidia's Huang: We're in communications with the DOJ and SEC. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878694/Nvidias-Huang-Were-in-communications-with-the-DOJ-and-SEC-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:04:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -399,6 +716,24 @@
    "sec_filing": false
   },
   {
+   "id": "e1693f5d7d3ce003",
+   "title": "Nvidia's Huang: Do not recall being questioned by DOJ, FBI or Homeland Security about chip smuggling.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878691/Nvidias-Huang-Do-not-recall-being-questioned-by-DOJ-FBI-or-Homeland-Security-about-chip-smuggling.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:03:03Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "e26eedd45e8f8203",
    "title": "Google 推出实验性 AI 游戏制作工具，Ustwo 已开始使用",
    "summary": "深潮 TechFlow 消息，12 月 4 日，据 The Verge 报道，Google 正推出一款实验性 AI 游戏制作工具，《纪念碑谷》开发商 Ustwo 已开始使用该工具。",
@@ -419,6 +754,22 @@
    "title": "Nvidia's CEO Huang: Alice thought the Nvidia China position needed enhancement.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878688/Nvidias-CEO-Huang-Alice-thought-the-Nvidia-China-position-needed-enhancement.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:02:35Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6b83690bf227cf0b",
+   "title": "Nvidia's CEO Huang: Alice thought the Nvidia China position needed enhancement.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878688/Nvidias-CEO-Huang-Alice-thought-the-Nvidia-China-position-needed-enhancement.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T18:02:35Z",
@@ -463,10 +814,42 @@
    "sec_filing": false
   },
   {
+   "id": "02aa753a1200485e",
+   "title": "Nvidia's Huang: Last time I saw Alice Huang she had resigned from Megaspeed and was thinking about what else to do",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878675/Nvidias-Huang-Last-time-I-saw-Alice-Huang-she-had-resigned-from-Megaspeed-and-was-thinking-about-what-else-to-do.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:01:14Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "85f5ebc652291806",
    "title": "Nvidia's Huang: Alice asked about employment after our relationship. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878674/Nvidias-Huang-Alice-asked-about-employment-after-our-relationship-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:01:09Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7b7a9c28f95351f7",
+   "title": "Nvidia's Huang: Alice asked about employment after our relationship. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878674/Nvidias-Huang-Alice-asked-about-employment-after-our-relationship-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T18:01:09Z",
@@ -559,6 +942,22 @@
    "sec_filing": false
   },
   {
+   "id": "4a2709306954d835",
+   "title": "$NVDA picks $INFQ as a quantum cryptography leader NVIDIA HIGHLIGHTS INFLEQTION QUANTUM COMPUTING COLLABORATION AS AI-POWERED ERROR-CORRECTION BREAKTHROUGHS ACCELERATE PATH TO FAULT-TOLERANT QUANTUM COMPUTING — NVIDIA BLOG",
+   "summary": "$NVDA picks $INFQ as a quantum cryptography leader NVIDIA HIGHLIGHTS INFLEQTION QUANTUM COMPUTING COLLABORATION AS AI-POWERED ERROR-CORRECTION BREAKTHROUGHS ACCELERATE PATH TO FAULT-TOLERANT QUANTUM COMPUTING — NVIDIA BLOG",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2128549443876347930#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-03T17:58:28Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "27fe676080ae1b7d",
    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
    "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
@@ -625,10 +1024,42 @@
    "sec_filing": false
   },
   {
+   "id": "e4f16f99699657e3",
+   "title": "Nvidia's Huang: We don't sell to customers who divert, or would divert. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878658/Nvidias-Huang-We-dont-sell-to-customers-who-divert-or-would-divert-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:55:46Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "e9941e8517416772",
    "title": "Nvidia's Huang: Have great confidence Nvidia chips are not being diverted. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878657/Nvidias-Huang-Have-great-confidence-Nvidia-chips-are-not-being-diverted-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:55:38Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "3bdfc73819666bee",
+   "title": "Nvidia's Huang: Have great confidence Nvidia chips are not being diverted. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878657/Nvidias-Huang-Have-great-confidence-Nvidia-chips-are-not-being-diverted-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:55:38Z",
@@ -724,10 +1155,42 @@
    "sec_filing": false
   },
   {
+   "id": "fd337cd94cb64416",
+   "title": "Nvidia's Huang: Will comply if the US wants to set new policy. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878655/Nvidias-Huang-Will-comply-if-the-US-wants-to-set-new-policy-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:52:28Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "18be85079b903bf2",
    "title": "Nvidia's Huang: I will take the company to new heights. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878654/Nvidias-Huang-I-will-take-the-company-to-new-heights-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:50:33Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "df1bc7af58190773",
+   "title": "Nvidia's Huang: I will take the company to new heights. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878654/Nvidias-Huang-I-will-take-the-company-to-new-heights-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:50:33Z",
@@ -807,6 +1270,22 @@
    "sec_filing": false
   },
   {
+   "id": "0342a383d79ddd60",
+   "title": "Nvidia's Huang: Unsure if I still have a US security clearance. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878650/Nvidias-Huang-Unsure-if-I-still-have-a-US-security-clearance-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:46:39Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "b64ee34c3aad11c9",
    "title": "美股盘中：纳指转涨 0.5%，Strategy 跌约 14%，AMD 涨超 7%",
    "summary": "深潮 TechFlow 消息，12 月 4 日，据 Yahoo Finance 数据，截至美东时间 12 月 3 日 12:44 前后，美股三大股指较开盘明显回升：纳斯达克综合指数由低开转涨，涨约 0.5%（开盘跌约 0.5%）；标普 500 指数涨约 0.2%（开盘跌约 0.6%）；道琼斯工业指数仍跌约 0.3%（开盘跌约 0.8%）。 七巨头多数仍跌：Meta 跌约 2.2%，微软跌约 1.7%，苹果跌约 1.6%，亚马逊跌约 0.7%，英伟达跌约 0.4%；特斯拉涨约 0.7%，谷歌 A 基本持平。 加密概念股跌幅居前：Strategy（MSTR）跌约 14.0%，Coinbase（COIN）跌约 8.7%，Circle（CRCL）跌约 7.9%。据 CNBC，量子计算风险担忧导致比特币下挫，一度创 2024 年 8 月以来新低，拖累加密股。 芯片股分化：AMD 涨约 7.1%，博通涨约 1.3%。据 24/7 Wall St.，资金从英伟达转向 AMD，英伟达 CEO 黄仁勋面临参议院关于涉嫌对华非法出口芯片的审查。",
@@ -867,6 +1346,24 @@
    "sec_filing": false
   },
   {
+   "id": "266b81b584a80e0f",
+   "title": "US Senator Gallego: Drafted a subpoena for Lutnick and going to take a vote soon. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878646/US-Senator-Gallego-Drafted-a-subpoena-for-Lutnick-and-going-to-take-a-vote-soon-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:44:32Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "0aa23c2b5f92eaa1",
    "title": "Mexico detains 13 public servants, probes links to organized crime",
    "summary": "",
@@ -887,6 +1384,24 @@
    "title": "Nvidia: New Nvidia RTX Spark compact desktops from Asus, Dell and MSI are available today. $NVDA $DELL",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878645/Nvidia-New-Nvidia-RTX-Spark-compact-desktops-from-Asus-Dell-and-MSI-are-available-today-NVDA-DELL.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:42:52Z",
+   "tickers": [
+    "DELL",
+    "NVDA",
+    "RTX"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ec0c28a286b191b8",
+   "title": "Nvidia: New Nvidia RTX Spark compact desktops from Asus, Dell and MSI are available today. $NVDA $DELL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878645/Nvidia-New-Nvidia-RTX-Spark-compact-desktops-from-Asus-Dell-and-MSI-are-available-today-NVDA-DELL.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:42:52Z",
@@ -933,10 +1448,42 @@
    "sec_filing": false
   },
   {
+   "id": "e91916bcd7a1aa36",
+   "title": "Nvidia's Huang agrees the US is in a modernized arms race with China. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878644/Nvidias-Huang-agrees-the-US-is-in-a-modernized-arms-race-with-China-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:41:51Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "fc14e23261cf5dd2",
    "title": "Nvidia's Huang: Very important that all of America wins the AI race. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878643/Nvidias-Huang-Very-important-that-all-of-America-wins-the-AI-race-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:41:29Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8765a9dd3ab362d6",
+   "title": "Nvidia's Huang: Very important that all of America wins the AI race. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878643/Nvidias-Huang-Very-important-that-all-of-America-wins-the-AI-race-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:41:29Z",
@@ -971,6 +1518,22 @@
    "title": "Sen. Alsobrooks questions Nvidia's Huang on reporting sales to Singapore. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878640/Sen-Alsobrooks-questions-Nvidias-Huang-on-reporting-sales-to-Singapore-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:38:29Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "521a1b5ec20979ce",
+   "title": "Sen. Alsobrooks questions Nvidia's Huang on reporting sales to Singapore. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878640/Sen-Alsobrooks-questions-Nvidias-Huang-on-reporting-sales-to-Singapore-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:38:29Z",
@@ -1033,10 +1596,44 @@
    "sec_filing": false
   },
   {
+   "id": "0b7aad10852686b6",
+   "title": "Nvidia's Huang: I'm aware that there's sec discussions but don't know the details. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878639/Nvidias-Huang-Im-aware-that-theres-sec-discussions-but-dont-know-the-details-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:36:10Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "a0627406e4cf9e68",
    "title": "Nvidia's CEO Huang: White House did not promise to protect from sec probe. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878638/Nvidias-CEO-Huang-White-House-did-not-promise-to-protect-from-sec-probe-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:35:48Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a5563602cac71441",
+   "title": "Nvidia's CEO Huang: White House did not promise to protect from sec probe. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878638/Nvidias-CEO-Huang-White-House-did-not-promise-to-protect-from-sec-probe-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:35:48Z",
@@ -1069,10 +1666,44 @@
    "sec_filing": false
   },
   {
+   "id": "d797ec6cd94fe39f",
+   "title": "Nvidia's Huang: No SEC probe came up on Trump, Vance phone calls. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878637/Nvidias-Huang-No-SEC-probe-came-up-on-Trump-Vance-phone-calls-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:34:53Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "9d0c7078106976bc",
    "title": "Nvidia's Huang: Met Xi Jinping twice, each time at state dinners. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878635/Nvidias-Huang-Met-Xi-Jinping-twice-each-time-at-state-dinners-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:33:45Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b6ed2d846cd03745",
+   "title": "Nvidia's Huang: Met Xi Jinping twice, each time at state dinners. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878635/Nvidias-Huang-Met-Xi-Jinping-twice-each-time-at-state-dinners-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:33:45Z",
@@ -1153,6 +1784,24 @@
    "sec_filing": false
   },
   {
+   "id": "0512d5ef509a98d0",
+   "title": "Sen. Banks presses Huang on Nvidia acquisition of Mellanox. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878612/Sen-Banks-presses-Huang-on-Nvidia-acquisition-of-Mellanox-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:28:51Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "7992c8a5027a811f",
    "title": "更新：市场传闻： 英伟达 支持人工智能初创公司Baseten的新一轮融资",
    "summary": "",
@@ -1189,6 +1838,22 @@
    "title": "Nvidia's CEO Huang: I have given devices Alice had access to, to the company. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878611/Nvidias-CEO-Huang-I-have-given-devices-Alice-had-access-to-to-the-company-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:24:49Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f1252bbf35b98065",
+   "title": "Nvidia's CEO Huang: I have given devices Alice had access to, to the company. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878611/Nvidias-CEO-Huang-I-have-given-devices-Alice-had-access-to-to-the-company-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:24:49Z",
@@ -1267,6 +1932,22 @@
    "sec_filing": false
   },
   {
+   "id": "fd010f43525f6339",
+   "title": "Nvidia's Huang: I have new devices. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878610/Nvidias-Huang-I-have-new-devices-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:22:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "29779d24135f08de",
    "title": "Chips lift Nasdaq in choppy trade, Nvidia CEO Huang's testimony in focus",
    "summary": "",
@@ -1303,6 +1984,24 @@
    "title": "Lutnick denies CBS report on Nvidia probes interference. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878608/Lutnick-denies-CBS-report-on-Nvidia-probes-interference-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:19:07Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0501d7bf64e7725a",
+   "title": "Lutnick denies CBS report on Nvidia probes interference. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878608/Lutnick-denies-CBS-report-on-Nvidia-probes-interference-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:19:07Z",
@@ -1368,10 +2067,46 @@
    "sec_filing": false
   },
   {
+   "id": "88f4ce29c86ee1b4",
+   "title": "Sen. Ricketts: Propose subpoena of Nvidia board members for information about Huang resignation. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878589/Sen-Ricketts-Propose-subpoena-of-Nvidia-board-members-for-information-about-Huang-resignation-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:16:46Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "a32a29bb5c19a6c9",
    "title": "Sen. Ricketts: Propose subpoena of Nvidia board members. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878588/Sen-Ricketts-Propose-subpoena-of-Nvidia-board-members-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:16:20Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "419d013f6e682f31",
+   "title": "Sen. Ricketts: Propose subpoena of Nvidia board members. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878588/Sen-Ricketts-Propose-subpoena-of-Nvidia-board-members-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:16:20Z",
@@ -1422,6 +2157,22 @@
    "title": "Google launches MedGemma 2 open health AI model. $GOOGL",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878585/Google-launches-MedGemma-2-open-health-AI-model-GOOGL.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:14:17Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d6701649c9f5daac",
+   "title": "Google launches MedGemma 2 open health AI model. $GOOGL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878585/Google-launches-MedGemma-2-open-health-AI-model-GOOGL.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:14:17Z",
@@ -1546,10 +2297,42 @@
    "sec_filing": false
   },
   {
+   "id": "1fb6c97bf0975689",
+   "title": "Hunterbrook Capital are short ARM. $ARM",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878583/Hunterbrook-Capital-are-short-ARM-ARM.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:10:50Z",
+   "tickers": [
+    "ARM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "a516147c52245ed3",
    "title": "Nvidia's Huang: Found out in NYT news story that Alice Huang may be a Chinese intelligence asset. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878582/Nvidias-Huang-Found-out-in-NYT-news-story-that-Alice-Huang-may-be-a-Chinese-intelligence-asset-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:09:37Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "da453b3642be6b9e",
+   "title": "Nvidia's Huang: Found out in NYT news story that Alice Huang may be a Chinese intelligence asset. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878582/Nvidias-Huang-Found-out-in-NYT-news-story-that-Alice-Huang-may-be-a-Chinese-intelligence-asset-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:09:37Z",
@@ -1610,6 +2393,22 @@
    "sec_filing": false
   },
   {
+   "id": "bedac57a0a66c91d",
+   "title": "Meta's new Muse Charm AI device tops CTO's sales expectations. $META",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878581/Metas-new-Muse-Charm-AI-device-tops-CTOs-sales-expectations-META.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:08:26Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "3893481d2cb03a68",
    "title": "Bitcoin tumbles as NSA warning sparks crypto security fears",
    "summary": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
@@ -1630,6 +2429,22 @@
    "title": "Huang: Met Alice Huang at end of 2023. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878580/Huang-Met-Alice-Huang-at-end-of-2023-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:08:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0ff6b64cd1580988",
+   "title": "Huang: Met Alice Huang at end of 2023. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878580/Huang-Met-Alice-Huang-at-end-of-2023-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:08:02Z",
@@ -1728,6 +2543,22 @@
    "title": "Nvidia's Huang: Nvidia should only sell to China if the US government allows. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878572/Nvidias-Huang-Nvidia-should-only-sell-to-China-if-the-US-government-allows-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T17:01:54Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b56b88a39a5233e6",
+   "title": "Nvidia's Huang: Nvidia should only sell to China if the US government allows. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878572/Nvidias-Huang-Nvidia-should-only-sell-to-China-if-the-US-government-allows-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T17:01:54Z",
@@ -1918,22 +2749,6 @@
    "sec_filing": false
   },
   {
-   "id": "b5fd9a8480fb9119",
-   "title": "Nvidia hearing live: Jensen Huang faces lawmakers",
-   "summary": "CEO faces questions over alleged affair with suspected Chinese spy in Senate testimony FT live news",
-   "link": "https://www.ft.com/content/39746b8b-96cf-46d9-8df5-23f3581522ce?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-03T16:59:53Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "bef313b9ce910a0f",
    "title": "英伟达 首席执行官Huang表示，特朗普的新芯片出口规则是“朝着正确方向迈出的一步”",
    "summary": "",
@@ -2017,6 +2832,23 @@
    "sec_filing": false
   },
   {
+   "id": "6ef1c6a9cb07f26f",
+   "title": "Senator Kim presses Nvidia's Huang on Alibaba's ties to Chinese military",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878566/Senator-Kim-presses-Nvidias-Huang-on-Alibabas-ties-to-Chinese-military.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:57:50Z",
+   "tickers": [
+    "BABA",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "8f8ce670f13ec72b",
    "title": "Nvidia's Huang: Delighted that Alibaba was a Megaspeed client. $NVDA $BABA",
    "summary": "",
@@ -2034,10 +2866,43 @@
    "sec_filing": false
   },
   {
+   "id": "00b7d1b0cc69b824",
+   "title": "Nvidia's Huang: Delighted that Alibaba was a Megaspeed client. $NVDA $BABA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878565/Nvidias-Huang-Delighted-that-Alibaba-was-a-Megaspeed-client-NVDA-BABA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:57:18Z",
+   "tickers": [
+    "BABA",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "dc42fa6abf31037e",
    "title": "Nvidia CEO Huang: Megaspeed is a customer of a customer of Nvidia. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878564/Nvidia-CEO-Huang-Megaspeed-is-a-customer-of-a-customer-of-Nvidia-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:56:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5b41e90bf63048fa",
+   "title": "Nvidia CEO Huang: Megaspeed is a customer of a customer of Nvidia. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878564/Nvidia-CEO-Huang-Megaspeed-is-a-customer-of-a-customer-of-Nvidia-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:56:02Z",
@@ -2185,6 +3050,22 @@
    "title": "Nvidia's Huang: Having a relationship with a Chinese spy would be violation of our code of conduct. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878547/Nvidias-Huang-Having-a-relationship-with-a-Chinese-spy-would-be-violation-of-our-code-of-conduct-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:45:39Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2f6364fa00d834ab",
+   "title": "Nvidia's Huang: Having a relationship with a Chinese spy would be violation of our code of conduct. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878547/Nvidias-Huang-Having-a-relationship-with-a-Chinese-spy-would-be-violation-of-our-code-of-conduct-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:45:39Z",
@@ -2375,6 +3256,22 @@
    "sec_filing": false
   },
   {
+   "id": "ef4f6aec8a84695b",
+   "title": "Huang denies Trump got a 'deal' for return as CEO. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878542/Huang-denies-Trump-got-a-deal-for-return-as-CEO-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:42:17Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "41006e7970b23b53",
    "title": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
    "summary": "UK oil major seeks to draw line under deadly accident that was one of industry’s worst ever environmental disasters",
@@ -2507,6 +3404,24 @@
    "sec_filing": false
   },
   {
+   "id": "237cb5adee00315a",
+   "title": "Intel cements win against $2.2 billion patent award. $INTC",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878540/Intel-cements-win-against-22-billion-patent-award-INTC.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:38:31Z",
+   "tickers": [
+    "INTC"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "d1cb02e3c31a5e7a",
    "title": "AWS: AI exploit attempts rose ~800% in Q1-Q3 2026; over 70% of 2026 AI exploits were previously unseen. $AMZN",
    "summary": "",
@@ -2523,10 +3438,42 @@
    "sec_filing": false
   },
   {
+   "id": "ccf9f8472e12dd7b",
+   "title": "AWS: AI exploit attempts rose ~800% in Q1-Q3 2026; over 70% of 2026 AI exploits were previously unseen. $AMZN",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878539/AWS-AI-exploit-attempts-rose-800-in-Q1-Q3-2026-over-70-of-2026-AI-exploits-were-previously-unseen-AMZN.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:36:57Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "b2320ef0772c1b95",
    "title": "AWS: AI exploit attempts rose ~800% in Q1-Q3 2026. $AMZN",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878538/AWS-AI-exploit-attempts-rose-800-in-Q1-Q3-2026-AMZN.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:35:36Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8ad338aa0843bf26",
+   "title": "AWS: AI exploit attempts rose ~800% in Q1-Q3 2026. $AMZN",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878538/AWS-AI-exploit-attempts-rose-800-in-Q1-Q3-2026-AMZN.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:35:36Z",
@@ -2660,6 +3607,22 @@
    "sec_filing": false
   },
   {
+   "id": "72b71e757f5e97ce",
+   "title": "Nvidia's CEO Huang: I did not report the relationship with Alice to the US government, I had talks with attorneys about Alice and government forms. Attorneys told me I didn't have to disclose the Alice affair. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878514/Nvidias-CEO-Huang-I-did-not-report-the-relationship-with-Alice-to-the-US-government-I-had-talks-with-attorneys-about-Alice-and-government-forms-Attorneys-told-me-I-didnt-have-to-disclose-the-Alice-affair-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:28:14Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "2d3990f55d83c6b6",
    "title": "Nvidia's Huang: Have received security clearance in the past from us government, but didn't fill out the form, someone else did. $NVDA",
    "summary": "",
@@ -2676,10 +3639,42 @@
    "sec_filing": false
   },
   {
+   "id": "ad4b129bd225908f",
+   "title": "Nvidia's Huang: Have received security clearance in the past from us government, but didn't fill out the form, someone else did. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878513/Nvidias-Huang-Have-received-security-clearance-in-the-past-from-us-government-but-didnt-fill-out-the-form-someone-else-did-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:27:19Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "5799a9fcc003770c",
    "title": "Trump: Chips far superior to the vaunted 'Blackwell' are in the making, and he is well along on a path to completing this unthinkable innovation. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878512/Trump-Chips-far-superior-to-the-vaunted-Blackwell-are-in-the-making-and-he-is-well-along-on-a-path-to-completing-this-unthinkable-innovation-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:26:26Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "86e69bdc0d80d0af",
+   "title": "Trump: Chips far superior to the vaunted 'Blackwell' are in the making, and he is well along on a path to completing this unthinkable innovation. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878512/Trump-Chips-far-superior-to-the-vaunted-Blackwell-are-in-the-making-and-he-is-well-along-on-a-path-to-completing-this-unthinkable-innovation-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:26:26Z",
@@ -2709,10 +3704,43 @@
    "sec_filing": false
   },
   {
+   "id": "16c56a870da7e663",
+   "title": "Meta CTO: 'One-sided rivalry' with Apple is thawing. $META $AAPL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878511/Meta-CTO-One-sided-rivalry-with-Apple-is-thawing-META-AAPL.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:26:11Z",
+   "tickers": [
+    "AAPL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "35ba3a86938b05ae",
    "title": "Nvidia's Huang: Didn't give Alice unsupervised access to phone, laptop",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878510/Nvidias-Huang-Didnt-give-Alice-unsupervised-access-to-phone-laptop.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:25:51Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e1035862eb8ef94b",
+   "title": "Nvidia's Huang: Didn't give Alice unsupervised access to phone, laptop",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878510/Nvidias-Huang-Didnt-give-Alice-unsupervised-access-to-phone-laptop.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:25:51Z",
@@ -2777,6 +3805,24 @@
    "sec_filing": false
   },
   {
+   "id": "d1ea0f44234ed37c",
+   "title": "Trump: If nothing is found, the Nvidia probe should be ended; Jensen should be allowed to focus on growing Nvidia. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878509/Trump-If-nothing-is-found-the-Nvidia-probe-should-be-ended-Jensen-should-be-allowed-to-focus-on-growing-Nvidia-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:25:29Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "9a802cc92f2caf3a",
    "title": "Meta 首席技术官表示，与苹果之间“一边倒的竞争关系”正在解",
    "summary": "",
@@ -2798,6 +3844,24 @@
    "title": "Trump: Investigation of Nvidia and its leadership should be strong. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878508/Trump-Investigation-of-Nvidia-and-its-leadership-should-be-strong-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:24:41Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "994ae02ecb8785e8",
+   "title": "Trump: Investigation of Nvidia and its leadership should be strong. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878508/Trump-Investigation-of-Nvidia-and-its-leadership-should-be-strong-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:24:41Z",
@@ -2835,6 +3899,22 @@
    "title": "Nvidia's Huang: Alice Huang raised no red flags. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878507/Nvidias-Huang-Alice-Huang-raised-no-red-flags-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:23:50Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ae1cda0cf95fd20a",
+   "title": "Nvidia's Huang: Alice Huang raised no red flags. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878507/Nvidias-Huang-Alice-Huang-raised-no-red-flags-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:23:50Z",
@@ -2960,6 +4040,22 @@
    "sec_filing": false
   },
   {
+   "id": "d39c40b9b8455f51",
+   "title": "Huang: I violated Nvidia's code of conduct. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878505/Huang-I-violated-Nvidias-code-of-conduct-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:20:46Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "af26f04ffbabba47",
    "title": "Jensen Huang says he doesn't believe Nvidia sold restricted chips to China",
    "summary": "",
@@ -3042,10 +4138,42 @@
    "sec_filing": false
   },
   {
+   "id": "0a0cffe24144170f",
+   "title": "Nvidia's CEO Huang: It is not true that Alice Huang could always get supplies of NVIDIA chips. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878485/Nvidias-CEO-Huang-It-is-not-true-that-Alice-Huang-could-always-get-supplies-of-NVIDIA-chips-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:13:57Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "6c07363980d23944",
    "title": "Nvidia's CEO Huang: The affair with Alice began in late 2024, ended early 2026. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878484/Nvidias-CEO-Huang-The-affair-with-Alice-began-in-late-2024-ended-early-2026-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:13:38Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "22ef1c3df0eb35e4",
+   "title": "Nvidia's CEO Huang: The affair with Alice began in late 2024, ended early 2026. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878484/Nvidias-CEO-Huang-The-affair-with-Alice-began-in-late-2024-ended-early-2026-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T16:13:38Z",
@@ -3234,6 +4362,22 @@
    "sec_filing": false
   },
   {
+   "id": "cda4d2899e148f7f",
+   "title": "Nvidia CEO Huang: Do not believe Trump expects anything in return for getting me reinstated. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878477/Nvidia-CEO-Huang-Do-not-believe-Trump-expects-anything-in-return-for-getting-me-reinstated-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:03:38Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "62be6bf1db474f00",
    "title": "黄仁勋表示，他并不知晓特朗普家族及政府内部人士对 英伟达 的投资",
    "summary": "",
@@ -3296,6 +4440,24 @@
     "deal"
    ],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "de2466e6973605fb",
+   "title": "Nvidia CEO Huang: To my knowledge, there are no ongoing DOJ investigations into Alice Huang and Megaspeed. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878470/Nvidia-CEO-Huang-To-my-knowledge-there-are-no-ongoing-DOJ-investigations-into-Alice-Huang-and-Megaspeed-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T16:02:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -3368,6 +4530,22 @@
    "title": "Nvidia CEO Huang: Talked to Vance, Trump while out of CEO job., $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878464/Nvidia-CEO-Huang-Talked-to-Vance-Trump-while-out-of-CEO-job-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:59:27Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e6120cbed9d3f987",
+   "title": "Nvidia CEO Huang: Talked to Vance, Trump while out of CEO job., $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878464/Nvidia-CEO-Huang-Talked-to-Vance-Trump-while-out-of-CEO-job-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T15:59:27Z",
@@ -3460,6 +4638,22 @@
    "sec_filing": false
   },
   {
+   "id": "03858d878033cf6f",
+   "title": "Nvidia CEO Huang: Megaspeed didn't want us looking at some of its boxes. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878463/Nvidia-CEO-Huang-Megaspeed-didnt-want-us-looking-at-some-of-its-boxes-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:54:15Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "3f9a3ee266aa0859",
    "title": "Lutnick and deputies impeded probes into Nvidia chip smuggling; dozens of Nvidia export control probes halted last year - CBS. $NVDA",
    "summary": "",
@@ -3478,10 +4672,44 @@
    "sec_filing": false
   },
   {
+   "id": "cec2184695f22e71",
+   "title": "Lutnick and deputies impeded probes into Nvidia chip smuggling; dozens of Nvidia export control probes halted last year - CBS. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878462/Lutnick-and-deputies-impeded-probes-into-Nvidia-chip-smuggling-dozens-of-Nvidia-export-control-probes-halted-last-year---CBS-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:52:55Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "734665b8415a279f",
    "title": "Nvidia's CEO Huang: I learned Megaspeed was diverting around 2025.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878461/Nvidias-CEO-Huang-I-learned-Megaspeed-was-diverting-around-2025.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:52:43Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5a13571a0585f015",
+   "title": "Nvidia's CEO Huang: I learned Megaspeed was diverting around 2025.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878461/Nvidias-CEO-Huang-I-learned-Megaspeed-was-diverting-around-2025.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T15:52:43Z",
@@ -3546,6 +4774,22 @@
    "sec_filing": false
   },
   {
+   "id": "e960c2bdfebf6a4c",
+   "title": "Nvidia's CEO Huang, asked if Trump brought up his own gains: No.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878460/Nvidias-CEO-Huang-asked-if-Trump-brought-up-his-own-gains-No.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:50:31Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "11f59335c7cebeef",
    "title": "美国参议员 Warren 质询黄仁勋，追问对华芯片出口申请中的军事风险表述",
    "summary": "深潮 TechFlow 消息，12 月 03 日，据 Wall St Engine 发布的视频内容，美国参议员 Elizabeth Warren 质询英伟达 CEO Jensen Huang，追问英伟达是否在对华芯片出口许可申请中向美国商务部表示，中国军方没有动机或理由依赖被转运的芯片。 黄仁勋回应称：“我们表示，中国军方不太可能依赖美国技术，正如美国军方不会依赖中国技术。” Warren 随后表示：“我要提醒你，你正在宣誓作证。我还要提醒你，本委员会有权查阅这些许可证，并可以投票决定是否将其公开。你是否愿意澄清你的回答，让它更加准确一些？” 黄仁勋要求重复问题，并称该问题混淆了多个不同概念。Warren 则回应：“我只是在问你们在表格上填写了什么。你的公信力正面临考验，而事实似乎已经很清楚。”",
@@ -3566,6 +4810,22 @@
    "title": "Nvidia's CEO Huang: Trump never brought up allegations about Alice. I don't believe Alice Huang is a Chinese asset.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878442/Nvidias-CEO-Huang-Trump-never-brought-up-allegations-about-Alice-I-dont-believe-Alice-Huang-is-a-Chinese-asset.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:47:03Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "573a302d9a34df01",
+   "title": "Nvidia's CEO Huang: Trump never brought up allegations about Alice. I don't believe Alice Huang is a Chinese asset.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878442/Nvidias-CEO-Huang-Trump-never-brought-up-allegations-about-Alice-I-dont-believe-Alice-Huang-is-a-Chinese-asset.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T15:47:03Z",
@@ -3659,10 +4919,42 @@
    "sec_filing": false
   },
   {
+   "id": "7855a32744240b23",
+   "title": "Huang: Doing our best to impose chip tracking on customers. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878439/Huang-Doing-our-best-to-impose-chip-tracking-on-customers-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:41:18Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "30ffde58515b45f7",
    "title": "Nvidia's CEO Huang: We know our customers, we know they comply with controls.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878437/Nvidias-CEO-Huang-We-know-our-customers-we-know-they-comply-with-controls.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:40:09Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2705227826dc30b3",
+   "title": "Nvidia's CEO Huang: We know our customers, we know they comply with controls.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878437/Nvidias-CEO-Huang-We-know-our-customers-we-know-they-comply-with-controls.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T15:40:09Z",
@@ -3691,6 +4983,22 @@
    "sec_filing": false
   },
   {
+   "id": "da62d60b9d2a95a6",
+   "title": "Nvidia's CEO Huang: I know of an instance related to system maker whose employees worked to divert to China some computer systems with our chips in it.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878436/Nvidias-CEO-Huang-I-know-of-an-instance-related-to-system-maker-whose-employees-worked-to-divert-to-China-some-computer-systems-with-our-chips-in-it.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:39:42Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "200e8cd32477bf94",
    "title": "Nvidia's CEO Huang: Megaspeed affiliates are possibly holding companies.",
    "summary": "",
@@ -3707,10 +5015,42 @@
    "sec_filing": false
   },
   {
+   "id": "862cd42add5f5fd7",
+   "title": "Nvidia's CEO Huang: Megaspeed affiliates are possibly holding companies.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878435/Nvidias-CEO-Huang-Megaspeed-affiliates-are-possibly-holding-companies.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:38:06Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "30d1d2d647b2e861",
    "title": "Nvidia's CEO Huang on Megaspeed: We've done site visits, and found no evidence. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878434/Nvidias-CEO-Huang-on-Megaspeed-Weve-done-site-visits-and-found-no-evidence-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:37:45Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "763ee5ab26a67d38",
+   "title": "Nvidia's CEO Huang on Megaspeed: We've done site visits, and found no evidence. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878434/Nvidias-CEO-Huang-on-Megaspeed-Weve-done-site-visits-and-found-no-evidence-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T15:37:45Z",
@@ -3759,6 +5099,22 @@
    "title": "Meta considers a phone-like device in Muse-driven hardware revamp. $META",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878432/Meta-considers-a-phone-like-device-in-Muse-driven-hardware-revamp-META.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:33:42Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7736398f110d0516",
+   "title": "Meta considers a phone-like device in Muse-driven hardware revamp. $META",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878432/Meta-considers-a-phone-like-device-in-Muse-driven-hardware-revamp-META.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T15:33:42Z",
@@ -3917,6 +5273,22 @@
    "sec_filing": false
   },
   {
+   "id": "fd47b81ac660aa09",
+   "title": "Nvidia's CEO Huang: We will get to the bottom of potential chip smuggling.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878399/Nvidias-CEO-Huang-We-will-get-to-the-bottom-of-potential-chip-smuggling.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:29:38Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "05bdc11176e0f25b",
    "title": "DeepSeek May Limit Open-Source Releases Citing Safety Issues",
    "summary": "DeepSeek said it may no longer make all of its models open source, citing safety concerns including cyberattacks.",
@@ -3937,6 +5309,22 @@
    "title": "Nvidia's CEO Huang: I don't believe Megaspeed diverted chips to China.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878398/Nvidias-CEO-Huang-I-dont-believe-Megaspeed-diverted-chips-to-China.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T15:29:10Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "23001a03eb065ac8",
+   "title": "Nvidia's CEO Huang: I don't believe Megaspeed diverted chips to China.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878398/Nvidias-CEO-Huang-I-dont-believe-Megaspeed-diverted-chips-to-China.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T15:29:10Z",
@@ -9175,87 +10563,6 @@
    ],
    "cats": [],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b309ecb419d52cf6",
-   "title": "Five Takeaways From Day Two of Nvidia’s Trip to Washington",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkZpM3ZyTjdRUWFjYzdCYURBWXNVUHZIRi16ZGVQSGhwVXE0ZEVJSVh2elJBMkJMNGxNT3RtVWpuNGJjWW9SRVNwbFlqWVFtd2FqTndFMWd1MldlRFFfUHZ6eFAzRk4yNVAyZGp1RnJZMkZKS0VIV1NWM0RHclNBREFTVWdnbkN0N1lreXRPMVY2dmItMVB0VkJiclVVRmlBNTg0YUNZeDQwWUdhcXc?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-03T06:31:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "a5235a688c0fd1f4",
-   "title": "Safran to Buy Military Goggle Maker Theon for €3.7 Billion",
-   "summary": "Safran SA agreed to buy Theon International Plc in a deal valuing the night-vision goggle maker at around €3.7 billion ($4 billion), as Europe’s defense companies respond to historic demand by bulking up through acquisitions.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/safran-to-acquire-military-goggle-maker-theon-for-3-7-billion",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-03T06:27:38Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "83518b0f5445eb84",
-   "title": "Safran to Acquire Military Goggle Maker Theon for €3.7 Billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMWx1ZG81U3VGZkx4aGM2Wk5xSWJLaHpvV0VOLWpXN0hiQklQMXZnMm9SY1I4MWRlSmZlbTFJc3NWZVVsM2hZWnQ3dUZNdkJHRUo5dXpRLU9yejNQTnpvLU1tMEl1TklaZUV3LVM1WGZXNUZCSENKZVl5NmRLTWt5OGVCYVpsRDlrMWEtdEhUeWQ0S3JjOVktX2ladDJBRzAxYVVtcmVkeG1EWUU1dkhEanNB?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-03T06:27:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "38367156f3df64b0",
-   "title": "支持自主编码等复杂任务， 亚马逊 云上线Claude托管智能体服务",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006342421?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T06:24:55Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "493bece9405b2367",
-   "title": "Meta 大力布局短剧：最大买量渠道，开始自己搭剧台",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006346465?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T06:24:00Z",
-   "tickers": [
-    "META"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   }
