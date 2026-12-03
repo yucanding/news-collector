@@ -1,13 +1,13 @@
 {
- "updated_utc": "2026-12-03T09:40:46.650680Z",
+ "updated_utc": "2026-12-03T09:50:50.327007Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1039,
-  "new": 3,
-  "candidates": 48,
-  "judged": 1,
+  "fetched": 1012,
+  "new": 0,
+  "candidates": 41,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
@@ -50,6 +50,22 @@
    "sec_filing": false
   },
   {
+   "id": "dd0f2aced81b13b8",
+   "title": "India's parliament approves landmark bill to expand legislatures",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnBMWUxLaTljTTJZQjFCZ3QxTG41R3Mydjk4anJGMk0wVU15T0FtNWJReEp1cVZYX3Bja0R2Y3duSDhzU1dkNUs1LWZDS1pWaHotLXp2YTdVRUZ0RDJKTW9XYU10eWZPNWRsUXZoOW9Kay1MeWI1UGxSa3VONlNPWDFSZERBTG9RbVZWdVFycjFBSmNYSXViTjRmbHFKaW9ETHpWT0VaYzlYMllJ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-03T09:31:10Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "8462ddfb0de0aa2c",
    "title": "Anthropic 等八家公司呼吁加快采用抗量子密码标准",
    "summary": "深潮 TechFlow 消息，12 月 3 日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 联合表示，支持组织尽快迁移至美国国家标准与技术研究院的抗量子密码标准，并正协助组织和政府在互联网上实施这一转变。美国国家安全局等机构此前表示，美国 AI 公司披露的近期发现影响部分现用密码系统的安全性；与科技公司协商后的当前评估认为，近期 AI 进展尚未对这些系统构成即时且广泛的威胁。",
@@ -86,22 +102,6 @@
    ],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "dd0f2aced81b13b8",
-   "title": "India's parliament approves landmark bill to expand legislatures",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVnBMWUxLaTljTTJZQjFCZ3QxTG41R3Mydjk4anJGMk0wVU15T0FtNWJReEp1cVZYX3Bja0R2Y3duSDhzU1dkNUs1LWZDS1pWaHotLXp2YTdVRUZ0RDJKTW9XYU10eWZPNWRsUXZoOW9Kay1MeWI1UGxSa3VONlNPWDFSZERBTG9RbVZWdVFycjFBSmNYSXViTjRmbHFKaW9ETHpWT0VaYzlYMllJ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T09:17:11Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -504,7 +504,7 @@
   },
   {
    "id": "3ec934e23a340824",
-   "title": "Anthropic, Apple Join Call For Encryption Overhaul on AI Threat",
+   "title": "Anthropic, Apple Join Call for Encryption Overhaul on AI Threat",
    "summary": "Anthropic PBC, Apple Inc. and other major technology companies backed a call by the US government to overhaul how encryption works due to rapidly evolving threats from artificial intelligence.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-03/anthropic-apple-join-call-for-encryption-overhaul-on-ai-threat",
    "source": "BBG",
@@ -690,7 +690,7 @@
   },
   {
    "id": "5f890cb9c2d60635",
-   "title": "Secondhand App Vinted in Talks to Fundraise at €16 Billion Value",
+   "title": "Vinted in Talks to Fundraise at €16 Billion Value",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHFxX19VYTJiblp3NzBIMjlONjNPRkxpMlJiRkcxQXVlUDRjNGVlVEM3NGlqZUp2U1FxOWpTOVlzT3NiZWFmcHFiTEVTZ2VOMmItYVJLbnp4alNhYTNiRTFYN0JaVG1ITFJjQThHdVpCWTdoeXJZc1pzVmxSMTVWMlczTUhVcERYN3YxbXpWcEo5dlBKcEtjWkktOV90Q052aUxvazljMzhxS1NUZzFEejFtZFc?oc=5",
    "source": "Bloomberg.com",
@@ -5114,152 +5114,6 @@
    ],
    "cats": [],
    "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "0c083bc33e42134c",
-   "title": "US appeals court rejects Trump bid to end disfavored grants amid states' challenge",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUVM0TDhzRmhVRVR5RGdkSWgzRnhmeVQ2aUE2SjFVcWJLU1hEcWpKM0o0d0RvZ25tSXpDZS0yMGJ4ZGN6aHk4bV9ZWVMwSkd4MzByLWRCa1VLMGt0VTZPYU8yV3RVdDdYNHRJMGV3ZGNGQk1KSHF1SFdPT1BlbzRSQWkzR2dtdk5KSWlselBIdmgtdFh6OC0tWG1HTHRUcmpUS3dWSktoTEMzZjNab2tpRWZKZ0M1c01sMHVyM1hrR0FQWGkyN2labkx3Yw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-02T21:50:10Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "cec818d34884e109",
-   "title": "Elroy Air and Inflection Point Acquisition Corp. VII Complete Business Combination",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLW1wVUNKZFBlVEx1YWVaQk5URWM5U0JjbU9VWmN6bkRhSVk3OXJlSHRpVXlwbnVpS09telB2S0RzS20tTTFLaVpCZGxDMFlySVJ3bmNDUEdMaERubW45bnVTM0htVGtXSzhmejR2amlpeVRMMTVydlQxdXpQVUZ3elJlR0NVV3VxZzZQX05acGdpN09tYi1id2lTa2hkdWtFdTBnOHVxaGY3YWF2cGVMdzI3LWF5eDNKZFo5NEtqdU14UWJpcUQwLVl0T3BNYndtYXR1Qlh3?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-02T21:49:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "aaef61fb99ea2ce4",
-   "title": "Elroy Air and Inflection Point Acquisition Corp. VII Complete Business Combination – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNekE3UzZpTENWdlU5eWN1dWdYWEd6dWZ5anR6dndKbzJlc2RfQmZiRjJZYk9MbDk0NGlucDNYWVRyYkdBbm9SNWFib05XRUZCREFUWjlRcFZGMlJheHQxblBSdUpkMnpqS0NaTnRNb1RfSm5uNm9TcVBQeExOdm5YZjdEMUxZQmE4NkdiUGRWanhLTkZ3YnJtU0xwQXlLd3I3Q1FITDB3?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-02T21:49:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "99590b69f5afaf21",
-   "title": "EXCLUSIVE: Duke moves to extend life of North Carolina nuclear power plant by 20 years",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldOSmJKelVwWmo3aC13VE9nQjVqbHh0bk9vWEdRaHRDWFZSV04ybldEaG50bDlpSklva1I5MXVkNldweFM1UVViYzRrTEZVSzZPTDZ2dDktTW9HYUVEMUJjSlMyaUMyR3VNbE5yQ01fdjFxcHFrRkxkb1N0VTIwTGJHWl9abE1TVFlHbFlRR004bnBGLWd5cTJ3NjRURURFVmxfdTNzU1Y0MnNTalpfSUZBN1RHRUd0ZmlfSEJn?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-02T21:48:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "5ea23ab38ca630a9",
-   "title": "Warren Buffett, Oracle of Omaha, Dies at 96 Leaving Berkshire Legacy",
-   "summary": "Plus: Banks wrap up a huge year",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-leaving-berkshire-legacy",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-02T21:46:47Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "513bb25bbb9516f2",
-   "title": "Scoop: Cotton torches GOP's populist flirtation",
-   "summary": "Sen. Tom Cotton (R-Ark.) slammed price control policies during a closed-door lunch on Tuesday — arguing against a credit card rate cap embraced by President Trump. Why it matters: Cotton is trying to hold the line against MAGA economic populism at a moment when an unlikely coalition of Republicans and Democrats could push a raft of populist economic bills through Congress next year. Four GOP senators — Bernie Moreno of Ohio, Jim Banks of Indiana and Josh Hawley and Eric Schmitt of Missouri — have shown a willingness to work across the aisle on populist issues, as Axios reported. If those four vote with Democrats on some issues, it'd be enough for incoming Senate Majority Leader Chuck Schumer (D-N.Y.) to break the filibuster on House-passed legislation. Driving the news: Cotton warned that ",
-   "link": "https://www.axios.com/2026/12/02/cotton-trump-economics-credit-card-rates",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-02T21:45:40Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "ab0ffb4b9ab9cf6f",
-   "title": "FIRST UNITED CORPORATION ANNOUNCES FIRST QUARTER 2027 DIVIDEND",
-   "summary": "OAKLAND, Md., Dec. 2, 2026 /PRNewswire/ -- First United Corporation (NASDAQ: FUNC) announces that its Board of Directors declared a cash dividend of $.28 per share that will be paid on February 1, 2027, to holders of record of the Corporation's common stock as of the close of business on...",
-   "link": "https://www.prnewswire.com/news-releases/first-united-corporation-announces-first-quarter-2027-dividend-302955972.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-02T21:43:00Z",
-   "tickers": [
-    "FUNC"
-   ],
-   "cats": [],
-   "score": -2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7419776e28af5450",
-   "title": "Watch Duffy Says More L3Harris Oversight Needed After FAA Outage",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjd0Um1ELXBueDJnUzBZZkppb0ItRC13TnhnN0FhMFMwMFRQWE1CZUluSGNpcHpTbmhjcEpjVUkwNURMZ2FuMGcwQm9OZXd5OF8wdEtGWnhiMTVwUEl1UkQtbXFLYjJoeFptOURiMzd5bzhnWkVCbFBoRXlud0ZZTGVvNjdVbmFSS1R2bWtudzRGdDRmYUhvR2NlSGhLeFYtM1FVdFpOZTZIb3VV?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-02T21:42:56Z",
-   "tickers": [
-    "LHX"
-   ],
-   "cats": [
-    "incident"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "91517a98c06b92bc",
-   "title": "US judge rejects Trump administration's case against Maine over transgender athletes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFl5S1dOdl9lcG9QcDhtZ3dyQl9KRlRpbzI3V0FXbF9qaUE3aWZHeFNZcnJESGU4SkUtVVViV1NNYVU3WWRnbTRNTkRfYmJIQ185MDNac0FVSWJROVBKYUp2ZHlTMXRKc21uN1liaElTV0ptQkJ6MndEa1Fzd3dnR3d3SmJlQ1A3NnNpa1JGaHV2XzdYRG5jSmZDTFpuOUw1dnpkZlJHM2cxRmI1eWFWM1ZxUFd0MUU?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-02T21:41:23Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false
   }
