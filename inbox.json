@@ -1,18 +1,66 @@
 {
- "updated_utc": "2026-12-03T18:31:14.927720Z",
+ "updated_utc": "2026-12-03T18:40:48.854996Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gemini": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rat"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1135,
-  "new": 84,
-  "candidates": 211,
-  "judged": 0,
+  "fetched": 1114,
+  "new": 3,
+  "candidates": 204,
+  "judged": 6,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b552064f1ea78926",
+   "title": "Senate panel authorizes Lutnick subpoena if he skips hearing",
+   "summary": "The Senate Banking Committee voted Thursday to authorize a subpoena for Commerce Secretary Howard Lutnick if he again reneges on his commitment to testify publicly on the Jensen Huang saga . Why it matters: That Senate Republicans are preparing to compel testimony from a Trump Cabinet secretary underscores just how acute Hill Republicans' concerns are about the scandal — one of the few issues on which they've broadly defied Trump. Driving the news: Sen. Thom Tillis (R-N.C.) pushed for the subpoena during Thursday's public hearing with Nvidia CEO Jensen Huang and cited Lutnick's rescheduled hearing as the reason to ensure he keeps his commitment to testify. It took repeated negotiations with Senate Banking Committee chairman Sen. Tim Scott (R-S.C.), threats of a subpoena and White House inv",
+   "link": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-03T18:36:58Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7eaf912c9110a339",
+   "title": "GIGABYTE Showcases AI Solutions for Military Simulation and Training at I/ITSEC 2026",
+   "summary": "ORLANDO, Fla., Dec. 3, 2026 /PRNewswire/ -- GIGABYTE is showcasing its AI Solutions portfolio at I/ITSEC 2026, led by the AI TOP ATOM and AI TOP AERO platforms alongside an RTX 5090-powered GTR flight simulation experience. Built around three core pillars: edge AI solutions, AI...",
+   "link": "https://www.prnewswire.com/news-releases/gigabyte-showcases-ai-solutions-for-military-simulation-and-training-at-iitsec-2026-302957229.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-03T18:36:00Z",
+   "tickers": [
+    "RTX"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a672f869c04d17d0",
+   "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+   "summary": "The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.",
+   "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-03T18:32:16Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "1c211dadc0f9bd36",
    "title": "Huang Said Alice Huang Asked for Nvidia Job, Had 'Good Ideas' -- WSJ",
@@ -68,6 +116,24 @@
    "title": "YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights to the Oscars - WSJ. $GOOGL",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9878724/YouTube-will-pay-415-million-over-a-five-year-deal-starting-in-2029-for-exclusive-worldwide-rights-to-the-Oscars---WSJ-GOOGL.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-03T18:24:47Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "813264467322b9ef",
+   "title": "YouTube will pay $415 million over a five-year deal starting in 2029 for exclusive worldwide rights to the Oscars - WSJ. $GOOGL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9878724/YouTube-will-pay-415-million-over-a-five-year-deal-starting-in-2029-for-exclusive-worldwide-rights-to-the-Oscars---WSJ-GOOGL.aspx?xy=rss",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-03T18:24:47Z",
@@ -3284,22 +3350,6 @@
     "deal"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a672f869c04d17d0",
-   "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
-   "summary": "The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.",
-   "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-03T16:41:51Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -7286,7 +7336,7 @@
   {
    "id": "d17d042790a99059",
    "title": "S&P 500 Erases Losses as Huang’s ‘Hurricane’ Testimony Continues",
-   "summary": "The S&P 500 Index erased early Thursday losses and the tech-heavy Nasdaq 100 Index touched a session high as Nvidia Corp. Chief Executive Officer Jensen Huang testified in Congress.",
+   "summary": "The S&P 500 Index steadied while tech-heavy Nasdaq 100 Index held gains in early afternoon trading on Thursday, just after Nvidia Corp. Chief Executive Officer Jensen Huang finished testifying in Congress.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
    "source": "BBG",
    "tier": 1,
@@ -10515,54 +10565,6 @@
     "reg"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7009a6918f280131",
-   "title": "EXCLUSIVE: Indian lenders seek RBI relief as gold price slump strains borrowers, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbHdVQ19PREV2WUUyNlR2TTBfM3hWbXhMTTNoSXRyMUJZNkJJMUdqd0Q5OHpiV1dGQ2xSWFVpVWpMaExpajFxZ3c3eGV4aHU4ZlBNYVdwMGJzNG1reE1oSnhoXy1OX0hvRmU2NTRCcTVxUW9pb3l3UDczeEZQUjhlVTY0dFhjUmZVVlVMVFVOVHBVLXg1ZW9pdWNCcXpfMHdxYkpnN3RKTmI2ZGRqRFNRbEtUSDcxN1BFVVdsS2FtUFpTWjQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T06:34:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "57107f91c6ff681c",
-   "title": "Nvidia’s Teter ‘Contradicted’ Jensen, US Snubs IMF & World Bank, More",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZkpPVERpRFpSekxVMHFvUzNfVzBhQy15MFhzR0ttUVNaX1NjajdKdzY3emNCS2N0UVhZWGRQaWFnWkotR3BLOURWYTB5QkZKWEczM0dLU3R1U25mU0o4QkppVlR2ZEpxZzRBTUJxUVk1bF92cWZZUmVEY2lySDA2NklOTmRVWmJHcWlHcW94Vks0bllkaW8wNGF6Yi05Q0JHTEhMOXZuT3l2Zw?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-03T06:32:42Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2b2457b46ffcb131",
-   "title": "Five Takeaways From Day Two of Nvidia’s Trip to Washington",
-   "summary": "Nvidia Corp.’s top lawyer contradicted earlier remarks by Chief Executive Officer Jensen Huang, lawmakers said, while the recently returned boss received a hero’s welcome at a company event on the second day of the chipmaker’s frenetic week in Washington.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/five-takeaways-from-day-two-of-nvidia-s-trip-to-washington",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-03T06:31:59Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   }
