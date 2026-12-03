@@ -1,16 +1,58 @@
 {
- "updated_utc": "2026-12-03T05:31:06.839527Z",
+ "updated_utc": "2026-12-03T05:41:31.096716Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1026,
-  "new": 3,
-  "candidates": 44,
+  "fetched": 897,
+  "new": 2,
+  "candidates": 43,
   "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "44b3db6bbc501579",
+   "title": "亚马逊、苹果、 微软 等巨头联署 敦促加速后量子密码升级",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006327852?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-03T05:37:00Z",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5b6c97c8fb3b1787",
+   "title": "Cloudflare CEO：存在比 AI 破解 RSA-2048 更严重的情况",
+   "summary": "深潮 TechFlow 消息，12 月 3 日，据 Watcher.Guru 转述，Cloudflare CEO Matthew Prince 在被问及 AI 是否破解用于保护互联网的 RSA-2048 加密时表示：“存在比这更严重的情况。”他还提及使用 RSA 或椭圆曲线密码学的系统，但转述内容未说明具体情况。",
+   "link": "https://www.techflowpost.com/newsletter/147976/cloudflare-ceo-more-serious-than-ai-cracking-rsa-2048",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-03T05:34:13Z",
+   "tickers": [
+    "NET"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "0b1ba9100c799c09",
    "title": "BHP, Lundin Approve $8.7 Billion Copper Project in Argentina",
@@ -25,6 +67,22 @@
     "deal"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c1a2f3a6ee88cce9",
+   "title": "Chinese Data Storage Firm Memblaze Is Said to Mull Hong Kong IPO",
+   "summary": "Beijing Memblaze Technology Co., a maker of solid-state drives used to store data, is considering an initial public offering in Hong Kong to raise at least $500 million, according to people familiar with the matter.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/chinese-data-storage-firm-memblaze-is-said-to-mull-hong-kong-ipo",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-03T05:20:43Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -689,24 +747,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "44b3db6bbc501579",
-   "title": "亚马逊、苹果、 微软 等巨头联署 敦促加速后量子密码升级",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1006327852?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T03:34:18Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -7719,54 +7759,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "de4559a22a6cd0ef",
-   "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
-   "summary": "Watch as reporters recall meeting the legendary investor in his pajamas, and discussing movies, journalism and commas.",
-   "link": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-02T17:38:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4980ee474aebbd89",
-   "title": "$TTD on Apple's blocklist APPLE ESCALATES AD-TECH CRACKDOWN WITH SECRET DYNAMIC BLOCKLIST IN iOS 27.3; TRADE DESK REMAINS BLOCKED — ADEXCHANGER",
-   "summary": "$TTD on Apple's blocklist APPLE ESCALATES AD-TECH CRACKDOWN WITH SECRET DYNAMIC BLOCKLIST IN iOS 27.3; TRADE DESK REMAINS BLOCKED — ADEXCHANGER",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2128181039491432922#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-02T17:34:34Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0446bdd9e7b23c03",
-   "title": "Duffy blames L3Harris and misconfigured router after FAA ground stop",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zNzMxOUVWNERtSVF4MmY4VUJNek9mRnk5c18ydHhFeXgwMTRSdTBVa2FucWJQSkF3eVg4VHRlbEZnc0tiV05rQ1hJR296UHZuOFBhZEJsUXNrYkNNcUFaa0dXZUlPZXc?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-02T17:33:22Z",
-   "tickers": [
-    "LHX"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   }
  ]
