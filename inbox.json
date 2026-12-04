@@ -1,24 +1,65 @@
 {
- "updated_utc": "2026-12-04T07:31:38.775922Z",
+ "updated_utc": "2026-12-04T07:40:57.554158Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 911,
-  "new": 2,
+  "fetched": 1043,
+  "new": 4,
   "candidates": 25,
-  "judged": 0,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b7de2314fe628592",
+   "title": "Gemini：因 Cloudflare CEO 言论，已开始研究将业务从Cloudflare迁移至 亚马逊",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006484546?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-04T07:37:04Z",
+   "tickers": [
+    "AMZN",
+    "NET"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2302c2e166ad14a0",
+   "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-04T07:36:14Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "6243a0584692b804",
+   "title": "闪迪 单日升12.27%，是否见底？以下点位值得重点关注",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006483726?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-04T07:27:00Z",
+   "tickers": [
+    "SNDK"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "bb36e5341569b6ed",
    "title": "报道称 台积电 将首次公开其1.4nm工艺的核心技术",
@@ -33,6 +74,38 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "fba46c447fa7b2a7",
+   "title": "亚马逊 云科技副总裁专访：从“装上AI”到重构流程 如何评判Agent落地的分水岭",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006483822?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-04T07:16:02Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "80b9318a1da98d28",
+   "title": "Malawi to extend repayment periods on about $6.4 billion of domestic debt",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkVMX1JsNXRYRUlvdktQcUszYlU2X2Y2M2VRZ0lVSkRkNlQ2eUxMRDRGbjBGcG9MdTRMZmdDQUp3MmVVM3Atd3VJWmNjQXVjZGRYQV9TZUZBTXpyQ0NuaElINEs3czFfN20wTXl2eFN2aURLUGNZaEU3eGI3WjF1c3pDdlFhSFVTeF8zV2g4blA4ZW53ZTBiOHBpMFJiQ0lNaVFzd290QVEzbWVxNXYzdQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-04T07:15:31Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -100,9 +173,25 @@
    "sec_filing": false
   },
   {
+   "id": "0cb868b6a45470e2",
+   "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSURBUVRub3BfRVFldUo2RUdIN0FwZmdIMXpMemVGZDB5M2szQV9FM1Yyc0hqMy0xX1p3a1g1bk1IaWdScmxDbWsteXBDVGFOZWFFVk9tam9PU2Y1WjVJdk1XUW5peFZBOGRQX09UaHplWmNGMW95MEY3RDZ4WXVWVzNCUTZSY2JGb2p0TWViSkJJeEMxblN1enFUY0J4RHNqVmpoLTdqbjVyTUd1QkE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-04T06:46:11Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "8f8b99beec28f836",
-   "title": "Japan’s Kioxia to Buy Back Up to ¥2.2 Trillion of Shares",
-   "summary": "Japanese memory chipmaker Kioxia Holdings Corp. said it will buy back up to ¥2.2 trillion ($13.7 billion) of shares, and that it has submitted a draft registration statement for its planned American depositary shares.",
+   "title": "Japan’s Kioxia Launches $14 Billion Buyback After Share Drop",
+   "summary": "Japanese memory chipmaker Kioxia Holdings Corp. said it will buy back up to ¥2.2 trillion ($13.7 billion) of shares to offset possible dilution from its planned American depositary shares listing.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-04/japan-s-kioxia-to-buy-back-up-to-2-2-trillion-of-shares",
    "source": "BBG",
    "tier": 1,
@@ -113,6 +202,22 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "91b384a84a451314",
+   "title": "Roche activates security measures after possible cyber attack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX3Jkekp1WkdlaS1jalFRS25hVDNCcnc4LXk4TnMxcXRSckNnV01DaktjenhOa21vaWpaVTJOMS1Ua3pXczhoMkQ1SU9QSG03YWZ3QmwwV1JyYkp2LWtIdHZGOHc0UkI1OUxya1BuWVdFcFZsVkpqY3Ayd3N0MlpPRjhnWWpBR3FHYjQzdnJoZlRtM21qdExYYXJCNzN2U0MyaDFSZXRRQ3R4c2huY0RzOFNhekprYnl5QTdSVEFsVVBkUl9UWEdYd1poUWd2UHJu?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-04T06:40:17Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -193,22 +298,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "91b384a84a451314",
-   "title": "Roche activates security protocols after potential cyber attack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX3Jkekp1WkdlaS1jalFRS25hVDNCcnc4LXk4TnMxcXRSckNnV01DaktjenhOa21vaWpaVTJOMS1Ua3pXczhoMkQ1SU9QSG03YWZ3QmwwV1JyYkp2LWtIdHZGOHc0UkI1OUxya1BuWVdFcFZsVkpqY3Ayd3N0MlpPRjhnWWpBR3FHYjQzdnJoZlRtM21qdExYYXJCNzN2U0MyaDFSZXRRQ3R4c2huY0RzOFNhekprYnl5QTdSVEFsVVBkUl9UWEdYd1poUWd2UHJu?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-04T06:25:09Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -324,22 +413,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0cb868b6a45470e2",
-   "title": "BOJ sees rising inflation risks, but no wage-price spiral, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSURBUVRub3BfRVFldUo2RUdIN0FwZmdIMXpMemVGZDB5M2szQV9FM1Yyc0hqMy0xX1p3a1g1bk1IaWdScmxDbWsteXBDVGFOZWFFVk9tam9PU2Y1WjVJdk1XUW5peFZBOGRQX09UaHplWmNGMW95MEY3RDZ4WXVWVzNCUTZSY2JGb2p0TWViSkJJeEMxblN1enFUY0J4RHNqVmpoLTdqbjVyTUd1QkE?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-04T05:50:42Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -4298,22 +4371,6 @@
    "sec_filing": false
   },
   {
-   "id": "2302c2e166ad14a0",
-   "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T21:23:44Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "824ba9cfecbebd7a",
    "title": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon",
    "summary": "",
@@ -6042,142 +6099,6 @@
    ],
    "cats": [],
    "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a672f869c04d17d0",
-   "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
-   "summary": "The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.",
-   "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:40:43Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e5e5bdd78e1524e2",
-   "title": "黄仁勋国会听证称不知特朗普等高官投资 英伟达 ，自曝特朗普两次致电支持复职",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006417685?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T19:39:37Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0450bd5fd463ba7f",
-   "title": "Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPclRxMUlaelB4eWJWdUhxVEF1NG10NV92ejJlMHR4cnN0Q2hOVFdTaDNjbWtmRHhGbW42LXc3NFYyRHg4bU5hVTVweVZCTnA2cWVrT2ZDZGE4cy03Rzc5SWNQdzY3VnlJeTlHS0tnWEM4UzQ0MW1zTHNNaWtXcDU3eWFNVGxEck5RV0VSTTExdTR6dWJWLUs0bkxzNDhfQ19EN0IzNWJZbUVDYlE5NkI5OGdNT1VkTy1DNjJnd3JGc1R2VUpjZ09iYTZB?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:38:43Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2b974c9acad32f8b",
-   "title": "特斯拉 据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006416977?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-03T19:37:33Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0a63b0d2d5d9696d",
-   "title": "$NTWO Mark Cuban Cyber security SPAC circulating MARK CUBAN-BACKED FORT ROBOTICS TARGETS PHYSICAL AI SAFETY AND CYBERSECURITY MARKET WITH NVIDIA HALOS COLLABORATION, 680+ CUSTOMERS INCLUDING GOOGLE DEEPMIND AND DOORDASH - ST",
-   "summary": "$NTWO Mark Cuban Cyber security SPAC circulating MARK CUBAN-BACKED FORT ROBOTICS TARGETS PHYSICAL AI SAFETY AND CYBERSECURITY MARKET WITH NVIDIA HALOS COLLABORATION, 680+ CUSTOMERS INCLUDING GOOGLE DEEPMIND AND DOORDASH - ST",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2128573975366430728#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-03T19:35:57Z",
-   "tickers": [
-    "DASH",
-    "GOOGL",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "db0684abbf8f8ca0",
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas - CNBC. $TSLA $SPCX",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9878804/Tesla-and-SpaceX-aiming-to-announce-merger-by-Christmas---CNBC-TSLA-SPCX.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-03T19:35:33Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9074f567574409f7",
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas - CNBC. $TSLA $SPCX",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9878804/Tesla-and-SpaceX-aiming-to-announce-merger-by-Christmas---CNBC-TSLA-SPCX.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-03T19:35:33Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "cf769f3722c6dcf2",
-   "title": "Tesla and SpaceX aiming to announce merger by Christmas - CNBC. $TSLA $SPCX",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9878804/Tesla-and-SpaceX-aiming-to-announce-merger-by-Christmas---CNBC-TSLA-SPCX.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-03T19:35:33Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   }
