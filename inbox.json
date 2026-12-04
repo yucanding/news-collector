@@ -1,18 +1,98 @@
 {
- "updated_utc": "2026-12-04T17:01:20.725655Z",
+ "updated_utc": "2026-12-04T17:10:56.366192Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gemini": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rat"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1056,
-  "new": 121,
-  "candidates": 94,
-  "judged": 0,
-  "pushed": 0
+  "fetched": 1068,
+  "new": 5,
+  "candidates": 92,
+  "judged": 15,
+  "pushed": 2
  },
  "items": [
+  {
+   "id": "1a11c87fc940e066",
+   "title": "特斯拉 主席对合并时间表表示怀疑，SpaceX股票成为焦点",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006543046?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-04T17:05:48Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e252f650361ab189",
+   "title": "更新：市场传闻： 英伟达 可能推迟向美国SEC提交季度文件",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006542965?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-04T17:03:34Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b8dcccfe6845fdd1",
+   "title": "How One Walmart Executive Changed Card Fees Everywhere",
+   "summary": "Mike Cook wanted lower fees and more options for debit-cards and credit-cards. “To be a great negotiator, you have to be someone who’s not afraid of conflict.”",
+   "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-04T17:01:00Z",
+   "tickers": [
+    "WMT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "774ae3bde703e646",
+   "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-04T17:00:29Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "ab5c39c77d01b5ee",
+   "title": "New Vista Social Study Analyzes Social Media Operations for 100,000 Brands",
+   "summary": "Free 2027 report on 12,000 accounts: agencies plan posts further ahead than in-house teams at every size above five profiles, and agencies run 74% of apparel and fashion retail profiles NEW YORK, Dec. 4, 2026 /PRNewswire/ -- Agencies that use approval workflows wait a median of 42 hours...",
+   "link": "https://www.prnewswire.com/news-releases/new-vista-social-study-analyzes-social-media-operations-for-100-000-brands-302958130.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-04T17:00:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "1b661cf4fcb1eccb",
    "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
@@ -222,6 +302,22 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "af859f2f58429a30",
+   "title": "EXCLUSIVE Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0o2NkVLWFZwZHlPNnhqYlJZVmJOTGdLYzlPYmRJVE5BdXZ3ak9OVU5DYTI4R19lM1prOVNNbTViczRQX3JidXpBdHBublZkTTZrblVSS3ZSZ0lTcnBRc2I5V0kyNTRoa0c0LUZYdWhhd2M4eFAxeFhvcm80RHBqLTNQOWVXZkZHUjEweTlNN3Y0dlhycWdSSjlXRGxsbUxuLVhMeG9tcHFQX3A1R1hJdUtON0pEUQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-04T16:38:25Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 0,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -473,22 +569,6 @@
    "sec_filing": false
   },
   {
-   "id": "af859f2f58429a30",
-   "title": "EXCLUSIVE: Bank of England urged lenders to upgrade quantum security as soon as possible -sources",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0o2NkVLWFZwZHlPNnhqYlJZVmJOTGdLYzlPYmRJVE5BdXZ3ak9OVU5DYTI4R19lM1prOVNNbTViczRQX3JidXpBdHBublZkTTZrblVSS3ZSZ0lTcnBRc2I5V0kyNTRoa0c0LUZYdWhhd2M4eFAxeFhvcm80RHBqLTNQOWVXZkZHUjEweTlNN3Y0dlhycWdSSjlXRGxsbUxuLVhMeG9tcHFQX3A1R1hJdUtON0pEUQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-04T16:19:43Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 0,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "8086320757d71599",
    "title": "Washington judge blocks voter-approved ban on transgender girls in school sports",
    "summary": "",
@@ -551,6 +631,23 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a9b505ee8321f545",
+   "title": "SK Hynix drops $45 billion-plus New York chip factory, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-04T16:13:14Z",
+   "tickers": [],
+   "cats": [
+    "deal",
+    "scoop"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -638,7 +735,7 @@
   },
   {
    "id": "9f7a6367e8b238e4",
-   "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors",
+   "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
    "summary": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
    "source": "BBG",
@@ -1280,7 +1377,7 @@
   },
   {
    "id": "2bfae597805f4322",
-   "title": "美股异动 | SpaceX(SPCX.US)跌逾5% 与 特斯拉 合并进入评估阶段尚未达成协议",
+   "title": "美股异动 | SpaceX( SPCX .US)跌逾5% 与特斯拉合并进入评估阶段尚未达成协议",
    "summary": "",
    "link": "https://news.futunn.com/post/1006535817?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2330,23 +2427,6 @@
    "sec_filing": false
   },
   {
-   "id": "a9b505ee8321f545",
-   "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-04T13:25:01Z",
-   "tickers": [],
-   "cats": [
-    "deal",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "44d3f876cfbaf9f6",
    "title": "Turkey opens antitrust probe into visa application services firm VFS",
    "summary": "",
@@ -3155,6 +3235,22 @@
    ],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "77ac523994caf35c",
+   "title": "US Stocks Fall on Tech-Driven Slide as Nvidia Shares Tumble",
+   "summary": "US stocks fell on Friday as tech megacaps slid on deepening concerns about the artificial intelligence trade.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-04T12:26:06Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -5106,24 +5202,6 @@
    "sec_filing": false
   },
   {
-   "id": "774ae3bde703e646",
-   "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-04T08:00:28Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "30b9f04d253a32fc",
    "title": "UK energy watchdog approves long-duration renewable power storage projects",
    "summary": "",
@@ -5944,38 +6022,6 @@
    "tickers": [],
    "cats": [
     "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "ac5d949aec5985fd",
-   "title": "What Jensen Huang and Nvidia Said About Megaspeed: A Timeline",
-   "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang told Congress that he wants “to get to the bottom” of recent media reports regarding suspected chip smuggling by Megaspeed International Pte.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/what-jensen-huang-and-nvidia-said-about-megaspeed-a-timeline",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-04T05:07:37Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4d0545be6a8e0478",
-   "title": "Plastic producer accused of ‘price-gouging’ in the UK ahead of expected tariffs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNkx0SDVhTTdlY0VmSURwQ3JrUURDVVJoNjNNWGtqRG5jVzNlN0lwS0hGZklRazg1NktWemJwdWtJQ3hsMGpUWGp0WW5TODlGT1ZWcllqSERyV3Rhd18yR0d5aXc3bG1Temx3dzIwZnZscWhpZWw5NXRPWEFmVlplb2h5NEw?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-04T05:01:54Z",
-   "tickers": [],
-   "cats": [
-    "reg"
    ],
    "score": 5,
    "link_is_redirect": true,
