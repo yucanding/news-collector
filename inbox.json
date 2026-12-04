@@ -1,16 +1,40 @@
 {
- "updated_utc": "2026-12-04T07:20:48.470542Z",
+ "updated_utc": "2026-12-04T07:31:38.775922Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1039,
-  "new": 0,
-  "candidates": 27,
+  "fetched": 911,
+  "new": 2,
+  "candidates": 25,
   "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "bb36e5341569b6ed",
+   "title": "报道称 台积电 将首次公开其1.4nm工艺的核心技术",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006482567?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-04T07:26:29Z",
+   "tickers": [
+    "TSM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "b157e26251283f03",
    "title": "马斯克： 特斯拉 辅助驾驶会比人类驾驶安全100倍，长期来看人形机器人会占 特斯拉 收入80%",
@@ -45,8 +69,8 @@
   },
   {
    "id": "f2e4ee90f671bbe9",
-   "title": "Swiss Re Plans $1 Billion Additional Share Buyback",
-   "summary": "Swiss Re AG announced an additional share buyback of as much as $1 billion as it pursues what it called “active capital management” alongside earnings generation.",
+   "title": "Swiss Re Announces Weaker Profit Targets With $1 Billion Buyback",
+   "summary": "Swiss Re AG announced an additional share buyback of as much as $1 billion and profit targets that analysts said were below the market consensus.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
    "source": "BBG",
    "tier": 1,
@@ -152,6 +176,22 @@
    ],
    "cats": [],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1e8f219b67f44286",
+   "title": "短剧出海卷到“第二季”，在 Meta 这套打法值得抄作业",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006482786?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-04T06:26:00Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -825,7 +865,7 @@
   },
   {
    "id": "ac3ef756db4ae5e7",
-   "title": "IDFC First Bank to Raise Funds, Led by ADIA, Warburg",
+   "title": "IDFC First Bank to Raise $808 Million, Led by ADIA, Warburg",
    "summary": "Indian mid-sized lender IDFC First Bank Ltd. approved plans to raise up to 75 billion rupees ($808 million) in a funding round led by existing investors Abu Dhabi Investment Authority and Warburg Pincus as global firms deepen their bets on the world’s fastest-growing major economy.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-04/idfc-first-bank-to-raise-808-million-led-by-adia-warburg",
    "source": "BBG",
@@ -6136,121 +6176,6 @@
    ],
    "cats": [
     "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "48bd426a0a628cca",
-   "title": "Waymo in Talks for About $140 Billion Value in Tender Offer",
-   "summary": "Alphabet Inc.’s Waymo is discussing raising money for an employee share sale that would value the self-driving car company at about $140 billion, according to people familiar with the matter.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/waymo-in-talks-for-about-140-billion-value-in-tender-offer",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:30:57Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [
-    "deal",
-    "scoop"
-   ],
-   "score": 8,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "697ae4120c5b6168",
-   "title": "Waymo in Talks for About $140 Billion Value in Tender Offer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUpvejZQMnRFRllWTlJGemJJd211VENFRllWTm5EVThDRWNWd2FXYnB0a1lSSnRkMnZxYThNeEllSjV4dks0dTNWMkRBb3kxMWtFRGM2MUVsVWpJM3R3c2V5eU5IOWN4YjdqaTViOXhkMzUzczV1cklrY2FZN1paNVpHcmVLY2xZQTZWUVE1YlpLbGlOYVQ3MTNNVThHS04yTXVITlpLQmFXRXFRSjBmWWU4QTl1R3JrZlFNWlhZYk5wYVN1VjZrZ3BMYkI?oc=5",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:30:57Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "60d5fc5ecaf0b3c0",
-   "title": "Waymo in Talks for About $140 Billion Value in Tender Offer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHg2Q1NhNllTbDBBbVpuRGdBcEozSkJmSE5lVjlaNmNqclUtS2RHMzVzNEJXVE50RVpTOGN0QTZsVndYeWF1N1BkWmVtazVHbXNVcDVmcXIxcXhnLTJUYkxoTnFtVlA0aThKZ2loY1lFd2Z2TlU1ckphNWtPQlRPeVRxaEdjSTctOWc3amFnSk9uZmxfMlFhTzhOR1RxT0pzT3dnckd2MEhSRkY5eGc?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:30:57Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "aa076a105f4b7b48",
-   "title": "Northern Star says no view yet on Gold Fields' revised $25.6 billion offer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkV6a0RucHE0UjVFNG8wS093TjYxV3g2OHhhbFY2OVBvRS1mcFpaUVVlLWppTHNMWWtMTV9weC1XRG9lLXlETkI3d01WdVdjLUdBQl9WR1FVVk9MTGczYkRXVktHOGNYSXQ4NEVWR0F5Y19BVjR0a2tRSkdGWmMtcFJrNk9Hdl9CZVhCaC1ZT2xMWThDY2VjaUVabEg1RUZTazhOXzNvOHg3MFNNeW1wQzFCSjRjVUw0b2hCVW0tbTU?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:30:01Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "936dcba4d66502d4",
-   "title": "Exclusive | A 347-Acre Ranch Overlooking the California Coast Lists for $28.5 million",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcktvV0VPQVlTcDV0cjNyMU5GT0taQV9USzAzSUotNHgydEc2T1ZBYi1QZzRVQTJqeVRFVHpIOE0xWFNqekRMTk9HdWUyYTVISTJzUWFCZHdjc0ZqcVhZZW10RlRlcUw2ejBjYm5xNlhLLVEzSnl3bzA2YmI4RXhkS3NSNXpzdC1KdmR4YjgwY1pDQQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:30:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "00fb5ff892c7f9df",
-   "title": "ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSURLQklpTy1EazE1bkF4TmNjU3lzM19RU2JxZEtmMFN1VDRCNktYenpkbWtieHNiZHN1dlJLaFJzLWRaUXVKY0xLbk94VmFwSkJmRUxxajdCUXVQR1BRX2N3UUNRbjFJWWZBRmctM3VlUXpSU1FLVEJKUnhjRGlvSHZRRDRNX3Y2ekdlVE5GdXA3NkxQQktNclZKUE1Qb2pKcUFiYTBVaUJBdzZEdTNVVV9wS3pvZE5iRmpJUTViVE8?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:25:45Z",
-   "tickers": [
-    "ASML"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "05f14b45fb4f1b1b",
-   "title": "CoreWeave Seals $4.3 Billion Loan at Lower Cost on Strong Demand",
-   "summary": "CoreWeave Inc. sealed a $4.35 billion investment-grade loan sale, capitalizing on strong investor demand to lower its borrowing costs.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-03T19:23:09Z",
-   "tickers": [],
-   "cats": [
-    "deal"
    ],
    "score": 5,
    "link_is_redirect": false,
