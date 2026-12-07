@@ -35,36 +35,36 @@
   "alerted": "2026-11-27T04:10:48.987202Z"
  },
  "gn-kuo-en": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 503: Service Unavailable"
- },
- "gn-kuo-zh": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 503: Service Unavailable"
- },
- "gn-t1-exclusive": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 503: Service Unavailable"
- },
- "gn-t1-mna": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 503: Service Unavailable"
- },
- "gn-wires": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 503: Service Unavailable"
- },
- "gn-short": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 503: Service Unavailable"
- },
- "gn-supply": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 503: Service Unavailable"
- },
- "gemini": {
   "fails": 0,
   "error": null
+ },
+ "gn-kuo-zh": {
+  "fails": 0,
+  "error": null
+ },
+ "gn-t1-exclusive": {
+  "fails": 0,
+  "error": null
+ },
+ "gn-t1-mna": {
+  "fails": 0,
+  "error": null
+ },
+ "gn-wires": {
+  "fails": 0,
+  "error": null
+ },
+ "gn-short": {
+  "fails": 0,
+  "error": null
+ },
+ "gn-supply": {
+  "fails": 0,
+  "error": null
+ },
+ "gemini": {
+  "fails": 1,
+  "error": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rat"
  },
  "state": {
   "fails": 0,
