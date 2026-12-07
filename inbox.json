@@ -1,16 +1,51 @@
 {
- "updated_utc": "2026-12-07T02:40:44.899953Z",
+ "updated_utc": "2026-12-07T02:50:41.379802Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 842,
-  "new": 1,
-  "candidates": 42,
-  "judged": 0,
+  "fetched": 845,
+  "new": 3,
+  "candidates": 43,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "68afb6ee4bc7db67",
+   "title": "韩国 NHN Cloud 光州数据中心遭黑客入侵，攻击者利用英伟达 GPU 驱动漏洞植入恶意软件",
+   "summary": "深潮 TechFlow 消息，12 月 07 日，据韩联社报道，韩国云服务商 NHN Cloud 证实，其位于光州的数据中心遭遇网络攻击，黑客通过未经授权的访问植入恶意软件，目前尚未发现个人信息泄露。 NHN Cloud 表示，攻击者最早于 11 月 29 日凌晨 5 时 25 分左右，利用英伟达 GPU 驱动程序漏洞侵入数据中心内部容器。调查发现，受影响虚拟化主机上的客户实例存在与外部 IP 地址通信的记录，意味着客户运行的服务可能面临信息暴露风险。 目前，NHN Cloud 已封堵入侵路径、隔离受影响节点并撤销泄露的访问权限，正进一步调查是否存在其他损失。",
+   "link": "https://www.techflowpost.com/newsletter/148639/nhn-cloud-gwangju-data-center-hacked-nvidia-gpu-driver-vulnerability-malware",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-07T02:49:32Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg",
+    "incident"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "3ccc3ff7870b247a",
+   "title": "韩国一数据中心遭黑客攻击 涉 英伟达 GPU漏洞",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006619848?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T02:44:53Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "bbdde281f035afec",
    "title": "Flood 建议马斯克收购 Strategy 以低滑点获得比特币并推动抗量子升级",
@@ -27,6 +62,22 @@
     "mna"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "10722301f892cf58",
+   "title": "Meta 公开AI眼镜新专利，通过眼动追踪降低AI处理功耗",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006620153?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T02:27:44Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -322,25 +373,8 @@
    "sec_filing": false
   },
   {
-   "id": "ada8e1e8fa50755b",
-   "title": "EXCLUSIVE: Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-07T01:27:43Z",
-   "tickers": [],
-   "cats": [
-    "incident",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "1523c28a9d26ad4e",
-   "title": "LG Energy Halts Global Production After Cyberattack; Shares Drop",
+   "title": "LG Energy Suspends Global Battery Output After Cyberattack",
    "summary": "South Korean battery maker LG Energy Solution Ltd. suspended production across its global manufacturing facilities after detecting a cyberattack over the weekend, sending its shares lower.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-07/lg-energy-halts-all-global-output-after-cyberattack-shares-drop",
    "source": "BBG",
@@ -352,6 +386,23 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ada8e1e8fa50755b",
+   "title": "EXCLUSIVE: Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeUdSRzZGc3BuOFd4eV9ZOF8xeXc0SmE3OXNkeWxWVVZjTGVWX01NZ0N1LVUxc2d0Zkx3MjAzX2t2X3RmZlFHNW5sTWZXYlZaRmllUWZuQzgzMHBRVnBualdDLWRIbElfeEU0bWE0cWg0VFZPUWIxeXdoNlZyNmxsbmhXM01JdzF3UzJIaEZfenVIeWl1MFFaSG5tb0R2ZmU1WGY1NjVSRTNSWjZvUnUtMG1uMi0?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-07T01:26:56Z",
+   "tickers": [],
+   "cats": [
+    "incident",
+    "scoop"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -1613,23 +1664,6 @@
     "scoop"
    ],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c55d088efeb9fe69",
-   "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
-   "summary": "The White House has issued a blunt warning to Venezuelan opposition leader Maria Corina Machado : Don't mess with U.S.-negotiated oil deals. Driving the news: A Machado adviser told Reuters on Friday that she might try to change petroleum contracts if she wins office — but U.S. officials tell Axios they're concerned that could threaten President Trump's \" biggest oil deal in world history ,\" which he announced in August with Venezuela. \"Any deal negotiated by the U.S. is permanent and the U.S. will not tolerate anyone interfering — now or in the future — with any commerce negotiated by the U.S.,\" a senior Trump administration official said. The Machado adviser, Gustavo Baquero, downplayed the idea that Machado would cancel lawful contracts, telling Axios that she'd work with the United Sta",
-   "link": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-06T14:42:11Z",
-   "tickers": [],
-   "cats": [
-    "deal",
-    "scoop"
-   ],
-   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   }
