@@ -1,16 +1,69 @@
 {
- "updated_utc": "2026-12-07T17:31:09.855522Z",
+ "updated_utc": "2026-12-07T17:40:47.219560Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gemini": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rat"
+ },
  "counts": {
-  "fetched": 938,
-  "new": 2,
+  "fetched": 950,
+  "new": 6,
   "candidates": 69,
-  "judged": 1,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "2810f3d2eb40a7a7",
+   "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
+   "summary": "U.S. stocks fell as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
+   "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-07T17:36:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "eb710fac33b3c671",
+   "title": "How Apple's Stock Earned the Title of 'Super' Staple Within Your Portfolio, According to an Analyst",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006685919?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T17:34:00Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b1aa990fab1bb693",
+   "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-07T17:31:27Z",
+   "tickers": [
+    "MSFT",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
   {
    "id": "c0c7a0a5a5a4f81b",
    "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
@@ -82,6 +135,22 @@
    "sec_filing": false
   },
   {
+   "id": "7d60cf66ffdd4ffb",
+   "title": "Guinea Reviews $20 Billion China Loans-for-Bauxite Deal",
+   "summary": "Guinea has begun reviewing a $20 billion agreement with China that grants Chinese companies access to bauxite deposits in exchange for financing infrastructure projects in the West African nation.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/guinea-reviews-20-billion-china-loans-for-bauxite-deal",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-07T17:23:07Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "f5a99efa493f5d3e",
    "title": "Alphabet股价上涨：发生了什么？",
    "summary": "",
@@ -91,6 +160,39 @@
    "published_utc": "2026-12-07T17:23:04Z",
    "tickers": [
     "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "cdcbcb60408bde4d",
+   "title": "Nestle Investigates Possible Cyber Attack in New Swiss Incident",
+   "summary": "Nestle SA is looking into what it calls a possible “cybersecurity incident,” making the world’s largest food maker the latest in a growing list of Swiss large-cap companies who’ve been targeted by hackers.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/nestle-investigates-possible-cyber-attack-in-new-swiss-incident",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-07T17:22:53Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "079cf7c4a73b7590",
+   "title": "英伟达 文件提交延迟及供应风险引发人工智能支出担忧，戴尔股价下滑",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006685322?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T17:22:21Z",
+   "tickers": [
+    "DELL",
+    "NVDA"
    ],
    "cats": [],
    "score": 1,
@@ -623,7 +725,7 @@
   },
   {
    "id": "d2556ffd8773b71f",
-   "title": "英伟达、 微软 、OpenAI联手组建联盟 推进AI智能体互通",
+   "title": "英伟达 、微软、OpenAI联手组建联盟 推进AI智能体互通",
    "summary": "",
    "link": "https://news.futunn.com/flash/1006681600?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1580,24 +1682,6 @@
    "sec_filing": false
   },
   {
-   "id": "2810f3d2eb40a7a7",
-   "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-   "summary": "U.S. stocks fell as tech stocks continued their slide after Tesla and SpaceX ended their merger talks.",
-   "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-07T14:50:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "271219a5ae76f543",
    "title": "Audi Backs US Factory as It Seeks Deeper German Cost Cuts",
    "summary": "Audi’s supervisory board unanimously backed plans for a $4 billion factory in Georgia, clearing a key hurdle in the luxury-car brand’s push to reduce its exposure to US trade tariffs.",
@@ -1860,7 +1944,7 @@
   },
   {
    "id": "8678f6ace7a6b70a",
-   "title": "开盘：纳指跌1.4%， 特斯拉 与SpaceX终止合并谈判、英伟达再度承压",
+   "title": "开盘：纳指跌1.4%，特斯拉与SpaceX终止合并谈判、 英伟达 再度承压",
    "summary": "",
    "link": "https://news.futunn.com/post/1006670085?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1975,6 +2059,22 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c539a4b483903e4f",
+   "title": "Michael Saylor’s $24 Billion Crypto Hangover Fuels Backlash",
+   "summary": "As Bitcoin reels from fears over AI-assisted quantum attacks, criticism of Michael Saylor’s sprawling financial edifice is intensifying.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/michael-saylor-s-24-billion-crypto-hangover-fuels-backlash",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-07T14:09:43Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -7206,22 +7306,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "01465e9a18958d38",
-   "title": "India's Jubilant Foodworks CFO resigns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLTlHX1hfc05QSVdjQ2xxZm1vTnUzOXNJcGpMOEdPN1Z3V2VNTHA2M2dKeTExZWJ1SS1JMDZIUVpwWUVJOGxXWGl5V1NNMlRmWDNBY1ZPdm1IQ1NleWRHbHRWOEdfbWU2QnMyMENVZUJvdjJvVVJxZHZOZkM0TERzWXFSTmdackFDQmNpTFNvb25Ockww?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-07T05:39:44Z",
-   "tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   }
  ]
