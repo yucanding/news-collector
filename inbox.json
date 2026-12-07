@@ -1,16 +1,227 @@
 {
- "updated_utc": "2026-12-07T13:40:46.391854Z",
+ "updated_utc": "2026-12-07T13:51:28.304891Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 978,
-  "new": 11,
-  "candidates": 159,
-  "judged": 14,
+  "fetched": 757,
+  "new": 9,
+  "candidates": 154,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "c4735eb31a5e06f7",
+   "title": "Tesla's Stock Slides as SpaceX Merger Talks Are Called Off, but One Analyst Sees a 'Silver Lining'",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006665650?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T13:49:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "631fc094ef7ded7a",
+   "title": "英伟达 会计风波未了：延迟提交季报后，再添历史财报重述风险",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006665521?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T13:47:21Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e9ee0076124161bf",
+   "title": "PEF Advisors Acquires Harmony Park Apartments in Buena Park, Calif.",
+   "summary": "The 59-unit community preserves affordable housing for seniors in Orange County, Calif. MSA BUENA PARK, Calif., Dec. 7, 2026 /PRNewswire/ -- Preservation Equity Fund Advisors, LLC (PEF Advisors), a real estate private equity group focused on preserving existing affordable housing in...",
+   "link": "https://www.prnewswire.com/news-releases/pef-advisors-acquires-harmony-park-apartments-in-buena-park-calif-302958474.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:47:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "dd459efb52d6e15f",
+   "title": "Keystone Foam Announces its Acquisition of Foam Products Corporation in St. Louis, MO",
+   "summary": "The acquisition enhances Keystone Foam's continued commitment to offer a full spectrum of high-quality and cost-effective solutions for engineered foam. DERRY, Pa., Dec. 7, 2026 /PRNewswire/ -- Keystone Foam PA, LLC (Keystone Foam) announced today the acquisition of Foam Products...",
+   "link": "https://www.prnewswire.com/news-releases/keystone-foam-announces-its-acquisition-of-foam-products-corporation-in-st-louis-mo-302958476.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:47:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9f7aed853940a7e7",
+   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
+   "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-07T13:46:18Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "cb4cd4d97969905e",
+   "title": "$1B+ Fiduciary Firm Tempo Wealth Names Mike Aquilino Partner to Expand Planning for Corporate Executives",
+   "summary": "INDEPENDENCE, Ohio, Dec. 7, 2026 /PRNewswire/ -- Tempo Wealth, an independent advisory firm managing more than $1 billion in assets for corporate executives, today announced that Mike Aquilino, CFP®, has joined the firm as a partner. Aquilino brings 20 years of industry experience, most...",
+   "link": "https://www.prnewswire.com/news-releases/1b-fiduciary-firm-tempo-wealth-names-mike-aquilino-partner-to-expand-planning-for-corporate-executives-302957210.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:45:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ff99bd26bb0f5d8f",
+   "title": "Vuzix Awarded $2.7 Million U.S. Army SBIR Phase III Contract to Advance U.S.-Made Waveguide Technology for Next-Generation Military Helmet-Mounted Displays",
+   "summary": "ROCHESTER, N.Y., Dec. 7, 2026 /PRNewswire/ -- Vuzix® Corporation (NASDAQ: VUZI), a supplier of AI-powered smart glasses and waveguides for smart glasses, and a developer of waveguide-based optical interconnects for AI data centers, today announced that it has been awarded a $2.7 million U....",
+   "link": "https://www.prnewswire.com/news-releases/vuzix-awarded-2-7-million-us-army-sbir-phase-iii-contract-to-advance-us-made-waveguide-technology-for-next-generation-military-helmet-mounted-displays-302959171.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:45:00Z",
+   "tickers": [
+    "VUZI"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "dd5da82312ebd0d5",
+   "title": "The AI debt doubt deepens",
+   "summary": "Potential delays to an Oracle data-center project in New Mexico, and Nvidia’s delayed 10-Q filing, are spooking the AI debt market.",
+   "link": "https://www.semafor.com/article/12/07/2026/the-ai-debt-doubt-deepens",
+   "source": "Semafor",
+   "tier": 2,
+   "published_utc": "2026-12-07T13:44:41Z",
+   "tickers": [
+    "NVDA",
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c0c7a0a5a5a4f81b",
+   "title": "Tesla and SpaceX Abandon Merger Talks",
+   "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-07T13:44:32Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9c70313bf6c643fb",
+   "title": "特斯拉 上海超级工厂第500万辆下线：产量占 特斯拉 全球近一半",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006665308?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T13:42:36Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6aa16dd7dc9eb95a",
+   "title": "FDA Approval of Lucamzi™ Opens US Commercial Supply Path for Northway Biotech's Vilnius Manufacturing Site",
+   "summary": "VILNIUS, Lithuania, Dec. 7, 2026 /PRNewswire/ -- Following the US Food and Drug Administration's (FDA) approval of Lucamzi™ (ranibizumab-blrz), Xbrane Biopharma's biosimilar to Lucentis®, Northway Biotech will manufacture and supply the product's commercial drug substance for the US...",
+   "link": "https://www.prnewswire.com/news-releases/fda-approval-of-lucamzi-opens-us-commercial-supply-path-for-northway-biotechs-vilnius-manufacturing-site-302959175.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:42:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d364d0f479965947",
+   "title": "Tesla-SpaceX merger collapses",
+   "summary": "The companies said they couldn’t agree on price and other terms. Tesla stock fell more than 8% this morning, while SpaceX shares rose 2%.",
+   "link": "https://www.semafor.com/article/12/07/2026/tesla-spacex-merger-collapses",
+   "source": "Semafor",
+   "tier": 2,
+   "published_utc": "2026-12-07T13:40:01Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "1b5fdb4277e24455",
    "title": "CoreWeave prices $3.0 billion equity offering of 7 mln Class A shares and pre-funded warrants for 43 mln shares at $60.00, plus detachable warrants for 50 mln shares at $95.00 $CRWV",
@@ -290,24 +501,6 @@
    "sec_filing": false
   },
   {
-   "id": "c0c7a0a5a5a4f81b",
-   "title": "Tesla and SpaceX Abandon Merger Talks",
-   "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
-   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-07T13:26:12Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "82384176a9a46f38",
    "title": "深夜，大跳水！ 英伟达 ，曝出大消息！发生了什么？",
    "summary": "",
@@ -536,24 +729,6 @@
    ],
    "score": 5,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "d364d0f479965947",
-   "title": "Tesla-SpaceX merger collapses",
-   "summary": "The companies said they couldn’t agree on price and other terms. Tesla stock fell more than 8% this morning, while SpaceX shares rose 2%.",
-   "link": "https://www.semafor.com/article/12/07/2026/tesla-spacex-merger-collapses",
-   "source": "Semafor",
-   "tier": 2,
-   "published_utc": "2026-12-07T13:14:22Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -980,24 +1155,6 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "9f7aed853940a7e7",
-   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-   "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
-   "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-07T12:58:50Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -6218,54 +6375,6 @@
     "incident"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c5ee019a08acd57c",
-   "title": "Australia's Woolworths says customer data sample published online after cyber attack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-07T01:47:43Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "9fb440d853b68f98",
-   "title": "亚马逊 美国站2027年2月起将取消仓储利用率附加费",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006618271?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T01:45:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6d976be7ea0c1e99",
-   "title": "不交季报焦虑发酵！Ives喊话 英伟达 ( NVDA .US)：尽快披露10-Q至关重要",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006615435?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T01:42:29Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   }
