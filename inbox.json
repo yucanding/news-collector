@@ -1,16 +1,204 @@
 {
- "updated_utc": "2026-12-07T12:40:51.749868Z",
+ "updated_utc": "2026-12-07T12:50:46.426195Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gemini": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rat"
+ },
  "counts": {
-  "fetched": 906,
-  "new": 9,
-  "candidates": 130,
-  "judged": 3,
+  "fetched": 924,
+  "new": 13,
+  "candidates": 139,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "f5e6ba6e70ea28de",
+   "title": "盘前期权异动： 美国超微公司 盘前下跌5.1%，现最高成交额的看跌期权涨跌幅为+79%，成交量达到29张",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006660367?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T12:49:11Z",
+   "tickers": [
+    "SMCI"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7319df5ccf105cea",
+   "title": "特斯拉 与SpaceX合并谈判终止！马斯克“手搓”巨无霸失败，估值成关键障碍",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006660282?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T12:48:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9f7aed853940a7e7",
+   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "summary": "",
+   "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-07T12:47:54Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c0c7a0a5a5a4f81b",
+   "title": "Tesla and SpaceX Abandon Merger Talks",
+   "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:45:37Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c42733c97dbbcd1",
+   "title": "Bezos-backed minority investment in Liverpool receives regulatory approval",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYTR1NGF4TWVqdW9Xbm40T241b1p4VmRRNWlhd0E1Nk9WQ1U2VElvcE1IaVlDZzlaRWJSbENINE1yaDJJZV9lQnJEVTliT3QwbElXbnB4U2lLUVlfX21MTERBQlBfeDNIUFJWZTZBV19vRno1Uk9KQ3JsV0RsMzBrUmI2LUpicDhQNU1WLXVCWW45ME91bFozbGFRS0NxaG5wejU0OTVhV281Vm1hblVtTG5YWXd2ZElCeEt5b0V0d0tzOTJqeEE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:45:06Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "3ae2a1b4132a29de",
+   "title": "Arxis Launches Public Offering",
+   "summary": "BLOOMFIELD, Conn., Dec. 7, 2026 /PRNewswire/ -- Arxis, Inc. (NASDAQ: ARXS) (the \"Company\"), a leading designer and manufacturer of proprietary, mission-critical electronic and mechanical engineered components, today announced the launch of a public offering by certain entities affiliated...",
+   "link": "https://www.prnewswire.com/news-releases/arxis-launches-public-offering-302959118.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T12:45:00Z",
+   "tickers": [
+    "ARXS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "60dd3afce10df85d",
+   "title": "特斯拉 股价暴跌11%，因埃隆·马斯克的SpaceX合并梦想破灭",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006660038?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T12:43:35Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9b4ee0c56ebde3e4",
+   "title": "Baseten 估值 300 亿美元：企业正为 AI 模型寻找第二供应源",
+   "summary": "深潮 TechFlow 消息，12 月 7 日，据福布斯报道，AI 推理公司 Baseten 于 12 月 3 日宣布 30 亿美元融资，估值达 300 亿美元。本轮由 Sands Capital 和 Altimeter Capital 领投，英伟达也在投资方之列。公司称，自上一轮融资以来，年经常性收入（ARR）已增至三倍。 Baseten 为 Canva、Coinbase、Datadog、HubSpot 等客户在生产环境中运行 AI 模型，业务聚焦推理（inference）：将模型部署在来自 20 多家云厂商的芯片上并保持稳定，客户不必自建这套运维。公司在宣布融资时称，推理是「软件与工作的运营成本」。 福布斯指出，Baseten 运行的许多模型为开放权重（open-weight）。企业可在保留 OpenAI、Anthropic 等闭源模型的同时，将部分工作放到 Baseten 上的开放权重模型，以降低对单一供应商的依赖。这一做法被比作芯片行业长期采用的「第二供应源」（second-sourcing）。该估值反映出，企业开始像购买芯片一样，为 AI 模型寻找第二供应源。 Dimensional Research 为 Stacklok 在 9 月对 520 名技术负责人开展的调查显示，仅 8% 只使用单一模型供应商；Box 的一项供应商调查称，68% 的组织担心被锁定在单一模型或供应商。买家通常会拆分工作：最难的调用留给前沿模型，日常高流量则转到更便宜的开放权重模型，后者常运行在 Baseten 这类平台上。HubSpot 工程副总裁 Brian LaMattina 在融资宣布中表示，与 Baseten 合作后，能够按任务匹配不同类型的模型。Baseten 称，过去 12 个月净美元留存率高于 400%。 不过，芯片层仍缺少真正的第二供应源：多数云仍使用英伟达芯片，而英伟达也",
+   "link": "https://www.techflowpost.com/newsletter/148704/baseten-30-billion-valuation-second-ai-supplier",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-07T12:42:12Z",
+   "tickers": [
+    "COIN",
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7f7c9511281e6be2",
+   "title": "SM Energy exits South Texas with $2 billion asset sale to BKV unit",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0YtOGdnQVlESHl1Mms0Q1M2bkV4QTViNjNMM2xRZjFKcnhpdURBWnFGazdNSWRIWS1qVUFuSUhpbUlRMHJvQ3FJd0M5TjhuYlVocFF1WVIyeHp1VW1DeDVnREZVRGNDQzBCUGllMVg1SVp3bHpGQ3FYeUhFV2stTVRfM0doQTJOMUhFTURfSTdQZzlFZ0tUNDNlMmtWdVdFeHM3YS1CdlpsWl9PS3FzMkZ0blY3QQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:41:08Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "5c1cf3d434664821",
+   "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
+   "summary": "Plus: The JPMorgan sexual assault lawsuit is having one problem after another; a third of everything is now made in China, a huge problem for everyone else.",
+   "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:41:00Z",
+   "tickers": [
+    "JPM",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e9f6935c9112e8e3",
+   "title": "SpaceX, Tesla Call Off Talks Toward Largest Merger in History",
+   "summary": "The Elon Musk-run companies had been working for weeks on a potential combination but were unable to agree on price and other terms.",
+   "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:40:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "99f27f6be0d8dbec",
    "title": "Nvidia shares fall 5% in pre-market trading after delay to quarterly report",
@@ -41,6 +229,24 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1e785e3eec5bcf6e",
+   "title": "VIEW Tesla, SpaceX end merger talks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY2dfWm9QdFh1aU1YZHFuYzhYaS1yYmxnVWNEc1pfNGR6eDFUR2R6OHFzeUxlaVphZ2RtYm9VdVdpUldnLTFiU0Y3QWxKVHUyTXBMZ1ZhdU1EV3EzNGd1MjhJUG5sYnVSOFdpa1dzd3lHc21ONUwwZFhrNWRLLWhiWVpIN0hRVUlYZHRFMEkyVXBfMFo5?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:38:13Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -130,6 +336,22 @@
    "sec_filing": false
   },
   {
+   "id": "c6736a6461abba72",
+   "title": "Goldman’s Oppenheimer Sees Hyperscalers as ‘Defensive’ AI Plays",
+   "summary": "The world’s biggest AI infrastructure companies remain relatively defensive investments despite concerns over surging spending and stretched technology valuations, according to Peter Oppenheimer at Goldman Sachs Group Inc.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/goldman-s-oppenheimer-sees-hyperscalers-as-defensive-ai-plays",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:34:46Z",
+   "tickers": [
+    "GS"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "d25a699e9f23e863",
    "title": "Tesla's SEC filing ends SpaceX merger talks, but disclosed business ties remain",
    "summary": "",
@@ -181,20 +403,18 @@
    "sec_filing": false
   },
   {
-   "id": "e9f6935c9112e8e3",
-   "title": "SpaceX, Tesla Call Off Merger Talks",
-   "summary": "The Elon Musk-run companies had been working for weeks on what would have been the largest corporate merger in history.",
-   "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
+   "id": "b2fdca77c16f6029",
+   "title": "Nvidia Missed Its Filing Deadline. Its Next One Falls on the Day the Fed Decides Rates.",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006659256?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
    "published_utc": "2026-12-07T12:31:00Z",
    "tickers": [
-    "TSLA"
+    "NVDA"
    ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -300,24 +520,6 @@
    "sec_filing": false
   },
   {
-   "id": "9f7aed853940a7e7",
-   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-   "summary": "",
-   "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-07T12:28:38Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "ecf9b3830c0af544",
    "title": "AWS营收增速有望突破40%！TD Cowen列 亚马逊 ( AMZN .US)为2027年大型互联网股首选 股价看高至360美元",
    "summary": "",
@@ -334,20 +536,18 @@
    "sec_filing": false
   },
   {
-   "id": "c0c7a0a5a5a4f81b",
-   "title": "Tesla and SpaceX Abandon Merger Talks",
-   "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to a filing.",
-   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-07T12:23:10Z",
+   "id": "1bec73690060d3dd",
+   "title": "亚马逊 CTO预判2030年脑机接口普及，非侵入式技术打开人机交互新空间",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006660313?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T12:23:34Z",
    "tickers": [
-    "TSLA"
+    "AMZN"
    ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -502,7 +702,7 @@
   {
    "id": "73b8e6d776747fba",
    "title": "Tesla, SpaceX won't merge after failing to agree to terms",
-   "summary": "Tesla and SpaceX will not merge after failing to agree on valuation and other terms for a combination, Tesla said in a regulatory filing Monday. Why it matters: It's a shocking turn of events for investors who have long believed a merger of Elon Musk's companies was inevitable. Zoom in: Shares of Tesla are down 9% in premarket trading, while SpaceX shares are up 1.5%. What they're saying: \" The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the T",
+   "summary": "Tesla and SpaceX will not merge after failing to agree on valuation and other terms for a combination, Tesla said in a regulatory filing Monday. Why it matters: It's a shocking turn of events for investors who have long believed a merger of Elon Musk's companies was inevitable. What they're saying: \" The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated,\" Tesla said in the SEC filing. Zoom in: Shares ",
    "link": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger",
    "source": "Axios",
    "tier": 2,
@@ -511,9 +711,10 @@
     "TSLA"
    ],
    "cats": [
-    "mna"
+    "mna",
+    "reg"
    ],
-   "score": 7,
+   "score": 8,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -1554,6 +1755,22 @@
     "mna"
    ],
    "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "4b9c911faf403b08",
+   "title": "Exclusive | Cogenuity Raises $750 Million to Back Makers of ‘Complex’ Industrial Products",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQTdwN1lqY2Qxd2xHdElLTEtSakxxQXdvZHYwMEI4UDJ4ZDZFd2twRWw5NU9maXh0UmhVRldoVDl4U0ZiYkJlaG5UU3VOalNLZEJjZTVUb3hJVUl0ZjFlYXMwM3JjQjJyRG01UWFhN0JycFV0VEdqWW1xSjJZX2VyUGlmRndKMDFtMWVudmloWkhFZXZkdkdWYVlLSlV4dmhoMWxEbDN0SlBORzdMNVhRN05SdF9hbklFQzczNnZTOA?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-07T11:29:26Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -3650,7 +3867,7 @@
   },
   {
    "id": "e9f067d59a73c4d8",
-   "title": "《大行》大摩：SpaceX(SPCX.US)与 特斯拉 ( TSLA .US)未来或更统一",
+   "title": "《大行》大摩：SpaceX( SPCX .US)与特斯拉(TSLA.US)未来或更统一",
    "summary": "",
    "link": "https://news.futunn.com/post/1006632085?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5324,38 +5541,6 @@
    "source": "futu",
    "tier": 3,
    "published_utc": "2026-12-07T00:53:04Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "81a06587bcc30ba9",
-   "title": "HAI Solutions Urges Clinicians and Families to Comment on New CMS Hospital-Onset Bacteremia Measure Before December 21",
-   "summary": "Public comment is now open on MUC2026-003 through the Partnership for Quality Measurement CARLSBAD, Calif., Dec. 6, 2026 /PRNewswire/ -- HAI Solutions, Inc. (HAIS), a Carlsbad medical device company focused on vascular access infection prevention, is calling on nurses, infection...",
-   "link": "https://www.prnewswire.com/news-releases/hai-solutions-urges-clinicians-and-families-to-comment-on-new-cms-hospital-onset-bacteremia-measure-before-december-21-302958713.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-07T00:49:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fee8239f395bad95",
-   "title": "从纳斯达克100指数到 英伟达 ，对冲基金真金白银买入远期波动率! 押注半年后AI剧烈波动行情",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006612408?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T00:44:51Z",
    "tickers": [
     "NVDA"
    ],
