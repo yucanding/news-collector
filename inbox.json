@@ -1,18 +1,104 @@
 {
- "updated_utc": "2026-12-07T13:01:20.373367Z",
+ "updated_utc": "2026-12-07T13:10:49.700405Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
   "gemini": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rat"
  },
  "counts": {
-  "fetched": 928,
-  "new": 12,
-  "candidates": 132,
+  "fetched": 920,
+  "new": 17,
+  "candidates": 142,
   "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "e9f6935c9112e8e3",
+   "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+   "summary": "The Elon Musk-run companies had been working for weeks on a potential combination but were unable to agree on price and other terms.",
+   "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-07T13:08:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1b034006a351556d",
+   "title": "CaseBioscience® Receives FDA 510(k) Clearance for Plasmanate*-Supplemented CaseBio® Culture and Handling Media",
+   "summary": "New ready-to-use formulations supplemented with Plasmanate*, containing alpha and beta globulins, expand CaseBioscience's next-generation ART portfolio and offer IVF laboratories greater choice. ST. PETERSBURG, Fla., Dec. 7, 2026 /PRNewswire/ -- CaseBioscience® today announced that it has...",
+   "link": "https://www.prnewswire.com/news-releases/casebioscience-receives-fda-510k-clearance-for-plasmanate-supplemented-casebio-culture-and-handling-media-302959141.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:06:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "762e39a78ad0d83a",
+   "title": "Powerlaw Corp. (Nasdaq: PWRL) Appoints Gary C. Hsueh as Chief Financial Officer",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdXhaM1FVUTlWbkoyckxVUWxIeW9ydURYdEZZRUNFQUFGdkhOU3YzVjBQUVVOajhSQTZKVWlUTGNiMkNMRTZNVjdXOGZuWEh5dlBPaHZaNXFCSFBJUTJfbWJUdWt4YXhBdlVkYW5ySkVZLU1lczNYZjFSdmRiWDlneWxURDJJRmllS250UlF1eTJUWEdiN29hS01sZ0ZmRWk5RlJ3Ulo4dkpJYnFaODBMS2tyX1kxTUlBSXZpZE13RUhCVzExUjVuVXk5X3Fvelc3X2dvNVJyRVR1WEExTXg5WmprYzJLTXVUdFNPU2pqcVNiS1VxZXFWUjRxWE9pOXVsT1ZQNjh4cF9JSi1zMXdBbFZZcWhWR3FkUmZmbzZrS2hZcGkydV9rbXVVcmxtQjJta1RycmlHenhySEcxaWRKMEVZRjVBX1NvZzA5UmVFSUg3Q1lhbEExSTMzbEhROEVfN3QxOXFLMVNjRWF5ZmRQOTdIZHFzZVVvZDdob0ZoMGZVVllo?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:05:37Z",
+   "tickers": [
+    "PWRL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "c0c7a0a5a5a4f81b",
+   "title": "Tesla and SpaceX Abandon Merger Talks",
+   "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-07T13:01:15Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6035b64c47bbc429",
+   "title": "Dana Launches $1.7 Billion Senior Notes Offering",
+   "summary": "MAUMEE, Ohio, Dec. 7, 2026 /PRNewswire/ -- Dana Incorporated (NYSE: DAN) (\"Dana\" or the \"Company\") announced today that it is proposing to issue $850 million aggregate principal amount of senior unsecured notes due 2031 and $850 million aggregate principal amount of senior unsecured notes...",
+   "link": "https://www.prnewswire.com/news-releases/dana-launches-1-7-billion-senior-notes-offering-302959138.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:01:00Z",
+   "tickers": [
+    "DAN"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "3316f7597f7b13d3",
    "title": "GCG Advisory Partners Secures Credit Facility from Ares to Accelerate Growth After Tripling in Size Over Past Year to $5 Billion in AUA",
@@ -77,6 +163,218 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0ca79cdd7bfb2910",
+   "title": "Thomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive",
+   "summary": "TORONTO, Dec. 7, 2026 /PRNewswire/ -- Thomson Reuters Corporation (TSX/Nasdaq: TRI), a global content and technology company, today announced it has signed a definitive agreement to acquire Qive, a leading Brazilian e-invoice management platform. Qive's platform automates supplier invoice...",
+   "link": "https://www.prnewswire.com/news-releases/thomson-reuters-signs-agreement-to-acquire-brazilian-e-invoicing-platform-qive-302959136.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "cae752817e0cd723",
+   "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
+   "summary": "Earnings Results to be released on December 14, 2026, After the Close of the Market AUSTIN, Texas, Dec. 7, 2026 /PRNewswire/ -- Oracle Corporation today announced that its second quarter fiscal year 2027 results will be released on Monday, December 14th, after the close of the market....",
+   "link": "https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "41d93acf25949d35",
+   "title": "Piezo Ultratech and SensFlo to Showcase Semiconductor-Grade AI Predictive Maintenance at CES 2027",
+   "summary": "Proven in Taiwan semiconductor fabs, the AI Smart Screw Sensor and FloControl AI platform debut at Taiwan Tech Arena Booth 62501 LAS VEGAS, Dec. 7, 2026 /PRNewswire/ -- Piezo Ultratech CO., LTD. (Piezo Ultra), in partnership with SensFlo, will exhibit its integrated predictive maintenance...",
+   "link": "https://www.prnewswire.com/news-releases/piezo-ultratech-and-sensflo-to-showcase-semiconductor-grade-ai-predictive-maintenance-at-ces-2027-302958867.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "TSM"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c6b42ff01028fac1",
+   "title": "Mynd.ai Announces Effectiveness of American Depositary Share Ratio Change",
+   "summary": "ALPHARETTA, Ga., Dec. 7, 2026 /PRNewswire/ -- Mynd.ai, Inc. (NYSE American: MYND) (\"Mynd\" or the \"Company\"), a global provider of interactive technology and AI solutions for education and commercial customers, today announced that its previously disclosed change in the ratio of its...",
+   "link": "https://www.prnewswire.com/news-releases/myndai-announces-effectiveness-of-american-depositary-share-ratio-change-302959083.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "MYND"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7f55f02974903a06",
+   "title": "Cryoport Announces Chief Financial Officer Transition Plans",
+   "summary": "Karl T. Schmidt to Succeed Robert S. Stefanovich as Chief Financial Officer, Effective April 1, 2027 Company Reaffirms 2026 Revenue Guidance NASHVILLE, Tenn., Dec. 7, 2026 /PRNewswire/ -- Cryoport, Inc. (NASDAQ: CYRX) (\"Cryoport\" or the \"Company\"), a leading global provider of integrated...",
+   "link": "https://www.prnewswire.com/news-releases/cryoport-announces-chief-financial-officer-transition-plans-302958822.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "CYRX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "26cedf48de0963da",
+   "title": "AbbVie Showcases Leadership in Hematology at ASH 2026 With New Data Across Its Next-Generation Blood Cancer Portfolio",
+   "summary": "New data across AbbVie's growing portfolio of multispecific T-cell engagers, including epcoritamab, etentamig and ABBV-2001 (ISB 2001), highlight the company's approach to advancing potential treatments across blood cancers NORTH CHICAGO, Ill., Dec. 7, 2026 /PRNewswire/ -- AbbVie (NYSE:...",
+   "link": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "ABBV"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f6d743c30fe38962",
+   "title": "Citius Oncology Announces $7.0 Million in Concurrent Registered Direct Offering Priced At-The-Market Under Nasdaq Rules and Amended Credit Facility",
+   "summary": "CRANFORD, N.J., Dec. 7, 2026 /PRNewswire/ -- Citius Oncology, Inc. (\"Citius Oncology\" or the \"Company\") (Nasdaq: CTOR), an oncology-focused biopharmaceutical company and majority-owned subsidiary of Citius Pharmaceuticals, Inc. (\"Citius Pharma\") (Nasdaq: CTXR), today announced that it has...",
+   "link": "https://www.prnewswire.com/news-releases/citius-oncology-announces-7-0-million-in-concurrent-registered-direct-offering-priced-at-the-market-under-nasdaq-rules-and-amended-credit-facility-302958805.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "CTOR",
+    "CTXR"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f3a387996f673a64",
+   "title": "Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology",
+   "summary": "Agreement provides AbbVie the rights to develop and commercialize ENHANZE®-enabled therapies for multiple immunology targets as monotherapy or combination regimens SAN DIEGO, Dec. 7, 2026 /PRNewswire/ -- Halozyme Therapeutics, Inc. (Nasdaq: HALO) (\"Halozyme\" or the \"Company\") today...",
+   "link": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "ABBV",
+    "HALO"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8a2ec1bea887c707",
+   "title": "The New York Times Company to Acquire Letterboxd",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1NkeHp3VHNQUXdXUHFXTmd2eDBzS2JoVVFtT29rQ3lHSU0wc1hhdG5tTll5Nks1RkZTajhWSV9kVTZtUm00cXRncHhaVTVpOFNYT2VxUlNMUlFaaGpLcWE2R1NqZ1l4QUhaZGhZNWJQcGx2TmtMSVhBSzczSlhJWXQ5cUdpbGIyQ3lIUVJzSko5dHE4YUEtUm56SHhBMDNXdm4wdjlRU0Y?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "f369d343d9f0fb0e",
+   "title": "TENICA Global Solutions Appoints John Coleman as Chief Executive Officer",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlQ4djk3eWZKSi0xMnl2N204Ym9BSkxnYW04bnlXaldsblVSRU1xc3ZfMDBVbTBGWDg1LVVQN2syV1ppX3A1RnZMdHlYeWtwYUtPQTF5SVFRMmhWNlZPV1BMdHVGS2pSNmNyRWl1MUR4MDdueGxzdC1yeGgzQ2JscUtvZzFpV1hvTU5LR3dLVWNMbEhKUlJSYlBsa1EwNzlpbS1jVEZFM1RqenpERWtCRTd6V1VCYThJSS1ERUdmemxtVFVKWmRFUQ?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mgmt"
+   ],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "c2083e514b8ad194",
+   "title": "Insitu, an Archer Company, Awarded $80 Million Contract by Middle East Customer to Deliver Next-Gen Resilience Enhancements for ScanEagle UAS",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPNjU1UVBRY1pfVWZocWIxckd0NGliRXZLeEFHOXpjQ2wwV096dWN1RHAxY3dRZTZzRWpvV1h6MmJTSHluVHZjYWVxVVBfbGdMamV5SmYtUndLM0hoUjItSVlaRUYxbDQtVElzYi1uaVlrV1ZKdFJDaGdQY0JXT0EweTM5bzAwMUhZOXg5cnJ3LUpydWJWa292RzlWQ2J1VDJnVVp3ZW9vM29pZmNoTmdrVUZNRm1XUTZpWFFKYmszS2lGYnBnWGprQkhFNDRabWwxdzB2cDFTMW4wRWhYQUxNbGROb3lKTnBQSTNvLVp4bkh6NG1TTHhBcmlQYjJrQ0JLd2ZaX2dkbWhTUGRSczcxRTRnSDM1N2dFZ3N3UTlDQUV1UU9F?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "069e1db08c1a6319",
+   "title": "Moody’s to Acquire Minority Stake in Tassnief, Saudi Arabia’s First Licensed Domestic Credit Rating Agency",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTC05ODBDT1YwQmhMSFdmSkJhdXVXZFdXS092V21fRGtHdWZ6a21vcUZkQ0NXNEN5SzNhRU1XSFctMWZEbVpuQ2lOQW1aZ2VuX2FNbVR3V0NGUWxvaUtvUGx3Rkhrd3hoemYzYXhxYW5oWW96QUdHRjVlZjd2c29LT2w1dU5GM3IwQm85YTM4b2NUM09DMDJoVkU4aDBkYndBUElTeXJNbWphUW9JWHQ3cjVRTWNCTFZIQVY3M3RHaGhXbUZ3QVNlXzlaaWdwMVQwMDB6Qm9FYmd1UGxraE92cTNIT0JNNUtvZUt4Q3JrZWxuQQ?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "32d90a56c3bd08f5",
+   "title": "Ray Therapeutics Announces Positive Phase 1/2 Results for RTx-015 in Retinitis Pigmentosa",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxOWFA0SXVFMGhKR2FPcDlGZEZnOTdFOXFXWHlDQmFmSHZveGVVSTN6V1lSelJyclY1Rjh0T20zV2ozOVRoUjcwRWVXcVBBYUJnbzNpMjJpcGhVNS1hUXk4elFIQ3c2OTBlZzI0ci0xVUM0OHd6cW12aWhNQUtRdEJra1dNN3R5UjFWQ3loQTZPSmtpc2d6UGZwNXpsWS0tUFJjeVROUDFnOUZaQktYRm1mbmNTU2dfSHlWN0w5WkxVU1Q4SnVkTkVHZ1EtN1l4aGk4ZmVfbFlHdHVwTmR6aktRRW5vSFlLWWtlY2RHXy16RUlzbjdEcjVwQ1M4aWozRlB1WnlCT3VFRXBtcllTaVktQmdhY01QaDJYWk1tdDgzWFZrNGNaaDZUbFRfREhDRzJtSkxXb3lLOF9sNHRrZ21CeTZXQ3NwanFPa1hub3E5OUZycTRCcXdWcV9tTW1Tamx2U0VmeFFJNUc5SlpsZjAtaEFvRjJ3dXNBU0paSzEwNkpHbWh6bzI0OXpPMjAyc2lpTld1dmx1VzE0X2FvRjBRY2NtQmw2OTNQeEk3SkptYVhYNzNa?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-07T13:00:00Z",
+   "tickers": [
+    "RTX"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -251,6 +549,22 @@
    "sec_filing": false
   },
   {
+   "id": "35a7460f6a7372a8",
+   "title": "Switzerland to Delay Drug Pricing Decision Over US Trade Fears",
+   "summary": "Switzerland is set to delay a decision on drug price terms as it struggles to balance domestic healthcare costs without provoking US President Donald Trump, according to people familiar with the matter.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/switzerland-to-delay-drug-pricing-decision-over-us-trade-fears",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:48:15Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "7319df5ccf105cea",
    "title": "特斯拉 与SpaceX合并谈判终止！马斯克“手搓”巨无霸失败，估值成关键障碍",
    "summary": "",
@@ -263,24 +577,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c0c7a0a5a5a4f81b",
-   "title": "Tesla and SpaceX Abandon Merger Talks",
-   "summary": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
-   "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-07T12:45:37Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -381,24 +677,6 @@
    ],
    "cats": [],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e9f6935c9112e8e3",
-   "title": "SpaceX, Tesla Call Off Talks Toward Largest Merger in History",
-   "summary": "The Elon Musk-run companies had been working for weeks on a potential combination but were unable to agree on price and other terms.",
-   "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-07T12:40:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -603,6 +881,22 @@
    ],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0aacc5dbcc64087d",
+   "title": "Wall Street’s New Overnight Session Kicks Off in Asia with Nvidia-Led Tech Weakness",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMlNyNUxySXg3UVlCUG5QYTN0VHd0WFpBTTBmNVQ3Zi1fMi02TkFFTkVCWUVOTDA5RFJPN1RHNG1hM3pLbVRSRktVdE5KQVJGaWR2dXFDbmhrenRRZUJvWXRGck5OaTBPamdlWUVjbExKM0E5LTBIUTM4cWNoSlpfRkxmTE56R05rdmNtaWlwejZpUEFDWWQtQjdSWS1ZYXlLSzQ5VHRqMkNDUjJOa1MzY0VCS3NZdlVRX2dCd0piQ0huakg5V1VuSUI4dw?oc=5",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-07T12:31:47Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -2219,22 +2513,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0aacc5dbcc64087d",
-   "title": "Wall Street’s New Overnight Session Kicks Off in Asia with Nvidia-Led Tech Weakness",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMlNyNUxySXg3UVlCUG5QYTN0VHd0WFpBTTBmNVQ3Zi1fMi02TkFFTkVCWUVOTDA5RFJPN1RHNG1hM3pLbVRSRktVdE5KQVJGaWR2dXFDbmhrenRRZUJvWXRGck5OaTBPamdlWUVjbExKM0E5LTBIUTM4cWNoSlpfRkxmTE56R05rdmNtaWlwejZpUEFDWWQtQjdSWS1ZYXlLSzQ5VHRqMkNDUjJOa1MzY0VCS3NZdlVRX2dCd0piQ0huakg5V1VuSUI4dw?oc=5",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-07T11:00:50Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -5571,86 +5849,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d2f0b525d2f6578e",
-   "title": "算力饥渴难解：字节腾讯数百亿 英伟达 预算转向国产芯片",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006613203?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T01:10:48Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "cdfd5780663f7cdc",
-   "title": "英伟达 危机远未结束！黄仁勋本周再接受机密质询，董事会也被要求担责",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006612933?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T01:07:10Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "dcdb8b3b355d80cc",
-   "title": "Waymo 暂停全美高速公路服务，Robotaxi 扩张受阻",
-   "summary": "深潮 TechFlow 消息，12 月 7 日，据《华尔街日报》报道，Waymo 已暂停全美高速公路服务。一项联邦调查及其在华盛顿特区遭遇的挫折，进一步凸显了这家自动驾驶出租车公司面临的技术和监管障碍。",
-   "link": "https://www.techflowpost.com/newsletter/148626/waymo-suspends-highway-service-robotaxi-expansion-halted",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-07T01:03:03Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5979cfbdce2e8463",
-   "title": "LG Energy Solution to suspend all of its plants in South Korea and globally; suspension due to cyberattacks on December 6",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9882187/LG-Energy-Solution-to-suspend-all-of-its-plants-in-South-Korea-and-globally-suspension-due-to-cyberattacks-on-December-6.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-07T01:01:52Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4a25b9917a623163",
-   "title": "LG Energy Solution to suspend all of its plants in South Korea and globally; suspension due to cyberattacks on December 6",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9882187/LG-Energy-Solution-to-suspend-all-of-its-plants-in-South-Korea-and-globally-suspension-due-to-cyberattacks-on-December-6.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-07T01:01:52Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false
   }
