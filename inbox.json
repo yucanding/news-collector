@@ -1,16 +1,50 @@
 {
- "updated_utc": "2026-12-08T09:50:47.440771Z",
+ "updated_utc": "2026-12-08T10:01:25.522628Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 920,
-  "new": 4,
-  "candidates": 60,
+  "fetched": 813,
+  "new": 1,
+  "candidates": 52,
   "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "3557735e1354204d",
+   "title": "2027 Future of Home Care Report Finds Caregiver Shortages Rising as Agencies Prioritize Company Culture and AI",
+   "summary": "61% of home care leaders cite caregiver shortages as their greatest challenge, up from 53% in 2026 69% identify building a strong company culture as a top growth opportunity 66 % see AI-powered scheduling as a leading opportunity for operational improvement WACO, Texas, Dec. 8, 2026...",
+   "link": "https://www.prnewswire.com/news-releases/2027-future-of-home-care-report-finds-caregiver-shortages-rising-as-agencies-prioritize-company-culture-and-ai-302959726.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-08T10:00:00Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f2b12f5ea60dba9e",
+   "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
+   "summary": "Lawsuit targeting Elon Musk’s company follows similar filing brought by publisher against OpenAI and Microsoft",
+   "link": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-08T09:55:55Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "d36bb70cc796f5a0",
    "title": "“ 亚马逊 还要问吗？”DuckDuckGo以全新讽刺手法回应Alexa的节日祝福活动，矛头直指杰夫·贝索斯的公司",
@@ -1119,22 +1153,6 @@
    ],
    "score": 5,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "f2b12f5ea60dba9e",
-   "title": "New York Times sues SpaceX over alleged Grok copyright breaches",
-   "summary": "Lawsuit targeting Elon Musk’s company follows similar filing brought by publisher against OpenAI and Microsoft",
-   "link": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-08T07:30:30Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -4962,141 +4980,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "cb8e97071985d3de",
-   "title": "隔夜美股 | 三大指数下跌 与SpaceX( SPCX .US)“世纪合并”告吹 特斯拉(TSLA.US)暴跌超10%",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006703362?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T22:00:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b2f156a6a42c5a5e",
-   "title": "Tesla battery chief leaves EV maker, Bloomberg News reports",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOUw4bEt5MGt0ZmVtQkQtdWhDOExiUDNiUXhPR2VhRnpQTnBNRlEwbDQzVnIyOWM4dk1jeUhJSEYzN2loQmt6LVR3WG8wQjk2UGxad1dMVmMxWG9aOEtDbmFXNi0xaHdOLXExd2l5SkFMQm5lUWRlMmhtdUwyZUYxVVp4N19mTGNZai1tR3NEX2h5azdxcGZxVDBfQnE4Mlp4YllSeGJR?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-07T21:59:21Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "936dcba4d66502d4",
-   "title": "Exclusive | A 347-Acre Ranch Overlooking the California Coast Lists for $28.5 Million",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcktvV0VPQVlTcDV0cjNyMU5GT0taQV9USzAzSUotNHgydEc2T1ZBYi1QZzRVQTJqeVRFVHpIOE0xWFNqekRMTk9HdWUyYTVISTJzUWFCZHdjc0ZqcVhZZW10RlRlcUw2ejBjYm5xNlhLLVEzSnl3bzA2YmI4RXhkS3NSNXpzdC1KdmR4YjgwY1pDQQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-07T21:57:35Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "cc1460ee16d5c5c7",
-   "title": "英伟达 董事会曾询问法律顾问是否会在黄仁勋复职后辞职",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1006701731?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T21:55:54Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "68581b8a3bd86785",
-   "title": "Northern Star Rejects Gold Fields, Santos, Missiles: Australia Briefing",
-   "summary": "Get caught up.",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/northern-star-rejects-gold-fields-santos-missiles-australia-briefing",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-07T21:53:54Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d0e67957c9b9de05",
-   "title": "Australia’s Northern Star Rejects Sweetened Takeover Bid From Gold Fields",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNW9TRmFMNDNMZk1xRFBOUDQtWlZlQ2JSMUttM2JhWXdUVW5LXzV3UldWUUZjUHJITmsxMXpaSkZpZEJ3ZUlleXE4elVySEYwV3Y0ZkExdGVxY2I0STR6Qnh3R2dpVjF6czRjRUx4SDAxdXRFek1pLThyLU5vWU9Mc3kzRDNySVpGN05yRElzN1QwcWxLR3dYVEJNTDR2Qk9KY0VGU3lqX2ExTVZoRWd0LVVHQ21LTWlxTVR5bUpUbw?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-07T21:53:54Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "af1a8b14c657f1c0",
-   "title": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-07T21:53:08Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "a78e333a94ff7a8d",
-   "title": "FirstFT: AI encryption warnings prompt ‘panic and confusion’ for US companies",
-   "summary": "Also in today’s newsletter: Tesla and SpaceX end talks over blockbuster merger and China signals loose fiscal policy for 2027",
-   "link": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-07T21:50:55Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
    "link_is_redirect": false,
    "sec_filing": false
   }
