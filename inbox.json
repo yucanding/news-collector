@@ -1,24 +1,66 @@
 {
- "updated_utc": "2026-12-08T01:11:34.498604Z",
+ "updated_utc": "2026-12-08T01:20:45.971623Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 692,
-  "new": 3,
+  "fetched": 881,
+  "new": 5,
   "candidates": 52,
-  "judged": 2,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "e6017b249bc23363",
+   "title": "Meta ends secrecy agreements for data center projects - NYT",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9883930/Meta-ends-secrecy-agreements-for-data-center-projects---NYT.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-08T01:16:34Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "bcb13fdbd7b8405e",
+   "title": "Meta 取消数据中心项目保密协议",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006715478?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-08T01:15:50Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "aaf9b9a69cdca786",
+   "title": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
+   "summary": "Northern Star Resources rejected a revised takeover proposal from Gold Fields valuing it at more than US$25 billion and declined to engage saying its cash-and-stock offer was too low to warrant talks.",
+   "link": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-08T01:11:00Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "reg",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "58158538c2f6282e",
    "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
@@ -86,10 +128,58 @@
    "sec_filing": false
   },
   {
+   "id": "85d775a0eabb492e",
+   "title": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTnBpcGs5WmhfVWJ3ajFoelRseWYtT1loZmJIRHdRc05VaFJvaUpTTGxGS0Utb1A1UDZfai1jUGhKVldDbTRFY212eTV0ZEkyT1BESlBmQlYyZ182bVJCcVg1YTgtM3hJdDhXNnlEZzM3bm5HR2xsNWxGd196QXBqT0lQaHE1ejlfb3Blc1B4ckhFSE5DbEJZbmZ4OThPLVlzM0lzTkNfbTRlZzBRYlNZT05QTzVZcHNvbWNV?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-08T01:00:00Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "bbcfc3ce24cfa46e",
    "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rUWxPb0cyb2RkY29mUE9yai1iYzdMQlh6My15VUthZWVwRDlrR1cyWEt0azJjYjdoamQ0SThxSU4tQlVTTUxManJQSlVHVTF0UldoaHpwME11Qmt4czBsN2llVHdSUQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-08T00:53:59Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "11723da9519b6873",
+   "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YWmZBY25rNTRUTEFZUHFrd1NoNGhHMV9SWW9QT3ByaDh0aVd6MXJYRVU5SXNZdEZ3SFV1RFJYdmNhVkpMV0NCNTBFVmZKUFVfLXZIOXV4WnAybWQtTkQwZjVxOUtaMms?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-08T00:53:59Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "bdb2128267034af8",
+   "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OU1Z5QU52VkVUMDVLaXVZQTEyVUt4THRSLTN1YkhHNXlrWkNXMXM1QklUendFdkpfUGlLaEFLdWlkSVpnSE5WT3ltRjVubUIxd0FDbkU4aHFaTG8zS2YweDl6Z0dFZTVVMmFTaldqSkZkS2FUTlZfcFRhUm1qUQ?oc=5",
    "source": "Reuters",
    "tier": 1,
    "published_utc": "2026-12-08T00:53:59Z",
@@ -132,6 +222,24 @@
     "scoop"
    ],
    "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "edaba041a20b3dd2",
+   "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-08T00:44:32Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 7,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -457,24 +565,6 @@
    "sec_filing": false
   },
   {
-   "id": "aaf9b9a69cdca786",
-   "title": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
-   "summary": "Northern Star Resources rejected a revised takeover proposal from Gold Fields valuing it at more than US$25 billion and declined to engage saying the bid was too low to warrant talks.",
-   "link": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-07T23:54:00Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "reg",
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "76bbb9122c289787",
    "title": "Amazon expected to build UK data center, ITV News reports",
    "summary": "",
@@ -560,6 +650,23 @@
    "sec_filing": false
   },
   {
+   "id": "19e7e0ef16d3b721",
+   "title": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVRQLWRqSGVuNW00d3FRV3dkVHdfTlNycTAwbFpEMnpYbUNxX0hNX2syRnZrV2FTR2E1OERPcGxNd1FHSURCVzE5UmZ0b2U0SHJtd0t1NUd0TWlINXZpV3lxUFM5c213TkUyQlVmalpfN2QtZnc0SEdxdTA4ZGN0QTI1SEM2Sl9SV1Z0LU5rQlZhUjl3NEVMa0doaEJ1eUhfUThfS2lfV0VkM1I1WEVhSkNxeF8zcElMNjBr?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-07T23:44:43Z",
+   "tickers": [],
+   "cats": [
+    "reg",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "623c21db7010a304",
    "title": "Trump DOJ memo justifies using TikTok settlement funds to pay for triumphal arch",
    "summary": "",
@@ -572,23 +679,6 @@
     "reg"
    ],
    "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "19e7e0ef16d3b721",
-   "title": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWVRQLWRqSGVuNW00d3FRV3dkVHdfTlNycTAwbFpEMnpYbUNxX0hNX2syRnZrV2FTR2E1OERPcGxNd1FHSURCVzE5UmZ0b2U0SHJtd0t1NUd0TWlINXZpV3lxUFM5c213TkUyQlVmalpfN2QtZnc0SEdxdTA4ZGN0QTI1SEM2Sl9SV1Z0LU5rQlZhUjl3NEVMa0doaEJ1eUhfUThfS2lfV0VkM1I1WEVhSkNxeF8zcElMNjBr?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-07T23:43:00Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "deal"
-   ],
-   "score": 6,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -708,6 +798,22 @@
     "reg"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "微软 承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026120807294598dd4cc3&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T23:28:23Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -1342,7 +1448,7 @@
   },
   {
    "id": "18b5f381d2db7a8a",
-   "title": "英伟达 、微软、OpenAI组联盟：让AI智能体之间“互认”，数据可跨智能体交换",
+   "title": "英伟达、 微软 、OpenAI组联盟：让AI智能体之间“互认”，数据可跨智能体交换",
    "summary": "",
    "link": "https://news.futunn.com/post/1006704593?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1378,7 +1484,7 @@
   },
   {
    "id": "a33d85c7434204fd",
-   "title": "与SpaceX合并交易告吹， 特斯拉 股价重挫10%！Cybercab与Optimus能否撑起估值？",
+   "title": "与SpaceX合并交易告吹， 特斯拉 股价重挫！Cybercab与Optimus能否撑起估值？",
    "summary": "",
    "link": "https://news.futunn.com/post/1006706431?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1564,24 +1670,6 @@
    "sec_filing": false
   },
   {
-   "id": "edaba041a20b3dd2",
-   "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-07T22:16:05Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "43ae9c7c1bbf3bdb",
    "title": "Progressive Planet Expands US Presence with Acquisition of Pozzolanic Reserves in Oregon",
    "summary": "",
@@ -1711,7 +1799,7 @@
   },
   {
    "id": "a7727698030675ac",
-   "title": "成交额 TOP20｜Meta逆势拉升4%，旗下Muse下载量近乎翻倍；合并谈判终止， 特斯拉 重挫10%；Anthropic结束7连涨；英伟达连续4个交易日下跌",
+   "title": "成交额 TOP20｜ Meta 逆势拉升4%，旗下Muse下载量近乎翻倍；合并谈判终止，特斯拉重挫10%；Anthropic结束7连涨；英伟达连续4个交易日下跌",
    "summary": "",
    "link": "https://news.futunn.com/post/1006702320?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3572,8 +3660,8 @@
   },
   {
    "id": "c3a66be7600fa051",
-   "title": "Nvidia’s Teter Left Congress With Doubts, Transcript Shows",
-   "summary": "Nvidia Corp. General Counsel Tim Teter left Congress with more questions about the company’s handling of export control compliance and the scandal that led to Jensen Huang’s brief ouster as CEO, according to a transcript of a private briefing with House lawmakers last week.",
+   "title": "Nvidia Lawyer’s Praise for Huang Counters CEO’s Memory Failures",
+   "summary": "Nvidia Corp. General Counsel Tim Teter told lawmakers that Jensen Huang has command over an “amazing” range of information, a day after a closed-door hearing in which the billionaire CEO said “I don’t know” or “I don’t recall” 260 times in response to legislators’ questions.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
    "source": "BBG",
    "tier": 1,
@@ -3582,10 +3670,9 @@
     "NVDA"
    ],
    "cats": [
-    "reg",
-    "mgmt"
+    "reg"
    ],
-   "score": 8,
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -4780,18 +4867,18 @@
   },
   {
    "id": "e449cca2570ec3b3",
-   "title": "TPG Said to Near $6.5 Billion Deal for ParetoHealth",
-   "summary": "TPG Inc. is in advanced talks to buy healthcare benefits company ParetoHealth for $6.5 billion, according to people familiar with the matter.",
+   "title": "TPG, Canada Pension Fund Buy ParetoHealth in $6.5 Billion Deal",
+   "summary": "TPG Inc. and the Canada Pension Plan Investment Board agreed to acquire healthcare benefits company ParetoHealth in what Bloomberg News reported to be a $6.5 billion transaction.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-07/tpg-said-to-near-6-5-billion-deal-for-paretohealth",
    "source": "BBG",
    "tier": 1,
    "published_utc": "2026-12-07T18:47:11Z",
    "tickers": [],
    "cats": [
-    "deal",
-    "scoop"
+    "mna",
+    "deal"
    ],
-   "score": 6,
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -6532,24 +6619,6 @@
    "sec_filing": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "亚马逊 加码与蓝色起源合作，签订120次发射订单",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261208002510975911ac&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T16:22:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
    "id": "46ae1704ac77f22f",
    "title": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries",
    "summary": "",
@@ -8218,168 +8287,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f6457e568ca49c4a",
-   "title": "IceCure Reports 131% Year-Over-Year Growth in Active U.S. Commercial Install Base, Accelerating from 70% Growth Reported Five Months Earlier",
-   "summary": "One year after FDA clearance, the Company continues to see accelerating adoption of ProSense® Cryoablation for breast cancer across the United States and beyond CAESAREA, Israel, Dec. 7, 2026 PRNewswire/ -- IceCure Medical Ltd. (NASDAQ: ICCM) (\"IceCure,\" \"IceCure Medical\" or the...",
-   "link": "https://www.prnewswire.com/news-releases/icecure-reports-131-year-over-year-growth-in-active-us-commercial-install-base-accelerating-from-70-growth-reported-five-months-earlier-302959089.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-07T13:20:00Z",
-   "tickers": [
-    "ICCM"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b896197a01368d09",
-   "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
-   "summary": "Nvidia stock fell sharply as investors scrutinized the chip company’s accounts and the congressional appearances of its leader, Jensen Huang.",
-   "link": "https://www.wsj.com/finance/stocks/nvidia-shares-extend-losses-as-accounts-huang-future-in-focus-902697d6?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-07T13:20:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e4f4efbcb5206f48",
-   "title": "American Center for Cures Calls on Anthropic CEO Dario Amodei to Prove AI Can Be the Greatest Force for Good by Helping End Disease",
-   "summary": "Co-founder Lou Weisbach invites Anthropic to pair frontier AI with the organization's bipartisan plan, funded by $750 billion in total, to cure cancer, Alzheimer's, diabetes and ALS, to name a few, and show Americans that AI is built to work in the best interest of the world NEW YORK, Dec....",
-   "link": "https://www.prnewswire.com/news-releases/american-center-for-cures-calls-on-anthropic-ceo-dario-amodei-to-prove-ai-can-be-the-greatest-force-for-good-by-helping-end-disease-302957633.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-07T13:17:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8fbb82f1bf48394d",
-   "title": "Jane Street invests an additional $3 billion in CoreWeave $CRWV",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9882982/Jane-Street-invests-an-additional-3-billion-in-CoreWeave-CRWV.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-07T13:16:40Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "05dab5b01181ed21",
-   "title": "JANE STREET INVESTS AN ADDITIONAL $3 BILLION IN COREWEAVE",
-   "summary": "*JANE STREET INVESTS AN ADDITIONAL $3 BILLION IN COREWEAVE",
-   "link": "https://t.me/PhoenixNewsImportant/1086",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-07T13:16:26Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e5369b27669c5546",
-   "title": "Jane Street Invests an Additional $3 Billion in CoreWeave",
-   "summary": "Jane Street Group invested an additional $3 billion in CoreWeave Inc., in a deal the AI cloud-services provider said will help fund its backlog of operations through the end of next year.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-07T13:16:05Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8705d0d3ec0f550a",
-   "title": "JP Morgan cuts Tesla target price to $380 from $430. $TSLA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9882981/JP-Morgan-cuts-Tesla-target-price-to-380-from-430-TSLA.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-07T13:15:55Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e9691d04b2ee1440",
-   "title": "Lufthansa submits bid for complete TAP takeover, says Manager Magazin",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3AtZzM0NDRfYTVJb2tDTXZqMHFZVVhTX3FlMUEwNmdEOEc2bVhiQU10LWNiSmVRbzc1X1BVUmVRRUFEd2xCTHRPZ3VDWWZ3cGo5Vk5UOXE1NG02ajZCU0VwQkR0VExtbk55bVYzMjIxc2ZoeE4ycmJJUllVR3IxZWNycHN4WURfN0hqM0hENkp0TklIdWswbHI0QThFMkZJUUI4TUZqOTY5anJMUVpKNm9RZ1BPNzUzS0hYMA?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-07T13:13:45Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2b95995985acf98a",
-   "title": "Nvidia Price Target Cut to $154.00/Share From $200.00 by Baird",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006662662?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T13:13:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": -3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c2a6bc7ec09db573",
-   "title": "Nvidia Is Maintained at Neutral by Baird",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006662661?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T13:13:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": -3,
    "link_is_redirect": false,
    "sec_filing": false
   }
