@@ -1,18 +1,58 @@
 {
- "updated_utc": "2026-12-08T01:01:17.516449Z",
+ "updated_utc": "2026-12-08T01:11:34.498604Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests"
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "counts": {
-  "fetched": 904,
-  "new": 4,
-  "candidates": 60,
-  "judged": 3,
+  "fetched": 692,
+  "new": 3,
+  "candidates": 52,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "58158538c2f6282e",
+   "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+   "summary": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
+   "link": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-08T01:06:58Z",
+   "tickers": [
+    "AMZN",
+    "META",
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2c7b8b70561981ac",
+   "title": "史上最大合并案落空！ 特斯拉 与 SpaceX谈崩了",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006714411?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-08T01:03:18Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "f0e98e63d5c62689",
    "title": "2倍做多 SNDK ETF-Leverage Shares将于2026年12月9日除权除息，10股合为1股",
@@ -26,6 +66,22 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8aef051073d57603",
+   "title": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply",
+   "summary": "Many auto giants still lack deep supply chains for semiconductors following the pandemic-related crisis.",
+   "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-08T01:00:00Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -113,7 +169,7 @@
   },
   {
    "id": "a94d1efae57ad7dd",
-   "title": "英伟达 ( NVDA .US)特斯拉(TSLA.US)双重利空重创美股，比特币逆势反弹",
+   "title": "英伟达(NVDA.US) 特斯拉 ( TSLA .US)双重利空重创美股，比特币逆势反弹",
    "summary": "",
    "link": "https://news.futunn.com/post/1006712370?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -652,22 +708,6 @@
     "reg"
    ],
    "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "微软 承认自家 AI 稍稍落后于 OpenAI、Anthropic 顶尖模型：是有意而为之",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026120807294598dd4cc3&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T23:28:23Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -1655,8 +1695,8 @@
   },
   {
    "id": "7adc647a86b43223",
-   "title": "Asian Stocks Drop on AI Trade Woes, Oil Declines: Markets Wrap",
-   "summary": "Asian stocks fell for a third straight day as deepening turmoil at Nvidia Corp. further eroded confidence in the artificial intelligence trade.",
+   "title": "Asian Stocks Drop on AI Trade Woes, Bitcoin Slides: Markets Wrap",
+   "summary": "Asian stocks fell for a third straight day as deepening turmoil at Nvidia Corp. further eroded investor confidence in the artificial intelligence trade. Bitcoin slipped.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
    "source": "BBG",
    "tier": 1,
@@ -1671,7 +1711,7 @@
   },
   {
    "id": "a7727698030675ac",
-   "title": "成交额 TOP20｜Meta逆势拉升4%，旗下Muse下载量近乎翻倍；合并谈判终止，特斯拉重挫10%；Anthropic结束7连涨； 英伟达 连续4个交易日下跌",
+   "title": "成交额 TOP20｜Meta逆势拉升4%，旗下Muse下载量近乎翻倍；合并谈判终止， 特斯拉 重挫10%；Anthropic结束7连涨；英伟达连续4个交易日下跌",
    "summary": "",
    "link": "https://news.futunn.com/post/1006702320?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6492,6 +6532,24 @@
    "sec_filing": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "亚马逊 加码与蓝色起源合作，签订120次发射订单",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261208002510975911ac&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-07T16:22:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "46ae1704ac77f22f",
    "title": "Alphabet drone unit Wing, DoorDash expand partnership for faster deliveries",
    "summary": "",
@@ -8323,70 +8381,6 @@
    "cats": [],
    "score": -3,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "51d9cbc7bc11d88b",
-   "title": "Nasdaq Futures Fall as Nvidia, SpaceX Dominate First 23-Hour Trading Day -- Update",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006662533?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-07T13:11:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f4030650a3dfaf6e",
-   "title": "71% of Hidden B2B Buyers Rarely Talk to Sales; Breaker Says CRM Data Misses Decision-Makers",
-   "summary": "Edelman and LinkedIn found that 71% of hidden B2B decision-makers have little or no interaction with sales. Breaker says companies risk misreading demand when they treat the visible lead as the entire buying group. AUSTIN, Texas, Dec. 7, 2026 /PRNewswire/ -- The person who fills out a...",
-   "link": "https://www.prnewswire.com/news-releases/71-of-hidden-b2b-buyers-rarely-talk-to-sales-breaker-says-crm-data-misses-decision-makers-302959028.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-07T13:10:00Z",
-   "tickers": [
-    "CRM"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1b034006a351556d",
-   "title": "CaseBioscience® Receives FDA 510(k) Clearance for Plasmanate*-Supplemented CaseBio® Culture and Handling Media",
-   "summary": "New ready-to-use formulations supplemented with Plasmanate*, containing alpha and beta globulins, expand CaseBioscience's next-generation ART portfolio and offer IVF laboratories greater choice. ST. PETERSBURG, Fla., Dec. 7, 2026 /PRNewswire/ -- CaseBioscience® today announced that it has...",
-   "link": "https://www.prnewswire.com/news-releases/casebioscience-receives-fda-510k-clearance-for-plasmanate-supplemented-casebio-culture-and-handling-media-302959141.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-07T13:06:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "762e39a78ad0d83a",
-   "title": "Powerlaw Corp. (Nasdaq: PWRL) Appoints Gary C. Hsueh as Chief Financial Officer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPdXhaM1FVUTlWbkoyckxVUWxIeW9ydURYdEZZRUNFQUFGdkhOU3YzVjBQUVVOajhSQTZKVWlUTGNiMkNMRTZNVjdXOGZuWEh5dlBPaHZaNXFCSFBJUTJfbWJUdWt4YXhBdlVkYW5ySkVZLU1lczNYZjFSdmRiWDlneWxURDJJRmllS250UlF1eTJUWEdiN29hS01sZ0ZmRWk5RlJ3Ulo4dkpJYnFaODBMS2tyX1kxTUlBSXZpZE13RUhCVzExUjVuVXk5X3Fvelc3X2dvNVJyRVR1WEExTXg5WmprYzJLTXVUdFNPU2pqcVNiS1VxZXFWUjRxWE9pOXVsT1ZQNjh4cF9JSi1zMXdBbFZZcWhWR3FkUmZmbzZrS2hZcGkydV9rbXVVcmxtQjJta1RycmlHenhySEcxaWRKMEVZRjVBX1NvZzA5UmVFSUg3Q1lhbEExSTMzbEhROEVfN3QxOXFLMVNjRWF5ZmRQOTdIZHFzZVVvZDdob0ZoMGZVVllo?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-07T13:05:37Z",
-   "tickers": [
-    "PWRL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
    "sec_filing": false
   }
  ]
