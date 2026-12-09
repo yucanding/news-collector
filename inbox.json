@@ -1,16 +1,40 @@
 {
- "updated_utc": "2026-12-09T01:01:16.738562Z",
+ "updated_utc": "2026-12-09T01:11:17.003376Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 990,
-  "new": 6,
-  "candidates": 53,
+  "fetched": 893,
+  "new": 3,
+  "candidates": 56,
   "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "微软 呼吁美国2027年通过AI立法",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261209090428a4cce786&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-09T01:01:49Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "9a3ea75986959edc",
    "title": "辉达( NVDA .US)信用评级或成黄仁勋丑闻下一个受害者",
@@ -39,6 +63,54 @@
     "TSM"
    ],
    "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "68dc155a42c65fc8",
+   "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+   "summary": "Whether the accounting firm can rely on the Nvidia CEO’s word could make or break his return to the company.",
+   "link": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-09T01:00:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a79bc10749fcbea2",
+   "title": "Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders",
+   "summary": "Precision-drilling snags are among the issues cropping up at a decades-old plant that the plane maker is pushing toward record production levels.",
+   "link": "https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-09T01:00:00Z",
+   "tickers": [
+    "BA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "bef1fa3b9feb3084",
+   "title": "Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028, SEMI Reports",
+   "summary": "Semiconductor Equipment Sales on Track for Five Consecutive Record Years. TOKYO, Dec. 8, 2026 /PRNewswire/ -- Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growing 35.1%...",
+   "link": "https://www.prnewswire.com/news-releases/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028-semi-reports-302959902.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-09T01:00:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
    "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
@@ -344,22 +416,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "微软 总裁：美国应制定法律，要求先进AI模型接受强制性安全测试",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026120908202398df04b6&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T00:20:08Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -7715,281 +7771,6 @@
     "deal"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "693442b1ac7404ee",
-   "title": "From the Italian Alps to Walmart Aisles: Loacker Debuts New Award-Winning Strawberry Quadratini with Chef Giada De Laurentiis",
-   "summary": "The light, crispy four-layer wafer cube arrives on shelves highlighting pure, all-natural ingredients, authentic Italian craftsmanship and everyday snacking inspiration from chef Giada De Laurentiis NEW YORK, Dec. 8, 2026 /PRNewswire/ -- Loacker, the iconic family-owned Italian wafer...",
-   "link": "https://www.prnewswire.com/news-releases/from-the-italian-alps-to-walmart-aisles-loacker-debuts-new-award-winning-strawberry-quadratini-with-chef-giada-de-laurentiis-302959732.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:10:00Z",
-   "tickers": [
-    "WMT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "59512027ba35af8f",
-   "title": "Morrow Bank: Buyer of MedMera Bank receives SFSA approval for the acquisition – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHlEYnNqeTNVQWYtalR0VjAwSHhhZmd0bkdRQWdaczhGWlVyUmVZQjNmZVNvdkNFaXBBQUo2WGpkLXNLMjhtNjcwR25uNl9KTl8wVUkxanU2VlZVaVZ5SmU1OTliTWVuWmtycTdCS1RjWUJCT3JyZ01tdURoREprbkplV21ibEhrV2txMDVqUm9BMGdYSzJSamprbWZGQWtMbHNIQUY4S2hibVpPRmc5YVItbGZsQ0I0ME9B?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-08T13:10:00Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "1b7f2b8b4a7d3e3a",
-   "title": "丹·艾夫斯表示，即使没有与SpaceX合并， 特斯拉 股价仍有望飙升近36%——押注实体人工智能和Optimus项目",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006794777?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-08T13:09:58Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5a1a3feaa76a87bc",
-   "title": "Kincellis Advanced Therapies Appoints Larry Pitcher Chief Executive Officer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTNObWtVRUswMFVnYTREWURGTG9EaW5GMnB3U3ZfUE81N3ZucFVrMkc0N3VkWmwtWExXTWJxV3UySG1WeWQ1QUNpRDYxNmliV201S1hoaUJRSUpWeXJYTzhMYTZId2Z3UTNSd2o5dW5iNWtVZ3YtT04wSWlLTkdYc3QzS1NCa3FOd1ljSERiUzJjVHhuRFpVTG8xREhZVnVOM3o4NWI0c0VkWkx6ZEIxWk5NT2xHdXFQai1rYlRnbWt0aDJvTWkwcVNQaUM?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:09:45Z",
-   "tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "3ddb1355ea4087bc",
-   "title": "Ankyra Therapeutics Announces Exclusive Licensing Agreement with Leading Global Cancer Center for Novel Cancer Therapy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTDZfRDY0X2V0OEJSV1gzRGRGa2pnLWFfU29Gb3hHN21BTExKN1JLYWpTNE5BcVJfTDFtNEpwT2ZHN0hSZXVMb2hrZUNZVzRIdFh3NnNVdEdiaWFlTXBBRFdLY0tsYlNpZFZOSkpHTHg2SzA2V2FjOUxXWXdPT29zY25vcy1zWHk1VElfd2hKaTYybldiY3lQNk9QNlBTZFM4WTNqUnNoZnhEWXY4d0hKbm1NYzNQYjRnZXVMRE5Bcmh4bFF5X3lkWXVPaktGUU4xZ0pSdVM0bjNKaGM3bkhHWDlHUF9Qa2F2SXVrVURHaUpFODVRTmxKNS1jbVZWNF95bEhoNDFB?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:09:45Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 0,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "179b51b706a13c97",
-   "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaS14WHk3UEZrYWpEOC16NXNnNEVUZzZ3OE5DZGdOdE82OTJtZjNMcUYtcUJxenF6eEVSQU1tV0hIVl9JdDl6UVpLMkI3M0ZlUjk0Y1RMVGhQRUFRRTRtX25FWG5XRXZTVWlOUk1hM2otU2p6dFFJb3RMYWU5aFdlQWlDQzNnZw?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-08T13:09:08Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "0c3eb25216609fae",
-   "title": "EXCLUSIVE: Volkswagen board split over using Chinese software in Europe, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHhJTzU4bmZPajhOd2tOR25KaFItZEVfaEpEbUV0d0NSNC1kbEZJVFpQYXFvckV4MzBRb1F0ZHUxMHlydTBLcnRsQUhCNVNiMUd3ZXJEMDdVNjVzTlhKenNUXzlKbHBtN1FCcnE2cGplNC1yaENZQWhibGVUNU1ZbXpGOGlaTW9WVG5aYzlhbFB3TXNHLXhMbTgyekEya1RVTy1wVXUta25HeG1VdzFjN1B4MWhoNVVPTzBMWm1yaElUX3Y5eE1oOG55MmQ0VU5t?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-08T13:08:44Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "651a8d40d23806ac",
-   "title": "Argus将 英伟达 的目标股价从$220调整至$175",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006794709?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-08T13:08:38Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f11117dd7a21b053",
-   "title": "Wealthspire to Acquire Cleveland-Based St. Clair Advisors",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS215b1hrR01iSXJaSHdLVVhtRHdnQ0QtUHRBU0IzUjBCUHoyZUVheVJzWWhZcXVsem9mLWdGWHlmT3EzUzJ2QU9JNU05dm9KZmUxdTduWXRVLTdSWU9TYTBZVk9MOHdXLWd2NFQzYTBHSWRHR180d0ctc2Y2c3NsaGRwWkNiTlM3YTN4alFIaFoxNFV5aG92NmV0NExpdzZGeVlRaTg0ZHVtNFl4a0pUeHRySWs?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:07:30Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "a9106f91714559e9",
-   "title": "Global Value Lighting Selected by Biovitae to Bring Patented, UV-Free Antimicrobial LED Lighting to North America",
-   "summary": "Exclusive agreement covers the U.S., Canada, and Mexico. Initial North American product launches are targeted for Q1 2027. WARWICK, R.I., Dec. 8, 2026 /PRNewswire/ -- Global Value Lighting (GVL) has entered into an exclusive distribution agreement with Nextsense S.r.l., the Italian...",
-   "link": "https://www.prnewswire.com/news-releases/global-value-lighting-selected-by-biovitae-to-bring-patented-uv-free-antimicrobial-led-lighting-to-north-america-302959584.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:07:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "77487e7d8cbbb232",
-   "title": "NYT's acquisition of Letterboxd tests whether the site can be fun and profitable",
-   "summary": "The sale, announced on Monday, prompted criticism from Letterboxd users, who worry the Times will overcommercialize the site.",
-   "link": "https://www.semafor.com/article/12/08/2026/nyts-acquisition-of-letterboxd-tests-whether-the-site-can-be-fun-and-profitable",
-   "source": "Semafor",
-   "tier": 2,
-   "published_utc": "2026-12-08T13:05:06Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c894b578f67ad7e7",
-   "title": "The boardroom legacy of Nvidia's scandal is founders who can't be fired",
-   "summary": "Nvidia’s problems, already spreading market contagion, are infecting boardrooms a bit, too. Symptoms include growing a spine, but should subside in time.",
-   "link": "https://www.semafor.com/article/12/08/2026/the-boardroom-legacy-of-nvidias-scandal-is-founders-who-cant-be-fired",
-   "source": "Semafor",
-   "tier": 2,
-   "published_utc": "2026-12-08T13:05:01Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b23dd6728f5831e8",
-   "title": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
-   "summary": "SAN DIEGO, Dec. 8, 2026 /PRNewswire/ -- The Shareholders Foundation, Inc. announces that a lawsuit was filed on behalf of certain investors in Duolingo, Inc. (NASDAQ: DUOL). NOTICE: Investors who purchased Duolingo, Inc. (NASDAQ: DUOL) shares before May 2025 and continue to hold any of...",
-   "link": "https://www.prnewswire.com/news-releases/lawsuit-alert-duolingo-inc-nasdaq-duol-shareholders-who-still-hold-their-shares-should-contact-the-shareholders-foundation-302959963.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:05:00Z",
-   "tickers": [
-    "DUOL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "194f17ea0dce4168",
-   "title": "Vuzix Secures Approximately $900,000 in Additional Defense Orders, Bringing Defense Backlog to $3.6 Million",
-   "summary": "Additional defense orders include production and OEM engineering work for new and existing customers ROCHESTER, N.Y., Dec. 8, 2026 /PRNewswire/ -- Vuzix® Corporation (NASDAQ: VUZI), a supplier of AI-powered smart glasses and waveguides for smart glasses, and a developer of waveguide-based...",
-   "link": "https://www.prnewswire.com/news-releases/vuzix-secures-approximately-900-000-in-additional-defense-orders-bringing-defense-backlog-to-3-6-million-302960049.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:05:00Z",
-   "tickers": [
-    "VUZI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "43c2a0ac6ca033d3",
-   "title": "Waverly Advisors Acquires Fusion Family Wealth",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd3g4Z0ZLcE1Vc0dzUDhuYUc4ZFpRWFg1ZFJGQ2lfeGtKTkI1Zm05cDhicHZCZW1XOVdKYmVMN1dVYm4zV0dMZF9Zd0E5bE15b1dYQWNSVVNmVFg5VFFHU29ZNXVuT1p6ckpQRGt4NDZKdG1zdjZyQ0trQmM5WUdzYWdqZW1pTVJEQmtuRThDWmFmZWtIa2p4eFZBUjItdWxwVWd2TWRR?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:04:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "760b2438f9013574",
-   "title": "Give the Gift of True Protection this Holiday with Arlo Smart Home Security Solutions",
-   "summary": "Arlo offers the ultimate home security upgrade with powerful AI-driven intelligence, advanced 2K cameras, and industry-leading privacy protection CARLSBAD, Calif., Dec. 8, 2026 /PRNewswire/ -- Arlo Technologies, Inc. (NYSE: ARLO), a leading provider of smart home security services, is...",
-   "link": "https://www.prnewswire.com/news-releases/give-the-gift-of-true-protection-this-holiday-with-arlo-smart-home-security-solutions-302959883.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:03:00Z",
-   "tickers": [
-    "ARLO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "31c2dc979a7e61a5",
-   "title": "ODNB Financial Corporation Completes Merger and Rebrands as National Capital Bancorp, Inc.",
-   "summary": "TYSONS CORNER, Va., Dec. 8, 2026 /PRNewswire/ -- ODNB Financial Corporation (\"ODNB\") has completed its previously announced merger with National Capital Bancorp, Inc. (\"NACB\") as of December 8, 2026. Pursuant to the terms of the Agreement and Plan of Merger, dated June 15, 2026, together...",
-   "link": "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-08T13:02:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false
   }
