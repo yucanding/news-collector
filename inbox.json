@@ -1,16 +1,34 @@
 {
- "updated_utc": "2026-12-09T02:50:43.461618Z",
+ "updated_utc": "2026-12-09T03:01:19.805871Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 984,
+  "fetched": 932,
   "new": 1,
-  "candidates": 38,
-  "judged": 0,
+  "candidates": 29,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b9b3e8b687919f1c",
+   "title": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
+   "summary": "Morgan Stanley trimmed its price outlook for Brent crude by $5 a barrel for the first quarter, citing a probable return to global surplus next year.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-09T02:54:15Z",
+   "tickers": [
+    "MS"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "330ff602894d54de",
    "title": "US lawmakers propose $12.5 billion for FAA air traffic control upgrades after nationwide groundstop last month",
@@ -7053,38 +7071,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b745e838ed50fd9c",
-   "title": "US Treasury Secretary Bessent: Iran now in acceleration phase of bankruptcy.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9885041/US-Treasury-Secretary-Bessent-Iran-now-in-acceleration-phase-of-bankruptcy.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-08T14:52:51Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7d8c1d88f17c7a3c",
-   "title": "US Treasury Secretary Bessent: Iran now in acceleration phase of bankruptcy.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9885041/US-Treasury-Secretary-Bessent-Iran-now-in-acceleration-phase-of-bankruptcy.aspx?xy=free",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-08T14:52:51Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false
   }
