@@ -1,16 +1,166 @@
 {
- "updated_utc": "2026-12-09T22:20:46.591302Z",
+ "updated_utc": "2026-12-09T22:31:03.326590Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1141,
-  "new": 14,
-  "candidates": 162,
-  "judged": 4,
-  "pushed": 0
+  "fetched": 1144,
+  "new": 32,
+  "candidates": 184,
+  "judged": 3,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "e816959231bc709b",
+   "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-09T22:30:24Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "bc83071d56789b96",
+   "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+   "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of CEO Jensen Huang’s affairs",
+   "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-09T22:29:12Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "60c7d43877447b81",
+   "title": "英伟达 将向黄仁勋以外的其他高管发放留任奖金",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1006958005?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:28:51Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7d7e02e928de2630",
+   "title": "Exclusive | Cyber Startup Method Raises $140 Million to Secure Critical Services",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2dQZnFMSHpuOXN6S3JLb2dIRm52bFFEWEdVWVhnMHh3c0gzTEd1M2RuU0hCdVFoanY0cGdqOE1PTjJzR2xWcklVbzBCUWJTZFNaLTRVR0Qta1laZG45OHZwb1RaNnQ5TmMyWEpJTWZENkJpSHdKMWpSbkVuWTd3czlzMkF5TTloSFplaWVsb2Ffd2xTVWRCTVVSZUZiMnN6SXl1dTJGTENSc1cw?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-09T22:28:43Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "43669ab81e75995d",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-09T22:27:03Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ed2903b95b62c3d5",
+   "title": "BNY Increases Prime Lending Rate to 7.25%",
+   "summary": "NEW YORK, Dec. 9, 2026 /PRNewswire/ -- The Bank of New York Mellon Corporation (\"BNY\") (NYSE: BNY), a global financial services company, today announced that it will increase the Prime Lending Rate by 0.25%, from 7.00% to 7.25%, effective Thursday, December 10, 2026. About BNY BNY is a...",
+   "link": "https://www.prnewswire.com/news-releases/bny-increases-prime-lending-rate-to-7-25-302962548.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-09T22:24:00Z",
+   "tickers": [
+    "BNY"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "50d4447a0abdde21",
+   "title": "美国生命科学 AI 公司 Valkai 累计融资 2.5 亿美元",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，据福布斯报道，美国纽约生命科学 AI 初创公司 Valkai 自 2025 年 3 月成立以来，累计获得 2.5 亿美元融资，估值达 15 亿美元。投资方包括红杉资本、Index Ventures 和 Andreessen Horowitz（a16z）。 Valkai 为药物开发环节构建 AI 智能体，用于分析临床试验数据、准备监管申报材料等。公司联合创始人兼首席执行官 Vignesh Rajendran 表示，其企业客户已有数万名用户，客户包括 AbbVie、Zimmer Biomet 和 Bausch + Lomb。",
+   "link": "https://www.techflowpost.com/newsletter/149145/valkai-raises-250-million-usd-life-sciences-ai",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-09T22:22:47Z",
+   "tickers": [
+    "ABBV"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "43beedba11b66617",
+   "title": "PNC Bank, N.A., Changes Prime Rate",
+   "summary": "PITTSBURGH, Dec. 9, 2026 /PRNewswire/ -- PNC Bank, N.A., announced an increase in its prime lending rate. The new rate of 7.25% is effective tomorrow, Dec. 10, 2026. PNC Bank, National Association, is a member of The PNC Financial Services Group, Inc. (NYSE: PNC). PNC is one of the...",
+   "link": "https://www.prnewswire.com/news-releases/pnc-bank-na-changes-prime-rate-302962547.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-09T22:21:00Z",
+   "tickers": [
+    "PNC"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ba8b19ecf7f1f443",
+   "title": "Nvidia Cuts Jensen Huang’s Pay to $1, Gives Retention Bonuses to Other Executives",
+   "summary": "The company released details of extensive probes that are ongoing at the artificial-intelligence chip maker.",
+   "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-09T22:18:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "50b589c3c2257e38",
    "title": "成交额 TOP20｜存储链全线走强，美光大涨11%；摩丁制造再度爆拉23%，三星斥资145亿美元收购； 英伟达 盘后提交10-Q季度报告",
@@ -26,24 +176,6 @@
    "cats": [
     "mna",
     "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e816959231bc709b",
-   "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
-   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-09T22:16:49Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
    ],
    "score": 6,
    "link_is_redirect": false,
@@ -132,6 +264,22 @@
    "sec_filing": false
   },
   {
+   "id": "437124bc946ab6a2",
+   "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-09T22:13:54Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "9c495afcce4434fb",
    "title": "Nvidia: to review and improve some compliance policies and procedures, including speak up hotline and conflict of interest policy",
    "summary": "",
@@ -148,10 +296,42 @@
    "sec_filing": false
   },
   {
+   "id": "68ac6b1f2c330e2e",
+   "title": "Nvidia: to review and improve some compliance policies and procedures, including speak up hotline and conflict of interest policy",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887554/Nvidia-to-review-and-improve-some-compliance-policies-and-procedures-including-speak-up-hotline-and-conflict-of-interest-policy.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:12:11Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "e6588337d007d31b",
    "title": "Nvidia plans to strengthen executive officers and senior management training on code of conduct and conflict of interest policy",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887553/Nvidia-plans-to-strengthen-executive-officers-and-senior-management-training-on-code-of-conduct-and-conflict-of-interest-policy.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:11:29Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "53a2401271e1c502",
+   "title": "Nvidia plans to strengthen executive officers and senior management training on code of conduct and conflict of interest policy",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887553/Nvidia-plans-to-strengthen-executive-officers-and-senior-management-training-on-code-of-conduct-and-conflict-of-interest-policy.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T22:11:29Z",
@@ -198,6 +378,22 @@
    "sec_filing": false
   },
   {
+   "id": "e0429ddfd129e29b",
+   "title": "Nvidia: results of previous reports about Ajay Puri were not escalated to proper personnel and policy lacked clarity on escalation timing",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887551/Nvidia-results-of-previous-reports-about-Ajay-Puri-were-not-escalated-to-proper-personnel-and-policy-lacked-clarity-on-escalation-timing.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:08:31Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "d8d2dd03acbb0eaa",
    "title": "Glob.AI, Globant's AI-Native Services Platform, Launches Three New Application Management Services for SAP, Oracle JD Edwards and Salesforce",
    "summary": "The new AMS offerings combine multi-agent automation with expert supervision in a pay-by-result model, where clients pay for resolved tickets rather than hours or headcount, delivering 25% higher productivity, 30% lower costs and 3x greater resolution accuracy. NEW YORK, Dec. 9, 2026...",
@@ -220,6 +416,22 @@
    "title": "Nvidia: failed to uphold effective controls over assessment and escalation of reports through speak up hotline",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887550/Nvidia-failed-to-uphold-effective-controls-over-assessment-and-escalation-of-reports-through-speak-up-hotline.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:07:08Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e32c081e4d16dacd",
+   "title": "Nvidia: failed to uphold effective controls over assessment and escalation of reports through speak up hotline",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887550/Nvidia-failed-to-uphold-effective-controls-over-assessment-and-escalation-of-reports-through-speak-up-hotline.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T22:07:08Z",
@@ -268,10 +480,61 @@
    "sec_filing": false
   },
   {
+   "id": "8a5a59af3a8358b4",
+   "title": "Nvidia: after end of Q3 2027 through Dec. 7, $11 billion of new marketable and non-marketable investments acquired or pledged",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887549/Nvidia-after-end-of-Q3-2027-through-Dec-7-11-billion-of-new-marketable-and-non-marketable-investments-acquired-or-pledged.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:05:37Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "76925ee8b9ccc697",
+   "title": "Qatar forecasts $5.4 billion budget deficit for 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTlMza3JycmQ4RV9Rc1NhWnAwaGxBUkhwaHhmQS05dTRrOC1ublp2YU9uZ3VFS0ZLQW1FYkMzNnByNWpmMmJybUVGZkdwblJwMEJrcVlpWmZFMkl6TW9WSUl1QnVORk9pelk5MEJmMVJXSDVYYTluX1pJbUI0bVVYWGp1UEJrZ25pVnY1b2M4NTY4YmoxQzFueDB2OWFGUFlsakE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-09T22:03:44Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "878f3ea221eb2704",
    "title": "Nvidia: Neocloud partners experienced, may still encounter delays in fundraising and data center build-out",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887548/Nvidia-Neocloud-partners-experienced-may-still-encounter-delays-in-fundraising-and-data-center-build-out.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:03:08Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "dd1845bddf8460a7",
+   "title": "Nvidia: Neocloud partners experienced, may still encounter delays in fundraising and data center build-out",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887548/Nvidia-Neocloud-partners-experienced-may-still-encounter-delays-in-fundraising-and-data-center-build-out.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T22:03:08Z",
@@ -318,19 +581,19 @@
    "sec_filing": false
   },
   {
-   "id": "437124bc946ab6a2",
-   "title": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
+   "id": "fe76152efe884d3d",
+   "title": "Nvidia: agreements with certain investment-grade clients, including prolonged payment schedules, to keep impacting timing of operating cash flows",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-09T22:01:31Z",
+   "link": "https://www.financialjuice.com/News/9887542/Nvidia-agreements-with-certain-investment-grade-clients-including-prolonged-payment-schedules-to-keep-impacting-timing-of-operating-cash-flows.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:01:43Z",
    "tickers": [
     "NVDA"
    ],
    "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -350,18 +613,18 @@
    "sec_filing": false
   },
   {
-   "id": "ba8b19ecf7f1f443",
-   "title": "Nvidia Files Its Delayed Quarterly Financial Report",
-   "summary": "The company released its earnings statement after a five-day delay over concerns about internal controls.",
-   "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T22:01:00Z",
+   "id": "39d0cd94f3a85fd9",
+   "title": "Nvidia agrees to buy Neocloud capacity from partners if not sold to third-party customers",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887541/Nvidia-agrees-to-buy-Neocloud-capacity-from-partners-if-not-sold-to-third-party-customers.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:01:09Z",
    "tickers": [
     "NVDA"
    ],
    "cats": [],
-   "score": 4,
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -418,6 +681,24 @@
    "sec_filing": false
   },
   {
+   "id": "63fa6a9da0e0fa34",
+   "title": "Nvidia: Receiving broad information requests from regulators, including China, on GPU sales, supply allocation, foundation models and partnerships $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887527/Nvidia-Receiving-broad-information-requests-from-regulators-including-China-on-GPU-sales-supply-allocation-foundation-models-and-partnerships-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T22:00:11Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "supply"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "eca1a7decd9ea1c3",
    "title": "NVIDIA made $2.4 billion in sales from Hopper exports to China $NVDA",
    "summary": "",
@@ -432,6 +713,42 @@
     "deal"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0a13eb70aa5cf23a",
+   "title": "NVIDIA made $2.4 billion in sales from Hopper exports to China $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887526/NVIDIA-made-24-billion-in-sales-from-Hopper-exports-to-China-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:59:35Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "748e941b4975b891",
+   "title": "Nvidia just filed its delayed quarterly financial report",
+   "summary": "AI chip behemoth Nvidia filed its eagerly awaited quarterly financials report Wednesday less than an hour before it was due. Why it matters: Investors are looking to the filing, known as a 10-Q, to gauge the financial impact of the crisis enveloping the company and embattled CEO Jensen Huang. Nvidia, in delaying the filing last Friday, identified \"material weaknesses in its internal control over financial reporting,\" meaning there was a risk of accounting errors. That caused the company's stock to tumble. Once the highest flying AI stock, Nvidia shares are down nearly 30% year to date. The company's stock rose slightly after hours on Wednesday. The big picture: The company acknowledged the escalating crisis in the document Wednesday: \"Litigation, investigations, inquiries and other proceed",
+   "link": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-09T21:59:35Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -456,6 +773,22 @@
    "title": "Nvidia: Annual report for FY25 shouldn't be relied upon. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887525/Nvidia-Annual-report-for-FY25-shouldnt-be-relied-upon-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:57:41Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "dab1d2d6d0c7ae25",
+   "title": "Nvidia: Annual report for FY25 shouldn't be relied upon. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887525/Nvidia-Annual-report-for-FY25-shouldnt-be-relied-upon-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T21:57:41Z",
@@ -550,6 +883,22 @@
    "sec_filing": false
   },
   {
+   "id": "b8630ba673793b9c",
+   "title": "Nvidia reviewing workers' US security clearance requirements $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887524/Nvidia-reviewing-workers-US-security-clearance-requirements-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:54:55Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "33548509cc9a17be",
    "title": "英伟达 表示，我们继续审查涉及某一家客户的受控产品对台湾的特定交付情况，以确保遵守美国出口法规和条例；如果我们违反了关于……的适用出口管制法规和条例",
    "summary": "",
@@ -630,10 +979,42 @@
    "sec_filing": false
   },
   {
+   "id": "26042a440d4964ba",
+   "title": "Nvidia Board: The White House said that there is no evidence that Huang broke laws. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887521/Nvidia-Board-The-White-House-said-that-there-is-no-evidence-that-Huang-broke-laws-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:50:42Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "aae0bfa07e36b0f2",
    "title": "Nvidia warns AI computing neoclouds are seeing financing delays $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887520/Nvidia-warns-AI-computing-neoclouds-are-seeing-financing-delays-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:50:19Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0f1b1e93f3954d70",
+   "title": "Nvidia warns AI computing neoclouds are seeing financing delays $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887520/Nvidia-warns-AI-computing-neoclouds-are-seeing-financing-delays-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T21:50:19Z",
@@ -662,6 +1043,22 @@
    "sec_filing": false
   },
   {
+   "id": "dc9e2dcba57a359c",
+   "title": "Nvidia: Our compliance measures and those of our customers and partners may not prevent or detect all instances of diversion or other noncompliance $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887519/Nvidia-Our-compliance-measures-and-those-of-our-customers-and-partners-may-not-prevent-or-detect-all-instances-of-diversion-or-other-noncompliance-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:49:27Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "a3968d5528bd3e7b",
    "title": "Nvidia files quarterly financials after missing first deadline",
    "summary": "",
@@ -674,24 +1071,6 @@
    ],
    "cats": [],
    "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "93a9cbf1517113b0",
-   "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T21:47:23Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 7,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -732,6 +1111,24 @@
    "sec_filing": false
   },
   {
+   "id": "d202606f44d00cdf",
+   "title": "Nvidia will self-report if it violated export rules - SEC Filing $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887501/Nvidia-will-self-report-if-it-violated-export-rules---SEC-Filing-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:46:43Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "946c28c3389c66b7",
    "title": "Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
    "summary": "",
@@ -750,10 +1147,44 @@
    "sec_filing": false
   },
   {
+   "id": "3897817bc31eb927",
+   "title": "Nvidia: SEC, DOJ, Commerce probing matters tied to Megaspeed; received grand jury subpoena on Megaspeed in Dec. 2025 $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887500/Nvidia-SEC-DOJ-Commerce-probing-matters-tied-to-Megaspeed-received-grand-jury-subpoena-on-Megaspeed-in-Dec-2025-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:46:35Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "12c1c4934b9a676d",
    "title": "Nvidia: Disclosure controls were not effective $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887499/Nvidia-Disclosure-controls-were-not-effective-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:46:10Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f2a177f9d915e5b9",
+   "title": "Nvidia: Disclosure controls were not effective $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887499/Nvidia-Disclosure-controls-were-not-effective-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T21:46:10Z",
@@ -832,6 +1263,24 @@
    "sec_filing": false
   },
   {
+   "id": "93a9cbf1517113b0",
+   "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdDhYX0JsYWdSVUkxNVRpM3huZHNoc21tc1BDLW5jRGlSdl9rSmxNOGJUMDZlM0tSeDBIUW90ajJROUswdW9zdjh5Wk1YMW1ERWt0RFBBVnhQY1dLb2dyVjk0Sk5WeEFFcUFtWElqUm9KSkFBR3M0V3IzWWNmdVFGYXVqS3NVYjM0U3BUSWFqUHI0Rjlpc3FsaEJzQzVuZnhoSTlmWFpROThjY0JjeDVGSTZpOWlmQ2N5Qk8wVF9n?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-09T21:45:00Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "24bc9ab1aedae0aa",
    "title": "Broadcom Gets $20 Billion Buyback Authorization as AI Demand Boosts Revenue",
    "summary": "The semiconductor and software company logged a profit of $15.72 billion in the quarter ended Nov. 1. That compares with a profit of $8.52 billion a year earlier.",
@@ -886,6 +1335,24 @@
    "title": "Nvidia: Colette M. Kress to receive $250,000 cash stipend and $20 mln RSU grant for interim CEO role - SEC filing $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887490/Nvidia-Colette-M-Kress-to-receive-250000-cash-stipend-and-20-mln-RSU-grant-for-interim-CEO-role---SEC-filing-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:42:29Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "80cc7752680b79c2",
+   "title": "Nvidia: Colette M. Kress to receive $250,000 cash stipend and $20 mln RSU grant for interim CEO role - SEC filing $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887490/Nvidia-Colette-M-Kress-to-receive-250000-cash-stipend-and-20-mln-RSU-grant-for-interim-CEO-role---SEC-filing-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T21:42:29Z",
@@ -970,6 +1437,24 @@
    "sec_filing": false
   },
   {
+   "id": "7cad7a662f8a649c",
+   "title": "Nvidia: Jensen Huang to receive no cash incentives or new equity awards through FY2028 - SEC filing $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887489/Nvidia-Jensen-Huang-to-receive-no-cash-incentives-or-new-equity-awards-through-FY2028---SEC-filing-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:41:48Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "7f540cee6e43144f",
    "title": "Nvidia: Jensen Huang reinstated as president and ceo; annual base salary reduced to $1 through FY2028 - SEC filing $NVDA",
    "summary": "",
@@ -1006,6 +1491,24 @@
    "sec_filing": false
   },
   {
+   "id": "4e69e6b4093d87fe",
+   "title": "Nvidia: Jensen Huang reinstated as president and CEO; annual base salary reduced to $1 through FY2028 - SEC filing $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887488/Nvidia-Jensen-Huang-reinstated-as-president-and-CEO-annual-base-salary-reduced-to-1-through-FY2028---SEC-filing-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:41:22Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "391bf6efff40378d",
    "title": "Nvidia - Jensun Huang forfeits unvested equity awards valued at $189 mln - SEC filing $NVDA",
    "summary": "",
@@ -1028,6 +1531,25 @@
    "title": "Nvidia - Jensen Huang resigned as president and CEO on November 11, 2026, annual base salary reduced to $1 through FY2028 - SEC Filing.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9887487/Nvidia---Jensen-Huang-resigned-as-president-and-CEO-on-November-11-2026-annual-base-salary-reduced-to-1-through-FY2028---SEC-Filing.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:41:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg",
+    "mgmt"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "02015dcd54be1a1c",
+   "title": "Nvidia - Jensen Huang resigned as president and CEO on November 11, 2026, annual base salary reduced to $1 through FY2028 - SEC Filing.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887487/Nvidia---Jensen-Huang-resigned-as-president-and-CEO-on-November-11-2026-annual-base-salary-reduced-to-1-through-FY2028---SEC-Filing.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T21:41:00Z",
@@ -1134,19 +1656,35 @@
    "sec_filing": false
   },
   {
-   "id": "43669ab81e75995d",
-   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-   "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-09T21:38:39Z",
+   "id": "cb08fc6b629096e8",
+   "title": "US Intel Chief Clayton: The industry and the government should share information about cyber threats - White House Statement.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9887485/US-Intel-Chief-Clayton-The-industry-and-the-government-should-share-information-about-cyber-threats---White-House-Statement.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:39:32Z",
    "tickers": [
-    "AVGO"
+    "INTC"
    ],
    "cats": [],
-   "score": -1,
+   "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d979cf8b253e73f8",
+   "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-09T21:38:19Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -1234,6 +1772,22 @@
    "sec_filing": false
   },
   {
+   "id": "d51b219b109e64ab",
+   "title": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
+   "summary": "Also in today’s newsletter: Nvidia files delayed quarterly financials and Hong Kong passes ‘game-changing’ tax cuts",
+   "link": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-09T21:33:55Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "da814ae26bf5dbbb",
    "title": "ALERT ON NVIDIA FILING 10-Q FILING WITH US SEC IS WITHDRAWN",
    "summary": "*ALERT ON NVIDIA FILING 10-Q FILING WITH US SEC IS WITHDRAWN $NVDA @trad_fin",
@@ -1267,22 +1821,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d979cf8b253e73f8",
-   "title": "US House approves Chinese car ban bill but fate is uncertain in Senate",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1phZWQteXl1emliTS1sMVlxemJLVHlYclh3d0dXS2lrb1hFanBiN1JnODFyUTgxZnVZVjZUdU1hckJtc3d4Qk1BMmZmaEhkSVBZN2lvaU1wRFhaNl9wV3NOSlMtZUhja0xVOGtsWmMwci04OFQ5TnptMHcyb1MwQTRWM1ZiX2JLYlkzOUJFUHpFWTZ0UzVORW5qbGhOVnk1WTBibkNPQmI?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-09T21:32:34Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -1672,6 +2210,22 @@
    "sec_filing": false
   },
   {
+   "id": "3cdff84d31ee3ab2",
+   "title": "Rivian starts limited rollout of Point to Point assisted driving tech",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-09T21:20:30Z",
+   "tickers": [
+    "RIVN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "8d1368c8f34e2de0",
    "title": "The Lawyer With Unenviable Task of Investigating What Happened at Nvidia",
    "summary": "",
@@ -1838,6 +2392,22 @@
    "title": "$AVGO Broadcom Q4 Earnings & Q1 Guidance",
    "summary": "Adjusted EPS $3.91, est. $3.85 Adjusted Net Revenue $35.44B, est. $34.91B Semiconductor Solutions Revenue $26.53B, est. $26.12B AI Semiconductor Revenue $22.3B, est. $21.72B Raises Quarterly Dividend 11% Q/Q to $0.72/share Sees Q1 Revenue ~$38.7B, est. $37.59B Sees Q1 AI Semiconductor Revenue $26B, est. $24.67B Sees FY2027 Adjusted Operating Income at ~66% of projected Revenue",
    "link": "https://www.financialjuice.com/News/9887443/AVGO-Broadcom-Q4-Earnings--Q1-Guidance.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-09T21:16:22Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "99112d909ea9f487",
+   "title": "$AVGO Broadcom Q4 Earnings & Q1 Guidance",
+   "summary": "Adjusted EPS $3.91, est. $3.85 Adjusted Net Revenue $35.44B, est. $34.91B Semiconductor Solutions Revenue $26.53B, est. $26.12B AI Semiconductor Revenue $22.3B, est. $21.72B Raises Quarterly Dividend 11% Q/Q to $0.72/share Sees Q1 Revenue ~$38.7B, est. $37.59B Sees Q1 AI Semiconductor Revenue $26B, est. $24.67B Sees FY2027 Adjusted Operating Income at ~66% of projected Revenue",
+   "link": "https://www.financialjuice.com/News/9887443/AVGO-Broadcom-Q4-Earnings--Q1-Guidance.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-09T21:16:22Z",
@@ -2140,22 +2710,6 @@
    "cats": [
     "scoop"
    ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "3cdff84d31ee3ab2",
-   "title": "Rivian starts limited rollout of Point to Point assisted driving tech",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-09T21:03:49Z",
-   "tickers": [
-    "RIVN"
-   ],
-   "cats": [],
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
@@ -3515,22 +4069,6 @@
    "source": "WSJ",
    "tier": 1,
    "published_utc": "2026-12-09T18:39:42Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "7d7e02e928de2630",
-   "title": "Exclusive | Cyber Startup Method Raises $140 Million to Secure Critical Services",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2dQZnFMSHpuOXN6S3JLb2dIRm52bFFEWEdVWVhnMHh3c0gzTEd1M2RuU0hCdVFoanY0cGdqOE1PTjJzR2xWcklVbzBCUWJTZFNaLTRVR0Qta1laZG45OHZwb1RaNnQ5TmMyWEpJTWZENkJpSHdKMWpSbkVuWTd3czlzMkF5TTloSFplaWVsb2Ffd2xTVWRCTVVSZUZiMnN6SXl1dTJGTENSc1cw?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T18:36:10Z",
    "tickers": [],
    "cats": [
     "scoop"
@@ -9067,106 +9605,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0ccdec9ac0ffe1a9",
-   "title": "China won’t achieve scale in memory chips for AI until at least 2028, research firm says",
-   "summary": "China’s ambition to scale up shipments of advanced memory chips for artificial intelligence systems will remain constrained until at least 2028 as domestic chipmakers grapple with technical hurdles and the threat of tighter US export controls, according to analysts. Chinese memory makers were aggressively developing high-bandwidth memory (HBM) – a crucial component that stacks dynamic random-access memory (DRAM) chips for use alongside AI processors – but they still trailed their dominant rivals...",
-   "link": "https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says",
-   "source": "SCMP",
-   "tier": null,
-   "published_utc": "2026-12-09T10:30:07Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "ef0ba817802999cd",
-   "title": "Exclusive | Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnluSmlkQ0QxZk03SE5lT0dNaEtSeEZKWnZaWHRsS1VnY1BuUWI0RVRNWTB5c0M5NzdkTnhlSDBNZFdCQUhETXZiZ2lWakl5aDFjZHh1TFpUYkZCa2trTmlhQU53aHRWX0JRb2Zodml5WWdPbkVQUy0wcjdrYy05cjJ0NVVxeTdBNUZralRFOWY4U0xfMHFHUUhkNTdmdk1qUW5mcHg5eEY5MUk0OWs0M2gyYnk?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T10:30:00Z",
-   "tickers": [],
-   "cats": [
-    "deal",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "134eec523d13d949",
-   "title": "数年监管拉锯战未休！ Meta 挑战欧盟定向广告禁令败诉 隐私红线恐伤及数据变现模式",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006903750?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T10:29:00Z",
-   "tickers": [
-    "META"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f5ed8559fa2585de",
-   "title": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHh3cjFfcW16ZW9nbGxHSmJ0VlBlaFFGSDduRWduQnp0UW9QMFZvNFhvVVRFRFdrV1laZTNmSWlsNDRFa215V1c5VTZCRmVYWUhoaGgzUnh1YW9lZVNIVWdQWk5KMEtBSm9LYzlrVHNTUkdxX2UtNVdtakFDWndEdlhIQWRDMW4wWTJ2NW9GejNjZUkwUlpraWNLVTNDcUZxb0tkbHlYQi1TN2NnNWtfZ3VWdU5xQQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T10:25:34Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "bbdc19684a7c6aa6",
-   "title": "Nscale 放弃 16.5 亿美元收购交易",
-   "summary": "深潮 TechFlow 消息，12 月 9 日，据英国《金融时报》报道，英伟达支持的 Nscale 为巩固财务状况，放弃了一笔 16.5 亿美元的收购交易。该公司此前寻求把握 AI 热潮带动的数据中心需求。",
-   "link": "https://www.techflowpost.com/newsletter/149042/nscale-abandons-1-65-billion-dollar-acquisition",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-09T10:21:58Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "05caf17f2f6cc83a",
-   "title": "Warburg Pincus Withdraws $1.5 Billion Offer for Australia’s Ingenia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXhIMUV4djZoN3RaM3lZVmsxSTlNalNkaXRvUUVtSzFMREF6Q2JrQUx0czZWZ2M2SldZUHphazlWdG5pRlpaVnF3b1dWcHplTFNtd1g3TW96NDNIczVtd2tMMGdTWGFVQ053NUREcjhXbVVuNkNJdTdOVFFWbU1aVDRzTDJEQWlEdV80VzBwVjFqQ2txOF9OTjVXYWpYNHF4LUZNNnN2bFB3LS1JMFE?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T10:20:55Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   }
  ]
