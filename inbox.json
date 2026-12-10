@@ -1,15 +1,13 @@
 {
- "updated_utc": "2026-12-10T07:01:17.268867Z",
+ "updated_utc": "2026-12-10T07:10:49.022610Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1063,
-  "new": 7,
-  "candidates": 43,
-  "judged": 4,
+  "fetched": 1036,
+  "new": 2,
+  "candidates": 45,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
@@ -46,6 +44,22 @@
    "sec_filing": false
   },
   {
+   "id": "208553f271aa54fb",
+   "title": "New York set to pass Amazon delivery worker bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlZDNFI1NDdKcTZ6cWRrYnhFLVpBVEx0WUZqNkZ4aFRnRE9lOHNhQ1FTc3Z6dnlCbXFHOXhpLTJOS1FJUVBkbzNCeXdkZThwc1pBUmdoandZTS1EVVVlNDhhQURueHdiQ18wX3VaRzZGZUhIbXBic0hGSUx6Y2MyWDlGQ3A2MlJaRlREOUxDTVpBMGlBdEJXWEVQQUswSVJIamtxUDdrZml4Zw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T06:58:50Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "38f1ebaf64a11962",
    "title": "博通 CEO：正迅速夺取英伟达份额",
    "summary": "",
@@ -56,6 +70,22 @@
    "tickers": [
     "AVGO",
     "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "微软 携手 TITAN Haptics，让 Win11 PC 配件真正“有手感”",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026121014545398e124a8&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T06:53:04Z",
+   "tickers": [
+    "MSFT"
    ],
    "cats": [],
    "score": 1,
@@ -88,6 +118,22 @@
    "published_utc": "2026-12-10T06:48:40Z",
    "tickers": [
     "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b1d16fe6969dc6ae",
+   "title": "追踪木头姐：加码核能X-Energy与精准医疗，再减持 英伟达",
+   "summary": "",
+   "link": "https://q.futunn.com/feed/117760670302212?futusource=news_search_searchnews",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T06:47:08Z",
+   "tickers": [
+    "NVDA"
    ],
    "cats": [],
    "score": 1,
@@ -323,6 +369,22 @@
    "sec_filing": false
   },
   {
+   "id": "ace6cada28252a1e",
+   "title": "How a WSJ Report on Autism-Therapy Billing Led to a Congressional Probe",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOXZWMlV5bmFuakJaeHdsQWl3QnlfMXZTUXg2WTJud2tGU1FJdkcyckgwSE43Yzc0SkRsck1qLWRnN0I5UDRzQlZOTmlWUHdSdC1Ba29KVG1WOXQ0VjNMd21LSXdtd2dEVnRiYWowTUVpSkV4SEdwZ2VGeUlVdk5sRERteEJkNVFOTVFFTE52dFMxbjc3RU53dHFzVWtWV0lKakEyV0VEOWlzWGY1QWNLOGVSUUJ2MktkVXhxNTktRDNZSjlMcURwY2JvZG83b2M?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T06:07:44Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "3c8decc0e7fcd81e",
    "title": "罗斯·格伯称赞Rivian与Anthropic Claude的集成，并暗讽 特斯拉 ：“我很欣赏其发展方向”",
    "summary": "",
@@ -369,22 +431,6 @@
    ],
    "score": 5,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "微软 修复 Win11 循环重启问题，解决昔日刻录光盘留下的“隐形炸弹”",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261210140307975d3262&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T06:01:42Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -1013,22 +1059,6 @@
    "tickers": [],
    "cats": [
     "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "ace6cada28252a1e",
-   "title": "How a WSJ Report on Autism-Therapy Billing Led to a Congressional Probe",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOXZWMlV5bmFuakJaeHdsQWl3QnlfMXZTUXg2WTJud2tGU1FJdkcyckgwSE43Yzc0SkRsck1qLWRnN0I5UDRzQlZOTmlWUHdSdC1Ba29KVG1WOXQ0VjNMd21LSXdtd2dEVnRiYWowTUVpSkV4SEdwZ2VGeUlVdk5sRERteEJkNVFOTVFFTE52dFMxbjc3RU53dHFzVWtWV0lKakEyV0VEOWlzWGY1QWNLOGVSUUJ2MktkVXhxNTktRDNZSjlMcURwY2JvZG83b2M?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:37:44Z",
-   "tickers": [],
-   "cats": [
-    "reg"
    ],
    "score": 5,
    "link_is_redirect": true,
@@ -6766,54 +6796,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "639995c43ec3aad7",
-   "title": "Nvidia spokesperson: Majority of information presented by threat actor is technical information from a third-party supplier's environment; no indication threat actor possesses Nvidia customer or employee data $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9887248/Nvidia-spokesperson-Majority-of-information-presented-by-threat-actor-is-technical-information-from-a-third-party-suppliers-environment-no-indication-threat-actor-possesses-Nvidia-customer-or-employee-data-NVDA.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T19:06:36Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f49568b003917f93",
-   "title": "Nvidia spokesperson: Majority of information presented by threat actor is technical information from a third-party supplier's environment; no indication threat actor possesses Nvidia customer or employee data $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9887248/Nvidia-spokesperson-Majority-of-information-presented-by-threat-actor-is-technical-information-from-a-third-party-suppliers-environment-no-indication-threat-actor-possesses-Nvidia-customer-or-employee-data-NVDA.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T19:06:36Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8efa2491a0761c8e",
-   "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
-   "summary": "The Club name has gotten its mojo back after previous highs in May gave way to a tough slide into mid-September.",
-   "link": "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-09T19:06:18Z",
-   "tickers": [
-    "COST"
-   ],
-   "cats": [],
-   "score": 3,
    "link_is_redirect": false,
    "sec_filing": false
   }
