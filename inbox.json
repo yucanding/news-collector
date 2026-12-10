@@ -1,16 +1,148 @@
 {
- "updated_utc": "2026-12-10T04:50:45.890058Z",
+ "updated_utc": "2026-12-10T05:01:16.788563Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1049,
-  "new": 2,
-  "candidates": 34,
-  "judged": 1,
-  "pushed": 0
+  "fetched": 999,
+  "new": 8,
+  "candidates": 36,
+  "judged": 2,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "be7372cd298bc97d",
+   "title": "纽约市长与市议会就影响亚马逊配送业务的法案达成一致",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，据《华尔街日报》报道，纽约市长 Mamdani 与市议会就一项可能改变亚马逊配送业务的法案达成一致。该法案预计下周进行最终表决。Mamdani 表示，这项立法将向全美传递一个信号。",
+   "link": "https://www.techflowpost.com/newsletter/149201/new-york-mayor-city-council-agreement-amazon-delivery-bill",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-10T05:00:38Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6535bfdb7d2d9af6",
+   "title": "高盛力挺 博通 ：AI网络与定制芯片构筑“最低推理成本”护城河，维持“买入”评级",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006989708?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T04:56:47Z",
+   "tickers": [
+    "AVGO",
+    "GS"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d98d8b24d9f36a93",
+   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+   "summary": "The mayor said the legislation, which is headed for a final vote next week, “will send a message to the entire country.”",
+   "link": "https://www.wsj.com/tech/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T04:56:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "fe3a6d869eead5b6",
+   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business -- WSJ",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006991689?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T04:56:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f92638eb09fd6c7c",
+   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDFuZVdUM0plZUpZYnhOcGRlOU9KdnBpelA5dmVNOTAzc2Qta0JCRkhMTE92LXc2VDNpWmFuTXkxdE82RUN4SWVySFc1cGRYN1p6Sk1TMnNOVndtNUNIX1YyMS1tMmthdHU4S28yYXVHTm15cG8yMjBSQ2JuMkkzT2JtZThRZFRka25HSmFfancyUmMxaTR5VzRNV2xJN2s5QUEtUTZjVHhJQlo5dkE?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T04:56:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "ff2bd0d58e773cf3",
+   "title": "巴西参议院通过法案，拟对奈飞、 亚马逊 、HBO等平台征税",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006991670?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T04:54:28Z",
+   "tickers": [
+    "AMZN",
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "3b815db8d421b762",
+   "title": "Amazon’s NYC Driver Hiring Mandate Scrapped in Revised Bill",
+   "summary": "Amazon.com Inc. would be allowed to keep using its network of small delivery businesses in New York City under revised legislation that removes a requirement for the company to hire thousands of drivers directly.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-s-nyc-driver-hiring-mandate-scrapped-in-revised-bill",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T04:48:55Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "74ebcc85e2d50c05",
+   "title": "Amazon’s NYC Driver Hiring Mandate Scrapped in Revised Bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzF2RS0wazIzTTk4Y21FaWlUdUszSkxmdXM3N1J6b1A2d28ybl9jbDQ3TnNmeC0xZ0hSbURwaGdkMjBnLTdfREJPWmprdVhlMUtEa1RvZGRBWjZhUDd5cWdNcW1peVk1YXdkcGE1N21Sc3VRVFhibHZ3WGY2TUNOTmFJSTlHeFZHeXphWWdUeUQ5cmRyVFBsSkQ4LXVxc1RzQW5PNWdnUzRobUQ1SXFr?oc=5",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-10T04:48:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
   {
    "id": "25c4de066f21960e",
    "title": "纽约市长与市议会就监管 亚马逊 法案达成妥协协议",
@@ -7186,86 +7318,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "c750eb64f739d6cc",
-   "title": "Powerus Approved to Post Products on Department of War’s C-UAS Marketplace, Streamlining Procurement for U.S. and Allied Government Buyers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOeVJRU3NkVHBTVUliMVRSdF80c24yVXhZWDF4VUlKeWV0eTVoc0JTT09WZjJyU1FmcV9BdjZFLUJWTklOSGxoNzVOZHBNbTJwOUlzdEUzUjA1dk5QMUVNYi1HZmFmQm9aY1hHbUcwVXVuOGl3RUJZMXM2SFpKRG40TkpDaUw0WE16ZHZBVmFBQkdfTUNzeERic0pqWDVJMnJ5dC1LUE03MHh1enl0aXJwejdjZ2lGdWM5YnNadVlEUzBZVDJFc0hTME5TcE1odm5LcmpaY2d4VGYtSk5GOEdwVnpxa3N5Y05zZVo1SWkzVU5tdGNpRlNZUFAweUtjdHQ0TDBEdE5sN0liZlJ2V04taHdqNXlYS1FwVUdFZnR3?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-09T17:01:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "b9aa1135fd520a96",
-   "title": "A Riverfront Compound on One of Aspen’s Most Exclusive Streets Asks $89 Million",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcE9SVnBOYWpUY2RSY2ZKMWZfSnJHQlp5Smo5SVRvYkRCcHhwSWRxNzcxaUlWMElfd0dNQlNiS1ZLVjVrWnFVSjNpMmdnMGloY1lldlBXMWVOcDFLclZhb0YzN0xvSlJQZVhKMnF4aDh5dDNkckZKVmFwcEZUa2NEZGp6RQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "e9504b64dec0a1f4",
-   "title": "$ANT going after $MSFT ANTHROPIC BEGINS ENABLING MICROSOFT 365 WRITE TOOLS BY DEFAULT FOR ELIGIBLE ENTERPRISE CUSTOMERS, EXPANDING CLAUDE'S ABILITY TO TAKE ACTIONS ACROSS MICROSOFT APPLICATIONS - CLAUDE ANTHROPIC EXPANDS COMPETITION WITH MICROSOFT CO",
-   "summary": "$ANT going after $MSFT ANTHROPIC BEGINS ENABLING MICROSOFT 365 WRITE TOOLS BY DEFAULT FOR ELIGIBLE ENTERPRISE CUSTOMERS, EXPANDING CLAUDE'S ABILITY TO TAKE ACTIONS ACROSS MICROSOFT APPLICATIONS - CLAUDE ANTHROPIC EXPANDS COMPETITION WITH MICROSOFT COPILOT, BEGINS ENABLING CLAUDE TO TAKE ACTIONS DIRECTLY WITHIN MICROSOFT 365 BY DEFAULT FOR ELIGIBLE ENTERPRISE CUSTOMERS",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2130708458953429358#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-09T16:57:37Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "38b24d6e51190213",
-   "title": "Lockheed Hasn’t Yet Finished Key F-35 Software Upgrade, US Says",
-   "summary": "Lockheed Martin Corp has yet to demonstrate the full combat capability of key software upgrades after at least three years, including a change intended to give a pilot nearly 360-degree visibility, according to the Pentagon’s program office and records review.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/lockheed-hasn-t-yet-finished-key-f-35-software-upgrade-us-says",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-09T16:57:18Z",
-   "tickers": [
-    "LMT"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "058a67b860f82970",
-   "title": "Microsoft Worst Performer in the DJIA So Far Today -- Data Talk",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006939036?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T16:55:00Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false
   }
  ]
