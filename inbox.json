@@ -1,19 +1,181 @@
 {
- "updated_utc": "2026-12-10T10:50:45.228156Z",
+ "updated_utc": "2026-12-10T11:01:19.624926Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1088,
-  "new": 7,
-  "candidates": 70,
-  "judged": 3,
+  "fetched": 1027,
+  "new": 11,
+  "candidates": 77,
+  "judged": 6,
   "pushed": 0
  },
  "items": [
   {
+   "id": "3edb15bcbe696b4b",
+   "title": "JPMorgan set to build giant glass pyramid for London headquarters",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HQUctaUdLcmU3M0ZJWFhoUzc5V0wyRmljU1pqbFd2UG0xYW5XRFcyOC1XNmtuMi1YZXZyQk1VemtvaE9EVE5JSlRnVlNKV1J5SDVsZUNnR3JQdVNrdk52N1VRSjg0TDlxQnFyRjB4blI?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-10T11:00:06Z",
+   "tickers": [
+    "JPM"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "4819851e6fc73e29",
+   "title": "Amazon Plans ‘Slew’ of Mobile Devices for Alexa Agent Starting in 2027",
+   "summary": "Amazon.com Inc. is developing a variety of mobile devices for release starting in 2027, seeking to take a more agent-like version of the Alexa assistant beyond the home and establish a new hardware ecosystem.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T11:00:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "825897411c491a93",
+   "title": "LightInTheBox Reports Third Quarter 2026 Financial Results",
+   "summary": "SINGAPORE, Dec. 10, 2026 /PRNewswire/ -- LightInTheBox Holding Co., Ltd. (NYSE: LITB) (\"LightInTheBox\" or the \"Company\"), a global consumer lifestyle company, today announced its unaudited financial results for the third quarter ended September 30, 2026. Third Quarter 2026 Financial...",
+   "link": "https://www.prnewswire.com/news-releases/lightinthebox-reports-third-quarter-2026-financial-results-302963134.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T11:00:00Z",
+   "tickers": [
+    "LITB"
+   ],
+   "cats": [],
+   "score": -2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1ab13240751cdfae",
+   "title": "51Talk Online Education Group Announces Third Quarter 2026 Results",
+   "summary": "SINGAPORE, Dec. 10, 2026 /PRNewswire/ -- 51Talk Online Education Group (\"51Talk\" or the \"Company\") (NYSE American: COE), a global online education platform with core expertise in English education, announced its unaudited results for the third quarter ended September 30, 2026. Third...",
+   "link": "https://www.prnewswire.com/news-releases/51talk-online-education-group-announces-third-quarter-2026-results-302963189.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T11:00:00Z",
+   "tickers": [
+    "COE"
+   ],
+   "cats": [],
+   "score": -2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4a6a5e6a7423074a",
+   "title": "51Talk Online Education Group Announces New Share Repurchase Program",
+   "summary": "SINGAPORE, Dec. 10, 2026 /PRNewswire/ -- 51Talk Online Education Group (\"51Talk\", or the \"Company\") (NYSE American: COE), a global online education platform with core expertise in English education, today announced that its board of directors has authorized a new share repurchase program...",
+   "link": "https://www.prnewswire.com/news-releases/51talk-online-education-group-announces-new-share-repurchase-program-302963184.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T11:00:00Z",
+   "tickers": [
+    "COE"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8a23ec4fbedb023e",
+   "title": "Research by PortSwigger finds 7 in 10 security professionals report gaps in testing, and deeper investigation tops their wish list",
+   "summary": "Research with more than 900 security testers and leaders in 95 countries finds depth of investigation is the gap respondents name most, and the most frequently selected goal for AI agents KNUTSFORD, England, Dec. 10, 2026 /PRNewswire/ -- PortSwigger, the company behind Burp Suite,...",
+   "link": "https://www.prnewswire.com/news-releases/research-by-portswigger-finds-7-in-10-security-professionals-report-gaps-in-testing-and-deeper-investigation-tops-their-wish-list-302962226.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T11:00:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f665787b33d4a016",
+   "title": "ZWC Partners' Portfolio Company Gentle Monster Unveils Its First Intelligent Eyewear Collection",
+   "summary": "NEW YORK, Dec. 10, 2026 /PRNewswire/ -- Gentle Monster, a global premium fashion eyewear brand and a portfolio company of Asian private equity firm ZWC Partners, today officially launched its first Intelligent Eyewear collection. Developed in collaboration with Google and Samsung, the...",
+   "link": "https://www.prnewswire.com/news-releases/zwc-partners-portfolio-company-gentle-monster-unveils-its-first-intelligent-eyewear-collection-302963231.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T10:57:00Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e1e8cb1297679f7b",
+   "title": "Wall St futures drop as Nvidia warning, hawkish Fed sap sentiment",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T10:56:12Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "bdafd088d4f74a3a",
+   "title": "Abu Dhabi Fund Set for Windfall on IPO of Huawei’s $12 Billion AI Server Spinoff",
+   "summary": "An Abu Dhabi private equity firm is in line for a windfall from the listing of a Huawei Technologies Co. spinoff, the latest example of an Emirati investor racking up gains from bets on Chinese technology companies.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T10:54:27Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "bffc85ece1f214e7",
+   "title": "Abu Dhabi Fund Set for Windfall From IPO of Huawei’s $12 Billion AI Server Spinoff",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTNkWnhWeGUwcXY3a20xRHJqUkh6UnJnSmlxRi1Hem5MUENQOGQtNkFFSzU0QUZxXzFxb0pObmlORkYxVklVTUNNY2k1XzAyTGdoeDYwY1FINmZ4djRlZThlTEstWncyRVNMbDR5S2ROV21pUXJ1ZjlqdGp6ZGVqWDdDWXNqNjU3amYwMUNScW03LVQ4YVVod3M0QXIwVmlOZVdkcEFhVC0taG0wWndGY3dMaEFNcHZfTVZpMHhFcmF6cGhnU1Rnc2Zn?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-10T10:54:27Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "07d556a713493b47",
-   "title": "晚点 AI：Kimi 将发首款 Flash 模型，能用国产芯片推理",
+   "title": "月之暗面 Kimi 将发布首款 Flash 模型，能用国产芯片推理",
    "summary": "深潮 TechFlow 消息，12 月 10 日，晚点 AI 从多个独立信源获悉，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。 Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。据第三方模型调用平台 OpenRouter 的数据，截至 11 月 30 日，过去 30 天里 Token 消耗量排名前 8 的模型中，有 5 款是 Flash 模型。排在首位的 DeepSeek V4.1 Flash 1017 消耗的 Token 约为 Kimi K3.1 Pro 的 17 倍。 Kimi 的旗舰模型一直是国内定价最高的模型。K3.1 Pro 价格已经比 K3 降低三成多，但输出价格依然接近腾讯混元 Hy4 的 4 倍。在海外，K3.1 Pro API 每百万 Token 输入 2 美元、输出 10 美元，跟 GPT-6.2 Sol、Claude Sonnet 5.5 同价。 大参数模型对芯片要求更高，更依赖英伟达的先进算力。K3.1 Pro 总参数 2.8T、激活参数 104B，对显存性能、容量和连接能力有极高要求，这些是国产芯片的弱项。一位了解研发情况的人士称，K3、K3.1 Pro 在中端芯片上的运行效率也低，推理主要靠高端芯片。 今年 8 月，Kimi 内部就在讨论如何调整模型架构、降低成本。一位接近 Kimi 的人士表示，Kimi 希望 Flash 和 DeepSeek 的同类模型一样快、一样便宜，同时尽可能保留 K3 的能力。",
    "link": "https://www.techflowpost.com/newsletter/149237/kimi-first-flash-model-domestic-chip-inference",
    "source": "TechFlow",
@@ -330,6 +492,22 @@
    "tickers": [],
    "cats": [
     "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "d9d4658741e4d94d",
+   "title": "Hedge Fund Taula Seeks $2 Billion to Replace Millennium’s Cash",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1A3Y29NT1FyVjVUOV9pdFlQYnI5QkdjQlNjdFlZX29YS0hyMVlUNHlhajl5YVZFRkxIUjUydXlHa0JhQmFzYUtOdFdnZUZ6SFdaem1Za0VXQWRaTjk2OXVuck9EZS16TWEwdkxZUWhLWE82SnBiX2RaUGRjaERtN3otQmthcUVpZ1JJTDJSUm1VT0Q1N25PZDRsRlI4NXdzZ29Ucnd1QldINDFSQm1tTnpB?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-10T10:12:06Z",
+   "tickers": [],
+   "cats": [
+    "deal"
    ],
    "score": 5,
    "link_is_redirect": true,
@@ -4925,138 +5103,6 @@
     "mna"
    ],
    "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "e0b1e88ab8e5e27a",
-   "title": "S&P 500 futures gain 0.04%, Nasdaq futures advance 0.6% as Nvidia, Broadcom rise after bell",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9887609/SP-500-futures-gain-004-Nasdaq-futures-advance-06-as-Nvidia-Broadcom-rise-after-bell.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T23:00:58Z",
-   "tickers": [
-    "AVGO",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "071ce6743103d698",
-   "title": "S&P 500 futures gain 0.04%, Nasdaq futures advance 0.6% as Nvidia, Broadcom rise after bell",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9887609/SP-500-futures-gain-004-Nasdaq-futures-advance-06-as-Nvidia-Broadcom-rise-after-bell.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T23:00:58Z",
-   "tickers": [
-    "AVGO",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "52b0b99c51fba384",
-   "title": "美国经济被 英伟达 “绑架“，阿波罗首席经济学家：AI投资熄火之日，就是GDP增长失速之时",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006960623?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T23:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e68d38879daeed35",
-   "title": "Vietnam Bets on Homegrown Drones to Modernize Its Military",
-   "summary": "The backpack drones of Vietnam’s Real-time Robotics have won powerful friends in the US, where the company is among a select group of manufacturers to secure Department of Defense approval for import, a sign of Hanoi’s ambitions to modernize its military and develop homegrown weapons.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-bets-on-homegrown-drones-to-cut-reliance-on-foreign-arms",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-09T23:00:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9932d02bedb38db1",
-   "title": "Why Broadcom's Record Quarter Leaves Its $115 Billion AI Target in Question",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHpmSVZaaGJ6RWFrZFNPbm5KSHc5ZncyX3o4eElrcktUNW0tWXZnRndpWmxUcVdPU2pzR05XVjdmUXBwWWxFdjhNYlpzN1FyTTBmY3RlMGlBNk9rUGVCTDZZcVhjbVpPSTlCWEpBRXQxVmlHYWxZcl8tam1laFhPN25USUZaSGt1T0dNWERFR2VhU3lOc1NwWWp0V2FqNGlD?oc=5",
-   "source": "Yahoo Finance",
-   "tier": 3,
-   "published_utc": "2026-12-09T23:00:00Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "c5993521e143a7cc",
-   "title": "机构称 微软 Microsoft 365及Copilot需求承压",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006959798?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T22:59:28Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "01d0700a4f493044",
-   "title": "苹果 折叠屏iPhone Duo在美国多数门店恢复到店自提",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006959795?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T22:58:45Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4cdb5038902c1473",
-   "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-09T22:57:10Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
   }
