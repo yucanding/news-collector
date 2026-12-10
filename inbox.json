@@ -1,16 +1,56 @@
 {
- "updated_utc": "2026-12-10T03:50:44.635645Z",
+ "updated_utc": "2026-12-10T04:01:42.503545Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1062,
-  "new": 4,
-  "candidates": 42,
-  "judged": 0,
+  "fetched": 927,
+  "new": 2,
+  "candidates": 35,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "1403ae47d57a56b1",
+   "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks, HKMA says",
+   "summary": "A spate of unauthorised ATM withdrawals in Britain involving HSBC Hong Kong customers is not related to cyberattacks, according to the chief of the Hong Kong Monetary Authority (HKMA) on Thursday. Police have been investigating at least 11 reports across Hong Kong of HSBC customers who have not left the city yet found that someone had withdrawn money from their accounts via ATMs in the UK, the South China Morning Post has learned. “These HSBC ATM unauthorised withdrawals are not cyberattacks,...",
+   "link": "https://www.scmp.com/business/banking-finance/article/3377517/unauthorised-uk-atm-withdrawals-hong-kong-accounts-not-cyberattacks-hkma-says",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-10T03:58:33Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "de75c1ad1268c63c",
+   "title": "大摩给马斯克合并叙事泼冷水：SpaceX(SPCX.US)与 特斯拉 ( TSLA .US)合并前，市值差得先拉到1万亿",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006987630?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T03:50:04Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "6a717fd177b3706b",
    "title": "摩根大通研报：维持英伟达「低配」信用评级，警示多重调查与内控缺陷风险",
@@ -7459,137 +7499,6 @@
    "tickers": [],
    "cats": [
     "incident"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "32a0ac3472525cfa",
-   "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
-   "summary": "Elon Musk’s unprecedented pay package rests on delivering huge value to Tesla shareholders—and lots of robots.",
-   "link": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T16:00:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3b1c9b81046791c6",
-   "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target -- WSJ",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006935776?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T16:00:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fb11111ac7b983f5",
-   "title": "Straddle now processes $4 billion a year in bank payments with $0 lost to fraud",
-   "summary": "The AI-native fintech helps businesses go live with U.S. bank payments in as little as one day and opens a first-of-its-kind $1M Startup Program $4 billion+ in annualized bank payments for thousands of U.S. businesses, reached within 24 months of launch. The $1M Startup Program: Approved...",
-   "link": "https://www.prnewswire.com/news-releases/straddle-now-processes-4-billion-a-year-in-bank-payments-with-0-lost-to-fraud-302961198.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-09T16:00:00Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "deal"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "357911dfeb859e65",
-   "title": "Amca Raises $960M to Engineer What America Needs",
-   "summary": "LOS ANGELES, Dec. 9, 2026 /PRNewswire/ -- Amca, America's engineering company, has raised $960 million to build a new engineering system for solving America's hardest production challenges. It has also deepened its re-engineering partnership with the U.S. Army through a cooperative...",
-   "link": "https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-09T16:00:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "30726f15dc6fc415",
-   "title": "追踪账号：Michael Burry 加仓 Adobe，持仓规模进入前四",
-   "summary": "深潮 TechFlow 消息，12 月 9 日，Michael Burry 追踪账号 @burrytracker 发文称，Burry 加仓 Adobe，该股目前为其投资组合中四大持仓之一。该账号称，Burry 认为 AI 仿制产品对 Adobe 股价构成压力，看空叙事已持续 5 年，但当前估值仍具有吸引力。",
-   "link": "https://www.techflowpost.com/newsletter/149101/michael-burry-increases-adobe-position-enters-top-four",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-09T15:58:02Z",
-   "tickers": [
-    "ADBE"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0cc351ca449bb76d",
-   "title": "Hargreaves Lansdown Hit by Cyberattack, Unauthorised Third Party Accesses Client Data – Daily Mail",
-   "summary": "Hargreaves Lansdown warns that an unauthorised third party gained access to some client data through its app The extent of the data breach has not been disclosed in the initial reports",
-   "link": "https://www.financialjuice.com/News/9886976/Hargreaves-Lansdown-Hit-by-Cyberattack-Unauthorised-Third-Party-Accesses-Client-Data--Daily-Mail.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T15:53:50Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2a10db104ff89861",
-   "title": "Hargreaves Lansdown Hit by Cyberattack, Unauthorised Third Party Accesses Client Data – Daily Mail",
-   "summary": "Hargreaves Lansdown warns that an unauthorised third party gained access to some client data through its app The extent of the data breach has not been disclosed in the initial reports",
-   "link": "https://www.financialjuice.com/News/9886976/Hargreaves-Lansdown-Hit-by-Cyberattack-Unauthorised-Third-Party-Accesses-Client-Data--Daily-Mail.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T15:53:50Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8ba774177ffb8e79",
-   "title": "Meta Faces U.K. Antitrust Investigation Over AI Agents",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006935512?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T15:51:00Z",
-   "tickers": [
-    "META"
-   ],
-   "cats": [
-    "reg"
    ],
    "score": 4,
    "link_is_redirect": false,
