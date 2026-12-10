@@ -1,16 +1,35 @@
 {
- "updated_utc": "2026-12-10T04:20:48.357745Z",
+ "updated_utc": "2026-12-10T04:31:06.334358Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1042,
-  "new": 2,
-  "candidates": 36,
-  "judged": 2,
+  "fetched": 999,
+  "new": 1,
+  "candidates": 32,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "2d8d1eac63c9d77b",
+   "title": "高盛力挺 博通 ( AVGO .US)：AI网络与定制芯片构筑“最低推理成本”护城河，维持“买入”评级",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1006989849?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T04:20:00Z",
+   "tickers": [
+    "AVGO",
+    "GS"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "547c2a9819b0ec14",
    "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
@@ -7329,136 +7348,6 @@
     "reg"
    ],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "cbf0345e749405d7",
-   "title": "德国中央合作银行维持 英伟达 ( NVDA .US)买入评级",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006937883?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T16:31:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": -3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "53a71dc83c5962be",
-   "title": "期权异动早盘速睇：CSX、 MSFT 等期权交易激增，CSX成交持仓比达476.2",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006937648?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T16:30:01Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c695bafdaed73c70",
-   "title": "Women’s Sports Set for $3 Billion of Sponsorship Revenue in 2026",
-   "summary": "Women’s sports is an undervalued asset that’s set to generate $3 billion of sponsorship revenue this year as more investors grasp its potential.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/women-s-sports-set-for-3-billion-of-sponsorship-revenue-in-2026",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-09T16:26:30Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "db248f14d1cb8a49",
-   "title": "Melrose Gets Bain-Consortium Takeover Bid, Backs Proposal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOEtJbGJwcFJ4ZFM3UTgtLTF2TURDanBaTVhmZ0hKMVVuWDV5ZTgxVTgyallTbFJOUWo1aEJ0clhCSmNlZ3dKbnZyMUNSenNrbjRpTmZWSkJvV0hhdjkwVE5NaHNSNll3VkQ5dGlVbFB5TTE1M2RUaHA0UXBKYndoelQyV0FjVllNYUliWEQzMnJPNXFSQjVKM2xxRjU0Y3I4NHBlTkcwU0xmcG8?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-09T16:26:01Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "e30cecb5f3661213",
-   "title": "Shaping AI for Marketing: Optimizely Tunes Microsoft AI Model to Deliver Frontier Quality at 15x Lower Cost",
-   "summary": "The model powers Optimizely's Variation Development Agent and is the first step toward hundreds of domain-specific models, each built to do one marketing job at maximum efficiency NEW YORK, Dec. 9, 2026 /PRNewswire/ -- Optimizely, the AI platform for marketing, today announced that it has...",
-   "link": "https://www.prnewswire.com/news-releases/shaping-ai-for-marketing-optimizely-tunes-microsoft-ai-model-to-deliver-frontier-quality-at-15x-lower-cost-302962245.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-09T16:26:00Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "647ded2b2b66bb79",
-   "title": "UK's NCSC: Urging UK organisations to take immediate action to mitigate active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET. $MSFT",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9887016/UKs-NCSC-Urging-UK-organisations-to-take-immediate-action-to-mitigate-active-exploitation-of-vulnerability-affecting-Microsoft-NET-Framework-ASPNET-MSFT.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T16:22:47Z",
-   "tickers": [
-    "MSFT",
-    "NET"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2178dd5de67829de",
-   "title": "UK's NCSC: Urging UK organisations to take immediate action to mitigate active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET. $MSFT",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9887016/UKs-NCSC-Urging-UK-organisations-to-take-immediate-action-to-mitigate-active-exploitation-of-vulnerability-affecting-Microsoft-NET-Framework-ASPNET-MSFT.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-09T16:22:47Z",
-   "tickers": [
-    "MSFT",
-    "NET"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "880c2df66e872f3f",
-   "title": "Micron Technology Up Over 10%, Best Performer in the S&P 500 and Nasdaq 100 So Far Today -- Data Talk",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006937320?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T16:21:00Z",
-   "tickers": [
-    "MU"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   }
