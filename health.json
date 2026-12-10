@@ -55,16 +55,16 @@
   "error": null
  },
  "gn-short": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-supply": {
   "fails": 0,
   "error": null
  },
  "gemini": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "gemini-3.8-flash HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n; gemini-3.7-flash HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \""
  },
  "state": {
   "fails": 0,

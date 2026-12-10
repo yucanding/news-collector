@@ -1,16 +1,1751 @@
 {
- "updated_utc": "2026-12-10T13:50:48.235470Z",
+ "updated_utc": "2026-12-10T17:01:26.614410Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gemini": "gemini-3.8-flash HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n; gemini-3.7-flash HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \""
+ },
  "counts": {
-  "fetched": 1119,
-  "new": 6,
-  "candidates": 108,
-  "judged": 3,
+  "fetched": 1125,
+  "new": 92,
+  "candidates": 81,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "8cafbfd9631baa24",
+   "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+   "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
+   "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-10T17:00:15Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4f77c482d438d1e8",
+   "title": "FDIC Board approves final rule implementing GENIUS Act. Rule takes effect Jan 18th, 2027",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888994/FDIC-Board-approves-final-rule-implementing-GENIUS-Act-Rule-takes-effect-Jan-18th-2027.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:52:31Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "595a5c38cc92cd1c",
+   "title": "Oil services firm Constellation agrees merger with Foresea, eyeing US listing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQkRVQlVHV0JLemRIRmVHZFlIMUJ6cEloeVpJbURWZ29iaWhSdVhMXzROVnRhZEV4Tlk4Q2VHVG8tSlR4dkhhY1RVbUZLaGl1bUNzVDJRV2lsN2F6VUNYbDlZR0JyaDkxUnlMVFJFdmkxWUN5TS1WWldHczNMN0J5cm9nd0tObnlXTGotSXNtWnludmdpeC0yOFFncEszaXdYYlVPQU1WRzBsWnJOU2ZtOXc1OVhxVTc4WmRoSEIxSUdWeFpFMXZhckNfN2U?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:51:20Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "13bea99c07f9328d",
+   "title": "Oxford Financial Group Wins ThinkAdvisor 2026 Luminaries Awards for Estate Planning Innovation and Next-Gen Leadership",
+   "summary": "Carmel-based independent RIA honored for its Integrated Estate Planning Service Model for ultra-high-net-worth families, while Managing Director H. Tyler Rosser, JD, CFP®, is named a Next-Gen Rising Star winner. CARMEL, Ind., Dec. 10, 2026 /PRNewswire/ -- Oxford Financial Group, Ltd....",
+   "link": "https://www.prnewswire.com/news-releases/oxford-financial-group-wins-thinkadvisor-2026-luminaries-awards-for-estate-planning-innovation-and-next-gen-leadership-302963678.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T16:49:00Z",
+   "tickers": [
+    "JD"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "3a76c4b921dd044a",
+   "title": "EQS-Adhoc: Österreichische Post AG: AUSTRIAN POST ACQUIRES 90 PER CENT STAKE IN SEVEN SENDERS – MAJORITY ACQUISITION STRENGTHENS EUROPEAN CROSS-BORDER E-COMMERCE NETWORK – Company Announcement - FT.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnBvRWl1d0hMWDBmam1tRi1UQXpNSWR4TWxMbzNMVVRPQVcxZzZMZTVhcjVrNTNHNEpzaFNwS0ZTMVRia2NWdllsOGhWemRNdzZ5WGU0Y1BDN3FlZ1ZOUW5wNzc5VDZZcFJXWEdzS1JERHNGMnpmRENGek0wcEtTWWhMVGg5ZmhMaEdoQS1iSnh5VHhTUThiRURZd195c1I0dktmRA?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:49:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "b28c95dd094fbb21",
+   "title": "众议员John McGuire减持 英伟达 持仓，出售价值高达$15,000的 NVDA 股票",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007065573?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:45:13Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6e1a304a6fb1ed86",
+   "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+   "summary": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
+   "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:44:48Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "fb597091a92e3755",
+   "title": "Venezuela’s $238 Billion Debt Pile Looms Over Wild Bond Rally",
+   "summary": "Just days into 2026, the dramatic capture of Nicolás Maduro sent traders scrambling to get a piece of what would quickly become one of the year’s most lucrative sovereign-debt trades.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/venezuela-s-238-billion-debt-pile-looms-over-wild-bond-rally",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:43:55Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d16f0e8a9050756e",
+   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+   "summary": "Vanda Pharmaceuticals rejected an unsolicited $7-a-share takeover proposal and adopted a stockholder rights plan to block any hostile share accumulation.",
+   "link": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:43:00Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a9169c529e828121",
+   "title": "Why Nvidia Is Sinking on a Anthropic Data-center Deal -- Barrons.com",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007065504?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:43:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "97de881ca6180600",
+   "title": "$MFST \"critical\" security flaw from CISA CISA SOUNDS ALARM OVER CRITICAL MICROSOFT SECURITY FLAW UNDER ACTIVE EXPLOITATION, URGES IMMEDIATE PATCHING AMID RISKS OF DATA THEFT AND SERVICE DISRUPTIONS",
+   "summary": "$MFST \"critical\" security flaw from CISA CISA SOUNDS ALARM OVER CRITICAL MICROSOFT SECURITY FLAW UNDER ACTIVE EXPLOITATION, URGES IMMEDIATE PATCHING AMID RISKS OF DATA THEFT AND SERVICE DISRUPTIONS",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2131066874582515812#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-10T16:41:50Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "39522fd5df561336",
+   "title": "10年前投资于Alphabet的$1,000如今价值几何",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007065254?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:40:14Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d0c5f8261150ff00",
+   "title": "VW Delays Decision on $4 Billion Audi US Plant for Further Talks",
+   "summary": "Volkswagen AG postponed a decision on a roughly $4 billion Audi factory in the US, saying further talks are planned before a final call ahead of Christmas.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/vw-delays-decision-on-4-billion-audi-us-plant-for-further-talks",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:38:04Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "97e53dd6cd2286b3",
+   "title": "JPMorgan Leads $335 Million Loan for New Grand Cayman Resort",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWdNdFZQazZ4LXJZRE9EdjR5bVp0N3JZdmFpSEJWS0xNeEZ6ZDFZZHZhR1k4VU5RTEM1VDZyUU9SLUFmQXhFdDhxUGMxQU1xa1MtTFVLNEdRWU5EdUxfQ1ZKc1lhYkctbHRNcndJWkxKbVpickxfQkh3eFdQSHN3bWIxZDB5OFczQmRKaTgzSEtKMnpXcXcwWGp1ZEdzVTY1aXFrQUZhcUttQ0tJUndXUUh6VHduYUVkRTU3R2QySzFxbGM?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:38:02Z",
+   "tickers": [
+    "JPM"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "d77634c0faa98d78",
+   "title": "英伟达 在延迟提交的10——Q文件当中首次披露收到美国大陪审团传票",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007065005?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:35:28Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6229a8d04a55431a",
+   "title": "Texas SBOE approves 95 Percent Group's 95 Phonics Core Program, Texas Edition",
+   "summary": "Evidence-based K-3 phonics program strengthens foundational literacy instruction, student outcomes with Texas-aligned resources, English learner support, assessment LINCOLNSHIRE, Ill., Dec. 10, 2026 /PRNewswire/ -- The Texas State Board of Education (SBOE) has approved the Texas edition...",
+   "link": "https://www.prnewswire.com/news-releases/texas-sboe-approves-95-percent-groups-95-phonics-core-program-texas-edition-302963661.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T16:33:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "9cbf57862d16b9b8",
+   "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+   "summary": "Caterpillar Inc. shares tumbled Thursday after a data center developer paused construction on a West Virginia project, raising fresh doubts about the durability of the artificial intelligence spending boom that helped propel industrial stocks to highs earlier this year.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:32:16Z",
+   "tickers": [
+    "CAT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6caf28ca8367595d",
+   "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHZsN2NnRXQ2ellRS2Q5cWFfdDR0VjVxQ1RWaDJmVTFWQUJxZHp5b3VxYm1jOF9tTkRaOVlTUEYyMFlMS1ExMTdfeGp5S2tETVBoUEV3WUdjblNzZ1pSc3JHZHdtZGtXMFBzZEEtUlFKR1QySWxfNkxldm9OeHhTMF9wTWlGRWpyanFsc0d3by1zSkgyR0xSeGIzb2s1alI0NFV5alJhcFh0amszcndTZkZn?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:32:16Z",
+   "tickers": [
+    "CAT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "6863d7365ac566ac",
+   "title": "博通 公布强劲第四季度业绩，预计第一季度人工智能收入将增长逾200%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007064868?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:31:14Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1410db80ce299822",
+   "title": "TaxValet Publishes Shopify Sales Tax Filing Guide and Tracker",
+   "summary": "BOULDER, Colo., Dec. 10, 2026 /PRNewswire/ -- Shopify is ending its automated sales tax filing service, leaving merchants to figure out how to handle their next returns. To help businesses prepare, TaxValet has created a guide with a free downloadable filing tracker and checklist, key...",
+   "link": "https://www.prnewswire.com/news-releases/taxvalet-publishes-shopify-sales-tax-filing-guide-and-tracker-302963515.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T16:30:00Z",
+   "tickers": [
+    "SHOP"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8a405edfc63fdf73",
+   "title": "Meta 首席AI官：Muse Ember 1.1模型上线仅两天便升至OpenRouter模型排行榜第二位",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007064514?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:28:48Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1002dbc1a8917d2a",
+   "title": "Nvidia filing calms investor fears over restatement, but worries linger",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdlc2NTdfVDlLcUQ2SERrLXVVbnh4WlV2Z0hERHhyazJnbFRqNUxKVTlSaTR3R19WNC11c2t0bXhFQzZveFZ2dndUZlRGeGs2LXRpeF9aZng4aUhnbUxiajhhQnFmODBOQ01wajRiWTNJb2V1ejhpT1RLMXl6cVludkhBZlladXQzR1VrNzNxZC1hRVhCbll1d2ljdFFLSjF3ZE9LemoyRHR5OHgzRHF1eg?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:24:34Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "incident"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "bdb80f094b083c5a",
+   "title": "Flash Herd: Five Takeaways From the Nvidia Filing -- WSJ",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007064371?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:22:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "80e04e81cb73af91",
+   "title": "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHljZlZlQkNwZ2R3RmFtckphaUlHT1JjOU94U2k0U3BsemVKTVFQX29sR1ZBbVZ5UldRc2NJOVp6bTI5ZEV6M2pqTU9wM0haaWVjZDVxYlpjTzcwNFRQalpEcVlRMGdqYzJZODJEaEpROElTQ0laQ2xiVURZRnNMdHhiZGVZYkNvenZ6a1RsX0k0ajVDWlFiRnFkdGI3blZFSmd5N2Y3ZDB0Q0laTGFwQ3JRRlNGTXpiZmZqeW9KRjRNdw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:16:25Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "9b2524b5ef33a20b",
+   "title": "亚马逊 携手埃里克・施密特旗下相对论太空公司，发射下一代互联网卫星",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007063892?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T16:15:47Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "229872704acd5a6e",
+   "title": "Meta looks to small businesses at it tries to make money on AI agent Muse",
+   "summary": "Meta announced an expansion of Muse’s features to help small business owners with daily operations.",
+   "link": "https://www.semafor.com/article/12/10/2026/meta-looks-to-small-businesses-at-it-plans-monetization-of-ai-agent-muse",
+   "source": "Semafor",
+   "tier": 2,
+   "published_utc": "2026-12-10T16:13:28Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8c3609f779f10ed6",
+   "title": "$CUBI SCOOP: CUSTOMERS BANK HIT BY PAYMENT DISRUPTIONS AS FINZLY OUTAGE CAUSES DELAYED OR FAILED TRANSACTIONS; VENDOR SUFFERED OCTOBER CYBERATTACK — JASON MIKULA",
+   "summary": "$CUBI SCOOP: CUSTOMERS BANK HIT BY PAYMENT DISRUPTIONS AS FINZLY OUTAGE CAUSES DELAYED OR FAILED TRANSACTIONS; VENDOR SUFFERED OCTOBER CYBERATTACK — JASON MIKULA Jason Mikula (@mikulaja) 🚨SCOOP: outage at tech vendor finzly is resulting in delayed or failed payments at numerous banks & crypto exchanges, including Customers Bank, Coinbase & Mercury: This October, technology service provider Finzly, which numerous banks, crypto exchanges, and other third parties use to connect to payment rails operated by the Federal Reserve, The Clearing House, and Swift, was hit by a ransomware attack. In that data breach, passwords, keys and firewall settings for the link Finzly's clients use to reach the Fed were compromised. At the time, a Fed spokesperson said the Fed's payment services were not affect",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2131059593652642237#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-10T16:12:54Z",
+   "tickers": [
+    "COIN"
+   ],
+   "cats": [
+    "incident",
+    "scoop"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d7f3992252d0a4e1",
+   "title": "Amazon books at least 28 rocket launches with Relativity Space",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3p5TzVMS1FFZVhvYVVXSXFDczhERDB5ZzNMdUIyM29tYjExdUIzMlJYLXR6YTRYZVVXSTVvVlRic2QzSDFyejVrcjZqWXZxUlNWb3JmaFpmQUxpNWJHQjFZRnNzb2FteFNQT3FZanRscFZObW9mYi1FTTU0RkhodnZvOU1XQWpuQ211MVVpMHNpSmVtelFBMlNoWHRwb01LYzM3a3djdE9XdVhpM3pOSFJNWGE4dw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:07:36Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "87b7a9f51a187450",
+   "title": "Europe’s Jet Fuel Market Is Suddenly Looking Oversupplied",
+   "summary": "Europe’s jet fuel market is showing signs of oversupply, a striking turnaround from the fears of shortages sparked by the Iran war earlier this year.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/europe-jet-fuel-flips-into-bearish-contango-on-strong-supplies",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:07:21Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1a77bc4c48086326",
+   "title": "BBC License Fee Debate Risks Overshadowing Burnham’s Agenda",
+   "summary": "The dispute over a potential “Netflix tax” is a growing headache for the prime minister.",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-10/bbc-license-fee-debate-risks-overshadowing-burnham-s-agenda",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:05:16Z",
+   "tickers": [
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d619e569d6654bea",
+   "title": "US Senate panel clears Trump EEOC pick criticized for work at DOJ",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdUY5amxQdTJPUXBrSFhod21mV1hfTTdYaTFscnhqZkI2RC1ybTlYQ1Z2ZXRDVmdqS2hoMTdXRlNDa0Rha2t3SWxpWGt6Vk5MdGE4R0doUE1qYnBuOEQ1ZFJibElva3FsTHdoOExqTnRTSUJmTm1kckMzYjMyWVJaRkpiVzdNWWRreGdOMVRHa3hzejl4bkFNWVQ5YVh0Ql9LUThpZmdKSTVlZ2RNZHQ3Ug?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:02:25Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "2814118c402919ae",
+   "title": "EXCLUSIVE: India backs down from SIM-binding rule for WhatsApp and others after industry pushback",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:02:03Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "208553f271aa54fb",
+   "title": "New York set to pass Amazon delivery worker bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlZDNFI1NDdKcTZ6cWRrYnhFLVpBVEx0WUZqNkZ4aFRnRE9lOHNhQ1FTc3Z6dnlCbXFHOXhpLTJOS1FJUVBkbzNCeXdkZThwc1pBUmdoandZTS1EVVVlNDhhQURueHdiQ18wX3VaRzZGZUhIbXBic0hGSUx6Y2MyWDlGQ3A2MlJaRlREOUxDTVpBMGlBdEJXWEVQQUswSVJIamtxUDdrZml4Zw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:01:20Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "b9e5b99bfd5ae2c7",
+   "title": "AI and Cybersecurity: Why Cyberattacks Are Getting Harder to Stop",
+   "summary": "A wave of cyberattacks against companies such as DoorDash Inc. and Perplexity AI Inc. in early December renewed concerns about artificial intelligence increasing the scale and sophistication of such threats around the world.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/ai-and-cybersecurity-why-cyberattacks-are-getting-harder-to-stop",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:00:13Z",
+   "tickers": [
+    "DASH"
+   ],
+   "cats": [
+    "incident"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ef0d13deee8a7913",
+   "title": "The Toughest Job in Tech: Nvidia’s Compliance Chief",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhUVGFBQzZ5eTBFbTNFb1FqczlLTU1pbDN3S29KR1JSSE5BeEctTVJtdEh3dEJDMWxtYlZTT1Q0MXhPeFpTMUtzLVhvbzJncXhSbG1nd0t5S1R0RlVMTXMzMVVHNmhKaE9tWlg0VTVfN2dIc09sNWtnSXVyelhLT0FTSF8tVmNabEVDaklEOG9UYW9OMkNxSGhTUTJjNW1IRWhJQmtDRGM0Q1U?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:00:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "bc6ab9a2d9263c29",
+   "title": "YouTube Enters Audiobook Market to Take on Spotify, Amazon",
+   "summary": "Alphabet Inc.’s YouTube is formally entering the audiobook business in a bid to compete more directly with Spotify Technology SA and Amazon.com Inc.’s Audible.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:00:00Z",
+   "tickers": [
+    "AMZN",
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f57714027e6399c4",
+   "title": "Amazon Buys 70 Launches From Relativity Space for Leo Satellites",
+   "summary": "Amazon.com Inc. has signed a new deal for at least 70 launches of Relativity Space Inc.’s Terran R rocket, the second massive launch agreement signed by the tech giant this month in its bid to ramp up its satellite network to compete with SpaceX’s Starlink.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-buys-70-launches-from-relativity-space-for-leo-satellites",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:59:46Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "089adec6e913cdbc",
+   "title": "Chinese executive charged in US Nvidia chip case says company operating normally",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:58:30Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "82a435e546fabff3",
+   "title": "Meta adds 7 connectors for Muse for small business. $META",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888913/Meta-adds-7-connectors-for-Muse-for-small-business-META.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:58:20Z",
+   "tickers": [
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "32923b4dca5bb563",
+   "title": "标普500指数下跌1.16%，受美联储前景拖累； 博通 无视AI资金担忧",
+   "summary": "",
+   "link": "https://www.investingcube.com/indices/sp-500-falls-1-16-as-fed-outlook-weighs-broadcom-defies-ai-funding-fears/?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:58:04Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "26c134e77a13f91a",
+   "title": "美银称， 博通 有望以极具吸引力的估值提升其在人工智能领域的市场份额",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007062465?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:55:15Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "437124bc946ab6a2",
+   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:54:44Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "e816959231bc709b",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-10T15:54:28Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "75d2602eab8c3979",
+   "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health",
+   "summary": "Board Determines Proposal Substantially Undervalues Vanda Board Approves Adoption of Limited Duration Stockholder Rights Plan WASHINGTON, Dec. 10, 2026 /PRNewswire/ -- Vanda Pharmaceuticals Inc. (\"Vanda\" or the \"Company\") (NASDAQ: VNDA) today announced that its Board of Directors (the...",
+   "link": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-rejects-unsolicited-acquisition-proposal-from-bausch-health-302963597.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T15:51:00Z",
+   "tickers": [
+    "VNDA"
+   ],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "13d9b071e29a0440",
+   "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0ZyZFJEM2dGY3RWRHhLRFQ4LVdmR1VzMUktbUt6dnhCNktFOHd1NnJBazFweE9zeGN0cHJBRElDY3JyWTlkYlBpUWhSdzFkZmUwaUVabXZsRWxjTWNPYi1VbTdwM01DZ2dRYnN1R3ZQbDROMjRvaC1SaHQ5cllWTTVQaVJkNElKVkQ1MGhrak15cF80RldKQQ?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:51:00Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "267e40fa0bb1a2bb",
+   "title": "Caterpillar, NVIDIA Corp. Share Losses Contribute To Dow's 850-Point Drop",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007061744?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:48:00Z",
+   "tickers": [
+    "CAT",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "257a5ee31a915db0",
+   "title": "MY DR NOW Opens in Central Tucson With a Family Doctor You Know and Can See Today",
+   "summary": "TUCSON, Ariz., Dec. 10, 2026 /PRNewswire/ -- Too often, families have to choose between the doctor who knows them and a doctor who can see them today. MY DR NOW opened its new clinic at Campbell and Glenn in central Tucson at 8 a.m. Thursday so they don't have to, with a family doctor...",
+   "link": "https://www.prnewswire.com/news-releases/my-dr-now-opens-in-central-tucson-with-a-family-doctor-you-know-and-can-see-today-302963065.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T15:46:00Z",
+   "tickers": [
+    "NOW"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "547c2a9819b0ec14",
+   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:45:52Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "f5df7eecc5a7c40b",
+   "title": "John McGuire再次增持美光科技头寸，买入价值高达$15,000的 MU 股票",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007061624?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:45:15Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8d5b8fd61acc2a37",
+   "title": "EXCLUSIVE: Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd2hrTlc5N1ppVFJ2MDhmUDVyZTJsanpYeDc2a1Z1ZmRtVlhLV21jU2tCYm9BWG1HaDkzQktwUnAzang1QUd5RnpIbnZUV1Rra2NocFd2bVNDaDlIRkQ5S0hWcTZwOWlLdUhZV25mUkNDZFBIWFJEdGQ4WE11X1BaUW9laXgzdktiZV9VeGZjOFozMVV2eHlmbzY5Y1Q1bDlMcVJ1ZmZHVVBSWDRVcFV5NGdEbzdSSzhwQ3B6aUV5OVExLXhuNjBPYU80OEZ0QQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:41:57Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "scoop"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "b9597958b24fe896",
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+   "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-10T15:41:20Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4d15176830289c56",
+   "title": "15年前投资于 博通 的$1,000如今价值几何",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007061142?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:40:12Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f50f8be6db1d0c9d",
+   "title": "Big US Bank Stocks Head for Bear Market as Fed Hikes Loom",
+   "summary": "Shares of large US lenders were on track to enter their first bear market since April 2025’s tariff selloff after a report showing a slight easing in inflation failed to alter expectations for further Federal Reserve interest-rate hikes and tighter financial conditions.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/big-us-bank-stocks-on-track-for-bear-market-after-cpi-fed-hike",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:39:03Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "653a1057eae8d03d",
+   "title": "Hassett: Will get briefing on US Labor Dept cyberattack reports. Need to move as fast as possible to post-quantum security.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888887/Hassett-Will-get-briefing-on-US-Labor-Dept-cyberattack-reports-Need-to-move-as-fast-as-possible-to-post-quantum-security.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:37:56Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2b1e7e5ec0168e1f",
+   "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+   "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+   "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-10T15:37:31Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a73417b3fc39305e",
+   "title": "$LION EXCLUSIVE-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say - Reuters",
+   "summary": "$LION EXCLUSIVE-Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say - Reuters",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2131050524485001618#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-10T15:36:52Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "scoop"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "73ffadb53dcb4fe6",
+   "title": "Germany approves renewable energy reform package",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpiQngzbE5VZzBRY2t4TXpLcmFYZnBGc2JGLVVNLWt1cGlhaE1fYVN0T1ptYksta19rQ3EwQWw4T21mV3J1X2t3R3E2VUM4MUZiekNlSUJ3X1JmMTk0QzdyS1RkSS1fMFQ0M2pRQ1ZqM2dXa3NLSWo0ZWIyVzFGLVRBR3JTSjRfU3NfOFF2UEkzZWMzVmtUcjF4Y1laNGQ5Rmc?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:35:18Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "7df10a63e402b1ac",
+   "title": "CPSC Posts New Product Recalls and Product Safety Warnings to its Web Site",
+   "summary": "WASHINGTON, Dec. 10, 2026 /PRNewswire/ -- The CPSC announces today the following product recalls and product safety warnings are posted and can be viewed at www.cpsc.gov. Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards |...",
+   "link": "https://www.prnewswire.com/news-releases/cpsc-posts-new-product-recalls-and-product-safety-warnings-to-its-web-site-302963574.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T15:34:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "baad33bc73664ac3",
+   "title": "中电港(001287.SZ)：已与 AMD 等国际头部芯片品牌建立长期合作关系",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007060430?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:31:46Z",
+   "tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ed00608d7af1cb22",
+   "title": "IBM showcases scale of its quantum business, projects annual revenue potential of $30 billion within a decade. $IBM",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888874/IBM-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-IBM.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:30:37Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "385e7c1768c5f388",
+   "title": "Negative Pressure Wound Therapy Market worth $3.90 billion by 2031 - Exclusive Report by MarketsandMarkets™",
+   "summary": "DELRAY BEACH, Fla., Dec. 10, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the NPWT/Negative Pressure Wound Therapy Market is projected to reach USD 3.90 billion by 2031 from USD 2.83 billion in 2026, at a CAGR of 6.6% during the forecast period. Browse 300 market data Tables and...",
+   "link": "https://www.prnewswire.com/news-releases/negative-pressure-wound-therapy-market-worth-3-90-billion-by-2031---exclusive-report-by-marketsandmarkets-302963237.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T15:30:00Z",
+   "tickers": [],
+   "cats": [
+    "deal",
+    "scoop"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1336ebfb1f179d93",
+   "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
+   "summary": "Designed by the firm of British architect Norman Foster, the tower is set to be the 2.0 version of the bank’s shiny new Manhattan headquarters.",
+   "link": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:29:00Z",
+   "tickers": [
+    "JPM"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c12931e9c3fefaa",
+   "title": "Broadcom Price Target Maintained With a $400.00/Share by DA Davidson",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007059859?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:29:00Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "ce5491be48a37337",
+   "title": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
+   "summary": "OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.",
+   "link": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:28:00Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "eaed84298947dcff",
+   "title": "Exclusive | After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2NXNTNvd2VmcEphcUdBb00wRDZSb2U4RWFLZFFmZ29tMUJxbW5uMjI5STJmWVdkYWdhQnllZ0sybk1GZndpU0JGc3dNOGZMUDR6WkJGSGdPVWpwdUVJR0hnRWRBdVpfRnZXd3JJVHpycXd3OVJUa29kck0wMlpPa3VfRnJPSVRBa21jdjlCajhtVzZzTTRLQUY4QXVjblFqR21IVE5rRVdWSUp4cEVGNlNPM3ZZTW9INnc?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:28:00Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "c435ebb7e268bea9",
+   "title": "美股异动｜10-Q季报披露多项风险， 英伟达 跌近4%，市值蒸发超1200亿美元",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007059834?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:27:56Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b7bbebf7fef9b15e",
+   "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+   "summary": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
+   "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:24:23Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6fd9f8f9380d7d54",
+   "title": "马修斯国际与 特斯拉 就干电池电极法律纠纷达成和解",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007059355?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:20:18Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6abbfaa12f4f58a3",
+   "title": "英特尔 先进封装路线图公开，9倍光罩尺寸率先量产，已完成HBM三巨头认证",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007059805?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:15:10Z",
+   "tickers": [
+    "INTC"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d9bc1ba075f191bc",
+   "title": "Merger and Acquisition Breaking News and Press Releases",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xTHYxVWo0VFk3Tnh6MDRHOWxUaF9vM1ZHQ0ttcTFpUTBPRi1sX2Q3MDhWdGV0QnJ5aHNMOUh5SVhxMDR2MUxiUzdiTTl3dGVYQXN6amptanFpbmpVYTN4MDVmamlESUR6S05VVUwxb2pEUQ?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-10T15:15:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "f698ffb607d7204a",
+   "title": "Bristol Myers to Buy Halia Therapeutics for $1.8 Billion",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDNlcUJZOUVDdVdFaTlkNnBZNWJpMlF6dlFwbHJKNy1EQVVWTlhWUjRuM0d3TW5KYmhnOTZwUUhkam9CMHJXYmhMWHFTblVsenJQMTlycldwLUJDM2VnY09QT0lHYzV3VWVMRkE1aXJmU1pWQnJuV245LVF3cTI0Njd1Ulk1UVROWG05eGFtQjZHSzl4YmxHNm9JbFRVYlU?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:15:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "cf2efcb2178b28d9",
+   "title": "HSBC cuts target price for Broadcom to $500 from $560. $AVGO",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888838/HSBC-cuts-target-price-for-Broadcom-to-500-from-560-AVGO.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:13:08Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7491f526cd46185f",
+   "title": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFFUX2g3S0wxUkRiSC1ZWjhMU3lCR0FlSWVFd3hSMV96TS1uQzZNcnRWR3FaaTV5TEpfRE5iVmhkVW1aQTZocUl5R2N4c2FGNl9aeUVtS0pqNWNrTk1DQUJCYW5yRUJLc0JiZHJLSHZNNmI5dmh3TkNkOXB1dVpGcUhLQ05PVXRBZjVRSWl3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:12:49Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "706b2bd54ed6a9e3",
+   "title": "Hugging Face: Training next Olmo with Google cloud TPUs. $GOOGL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888836/Hugging-Face-Training-next-Olmo-with-Google-cloud-TPUs-GOOGL.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:10:59Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "11c70a30fa350633",
+   "title": "谷歌联手三星推出AI智能眼镜，正面挑战 Meta ，摄像头隐私争议难消",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007058159?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:10:53Z",
+   "tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "383bc0270a4ba2c3",
+   "title": "博通第四财季 AI 半导体收入达 223 亿美元",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，博通公布 2026 财年第四季度营收达 354.4 亿美元，同比增长 97%；净利润为 157.2 亿美元，同比增长 85%；非 GAAP 摊薄后每股收益为 3.91 美元，同比增长 101%。 其中，AI 半导体收入达 223 亿美元，同比增长 245%。博通预计 2027 财年第一季度营收约 387 亿美元，同比增长 100%，AI 半导体收入预计达到 260 亿美元。此外，公司宣布将季度股息提高 11% 至每股 0.72 美元，并批准最高 200 亿美元的股票回购计划。",
+   "link": "https://www.techflowpost.com/newsletter/149280/broadcom-q4-ai-semiconductor-revenue-22-3-billion",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-10T15:08:38Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "aa7327eb337cb97f",
+   "title": "AI投资回报成市场关注焦点！大摩仍看好美股互联网板块 谷歌(GOOGL.US)、 亚马逊 ( AMZN .US)市盈率较过去一年均值折让超25%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007060767?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:06:54Z",
+   "tickers": [
+    "AMZN",
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "966e72f8666991fa",
+   "title": "“ 亚马逊 携手Eric Schmidt的Relativity Space发射下一代互联网卫星”——CNBC",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007059175?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:05:36Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d6ec94aacb42af6a",
+   "title": "Amazon: Amazon Leo has signed a new agreement with relativity space to secure 70+ launches on its reusable, heavy-lift Terran R rocket. $AMZN",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888832/Amazon-Amazon-Leo-has-signed-a-new-agreement-with-relativity-space-to-secure-70-launches-on-its-reusable-heavy-lift-Terran-R-rocket-AMZN.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:05:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d2f4c987a85e708b",
+   "title": "美股异动 | 存储板块盘初走高 美光科技( MU .US)涨超5%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007057768?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:03:21Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "67c2b2c3d9139be8",
+   "title": "Goldman Sachs hits green finance target four years early, eyes $1 trillion",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUEJ1UW5LWlN4QTBBS2hHa1c5UERIUmtVUjY5YlpWQmNXX01ZcGlpUTk0VWlobm1HT3BoM1RNY1lNbGVsMGpITk54elZwM24wWVdtaFNMYms5NGVJX0xGTG04QkMyYmlicGg1Y0I1cTk4QXZVNzVFYkRZdndNVXg4ZjlvWk80Y09qRjZMVUlneXhnX09HcG85eWNqQ0FVVGRsLVB0bTBUNjFjTEYzNzdCWXFxcGtyaE53NDNNX2JvU0NHS0U?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T15:02:49Z",
+   "tickers": [
+    "GS"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "b8b1cbfd1f659e61",
+   "title": "苹果 第四季度财报发布后空头持仓上升",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007057020?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T15:00:15Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "cats": [],
+   "score": -3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2458e912e7b105cb",
+   "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+   "summary": "Amazon has looked to diversify its rocket partners as it races to spin up its Starlink competitor amid an industry-wide launch capacity crunch.",
+   "link": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-10T15:00:01Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6b668914d3aee558",
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "source": "SEC",
+   "tier": 0,
+   "published_utc": "2026-12-10T14:57:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a5ff8997e6bcc0cc",
+   "title": "Siemens Finalizes Healthineers Spinoff Plan With Tech in Focus",
+   "summary": "Siemens AG finalized plans to reduce its stake in Siemens Healthineers AG to pursue growth in software and freeing up the company to look for more acquisitions.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/siemens-finalizes-healthineers-spinoff-plan-with-tech-in-focus",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T14:56:27Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "63c361b0791a9fca",
+   "title": "Abu Dhabi prediction market platform eyes US, Europe expansion",
+   "summary": "Predictstreet expects regulatory approvals in the first half of 2027 and will look to open offices in New York and Athens, Dimitrios Psarrakis told Semafor’s The Next 3 Billion.",
+   "link": "https://www.semafor.com/article/12/10/2026/abu-dhabi-based-prediction-market-predictstreet-looks-west",
+   "source": "Semafor",
+   "tier": 2,
+   "published_utc": "2026-12-10T14:48:59Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d213f6632b7be666",
+   "title": "Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks",
+   "summary": "The parent of Sobeys, Safeway and FreshCo pointed to softer consumer confidence, energy-market swings and continuing transportation, supply-chain and labor cost pressures as widening the range of potential financial outcomes for the year.",
+   "link": "https://www.wsj.com/business/retail/empire-pulls-profit-outlook-amid-economic-volatility-tariff-risks-2c75949a?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T14:46:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e3c74935054f1d7e",
+   "title": "美股开盘三大股指集体低开，Adobe 低开 5.12%",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，据 Bitget 数据，美股开盘三大股指集体低开：道琼斯工业指数低开 0.78%，标普 500 指数低开 1.00%，纳斯达克 100 指数低开 1.18%。 七巨头多数低开，其中 Meta 高开 0.87%，特斯拉高开 0.09%，微软低开 1.03%，谷歌 A 低开 1.05%，亚马逊低开 1.09%，苹果低开 1.17%，英伟达低开 1.52%。 加密概念股方面，Circle（CRCL）低开 1.39%，Coinbase（COIN）低开 2.55%，Strategy（MSTR）低开 3.44%。 板块方面，半导体板块低开 1.80%，领跌主要行业；公用事业板块低开 0.36%，跌幅相对较小。跳空超过 5% 的知名个股中，Adobe 低开 5.12%，此前其公布的 2027 财年营收指引中值低于市场预期；Ciena（CIEN）低开 5.20%。整体看，三大股指集体低开，加密概念股跌幅更深，七巨头中仅 Meta 和特斯拉小幅高开。",
+   "link": "https://www.techflowpost.com/newsletter/149276/us-stocks-open-lower-three-major-indices-adobe-down-5-12",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-10T14:38:57Z",
+   "tickers": [
+    "AAPL",
+    "ADBE",
+    "AMZN",
+    "COIN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "MSTR",
+    "NVDA",
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "abfa4fd6d40c2b20",
+   "title": "纳德拉支持一家与微软智能体控制工具竞争的初创公司",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，据 The Information 报道，微软 CEO 萨蒂亚·纳德拉支持一家初创公司，该公司与微软自身的智能体控制工具形成竞争。",
+   "link": "https://www.techflowpost.com/newsletter/149275/nadella-backs-startup-competing-with-microsoft-ai-agent-control-tool",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-10T14:35:43Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "535cdae73394c0da",
+   "title": "DOJ wants to rewrite LGBTQ prison rape standards. Here's what's at stake",
+   "summary": "The Justice Department has proposed sweeping changes to national prison rape prevention standards that would roll back several protections for LGBTQ+ people in custody . Why it matters: LGBTQ+ people face disproportionately high rates of sexual abuse behind bars. What's inside: The proposal would overhaul Obama-era standards established in 2012 under the Prison Rape Elimination Act (PREA) of 2003. Transgender women could no longer be housed in women's prisons, nor transgender men in men's prisons. Transgender and intersex people would no longer be guaranteed the option of showering separately. Correctional officials would not be required to consider whether someone was LGBTQ+ when assessing their vulnerability to sexual abuse or reviewing what motivated an assault. Catch up quick: The DOJ ",
+   "link": "https://www.axios.com/2026/12/10/trump-justice-department-prison-protections-lgbtq",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-10T14:31:01Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "d2cfef0c22aeefaa",
+   "title": "Meta Platforms与Alphabet、Reddit及互动媒体与服务行业其他公司的对比",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007053635?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:30:33Z",
+   "tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "043b8fca93d2b4f1",
+   "title": "汇丰遭黑客勒索，约 59.3 万条贷款申请数据被威胁公开，银行已启动调查",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，据财新报道，黑客组织“N0n”于 12 月 9 日将汇丰控股列入暗网勒索名单，声称掌握其美国个人贷款业务约 286GB 数据，涉及约 59.3 万条客户贷款申请记录，并威胁于 12 月 14 日公开相关资料。 据称，数据包含客户银行账户、身份验证状态及合作机构客户识别信息等敏感内容。汇丰发言人回应称，已注意到这一未经证实的网络威胁，正在展开调查。 网络安全机构指出，“N0n”公布的名单还涉及巴克莱银行、渣打银行及益博睿等共 41 家英国机构，相关数据可能来自第三方服务商。目前尚无证据确认汇丰自身系统遭入侵，所谓数据泄露的真实性及范围仍有待核实。",
+   "link": "https://www.techflowpost.com/newsletter/149272/hsbc-hacker-ransom-593k-loan-data-threat-investigation",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-10T14:29:44Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "552ee2ac9f81bb1b",
+   "title": "特朗普：支持黄仁勋总是有限度的",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，美国总统特朗普谈及英伟达 CEO 黄仁勋时表示，支持总是有限度的。",
+   "link": "https://www.techflowpost.com/newsletter/149271/trump-support-for-jensen-huang-always-limited",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-10T14:27:06Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "172666e3f70b91f4",
+   "title": "谷歌AI眼镜登场，直面 Meta 竞争。它值得买吗？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007055521?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:26:00Z",
+   "tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4f6d847cbe449ca4",
+   "title": "UnitedHealth Bets on AI to Reshape Litigation",
+   "summary": "Plus, the $12 trillion AI shift",
+   "link": "https://www.wsj.com/cio-journal/unitedhealth-bets-on-ai-to-reshape-litigation-4f4748a6?mod=rss_Technology",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T14:24:00Z",
+   "tickers": [
+    "UNH"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "dd0d38beba1fd0ce",
+   "title": "Trump on NVIDIA's Huang: There are always limits on support.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888753/Trump-on-NVIDIAs-Huang-There-are-always-limits-on-support.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:22:50Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "dbda178414ce1046",
+   "title": "亚马逊首席执行官称，随着亚马逊芯片在成本效率方面超越Blackwell， 英伟达 的软件护城河正在侵蚀",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007053037?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:22:42Z",
+   "tickers": [
+    "AMZN",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a32ce56d0c1ebf67",
+   "title": "Matthews International Shares Gain on Agreement With Tesla to Resolve Legal Fight",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007051948?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:12:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "4be937eb0f3c93b2",
+   "title": "报道：Zohran Mamdani的《 亚马逊 配送法案》在与纽约市议会议长达成协议后，定于12月17日投票，即将获得通过",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007051445?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:09:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "18e84899204a04f9",
+   "title": "谷歌三星联手入局 Meta 智能眼镜迎来强敌",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007051292?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:07:31Z",
+   "tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f3ccc4756c8df753",
+   "title": "Lockheed Martin and OpenAI expand collaboration to accelerate productivity and support national security.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888731/Lockheed-Martin-and-OpenAI-expand-collaboration-to-accelerate-productivity-and-support-national-security.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:07:29Z",
+   "tickers": [
+    "LMT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8d2ea9c79da0dfe8",
+   "title": "AI热潮撞上融资墙： 英伟达 造得出芯片，造不出钱",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007051280?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:07:02Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "05aeac41f8e2f5a4",
+   "title": "AMD 股价周四下跌：发生了什么？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007051212?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:05:49Z",
+   "tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "568ddf5ae74fc223",
+   "title": "Google launches intelligent eyewear; for sale now.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888730/Google-launches-intelligent-eyewear-for-sale-now.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T14:04:55Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "868f0db84a89e6ac",
+   "title": "PANW 8-K: 高管/董事变动 | 8-K - Palo Alto Networks Inc (0001327567) (Filer)",
+   "summary": "Filed: 2026-12-10 AccNo: 0001193125-26-492721 Size: 159 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 5.07: Submission of Matters to a Vote of Security Holders Item 9.01: Financial Statements and Exhibits",
+   "link": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm",
+   "source": "SEC",
+   "tier": 0,
+   "published_utc": "2026-12-10T14:00:06Z",
+   "tickers": [
+    "PANW"
+   ],
+   "cats": [],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": true
+  },
+  {
+   "id": "225bcd120a514545",
+   "title": "Bell Sells 15% Stake in NorthwesTel to Canadian Indigenous Group",
+   "summary": "BCE Inc.’s Bell Canada unit is selling a minority stake in a telecom company in Canada’s far north to an Indigenous consortium after ditching a previous plan to sell the whole business for as much as C$1 billion ($700 million).",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/bell-sells-15-stake-in-northwestel-to-canadian-indigenous-group",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-10T14:00:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "16aead3d16a061ff",
    "title": "As Congress Grills Nvidia's CEO, These -2-",
@@ -89,38 +1824,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "d16f0e8a9050756e",
-   "title": "Bausch Health Submits Bid to Buy Vanda Pharmaceuticals",
-   "summary": "Bausch Health has offered to acquire all of Vanda Pharmaceuticals’ outstanding shares for $7 apiece, as the company seeks a stronger footing in psychiatric medications.",
-   "link": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T13:39:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6e1a304a6fb1ed86",
-   "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-   "summary": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
-   "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-10T13:38:34Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -950,22 +2653,6 @@
    "sec_filing": false
   },
   {
-   "id": "80e04e81cb73af91",
-   "title": "Harley-Davidson's electric motorcycle unit LiveWire files for bankruptcy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHljZlZlQkNwZ2R3RmFtckphaUlHT1JjOU94U2k0U3BsemVKTVFQX29sR1ZBbVZ5UldRc2NJOVp6bTI5ZEV6M2pqTU9wM0haaWVjZDVxYlpjTzcwNFRQalpEcVlRMGdqYzJZODJEaEpROElTQ0laQ2xiVURZRnNMdHhiZGVZYkNvenZ6a1RsX0k0ajVDWlFiRnFkdGI3blZFSmd5N2Y3ZDB0Q0laTGFwQ3JRRlNGTXpiZmZqeW9KRjRNdw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T12:44:11Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "da280373d4fd8f1b",
    "title": "Senate eyes prediction market CEOs",
    "summary": "Sen. Richard Blumenthal, the incoming chairman of the Senate’s Permanent Subcommittee on Investigations, said he’s prepared to bring CEOs from Kalshi and Polymarket to testify under oath before Congress.",
@@ -1288,22 +2975,6 @@
    "sec_filing": false
   },
   {
-   "id": "d9bc1ba075f191bc",
-   "title": "Merger and Acquisition Breaking News and Press Releases",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xTHYxVWo0VFk3Tnh6MDRHOWxUaF9vM1ZHQ0ttcTFpUTBPRi1sX2Q3MDhWdGV0QnJ5aHNMOUh5SVhxMDR2MUxiUzdiTTl3dGVYQXN6amptanFpbmpVYTN4MDVmamlESUR6S05VVUwxb2pEUQ?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-10T12:11:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "c2fa027f31d0a981",
    "title": "Rogo hits $3.75 billion valuation on strong demand from Wall Street banks",
    "summary": "",
@@ -1333,22 +3004,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f698ffb607d7204a",
-   "title": "Bristol Myers to Buy Halia Therapeutics for $1.8 Billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDNlcUJZOUVDdVdFaTlkNnBZNWJpMlF6dlFwbHJKNy1EQVVWTlhWUjRuM0d3TW5KYmhnOTZwUUhkam9CMHJXYmhMWHFTblVsenJQMTlycldwLUJDM2VnY09QT0lHYzV3VWVMRkE1aXJmU1pWQnJuV245LVF3cTI0Njd1Ulk1UVROWG05eGFtQjZHSzl4YmxHNm9JbFRVYlU?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T12:09:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -1397,22 +3052,6 @@
    ],
    "score": 6,
    "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "b9597958b24fe896",
-   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-10T12:02:22Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -1956,7 +3595,7 @@
   },
   {
    "id": "007ce3356b495711",
-   "title": "’Tis the Season to Scoop Up Losing Stocks",
+   "title": "Time to Scoop Up Losing Stocks",
    "summary": "Plus, Nvidia’s buzzer beater",
    "link": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main",
    "source": "WSJ",
@@ -2256,22 +3895,6 @@
    "published_utc": "2026-12-10T11:03:23Z",
    "tickers": [
     "GM"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "089adec6e913cdbc",
-   "title": "Chinese executive charged in US Nvidia chip case says company operating normally",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQWJLS2RIQlZ6TldDNGhpR1lZaXU0c0dSdVo4dEkzU1dvS05uV0cxSnVVRVo4c1VySXY3bkIxaEs1ZlhxdldnZEVjMEJFd0Z4Uk5vVFJxdWptZkdfN2pWUTdQcWtKaGNmek5Kcm42Znd6R2NDakJ6RDVUS3RvUDV6dmQ4elhnMGZkS2xxcXh1S01HdXpPNHFCV3BHaHh0NGZNSzNfS2lyaWJHdEdYQms5aUI0cGtyLWFfTEV2RGh5UnE3QQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T11:02:32Z",
-   "tickers": [
-    "NVDA"
    ],
    "cats": [],
    "score": 4,
@@ -2745,22 +4368,6 @@
    "sec_filing": false
   },
   {
-   "id": "547c2a9819b0ec14",
-   "title": "Unemployment insurance websites down in several US states after suspected cyberattack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFZJNjQwWjE0V2lQYTkwenhISjNtdXNhSTkxc2dMRVdJYnd3SURQcDdzUUt4bEItN0RGN0tTOXZUejJsLU1lTVJ0NHZvdU9Lei1qdlhaYzV2VVF0OWs0MnhGYVBBeVViZTV5VEZlRmptZW5BbTdFSDNpVEwxQ3pWTFBCSUVRclZrczNLMUlLR25RQVRmYW92Y2hzbS0xZm0yNS1MMkpyUjlfWVBZUTcxSHh5U29rVXdyenVIbnJ5R1Y?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T10:42:23Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "8caa519bf7613133",
    "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
    "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next year, according to people with knowledge of the matter. If achieved, the valuation would represent a nearly threefold jump from just a couple of months ago, defying concerns about the ‌AI sector globally and in China, where listed tech companies’ valuations have tumbled amid...",
@@ -2855,38 +4462,6 @@
     "incident"
    ],
    "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "ce5491be48a37337",
-   "title": "After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
-   "summary": "OpenAI and the newly public Anthropic are teaming up with the city to unstick stalled development in a place where a shortage has sparked fierce bidding wars.",
-   "link": "https://www.wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?mod=rss_Technology",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T10:30:00Z",
-   "tickers": [],
-   "cats": [
-    "supply"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "eaed84298947dcff",
-   "title": "Exclusive | After Fueling a Rent Surge, AI Giants Put $200 Million Toward San Francisco Housing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2NXNTNvd2VmcEphcUdBb00wRDZSb2U4RWFLZFFmZ29tMUJxbW5uMjI5STJmWVdkYWdhQnllZ0sybk1GZndpU0JGc3dNOGZMUDR6WkJGSGdPVWpwdUVJR0hnRWRBdVpfRnZXd3JJVHpycXd3OVJUa29kck0wMlpPa3VfRnJPSVRBa21jdjlCajhtVzZzTTRLQUY4QXVjblFqR21IVE5rRVdWSUp4cEVGNlNPM3ZZTW9INnc?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T10:30:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -3439,22 +5014,6 @@
    "sec_filing": false
   },
   {
-   "id": "437124bc946ab6a2",
-   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T09:28:58Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "16972ee5c68341ce",
    "title": "Club Offers for Travel Enthusiasts in Germany",
    "summary": "BERLIN, Dec. 10, 2026 /PRNewswire/ -- Travelzoo® (NASDAQ: TZOO), the club for travel enthusiasts, announces five of many new Club Offers for Club Members in Germany. Rigorously vetted and negotiated for us travel enthusiasts: FROM €199 PP—CITY BREAK IN VIENNA WITH 4-STAR HOTEL & FLIGHTS...",
@@ -3483,22 +5042,6 @@
    ],
    "cats": [],
    "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "595a5c38cc92cd1c",
-   "title": "Oil services firm Constellation agrees merger with Foresea, eyeing US listing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQkRVQlVHV0JLemRIRmVHZFlIMUJ6cEloeVpJbURWZ29iaWhSdVhMXzROVnRhZEV4Tlk4Q2VHVG8tSlR4dkhhY1RVbUZLaGl1bUNzVDJRV2lsN2F6VUNYbDlZR0JyaDkxUnlMVFJFdmkxWUN5TS1WWldHczNMN0J5cm9nd0tObnlXTGotSXNtWnludmdpeC0yOFFncEszaXdYYlVPQU1WRzBsWnJOU2ZtOXc1OVhxVTc4WmRoSEIxSUdWeFpFMXZhckNfN2U?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T09:24:44Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -4377,7 +5920,7 @@
   },
   {
    "id": "31a5bf7e46b8cfd5",
-   "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
+   "title": "SpaceX’s Planned $50 Billion Data Center Advances in Arizona",
    "summary": "SpaceX cleared a key hurdle in its plans to build a $50 billion data center in Arizona after a local commission voted to allow the use of land during a highly contentious public hearing.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-10/spacex-clears-key-hurdle-toward-50-billion-arizona-data-center",
    "source": "BBG",
@@ -4567,22 +6110,6 @@
    "cats": [],
    "score": -2,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "208553f271aa54fb",
-   "title": "New York set to pass Amazon delivery worker bill",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlZDNFI1NDdKcTZ6cWRrYnhFLVpBVEx0WUZqNkZ4aFRnRE9lOHNhQ1FTc3Z6dnlCbXFHOXhpLTJOS1FJUVBkbzNCeXdkZThwc1pBUmdoandZTS1EVVVlNDhhQURueHdiQ18wX3VaRzZGZUhIbXBic0hGSUx6Y2MyWDlGQ3A2MlJaRlREOUxDTVpBMGlBdEJXWEVQQUswSVJIamtxUDdrZml4Zw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T06:58:50Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -5202,7 +6729,7 @@
   {
    "id": "2ab471c757d7e1bf",
    "title": "Binance rushes to plug IT gaps following $6 billion hack",
-   "summary": "Employees are no longer allowed to travel with their primary work laptops and have limited ability to download software, according to an employee.",
+   "summary": "The company is completely overhauling security, and limiting how much employees can do on their individual devices, following the breach.",
    "link": "https://www.semafor.com/article/12/09/2026/binance-rushes-to-plug-it-gaps-following-6-billion-hack",
    "source": "Semafor",
    "tier": 2,
@@ -5242,1146 +6769,6 @@
    "tickers": [],
    "cats": [
     "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "5e5b2af5ee88dfa0",
-   "title": "Silicon Labs and Antmicro Enable Virtual Hardware to Accelerate Software Development, Network Testing, and AI Agent Workflows",
-   "summary": "Virtual Hardware enabled for Silicon Labs Series 2 and Series 3 devices AUSTIN, Texas, Dec. 10, 2026 /PRNewswire/ -- Silicon Labs (NASDAQ: SLAB), the leading innovator in low-power wireless connectivity, today announced expanded development capabilities using Renode, the simulation...",
-   "link": "https://www.prnewswire.com/news-releases/silicon-labs-and-antmicro-enable-virtual-hardware-to-accelerate-software-development-network-testing-and-ai-agent-workflows-302962712.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-10T05:01:00Z",
-   "tickers": [
-    "SLAB"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "be7372cd298bc97d",
-   "title": "纽约市长与市议会就影响亚马逊配送业务的法案达成一致",
-   "summary": "深潮 TechFlow 消息，12 月 10 日，据《华尔街日报》报道，纽约市长 Mamdani 与市议会就一项可能改变亚马逊配送业务的法案达成一致。该法案预计下周进行最终表决。Mamdani 表示，这项立法将向全美传递一个信号。",
-   "link": "https://www.techflowpost.com/newsletter/149201/new-york-mayor-city-council-agreement-amazon-delivery-bill",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-10T05:00:38Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f7bc2bf7575fb963",
-   "title": "Drone swarm start-up Auterion triples valuation to $1.75bn",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSVJPbERJdGpaZUQzWGtGNHRwVVhFZ2hlaWQtT1RxZW9yWWpfQUZkTUE4M1NlM0hBLXd2Q1Ftbnh4OTRUZFpmY0NPQlBnZ2FkcVRsVF9hQTQ1WXB3YW5QU0JJemxIM1NVYWh1c0tCem5oRFJlcGZlbWo2bkVfLVN1dFM1WlY?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:00:37Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "23af5f095db9e80f",
-   "title": "Israel’s ‘Emergency’ Has More Faces Than Eisenkot Can Manage",
-   "summary": "Gadi Eisenkot, the former general who faces a Knesset vote today to approve his new government, carries the hopes of Israelis who voted in October to replace Prime Minister Benjamin Netanyahu. Whatever the outcome, his struggle to turn victory at the ballot box into a viable coalition — a task he recently described as a national “emergency” — does not bode well for the stability of his rule.",
-   "link": "https://www.bloomberg.com/opinion/articles/2026-12-10/israel-s-emergency-has-more-faces-than-eisenkot-can-manage",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:00:29Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d5320f7b3f2c797f",
-   "title": "Drone swarm start-up Auterion triples valuation to $1.75bn",
-   "summary": "US company, which raised $150mn from a Valor Equity-led funding round, plans to expand production and geographic footprint",
-   "link": "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:00:21Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4cc880465671b34c",
-   "title": "The London raider facing barbarians at its gate",
-   "summary": "Melrose Industries received its own £8.8bn takeover offer from a private equity consortium",
-   "link": "https://www.ft.com/content/88b6732c-942b-4ba9-8015-70a6141ed398?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:00:21Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7059834a76c138c9",
-   "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
-   "summary": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
-   "link": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:00:12Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "88d3f1008ea7b56d",
-   "title": "Exiled Bangladesh ex-minister claims loan signature was forged",
-   "summary": "Saifuzzaman Chowdhury fights bankruptcy proceedings amid Dhaka banks’ push to reclaim assets",
-   "link": "https://www.ft.com/content/09b42b23-c235-4ced-b352-9ab98762c31e?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:00:04Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "733d9d8b49380ee8",
-   "title": "英伟达 10-Q终于出炉！黄仁勋年薪降至1美元，逾千亿美元AI担保背后有何隐忧？",
-   "summary": "",
-   "link": "https://q.futunn.com/feed/117760246022148?futusource=news_search_searchnews",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:59:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "51252fd701665b6e",
-   "title": "SpiceJet Probed by Regulator, Asked to Refrain From New Bookings",
-   "summary": "India’s aviation regulator is probing aircraft maintenance at the cash-strapped SpiceJet Ltd. and has asked it to refrain from accepting new bookings, said people familiar with the matter, a move that threatens to complicate the budget carrier’s efforts to resume operations.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/spicejet-probed-by-regulator-asked-to-refrain-from-new-bookings",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:58:53Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "61b28641193c900d",
-   "title": "SpiceJet Probed by Regulator, Asked to Refrain From New Bookings",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2ZZU2ZvRUdIaGJyNkVFQnJxR1dQbnlXWW1yc2h3SE1lZUFNYXJJZGVjSjVhaXhsVGlQdUlqRlg5dWJydU9SeEY4VVRRbFpkWnBEUS1XVkRxZ2lQZGFKekJ5VF9HbnZmUWtHSTB1WEk1bmFRT1pDTTI5LV9zX2VwTUNIalBLX1M5dlpGSFNtTE5IeTBycjVHeUZZMUVOdEhrTF9MNmMyenBMOEJ3TW9kVklMcEE?oc=5",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:58:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "6535bfdb7d2d9af6",
-   "title": "高盛力挺 博通 ：AI网络与定制芯片构筑“最低推理成本”护城河，维持“买入”评级",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006989708?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:56:47Z",
-   "tickers": [
-    "AVGO",
-    "GS"
-   ],
-   "cats": [],
-   "score": -3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d98d8b24d9f36a93",
-   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
-   "summary": "The mayor said the legislation, which is headed for a final vote next week, “will send a message to the entire country.”",
-   "link": "https://www.wsj.com/tech/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=rss_Technology",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:56:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fe3a6d869eead5b6",
-   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business -- WSJ",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006991689?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:56:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f92638eb09fd6c7c",
-   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWDFuZVdUM0plZUpZYnhOcGRlOU9KdnBpelA5dmVNOTAzc2Qta0JCRkhMTE92LXc2VDNpWmFuTXkxdE82RUN4SWVySFc1cGRYN1p6Sk1TMnNOVndtNUNIX1YyMS1tMmthdHU4S28yYXVHTm15cG8yMjBSQ2JuMkkzT2JtZThRZFRka25HSmFfancyUmMxaTR5VzRNV2xJN2s5QUEtUTZjVHhJQlo5dkE?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:56:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "ff2bd0d58e773cf3",
-   "title": "巴西参议院通过法案，拟对奈飞、 亚马逊 、HBO等平台征税",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006991670?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:54:28Z",
-   "tickers": [
-    "AMZN",
-    "NFLX"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3b815db8d421b762",
-   "title": "Amazon’s NYC Driver Hiring Mandate Scrapped in Revised Bill",
-   "summary": "Amazon.com Inc. would be allowed to keep using its network of small delivery businesses in New York City under revised legislation that removes a requirement for the company to hire thousands of drivers directly.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-s-nyc-driver-hiring-mandate-scrapped-in-revised-bill",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:48:55Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "25c4de066f21960e",
-   "title": "纽约市长与市议会就监管 亚马逊 法案达成妥协协议",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006991104?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:42:26Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "024ffb661f928a9e",
-   "title": "Brazil Streaming Tax: Netflix, Amazon, HBO Face Levies in Law Passed by Senate",
-   "summary": "Brazil’s Senate approved a bill on Wednesday to regulate streaming services, including video-on-demand platforms such as Netflix, Amazon Prime Video and HBO Max as well as internet-based pay-TV services.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/brazil-streaming-tax-netflix-amazon-hbo-face-levies-in-law-passed-by-senate",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:36:59Z",
-   "tickers": [
-    "AMZN",
-    "NFLX"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7130a87b74add31d",
-   "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNWpRLUJyMnAzdEtHaERsanFzVkg1bnM0UnlUd2ZhNUp4SHgyZ0F5M2RUbzBHQzBIQnppb0l5VzFWYW9Wdi10d1hxN2VFbm5CSktGZTZsSTNTbGVKT3otaF9ZQ2h5NjZqLVUyMV8xQkFjekxGRHJEdVM4OHFUM2xjRG44cUxiNV8wc3hRdTJ1c1dZdTN6VXpBWXBoSHJyWW0tRy1TNU9oYi1kbFlFVWNSX1N6Yk5zS0EwZFFOLThhenYxc0dyMjNkUGpmblNDM3VRd1QyakhR0gHbAUFVX3lxTFBWTDgxYW9aX1p3QmptMmRLRUlWeDNaMVptM1RZcWEwYm80OUZuOGNfWkFjSXFmbFpVdC1VR3NPWTB4d01OVTFWU0hrM244T21jTy02QnVhVkx2X3N3OVBiR3J0SnBLenRaMGJ4REEzb2NNN0Y5dTZlMzNUcllWRGVyMmUzd0Y5WXp1TFhZOHppTmRILTBsN25JVHY2UkdYVlVpdkJsZnpWZWlpbEhmMHBqbnpIX0hTYndrQTV4anlpd2RzajcxZ1hYNVV4MEhudkpQTUx1QzVQc1p6UQ?oc=5",
-   "source": "The Economic Times",
-   "tier": null,
-   "published_utc": "2026-12-10T04:24:48Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": -2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "4afb91b72816b80a",
-   "title": "Takeaways from Nvidia's delayed quarterly filing and CEO pay cut",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3pDeXFxM09md2dYWTlIeXdoS2VZVFF2cWFHOXo3STRMTC1wb3kzVk5OUmVEd3pEVV9IY2ItclcyYjh6VGFnRjJtbXljZDVlTUtvdmpFaGJrY2pLNGNZTDNJRkRuZWJFbDJMWFZxNmo5N0doM0I2aTJSNFMyeTVaa0F3WmFQRUxDd1hMR2JuMzBlRkVpTmpaVW1oN0s0MUhUa1RYbHBHdkJLU0U?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T04:20:36Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2d8d1eac63c9d77b",
-   "title": "高盛力挺 博通 ( AVGO .US)：AI网络与定制芯片构筑“最低推理成本”护城河，维持“买入”评级",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006989849?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:20:00Z",
-   "tickers": [
-    "AVGO",
-    "GS"
-   ],
-   "cats": [],
-   "score": -3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "023fefc2e461aa37",
-   "title": "[News] Broadcom Lifts FY2027 AI Revenue Outlook to $125B, Eyes 5+ XPUs for Four Customers in FY2028",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSlZzeUltTDdtRlpuYzMydTUyNHJKSDdhMlA2bHZIdTJrRU15dnlDVXdqVnBTRVpjYklubEhGMVZ5aHlNZ252a2FWRm5FdktmU3hFZzBNNFJmUkQyc2Q1R1p6Y2VleGQ4SkRCbXdSWUxXQjcxY1ptOHhDYlhhUk5CUWM0VjJodnJycU1faE9FZDlLZDJmS3dPUlRvUGV2QXNlMkhzbDVOQzVYNlFlUFoxRk80bU5TazZsX0dEcHhRXzFiY01nQzFNOVhfVmtDYVFSc1hJeg?oc=5",
-   "source": "TrendForce",
-   "tier": 2,
-   "published_utc": "2026-12-10T04:14:43Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "71f8e69330d533f7",
-   "title": "黄仁勋降薪 英伟达 股价在亚洲时段基本持平",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006988551?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:09:34Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b40d934923216256",
-   "title": "被勒索组织“盯上”？ 英伟达 最新回应",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006988506?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T04:07:53Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1403ae47d57a56b1",
-   "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks, HKMA says",
-   "summary": "A spate of unauthorised ATM withdrawals in Britain involving HSBC Hong Kong customers is not related to cyberattacks, according to the chief of the Hong Kong Monetary Authority (HKMA) on Thursday. Police have been investigating at least 11 reports across Hong Kong of HSBC customers who have not left the city yet found that someone had withdrawn money from their accounts via ATMs in the UK, the South China Morning Post has learned. “These HSBC ATM unauthorised withdrawals are not cyberattacks,...",
-   "link": "https://www.scmp.com/business/banking-finance/article/3377517/unauthorised-uk-atm-withdrawals-hong-kong-accounts-not-cyberattacks-hkma-says",
-   "source": "SCMP",
-   "tier": null,
-   "published_utc": "2026-12-10T03:58:33Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3f43b7f7859794a9",
-   "title": "Asia markets choppy after Fed hikes, Nvidia files 10-Q",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-10T03:52:56Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "de75c1ad1268c63c",
-   "title": "大摩给马斯克合并叙事泼冷水：SpaceX与 特斯拉 合并前，市值差得先拉到1万亿",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006987630?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:50:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6a717fd177b3706b",
-   "title": "摩根大通研报：维持英伟达「低配」信用评级，警示多重调查与内控缺陷风险",
-   "summary": "深潮 TechFlow 消息，12 月 8 日，据潮向研究，摩根大通发布北美企业信用研报，维持对英伟达（NVDA）的「低配」（Underweight）信用评级。报告指出，尽管英伟达债券利差已走阔，但仍不足以补偿未来数月的审查与负面新闻风险，目前标普维持其 AA 评级并列入负面信用观察名单。2026 年 12 月 3 日，黄仁勋在参议院听证会上承认搭载英伟达芯片的电脑正被走私进入中国，但未披露向 Megaspeed 售出的芯片数量及流向。次日（12 月 4 日），英伟达推迟提交三季报 10-Q，并披露财务报告内控存在重大缺陷，撤回对普华永道 2026 财年审计报告内控部分的信赖。摩根大通强调，仅错过 12 月 9 日 10-Q 延期截止日不会直接触发债券违约，且芯片需求强劲构成韧性缓冲。但英伟达身背超千亿美元生态担保与投资，若调查引发出货延迟或金融支持收缩，将拖累整个 AI 生态项目进度，相关国会审查预计延续至 2027 年。",
-   "link": "https://www.techflowpost.com/newsletter/149191/jpmorgan-nvidia-credit-underweight-10q-delay",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-10T03:47:29Z",
-   "tickers": [
-    "JPM",
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3640de92a7ae75e8",
-   "title": "英伟达 警告称，因对台出货可能面临美国出口管制处罚",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006986632?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:45:39Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "211f0dadd0a55545",
-   "title": "OpenAI英伟达 微软 牵手！上下文联盟起风，能消灭Agent围墙花园吗？",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006988479?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:43:27Z",
-   "tickers": [
-    "MSFT",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "246c401f0b3aebb1",
-   "title": "黄仁勋在辉达( NVDA .US)薪酬现仅1美元 其他高层若留任则可获巨额奖金",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006986426?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:42:09Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e58547f36eb257cf",
-   "title": "博通 CFO：公司审慎地向两家客户提供供应商融资 实际需兜底的金额微乎其微",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006985480?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:32:51Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6c035641a462ecfb",
-   "title": "博通 CFO：公司审慎地向两家客户提供供应商融资 实际需兜底的金额微乎其微",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1006984624?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:28:42Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5ffc77cb93c4ced3",
-   "title": "英伟达 面临8起新诉讼",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006984174?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:20:25Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f9633347676992f9",
-   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-   "summary": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-10T03:13:46Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "dcd497a4b47013ad",
-   "title": "博通 CEO陈福阳：2027财年全年各个LPS机房建设正稳步推进 可以匹配我们的业绩预期",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1006983097?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:12:34Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": -3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fcb38098bcb03175",
-   "title": "博通 CEO陈福阳：XPU正在快速抢占商用GPU的市场份额",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006982586?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:10:27Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "dd3633f255c1c821",
-   "title": "Abode Parent, LLC Announces Pricing of $2.5 Billion of Senior Secured Notes and $950 Million of Senior Notes",
-   "summary": "NEW YORK, Dec. 9, 2026 /PRNewswire/ -- Abode Parent, LLC (\"Parent\"), an affiliate of FLB Partners T, L.P. (\"Thrive Holdings\"), announced today that it has priced its offering (the \"Offering\") of $2.5 billion aggregate principal amount of 8.250% Senior Secured Notes due January 2034 (the...",
-   "link": "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-pricing-of-2-5-billion-of-senior-secured-notes-and-950-million-of-senior-notes-302962716.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-10T03:07:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a4bbc473899eff07",
-   "title": "港股异动 | AI硬件股多数走高 中际旭创(03308)涨近7% 博通 业绩指引超预期提振市场情绪",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006983178?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:06:45Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": -3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "12f45f62bbe601b4",
-   "title": "Lula’s Fiscal Plan Advances as Lower House Backs Tax Hikes",
-   "summary": "President Luiz Inácio Lula da Silva’s plan to rein in Brazil’s mounting debt cleared a key hurdle Wednesday, as lawmakers approved legislation raising taxes on bank profits and digital services provided by large technology companies.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/lula-s-fiscal-plan-advances-as-lower-house-backs-tax-hikes",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-10T03:04:41Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1ba398f1e6c82b94",
-   "title": "中国科技公司正尝试在美国获取英伟达芯片以规避出口管制",
-   "summary": "深潮 TechFlow 消息，12 月 10 日，据《华尔街日报》报道，中国科技公司正尝试在美国获取英伟达芯片，以规避出口管制。中国科技公司高管 Lydia Zhang 表示，她在 11 月下旬花了一周时间在硅谷探讨这一方案是否可行。",
-   "link": "https://www.techflowpost.com/newsletter/149186/chinese-tech-companies-seek-nvidia-chips-in-us-to-bypass-export-controls",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-10T03:02:55Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "70948da92f894885",
-   "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls -- WSJ",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006981600?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T03:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "74bfe9b2b7acbcbf",
-   "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
-   "summary": "Chinese tech-company executive Lydia Zhang said she spent a week in Silicon Valley in late November trying to figure out whether the idea would work.",
-   "link": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_Technology",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T03:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1a6a656250e3dd7e",
-   "title": "Victory Securities Becomes First Hong Kong Brokerage to Secure In-Principle Approval from ADGM's FSRA",
-   "summary": "Victory Securities (8540.HK) Receives In-Principle Approval for Securities and Digital Asset Activities HONG KONG and ABU DHABI, UAE, Dec. 9, 2026 /PRNewswire/ -- Victory Securities (Holdings) Company Limited (\"Victory Securities\", HKEX GEM: 8540) announced today that its proposed...",
-   "link": "https://www.prnewswire.com/news-releases/victory-securities-becomes-first-hong-kong-brokerage-to-secure-in-principle-approval-from-adgms-fsra-302962672.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-10T03:00:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3fe6beb00bbdad64",
-   "title": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T03:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2ebe4d46941d0f3d",
-   "title": "彭博：被美方起诉的英伟达芯片走私案被告邵树伟，早年曾经营内衣店",
-   "summary": "深潮 TechFlow 消息，12 月 10 日，据彭博报道，美国周二（12 月 8 日）指控一名中国高管涉嫌将英伟达（Nvidia）芯片走私至中国，而他在推动家族企业转向人工智能之前，曾经营过内衣生意。 邵树伟（Shuwei “Sam” Shao）是围绕英伟达、Megaspeed International 及高端 AI 芯片涉嫌转运事件浮出水面的最新人物，他的职业经历广泛，还曾担任中国地方人大代表。美国司法部在周二公布的起诉书中称，邵树伟代表 Megaspeed 行事，为采购搭载英伟达芯片的服务器提供资金，并协调这些服务器随后运往中国。据指控，他运作这一计划的时间，与 Megaspeed 创始人 Alice Huang 同英伟达首席执行官黄仁勋处于恋爱关系的时期大致重合。 据一名知情人士及列有「邵树伟」这一中文名的企业登记记录，邵树伟是江苏利通电子的董事长；该公司 2018 年 IPO 路演期间拍摄的照片，与周二公布的起诉书中这名被告的照片相符。记者未能联系到邵树伟置评。Megaspeed 在其网站发布的声明中称，从未授权邵树伟代表其行事，他也从未是该公司员工。这家新加坡公司未受到指控，此前也否认存在不当行为。 据中国企业信息平台天眼查，邵树伟生于 1974 年，早年在一家电池公司任职，后来涉足海南一家投资公司、江苏一家劳务外包公司以及山东一家内衣店。数据显示，他在中国关联的公司超过 20 家，其中一半以上已经倒闭。江苏利通电子从事显示器件制造二十多年，邵树伟自 2023 年起开始拥抱 AI 市场。该公司在 2025 年年报中称，已与英伟达建立战略合作，在中国和东南亚提供相当于数千颗英伟达顶级 GPU 的算力。英伟达在本案中未受到指控，也未回应有关其与利通电子关系的提问。 起诉书称邵树伟是一家未具名中国电子公司的首席执行官兼所有者，该公司与 Megaspeed 及中国军",
-   "link": "https://www.techflowpost.com/newsletter/149182/bloomberg-nvidia-chip-smuggling-defendant-shao-shuwei-underwear-shop",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-10T02:55:18Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "337ae30b90bbac05",
-   "title": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNkdLT0F2RUNVM2FRcHh6TDdEQ1B4dzFYUzNmckpoSldPNXREMHEtWW11a2pfQWZxRTQyV09vR0l1MGJQSVdOSjVXZEUyV1lROWRjUVFOcW1FbEFTbEJtdzhMMlBPOVJEVjY1YU1WR3BCbjJVWHNvMkJ6RXl0SU80SkVGYS1hOUVOejlVN3FGSkpiMElETnFicEpjU0ZyQ1BaSEpiUkNQTFRGTlJ0?oc=5",
-   "source": "Communications Today",
-   "tier": null,
-   "published_utc": "2026-12-10T02:54:08Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": -2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "71380634ffdb6739",
-   "title": "HPE says networking revenue will catch up with orders in second half as component lead times bite",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZUxVT2Z2R2VmQ0N5WnJVaTVVQlhSR0NHeUF3UEtUbF9IeklyTmVBZ2hOcUIwN2FCdWd3ZUxKZEVxcUVnX1dTamI1b0tnRkFxMExKc0VuUG16d2xGb184aldVNDhRVDF1dDMtQ3BCTTMtdzVKNGs4R1ktTXVCa1ZoN3pQb3N2MW5aNVdoYQ?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-10T02:35:35Z",
-   "tickers": [
-    "HPE"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "abde817ceaf9be5d",
-   "title": "博通 ：至2027年末 董事会授权最高200亿美元股票回购",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1006978841?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-10T02:31:24Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "54bcaba495dc125e",
-   "title": "Australia Backs Record Wind Capacity in NSW Despite Investor Retreat",
-   "summary": "Australia’s most populous state has given the nation’s strongest backing to wind generation yet, as lengthy approval processes and waning investor interest threaten emissions targets.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/australia-backs-record-wind-capacity-in-nsw-despite-investor-retreat",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-10T02:27:28Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8ccce8fe94ead73b",
-   "title": "Google 推出 Workspace 内置 Gemini 智能体",
-   "summary": "深潮 TechFlow 消息，12 月 10 日， Google Workspace 官方账号发文表示，Google 推出 Gemini 智能体（Gemini agent），可直接在 Gmail、Docs、Chat 和 Calendar 中使用，协助用户及团队处理多步骤工作任务。",
-   "link": "https://www.techflowpost.com/newsletter/149180/google-launches-built-in-gemini-agent-in-workspace",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-10T02:25:02Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "da56d1a91689586b",
-   "title": "Nvidia warns of 'material' fines, issues top brass $15 million apiece",
-   "summary": "Shares in the company, which have been pummeled in recent days as investors waited to see whether Nvidia would file its long-awaited financial statements, rose around 1.5% in post-market trading.",
-   "link": "https://www.semafor.com/article/12/09/2026/nvidia-warns-of-material-fines-issues-top-brass-15-million-apiece",
-   "source": "Semafor",
-   "tier": 2,
-   "published_utc": "2026-12-10T02:23:41Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "544b3b0c0bcf7e14",
-   "title": "美国 10 月循环信贷降至 1.36 万亿美元，近半数消费者称获取信贷更难",
-   "summary": "深潮 TechFlow 消息，12 月 10 日，据 The Kobeissi Letter（@KobeissiLetter）报道，美国循环信贷（含信用卡）10 月减少 29 亿美元，至 1.36 万亿美元，仍为有记录以来第二高水平。此前 9 月该指标增加 151 亿美元，为 2023年 11 月以来最大单月增幅。 数据显示，美国循环信贷在过去 6 个月中有 4 个月下降，目前仅比 2024年 10 月创下的历史高点低约 90 亿美元，差距约 1%。 另据纽约联储数据，11 月有 49%的美国消费者表示，信贷比一年前更难获得（包括\"困难得多\"和\"somewhat 更难\"），为 2024年 7 月以来第二高占比。",
-   "link": "https://www.techflowpost.com/newsletter/149179/us-revolving-credit-drops-to-1-36-trillion-oct-consumer-access-harder",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-10T02:21:43Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4ee109b9968ab937",
-   "title": "AMD acquires Robotec.ai to expand physical AI and robotics simulation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wa2pzY0Vhd1hoV3FLU09RX2VMVjBIWkJrQzhzUG1DalgzOTJfRFJPaGFMZzVhRjFLU1JXRFI3bndQTG11cDBkSVNBSGY1Q3Q5TnpjSTBLc2NYd29mb0dj?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-10T02:20:30Z",
-   "tickers": [
-    "AMD"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "ba8b19ecf7f1f443",
-   "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-   "summary": "The chip maker detailed a list of investigations, lawsuits and risk factors connected to the CEO’s conduct and other governance issues.",
-   "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T02:20:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7d7e02e928de2630",
-   "title": "Exclusive | Cyber Startup Method Raises $140 Million to Secure Critical Services",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2dQZnFMSHpuOXN6S3JLb2dIRm52bFFEWEdVWVhnMHh3c0gzTEd1M2RuU0hCdVFoanY0cGdqOE1PTjJzR2xWcklVbzBCUWJTZFNaLTRVR0Qta1laZG45OHZwb1RaNnQ5TmMyWEpJTWZENkJpSHdKMWpSbkVuWTd3czlzMkF5TTloSFplaWVsb2Ffd2xTVWRCTVVSZUZiMnN6SXl1dTJGTENSc1cw?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T02:06:15Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "79b9630a11f8ecc3",
-   "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEtpTWtTNHY1RzJUcEpfRWZJVTdRNDJpNktXTEN3UFk3RGk5YVo0VkFuUldCWHhwMWlNR0E2OVRUMHQwQ0JTRjBLZ2VtYW9oTDVrYzl6U3NFenBrM2RRc1h2aW1MUzZfbkxTQVVhd1NiMGFSdlI0d3dXdmYtMkZrdU9pQW9nXzdvbGtUTjBrWHZvZHhwNi1pb2htWnQ3NGc?oc=5",
-   "source": "KELO-AM",
-   "tier": null,
-   "published_utc": "2026-12-10T02:05:37Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "d0f77d07069dc80a",
-   "title": "Higher prices, stronger demand? Apple nears 30% China smartphone share in October",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFBpeDNMNzRQYVpGd2YwbzF2MEpQc05uam56YnJhekl6Vmc0VUhmWGNEVnRXX2tDTVVUQkY3eDZCVDB0OGw4c291bEZ4RF9Ha1VTUWd2WU5wRmdRLW1qVmdCMnVJLXM2dkNxRmZIQ0t0dXk2aFhvbllBcUphallkUmxUM2Ntb05LU1l1aUZkbFU4ZGs?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-10T02:03:05Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "9e81a72a274cf4d8",
-   "title": "Higher prices, stronger demand? Apple nears 30% China smartphone share in October",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbm1WcmUyNk9CTmZCMHF3Si1tX0c0SG5UQnl3aG94cS1mU1hkYktkX1NHYlh1c3lhRUZ5QWZBNWlnM2pUZTlnMjE3MXVjU3RaM1JKYlBCVmxkbldySGI2N1dIZXFnLVI5b09VWmpUQXp3OExBbUVoZnQyRExTaFdxSzVveFRUYlp2?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-10T02:03:05Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "ef9e5592521350b4",
-   "title": "ARK Invest 昨日调仓：买入 X-Energy、Kratos，减持英伟达、Palantir",
-   "summary": "深潮 TechFlow 消息，12 月 10 日，据 ARK Invest 交易通知显示，12 月 9 日 ARK 旗下多只主动管理型 ETF 有调仓动作。 ARKK 买入 X-Energy（XE）206,421 股、Kratos（KTOS）32,511 股、CRISPR Therapeutics（CRSP）3,900 股和 Beam Therapeutics（BEAM）1,417 股，同时卖出 Shopify（SHOP）22,748 股，占该 ETF 比例约 0.0667%。 ARKG 买入 Arcturus Therapeutics（ARCT）172,006 股，占该 ETF 比例约 0.0920%，同时卖出 Schrodinger（SDGR）61,518 股。 ARKF 卖出 AMD 785 股、英伟达（NVDA）15,338 股和 Palantir（PLTR）14,316 股，其中 Palantir 占该 ETF 比例约 0.4003%。 ARKX 买入 AeroVironment（AVAV）15,672 股和 Kratos 37,140 股，同时卖出 HEICO（HEI）170 股和 L3Harris（LHX）10,942 股，其中 L3Harris 占该 ETF 比例约 0.4789%。",
-   "link": "https://www.techflowpost.com/newsletter/149175/ark-invest-rebalance-buy-x-energy-kratos-reduce-nvidia-palantir",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-10T02:01:22Z",
-   "tickers": [
-    "AMD",
-    "LHX",
-    "NVDA",
-    "PLTR",
-    "SHOP"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6faf0f75a7d39181",
-   "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-   "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he’s leaving on good terms.",
-   "link": "https://www.wsj.com/cio-journal/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T02:00:00Z",
-   "tickers": [
-    "JPM"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0ab78512dc8f0e94",
-   "title": "Exclusive | A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY25SVVNtY0JYX3BVVTZSVzQxVGs0eHNqZklIZTJUdEk3WWRobWpiVjgxTHRNeEF0a04xeUV5TWRwOHBTNzVNMjhXb3FSYXlsSW1laTZLTC1GLVhoemRoY1BzeUZVVFhyZ3NxRW43ZTVzMzBMYmhsOVZpbmRJZ3J2b2ZYZ2wxdjladXJzcC12Ukg2NHVmOWwxeFZPc3VEUFBaU3NSUlZPV2dPdHJrU0RlclNNZm1LNGlBVFE?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T02:00:00Z",
-   "tickers": [
-    "JPM"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "b01f322c3c45fb11",
-   "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-   "summary": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he’s leaving on good terms.",
-   "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T02:00:00Z",
-   "tickers": [
-    "JPM"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "05620e662cbf14cf",
-   "title": "Exclusive | A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYWFXVU1CQk0zZUdJVEk4VDlVREJIbnNPVi1tN29YVGtodFJiNXJTd3JoQWhWc1BFQVZjQkhudVFYTmc4MDJlTEpfNkU1enEtR3VpYjlBWVBJem1pNU92bzNJTGhxNV83OEZzX0lfOGVNOVJUX3pqLXYtdGxoV0h3UW01dUFzYndfQWIxejBGbVVtbXQxa09STkllLVladloxTHNxcjgzLVhmN2tzQ2ZnX3JJQmdyc3Z5eEhwU0RXWQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T02:00:00Z",
-   "tickers": [
-    "JPM"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "292281e2b194c994",
-   "title": "Cyberattacks Disrupt 17 State Unemployment Portals, AP Says",
-   "summary": "Cyberattacks disrupted operations in at least 17 state unemployment systems across the US, leading to a spike in insurance claims from dead people, the Associated Press reported.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/cyberattacks-disrupt-17-state-unemployment-portals-ap-says",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-10T01:59:37Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fbdbc281147ad6a2",
-   "title": "How Nvidia CEO Jensen Huang and His Top Lawyer Differed in Their Testimony",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYnQwQ0pYNng2RkNMNkVCZ3YxbnV4TUpMaWhyeENsbnIwd092Qm1zLUt6RFlVUkYwdXpULWF3b2dYdHhUV3ZjRVlXQXk3cUJ4LWFlWnBfM09HQXlUZTQyVWFJUUp5M3ZxUVRjNWpzSkdlVEY2akdmTUtrM2xnbXp0RXRQSk9iNkdNU0tUY21oQ0pGX2FON2ZaNGtndzJienlMQXlLLWIwMnQ3enRO?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T01:56:17Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "e5a38f3b91dac9b2",
-   "title": "USDA Starts New Probe Into Two Brazilian Meatpackers",
-   "summary": "The review would focus on whether JBS and National Beef comply with a 1921 antitrust law.",
-   "link": "https://www.wsj.com/business/usda-starts-new-probe-into-two-brazilian-meatpackers-0cd0e568?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T01:56:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d63e132ec69ce7ac",
-   "title": "Exclusive | USDA Starts New Probe Into Two Brazilian Meatpackers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEIxYnNuS2FZSWpOeUFOOEluSzM1MWIzT2p3bWdvTUlFRnItZzJESnhwYjN5S1pCX21NM3JEdGRsX0RHbmpibXc2MFI5Z1BqemJ6NGttbVN1MW5kVl91bDBRcTE5VkIzQnA2NngzNjI4NmxreURUSmRkTnl1aDJXNzBxam83eEZmemgxUGdSVVUtSHB1?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-10T01:56:00Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "scoop"
    ],
    "score": 6,
    "link_is_redirect": true,
