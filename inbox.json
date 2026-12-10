@@ -1,16 +1,130 @@
 {
- "updated_utc": "2026-12-10T10:40:46.842072Z",
+ "updated_utc": "2026-12-10T10:50:45.228156Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1079,
-  "new": 6,
-  "candidates": 66,
-  "judged": 2,
+  "fetched": 1088,
+  "new": 7,
+  "candidates": 70,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "07d556a713493b47",
+   "title": "晚点 AI：Kimi 将发首款 Flash 模型，能用国产芯片推理",
+   "summary": "深潮 TechFlow 消息，12 月 10 日，晚点 AI 从多个独立信源获悉，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。 Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。据第三方模型调用平台 OpenRouter 的数据，截至 11 月 30 日，过去 30 天里 Token 消耗量排名前 8 的模型中，有 5 款是 Flash 模型。排在首位的 DeepSeek V4.1 Flash 1017 消耗的 Token 约为 Kimi K3.1 Pro 的 17 倍。 Kimi 的旗舰模型一直是国内定价最高的模型。K3.1 Pro 价格已经比 K3 降低三成多，但输出价格依然接近腾讯混元 Hy4 的 4 倍。在海外，K3.1 Pro API 每百万 Token 输入 2 美元、输出 10 美元，跟 GPT-6.2 Sol、Claude Sonnet 5.5 同价。 大参数模型对芯片要求更高，更依赖英伟达的先进算力。K3.1 Pro 总参数 2.8T、激活参数 104B，对显存性能、容量和连接能力有极高要求，这些是国产芯片的弱项。一位了解研发情况的人士称，K3、K3.1 Pro 在中端芯片上的运行效率也低，推理主要靠高端芯片。 今年 8 月，Kimi 内部就在讨论如何调整模型架构、降低成本。一位接近 Kimi 的人士表示，Kimi 希望 Flash 和 DeepSeek 的同类模型一样快、一样便宜，同时尽可能保留 K3 的能力。",
+   "link": "https://www.techflowpost.com/newsletter/149237/kimi-first-flash-model-domestic-chip-inference",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-10T10:49:38Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "37f6188e23194d59",
+   "title": "Behind the Curtain: Unsafe AI houses",
+   "summary": "The most powerful and dangerous advanced AI models are being built in ordinary, loosely secured office buildings that national security officials worry are highly vulnerable to hacking or espionage, multiple officials told Axios. Why it matters: The NSA stress-tests these models and sometimes slows their release for security reasons. But the government lets the companies self-police and self-secure their AI training in their Bay Area offices. A senior government official told us they worry the companies are \"reckless,\" allowing broad staff access to floors where advanced AI is built. Threat level: The systems being built by Anthropic, OpenAI and Google are capable of creating bioweapons, carrying out autonomous cyberattacks, and potentially cracking the digital locks to the entire internet",
+   "link": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-10T10:45:33Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [
+    "incident"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "56f970df733fb156",
+   "title": "Putin: Fuel shortage won't become critical",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9888416/Putin-Fuel-shortage-wont-become-critical.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T10:43:14Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "6a93cd565426ac33",
+   "title": "Exclusive | The Red Flags OpenAI Ignored Before a Mass School Shooting",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSHgxYVhWYWJHckhMR21HZ2JPVFdGR0loM29IZGItZl9BQ0w4NjAydGV2NjYxNVVJZDJkcXRaU2dYRXg5c1hhZWFPVEV5MjFCRXMtbFA2ekMyN1BtLWJ0T2lKcVNJZXJEMkhnTDBGVW1MV3gweFVxN19aeEpjVmhxQW5tU3hMQzlFaGl2NzBtSQ?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T10:42:49Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "8caa519bf7613133",
+   "title": "Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO",
+   "summary": "Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next year, according to people with knowledge of the matter. If achieved, the valuation would represent a nearly threefold jump from just a couple of months ago, defying concerns about the ‌AI sector globally and in China, where listed tech companies’ valuations have tumbled amid...",
+   "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-10T10:42:05Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "025f5be9c1be47d2",
+   "title": "闪迪 股价周四下跌：究竟发生了什么？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007031049?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T10:42:02Z",
+   "tickers": [
+    "SNDK"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "51a441ccd50fc1fd",
+   "title": "市场动态： 英伟达 中国黑市芯片价格上涨",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007031010?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-10T10:41:25Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "0a62058101c0b543",
    "title": "“高风险扑克游戏”：Dan Ives称SpaceX可能以更低价格收购 特斯拉",
@@ -433,6 +547,22 @@
    "sec_filing": false
   },
   {
+   "id": "8ac055ea18ad6f30",
+   "title": "Blue Owl Said to Shelve $25 Billion Stack Data Centers Sale",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTA0bVYzM1c2TTJuNVpEUHJuRFdRQkZsWkFBUDdvX0VFa1NUeGtKa2E1UmlqRGwtME92dGVCeDk0Q3Z0NmtYNFZ0OGkyQ29sSjU3aV9ELVlHV3dfQjdCNmlhYjg2ZHhFNm93bWtaV1UzbE5iVl8zdDdtYmd2bEVrNmVwVFlIaWJKQnJZZ1FNam13OUwwc2o3UjlvVEY0NGFYMUNiSlp6S3RLLXRvNWVvblBB?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-10T09:47:06Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "88453b80eb308f16",
    "title": "每日期权前瞻 | 11月CPI即将发布； 博通 盘前逆势上涨，上调2027财年AI收入指引",
    "summary": "",
@@ -453,6 +583,22 @@
    "title": "Nestlé hit by cyber attack",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1NVaWVsVHhMdVpGV0h1aUNET1JIVmhIQUF4UHRpd0NaSjFMdVcyOEFFZnNEclplMnRXcHhzYmc0eENIRmZzRVNnQTlDRFVCRDBRTnZlU2dWY1VfXzg4QndFZFI3czNwdXF0WlllcVE4RksxWmVFaDFxand3a1BMSUVfVXg?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-10T09:42:19Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "3e1d283a51078062",
+   "title": "Nestlé hit by cyber attack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6TFJ1WldXRENXZlgzc3BGZGdmVm9Ed1F6aXVfX05NYmE1YTFadVdWejQ0T3ZDOE84N1MzcTlvZVk5bmR5WEdPZi1PMzZIRzJrajZwdms0d19STVBrbVRheWlRT2ZUd2tvQzJBanp4MTc?oc=5",
    "source": "Financial Times",
    "tier": 1,
    "published_utc": "2026-12-10T09:42:19Z",
@@ -869,22 +1015,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8ac055ea18ad6f30",
-   "title": "Blue Owl Said to Shelve $25 Billion Sale of Stack Data Centers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTA0bVYzM1c2TTJuNVpEUHJuRFdRQkZsWkFBUDdvX0VFa1NUeGtKa2E1UmlqRGwtME92dGVCeDk0Q3Z0NmtYNFZ0OGkyQ29sSjU3aV9ELVlHV3dfQjdCNmlhYjg2ZHhFNm93bWtaV1UzbE5iVl8zdDdtYmd2bEVrNmVwVFlIaWJKQnJZZ1FNam13OUwwc2o3UjlvVEY0NGFYMUNiSlp6S3RLLXRvNWVvblBB?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-10T09:09:41Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -4922,70 +5052,6 @@
    "source": "Reuters",
    "tier": 1,
    "published_utc": "2026-12-09T22:57:10Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "a001681f15cfe653",
-   "title": "文件显示， 英伟达 不寻求未来芯片的中国许可证",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1006959169?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-09T22:47:23Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0e9246ee997a1e44",
-   "title": "House Rejects Lawmaker Trading Ban But Bars New Stock Purchases",
-   "summary": "The US House passed legislation to bar the president, members of Congress and Supreme Court Justices from buying individual stocks after rejecting broader trading restrictions for themselves and President Donald Trump.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/bid-to-restrict-trump-lawmakers-stock-trades-fails-in-house",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-09T22:44:12Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "036546b069b4c68c",
-   "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-09T22:43:39Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "45c2c215eb644346",
-   "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-09T22:43:22Z",
    "tickers": [
     "NVDA"
    ],
