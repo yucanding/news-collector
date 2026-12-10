@@ -1,19 +1,81 @@
 {
- "updated_utc": "2026-12-10T17:01:26.614410Z",
+ "updated_utc": "2026-12-10T17:10:49.896889Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gemini": "gemini-3.8-flash HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n; gemini-3.7-flash HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \""
- },
+ "errors": {},
  "counts": {
-  "fetched": 1125,
-  "new": 92,
-  "candidates": 81,
-  "judged": 0,
-  "pushed": 0
+  "fetched": 1100,
+  "new": 12,
+  "candidates": 89,
+  "judged": 15,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "43c674bd511d9716",
+   "title": "Google launches Gemini Transcribe Live 1, Transcribe 1; Transcribe Live 1 built for real-time streaming voice agents and live phone calls. $GOOGL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9889016/Google-launches-Gemini-Transcribe-Live-1-Transcribe-1-Transcribe-Live-1-built-for-real-time-streaming-voice-agents-and-live-phone-calls-GOOGL.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T17:08:26Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "cba818b5917e93e5",
+   "title": "France's EDF approves €100 billion plan to build six nuclear reactors",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzM5YnhJOTJ1SGplekxhazhna1NsX3pIZ3pJZDdPeGRZYVFmRHhCd3Ntb21QbmNzcHJqaVhCMFluVFMyLVE2b3VVcEZEVHFuams4aTI3UGE1bDFrVXBHbkNIVnprTlhtR2tFYXVyWVdVTXRpajdGRkZXdFRON2VQN2ZfSG01WE9tQ3FCdld1bF9wYXFiY2ZCU3ZyVXJuLXNfNkFTZndqM2h2VXdmU21ici1Gelk4Wnc?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T17:06:09Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "05d4edcae3dc6d4b",
+   "title": "GoDaddy Partners With Google Gemini to Add Domain Search to Chats",
+   "summary": "New connected app lets entrepreneurs brainstorm, search and buy domains—all from Gemini TEMPE, Ariz., Dec. 10, 2026 /PRNewswire/ -- GoDaddy (NYSE: GDDY) is now a connected app in Google Gemini, giving entrepreneurs a new way to brainstorm domain names, check availability and get a link to...",
+   "link": "https://www.prnewswire.com/news-releases/godaddy-partners-with-google-gemini-to-add-domain-search-to-chats-302963296.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T17:05:00Z",
+   "tickers": [
+    "GDDY",
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "cd476d89a9e2e1c7",
+   "title": "Google: Gemini adds over 70 connected apps to its platform. $GOOGL",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9889013/Google-Gemini-adds-over-70-connected-apps-to-its-platform-GOOGL.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-10T17:02:52Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "8cafbfd9631baa24",
    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
@@ -21,10 +83,58 @@
    "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
    "source": "CNBC",
    "tier": 2,
-   "published_utc": "2026-12-10T17:00:15Z",
+   "published_utc": "2026-12-10T17:01:28Z",
    "tickers": [],
    "cats": [
     "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1f4b4eb4338668ff",
+   "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+   "summary": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+   "link": "https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-10T17:01:20Z",
+   "tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "f86caea2b155c1c7",
+   "title": "Resivant Medical Receives FDA 510(k) Clearance for the Cutiva® PLUS22 Skin Closure System, Expanding Its Skin Closure Platform for Surgical Incisions",
+   "summary": "AKRON, Ohio, Dec. 10, 2026 /PRNewswire/ -- Resivant Medical today announced that it has received U.S. Food and Drug Administration (FDA) 510(k) clearance for the Cutiva® PLUS22 Skin Closure System, a 22 cm version of Cutiva® PLUS. The clearance expands the Cutiva® PLUS family and is...",
+   "link": "https://www.prnewswire.com/news-releases/resivant-medical-receives-fda-510k-clearance-for-the-cutiva-plus22-skin-closure-system-expanding-its-skin-closure-platform-for-surgical-incisions-302963674.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-10T17:00:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "41aa6e9cf5a2dc1c",
+   "title": "Congress tries to squeeze chip export controls through year-end logjam",
+   "summary": "Chip export controls are stuck in the mire as Congress struggles to complete its work.",
+   "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-10T16:53:07Z",
+   "tickers": [],
+   "cats": [
+    "reg"
    ],
    "score": 4,
    "link_is_redirect": false,
@@ -91,6 +201,38 @@
     "mna"
    ],
    "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "f596cc5edff83412",
+   "title": "France clears top farm cooperative merger with asset sales",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1RTenQ5azJib2VCOXdwS3pxU3ZwLUdzT1c3WWtITXUwSkgyb3NUY2ZpYU9kNFpfeTNFVVhBR2QtazdmakhoMmp6Yl9fLXBJZjk4eEVZU3AtcUxFOHlieUdzMXdZVGV4TlFDYVN4dTJUZloxYmZlci1aQTBWT0c3M012UFRJa1lsTlBNa0pMd0owVHE2MWM2a1EwWVlBZnIzRVhOMVN0Q0xoLWhjUVdRNQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:47:59Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "be85854368b1cc40",
+   "title": "Humana forecasts 2027 adjusted profit above estimates, targets double-digit growth after 2028",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTDZ6MVJLODlleG9GN05JMU5MeXVSSG11VHNad1A4RXFMdjlUdVA4OGtRQk54dUNRd0tMRmtnUWFyM2lJeEFkcGxsdHl6bkE3Ri10bG50VFNxajZBWjc5TGxsamxRVmlJZ2V5UlE1QjBncUJsRG4xZnc1Ym1aSHRYdlUzLVVSaTN0bExqa0podWxxYk03dHpjVUZ4cEJNakZWLTZpSHBkM1lqbWVfaDhDOHRGc1dnU3JuZW5zZ0xGNjVnZHI1dW9hTWJYMGU2YTNZOGFiLXJrMmpEbjRyc2l3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:46:28Z",
+   "tickers": [
+    "HUM"
+   ],
+   "cats": [],
+   "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -176,6 +318,22 @@
    "sec_filing": false
   },
   {
+   "id": "7fb958cc552f2736",
+   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:43:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "97de881ca6180600",
    "title": "$MFST \"critical\" security flaw from CISA CISA SOUNDS ALARM OVER CRITICAL MICROSOFT SECURITY FLAW UNDER ACTIVE EXPLOITATION, URGES IMMEDIATE PATCHING AMID RISKS OF DATA THEFT AND SERVICE DISRUPTIONS",
    "summary": "$MFST \"critical\" security flaw from CISA CISA SOUNDS ALARM OVER CRITICAL MICROSOFT SECURITY FLAW UNDER ACTIVE EXPLOITATION, URGES IMMEDIATE PATCHING AMID RISKS OF DATA THEFT AND SERVICE DISRUPTIONS",
@@ -236,6 +394,22 @@
    ],
    "cats": [],
    "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "c6494b8ae422e1e9",
+   "title": "Top fertilizer makers face antitrust allegations from Missouri",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9RajhwWFVmZEJzNXlybGtYY1YyakFwUlZvLUoxdkl6UXpZc0t0cVdQa0Fod0NPcDFoQjdiRXFrQ3ZzTFFOUXpZUnkw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:36:06Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false
   },
@@ -333,6 +507,23 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "38de872032d23e1f",
+   "title": "Taiwan ministry rejects TSMC founder Morris Chang's power shortage claim",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNnZEcHZpdUxieUJSUk1FY3NlWnFtbXFaYktLYzJzWXZvT09qdHNSa2JBejIxS2R6czI4dnRjcDhueERrSXpXLWo3TzhhY0ZPamRubWx6N0ZYTEstLUxxMTluYmFUMUF1V21HcWZfV29GRzFsenpwZl9oQ0tDTnFMUGxGa18tQXB3Ry1tcUdCdGQtUDdwVkE?oc=5",
+   "source": "digitimes",
+   "tier": 2,
+   "published_utc": "2026-12-10T16:30:00Z",
+   "tickers": [],
+   "cats": [
+    "supply",
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -434,6 +625,22 @@
    "sec_filing": false
   },
   {
+   "id": "74ebcc85e2d50c05",
+   "title": "Amazon’s NYC Driver Hiring Mandate Scrapped in Revised Bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzF2RS0wazIzTTk4Y21FaWlUdUszSkxmdXM3N1J6b1A2d28ybl9jbDQ3TnNmeC0xZ0hSbURwaGdkMjBnLTdfREJPWmprdVhlMUtEa1RvZGRBWjZhUDd5cWdNcW1peVk1YXdkcGE1N21Sc3VRVFhibHZ3WGY2TUNOTmFJSTlHeFZHeXphWWdUeUQ5cmRyVFBsSkQ4LXVxc1RzQW5PNWdnUzRobUQ1SXFr?oc=5",
+   "source": "Bloomberg.com",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:13:20Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "8c3609f779f10ed6",
    "title": "$CUBI SCOOP: CUSTOMERS BANK HIT BY PAYMENT DISRUPTIONS AS FINZLY OUTAGE CAUSES DELAYED OR FAILED TRANSACTIONS; VENDOR SUFFERED OCTOBER CYBERATTACK — JASON MIKULA",
    "summary": "$CUBI SCOOP: CUSTOMERS BANK HIT BY PAYMENT DISRUPTIONS AS FINZLY OUTAGE CAUSES DELAYED OR FAILED TRANSACTIONS; VENDOR SUFFERED OCTOBER CYBERATTACK — JASON MIKULA Jason Mikula (@mikulaja) 🚨SCOOP: outage at tech vendor finzly is resulting in delayed or failed payments at numerous banks & crypto exchanges, including Customers Bank, Coinbase & Mercury: This October, technology service provider Finzly, which numerous banks, crypto exchanges, and other third parties use to connect to payment rails operated by the Federal Reserve, The Clearing House, and Swift, was hit by a ransomware attack. In that data breach, passwords, keys and firewall settings for the link Finzly's clients use to reach the Fed were compromised. At the time, a Fed spokesperson said the Fed's payment services were not affect",
@@ -528,6 +735,22 @@
    "cats": [
     "scoop"
    ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "f9d8a75cc8bb6ba0",
+   "title": "Novo Nordisk and US NIH to study semaglutide for long COVID",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWlVQ0NDaEd2UUVyS01xeHFoaGJzaDBxbTY3bmtESWNxU3BTN2FpOEZkRl91Wm1WODUwRDB1YWdQOFlNSmdXbzNYZ0V4VjZuc2N3UWF0RTdVYXB2SHZrUFo4NmJZWE1ZTnlWMEZuTGJTenZ6SVhpQ1hWY1VuWFY3VXgyR2t0TFZoN2V2SHVVUnI3SnJndEpVdURvdnRPZENvTlBv?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-10T16:01:54Z",
+   "tickers": [
+    "NVO"
+   ],
+   "cats": [],
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
@@ -6645,22 +6868,6 @@
    "sec_filing": false
   },
   {
-   "id": "74ebcc85e2d50c05",
-   "title": "Amazon’s NYC Driver Hiring Mandate Scrapped in Revised Bill",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZzF2RS0wazIzTTk4Y21FaWlUdUszSkxmdXM3N1J6b1A2d28ybl9jbDQ3TnNmeC0xZ0hSbURwaGdkMjBnLTdfREJPWmprdVhlMUtEa1RvZGRBWjZhUDd5cWdNcW1peVk1YXdkcGE1N21Sc3VRVFhibHZ3WGY2TUNOTmFJSTlHeFZHeXphWWdUeUQ5cmRyVFBsSkQ4LXVxc1RzQW5PNWdnUzRobUQ1SXFr?oc=5",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:31:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "bdb2dfe09c092036",
    "title": "台积电 11月营收5619.07亿新台币，同比增长63.5%",
    "summary": "",
@@ -6755,22 +6962,6 @@
     "deal"
    ],
    "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "3daa9c0fee36334b",
-   "title": "Future Vision II Acquisition Corp, FVNNR:NAQ historical prices - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV1lQUGpyVDZ4SHJLaWdJYnRlSktlVTN1ektnZmtaNTJMdHd2eHJiRF8tcFlRWlJUdHdWQTFTNjVvTzFSMUxKRWRSOTAwRm9sRGhFRWFobXRBWUdzM2d3SWFLcFR0N1hJcVBXakNBdXNLT24xUEdsR2ZmdmRjRHNTMU1B?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-10T05:02:27Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
    "link_is_redirect": true,
    "sec_filing": false
   }
