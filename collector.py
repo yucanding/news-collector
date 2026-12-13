@@ -379,6 +379,32 @@ def append_log(rows):
         f.write("\n".join(lines[-LOG_KEEP_LINES:]) + "\n")
 
 
+# 预筛复查日志：被机械预筛挡掉、模型从未见过的条目（每周复盘抽查漏推）
+PRESCREEN_LOG = []
+
+
+def _prescreen(it, reason, score=None, cats=None, tickers=None):
+    PRESCREEN_LOG.append({
+        "utc": iso(now_utc()), "id": item_id(it.get("link", ""), it.get("source", ""),
+                                             it.get("title", "")),
+        "title": (it.get("title") or "")[:200], "source": it.get("source"),
+        "reason": reason, "score": score, "cats": cats or [],
+        "tickers": tickers or []})
+
+
+def prescreen_sample(old_sample):
+    """合并本轮预筛挡掉的条目进 inbox.json 的 prescreen_sample（去重、保留最近 800 条）。
+    借 inbox.json 落盘，因为 workflow 只提交既有文件清单。"""
+    seen = {r.get("id") for r in old_sample}
+    out = list(old_sample)
+    for r in PRESCREEN_LOG:
+        if r["id"] not in seen:
+            out.append(r)
+            seen.add(r["id"])
+    PRESCREEN_LOG.clear()
+    return out[-800:]
+
+
 # ================================================================ 源
 def make_item(title, summary, link, source, published, **extra):
     return {"title": clean(title), "summary": clean(summary)[:800],
@@ -598,14 +624,17 @@ def match_buckets(text):
 def enrich(it, watchlist):
     """打标签和打分；返回 None 表示硬过滤掉。"""
     if not it["title"] or HARD_NOISE_RE.search(it["title"]):
+        _prescreen(it, "hard_noise")
         return None
     tier = source_tier(it["source"], it["link"])
     if tier == 9:
+        _prescreen(it, "tier9_blocked_source")
         return None
     text = f"{it['title']} {it['summary']}"
     tickers = sorted(set(match_tickers(text, watchlist)) | set(it.get("tickers_hint") or []))
     cats = match_buckets(text)
     if not tickers and not cats and not it.get("sec_filing"):
+        _prescreen(it, "no_ticker_no_bucket")
         return None
     weights = sorted((BUCKETS[c][0] for c in cats), reverse=True)
     score = (weights[0] if weights else 0) + (1 if len(weights) > 1 else 0)
@@ -1166,6 +1195,9 @@ def process(candidates, older, now, deadline, status):
         rep["score"] = max(i["score"] for i in g) + min(len({i['source'] for i in g}) - 1, 2)
         if rep["score"] >= MIN_SCORE:
             groups.append(rep)
+        else:
+            _prescreen(rep, "below_min_score", score=rep["score"],
+                       cats=rep.get("cats"), tickers=rep.get("tickers"))
     groups.sort(key=lambda x: (x["score"], x["published_utc"]), reverse=True)
     batch = groups[:BATCH_SIZE]
     if not batch:
@@ -1276,6 +1308,7 @@ def main():
     if GEMINI_API_KEY and (TELEGRAM_BOT_TOKEN or DRY_RUN):
         try:
             n_judged, n_pushed = process(candidates, older, now, deadline, status)
+
             status["state"] = None
         except StateError as e:
             status["state"] = str(e)
@@ -1300,6 +1333,8 @@ def main():
         "counts": {"fetched": len(raw), "new": new_count, "candidates": len(candidates),
                    "judged": n_judged, "pushed": n_pushed},
         "items": inbox_items[:INBOX_MAX],
+        "prescreen_sample": prescreen_sample(
+            load_json("inbox.json", {}).get("prescreen_sample", [])),
     })
     check_health(status, now)
 
