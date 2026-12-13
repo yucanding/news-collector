@@ -740,6 +740,21 @@ E. importance（1-5），只看“会不会马上动价格”。只有 4、5 可
 信源级别：0=官方/公司原文，1=顶级媒体，2=专业媒体，3=聚合转述，null=未知。
 级别 2/3/null 且未写明消息来自谁的爆料，importance 不得超过 3。
 
+低质量模式（过去两周实测，以下情形 importance 不得超过 3）：
+- 同一 saga 的侧面报道：股东诉讼、官员表态“未被调查”、信用评级“可能受影响”、
+  高管出席听证/离场、薪酬调整、内部业务重组——除非是被起诉/被处罚/辞职等实质进展。
+- 非上市目标的并购：仅当收购方为美股上市公司且金额占其市值比例实质时才可推；
+  私募基金收购非上市公司的交易不推。
+- 激进投资者公开信/敦促战略评估或出售：无明确收购方和价格时不推。
+- 法院/监管的程序性进展：驳回上诉、延长暂停、规则修订、保留要求变更——
+  无可量化金额或禁令时不推。
+- FDA 标签扩展/新增适应症：对大药企不推；首个批准、重磅药物批准/拒绝才可推。
+- 高管变动：仅 CEO/CFO/董事长级别可推，部门负责人离职不推。
+- CEO/公司回应旧闻、表态、澄清：无新事实不推。
+- 内容版权、体育转播权、常规合作/贷款/政府补贴公告：不推。
+- 主体与美股代码只是“支持/参与/沾边”关系（如某平台由某上市公司支持）：不推。
+- age_minutes 超过 60 的条目：价格大概率已反应，除非 importance=5 否则不推。
+
 判定示例（只学分界，不要套用内容）：
 - “Samsung to acquire Modexus for $14.5B”（Reuters，matched_tickers 为空）
 → push=true, importance=5。理由：145 亿美元并购官宣，目标是美股上市公司，
@@ -964,6 +979,9 @@ def gate(dec, item, pushed):
         return f"重要度 {importance} < {need}"
     if dec.get("direction") not in ("利好", "利空"):
         return "影响有限"
+    pub = to_dt(item.get("published_utc"))
+    if pub and importance < 5 and (now_utc() - pub).total_seconds() > 75 * 60:
+        return "时效不足（发布已超 75 分钟且重要度不足 5）"
     if dec.get("event_type") == "rating" and importance < 5:
         return "评级类重要度不足 5"
     if dec.get("event_type") in ("earnings", "commentary", "other"):
@@ -985,6 +1003,8 @@ def gate(dec, item, pushed):
         for p in pushed:
             same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
             shared = set(tickers) & set(p.get("tickers") or [])
+            if similarity(item["title"], p.get("title", "")) >= 0.8:
+                return f"标题去重命中 {p['ref']}"
             if same_key or (shared and (
                     similarity(item["title"], p.get("title", "")) >= 0.45 or
                     similarity(str(dec.get("event")), p.get("event", "")) >= 0.5)):
