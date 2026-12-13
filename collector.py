@@ -98,12 +98,17 @@ MODELS = MODEL_PREFERENCE  # 兼容旧名
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/120.0 Safari/537.36"}
 
-FUTU_TICKERS = ["NVDA", "AAPL", "MSFT", "AMZN", "GOOGL", "META", "TSLA",
-                "AMD", "AVGO", "TSM", "INTC", "MU", "SPCX", "SNDK", "ANT"]
-FUTU_SIZE = 10
+FUTU_SIZE = 5
+FUTU_PER_RUN = 34  # 每轮轮转覆盖 watchlist 的一部分，约 3 轮扫完全部，不硬编码任何票
 
 # (名称, URL, 来源名)。健康告警会告诉你哪个地址失效。
 RSS_FEEDS = [
+    ("bbg-markets", "https://feeds.bloomberg.com/markets/news.rss", "Bloomberg"),
+    ("bbg-tech", "https://feeds.bloomberg.com/technology/news.rss", "Bloomberg"),
+    ("wsj-markets", "https://feeds.a.dj.com/rss/RSSMarketsMain.xml", "WSJ"),
+    ("bw-wire", "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJcFVJYWQ==", "Business Wire"),
+    ("gnw-wire", "https://rss.globenewswire.com/RssFeed/country/United%20States/feedTitle/GlobeNewswire%20-%20News%20from%20United%20States", "GlobeNewswire"),
+    ("prn-wire", "https://www.prnewswire.com/rss/news-releases-list.rss", "PR Newswire"),
     ("sec-press", "https://www.sec.gov/news/pressreleases.rss", "SEC"),
     ("prn-finance", "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss", "PR Newswire"),
     ("prn-tech", "https://www.prnewswire.com/rss/business-technology-latest-news/business-technology-latest-news-list.rss", "PR Newswire"),
@@ -122,6 +127,8 @@ GOOGLE_NEWS_QUERIES = [
     ("gn-short", '"short report" (Hindenburg OR Hunterbrook OR "Muddy Waters" OR Citron OR Kerrisdale)', "en"),
     ("gn-clinical", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("topline" OR "Phase 1" OR "Phase 2" OR "Phase 3") (results OR data)', "en"),
     ("gn-atm", '("at-the-market" OR "ATM offering" OR "secondary offering" OR "public offering of" OR "shares of common stock") (million OR billion)', "en"),
+    ("gn-reuters", 'site:reuters.com (business OR markets OR technology)', "en"),
+    ("gn-ft", 'site:ft.com (companies OR markets)', "en"),
     ("gn-supply", '(site:digitimes.com OR site:trendforce.com OR site:asia.nikkei.com) (orders OR "price hike" OR shortage)', "en"),
 ]
 
@@ -188,18 +195,34 @@ BUCKETS = {
                   r"raises? prices|shortage|allocation|supply constraint|shipment (forecast|cut)", "",
                r"砍单|加单|涨价|缺货|配货|出货下修|转单"),
     "reg": (3, r"proposed rule|final rule|executive order|export control|chip (ban|export)|tariff|"
-               r"antitrust|subpoena|lawsuit against|approves?|approval|rejects?|complete response letter|"
-               r"recall|clinical hold|investigation|probe",
+               r"antitrust|subpoena|lawsuit against|complete response letter|"
+               r"recall|clinical hold|(sec|doj|ftc|fda) (investigat|probe|charges?|sues?)|"
+               r"entity list|sanctions? (on|against)",
             r"\b(FDA|FTC|DOJ|SEC|CMS|BIS|PDUFA)\b", r"拟议规则|芯片管制|反垄断|召回|调查"),
     "mgmt": (3, r"(ceo|cfo|chief executive|chief financial officer).{0,50}(resign|step|depart|appoint|replace|oust|fired|retire)|"
                 r"(resign|appoint|oust|replace)\w*.{0,50}(ceo|cfo|chief executive)", "",
              r"辞任|辞职|卸任|任命.{0,10}CEO"),
-    "deal": (3, r"awarded .{0,40}contract|contract (worth|valued)|\$[\d.,]+ ?(billion|bn)\b|"
-                r"multi[- ]year (agreement|deal)|supply agreement|partnership with|invests? in|"
-                r"(cancels?|terminates?) .{0,30}(contract|agreement|deal)", "", r"大单|订单|合同|\d+亿美元"),
+    "deal": (3, r"awarded .{0,40}contract|contract (worth|valued|award)|\$[\d.,]+ ?(billion|bn)\b|"
+                r"(cancels?|terminates?) .{0,30}(contract|agreement|deal)|"
+                r"(wins?|secures?|lands?) .{0,30}(contract|order|deal)", "", r"大单|订单|合同|\d+亿美元"),
+    "clinical": (4, r"topline (results|data)|phase (1|2|3|i{1,3}) (results|data|trial)|"
+                    r"(positive|primary endpoint|statistically significant)|"
+                    r"complete response letter|clinical hold|pdufa|fda (approv|reject|clear)",
+                 r"\b(CRL|PDUFA)\b", r"临床数据|一期|二期|三期|获批"),
+    "financing": (3, r"at-the-market|atm offering|secondary offering|public offering|"
+                     r"convertible (notes|offering)|share(s)? offering|equity offering|"
+                     r"debt offering|notes offering|buyback|share repurchase|"
+                     r"special dividend|stock split", "", r"增发|配股|回购|可转债"),
+    "activist": (3, r"activist (investor|fund)|pushes? for (sale|strategic review|breakup)|"
+                    r"urges? .{0,30}(sell|sale|strategic)|13d|stake in", "", r"激进投资者|敦促出售"),
+    "guidance_warn": (4, r"(cuts?|lowers?|raises?|withdraws?|suspends?) (its )?(guidance|outlook|forecast)|"
+                         r"profit warning|preannounc|below (its )?(guidance|expectations)",
+                      "", r"下调指引|上调指引|利润预警"),
+    "index_event": (2, r"added to (the )?(s&p|nasdaq|dow)|removed from (the )?(s&p|nasdaq|dow)|"
+                       r"index (rebalance|reconstitution|inclusion|deletion)", "", r"纳入指数|剔除指数"),
     "incident": (3, r"data breach|cyber ?attack|outage|explosion|grounded|bankruptcy|chapter 11|restate|"
                     r"halts? production", "", r"停产|爆炸|宕机|破产|网络攻击"),
-    "scoop": (2, r"exclusive|sources say|people familiar|scoop", "", r"独家|知情人士|消息称"),
+    "scoop": (2, r"\bexclusive\b|scoop|people familiar with the matter", "", r"独家|知情人士"),
 }
 
 SEC_ITEMS = {"1.01": "重大协议", "1.02": "重大协议终止", "1.03": "破产/接管",
@@ -528,7 +551,7 @@ def fetch_terminal():
     return out
 
 
-def fetch_futu():
+def fetch_futu(watchlist):
     def one(sym):
         qs = urllib.parse.urlencode({"keyword": sym, "size": FUTU_SIZE, "news_type": 1,
                                      "lang": "zh-CN", "sort_type": 2})
@@ -541,20 +564,24 @@ def fetch_futu():
                           i.get("url"), "futu", i.get("publish_time"))
                 for i in res.get("data") or [] if i.get("title")]
 
+    syms = sorted(watchlist)
+    if syms:
+        start = (int(time.time()) // 300 * FUTU_PER_RUN) % len(syms)
+        syms = (syms[start:] + syms[:start])[:FUTU_PER_RUN]
     out, failed, last = [], 0, None
     with ThreadPoolExecutor(max_workers=3) as pool:
-        for fut in [pool.submit(one, s) for s in FUTU_TICKERS]:
+        for fut in [pool.submit(one, s) for s in syms]:
             try:
                 out += fut.result()
             except Exception as e:  # noqa: BLE001
                 failed, last = failed + 1, e
-    if failed > len(FUTU_TICKERS) // 2:
-        raise RuntimeError(f"{failed}/{len(FUTU_TICKERS)} 个查询失败: {last}")
+    if syms and failed > len(syms) // 2:
+        raise RuntimeError(f"{failed}/{len(syms)} 个查询失败: {last}")
     return out
 
 
 def collect(watchlist):
-    sources = {"terminal": fetch_terminal, "futu": fetch_futu}
+    sources = {"terminal": fetch_terminal, "futu": lambda: fetch_futu(watchlist)}
     for name, url, src in RSS_FEEDS:
         if "sec.gov" in url and not SEC_CONTACT_EMAIL:
             continue
@@ -641,10 +668,10 @@ def enrich(it, watchlist):
     score += 2 if any(t in watchlist for t in tickers) else (1 if tickers else 0)
     score += {0: 1, 1: 2, 2: 1, 3: -1, None: 0}[tier]
     # 新闻稿通讯社量大且自带宣传性质：没有代码就降权
-    if re.search(r"newswire|business ?wire", it["source"], re.I) and not tickers:
-        score -= 3
-    if SOFT_NOISE_RE.search(it["title"]):
-        score -= 1 if set(cats) & {"mna", "mgmt", "short", "kuo"} else 4
+    if tier == 3 and not tickers:
+        score -= 3  # 聚合转述且无代码才降权；一手通讯社稿不降（$MOD 教训）
+    if SOFT_NOISE_RE.search(it["title"]) and not cats:
+        score -= 2  # 带事件桶的捆绑实质事件不扣分；纯财报/评级标题才扣
     if it.get("sec_filing"):
         score += 2
     return {
@@ -1199,7 +1226,7 @@ def process(candidates, older, now, deadline, status):
             _prescreen(rep, "below_min_score", score=rep["score"],
                        cats=rep.get("cats"), tickers=rep.get("tickers"))
     groups.sort(key=lambda x: (x["score"], x["published_utc"]), reverse=True)
-    batch = groups[:BATCH_SIZE]
+    batch = groups  # 不截断：全部候选分块送判，忙时不丢第 16 名开外
     if not batch:
         persist()
         return 0, n_pushed
@@ -1210,8 +1237,14 @@ def process(candidates, older, now, deadline, status):
         key=lambda v: v["utc"], reverse=True)
     recent = [{**v, "ref": f"R{i + 1}"} for i, v in enumerate(recent_keys[:40])]
 
+    decisions, model = {}, None
     try:
-        decisions, model = gemini_judge(batch, recent, now, deadline)
+        for i in range(0, len(batch), BATCH_SIZE):
+            chunk_dec, model = gemini_judge(batch[i:i + BATCH_SIZE], recent, now, deadline)
+            decisions.update(chunk_dec)
+            if time.time() > deadline:
+                print(f"[Gemini] 时间预算到，已判 {len(decisions)}/{len(batch)}，余下下轮")
+                break
         status["gemini"] = None
     except RuntimeError as e:
         status["gemini"] = str(e)[:300]
