@@ -1,31 +1,99 @@
 {
- "updated_utc": "2026-12-14T09:41:36.913713Z",
+ "updated_utc": "2026-12-14T09:50:47.719155Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 4470,
-  "new": 5,
+  "fetched": 4669,
+  "new": 6,
   "candidates": 83,
-  "judged": 2,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
   {
+   "id": "543884d6ff5685eb",
+   "title": "Puma’s Shares Plunge After Profit Warning",
+   "summary": "The German sporting-goods company warned it would book a bigger loss than expected for the current year due to an impairment charge.",
+   "link": "https://www.wsj.com/business/retail/pumas-shares-plunge-after-profit-warning-5ac93de2?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-14T09:44:00Z",
+   "tickers": [],
+   "cats": [
+    "guidance_warn"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "3576d722b3037ac5",
+   "title": "通用汽车及其他美国车企因车联网法案被中国约谈",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007287256?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:41:33Z",
+   "tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "cd797cf3cdebc6d9",
+   "title": "天鸽互动(01980)12月14日斥资约5.47万港元回购10万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007287403?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:41:11Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "fc5dcbed94170483",
+   "title": "天鸽互动(01980.HK)12月14日耗资5.5万港元回购10万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007286883?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:39:50Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "70e4fffcfb8c1d51",
+   "title": "强生 称抗癌药物达到2期临床试验目标",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007286918?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:39:41Z",
+   "tickers": [
+    "JNJ"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "4a221148041703e6",
-   "title": "本周重磅财报： 甲骨文 、美光科技即将登场",
+   "title": "本周重磅财报：甲骨文、美光科技即将登场",
    "summary": "",
    "link": "https://news.futunn.com/post/1007286785?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -38,6 +106,22 @@
    "cats": [],
    "score": -1,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "14db04851db23522",
+   "title": "In major blow, Volkswagen loses Indian court challenge over $1.2 billion tax bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-14T09:33:42Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -156,6 +240,22 @@
    "sec_filing": false
   },
   {
+   "id": "621abf3580f45c5a",
+   "title": "中创新航11月在理想汽车电池装机占比预计接近50%",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007285798?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:26:29Z",
+   "tickers": [
+    "LI"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "3d36fe78f4b4f072",
    "title": "朝聚眼科(02219.HK)12月14日耗资69.26万港元回购30万股",
    "summary": "",
@@ -174,7 +274,7 @@
   {
    "id": "b5044d453499037c",
    "title": "Meta, Microsoft Suffer Outages Across Services",
-   "summary": "The outages are the latest in a wave of tech disruptions that have affected millions of users and businesses across the globe.",
+   "summary": "The outages hit tens of thousands of users and knocked out access to tools including WhatsApp, Facebook, Instagram, Azure and AI agent Muse.",
    "link": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a?mod=pls_whats_news_us_business_f",
    "source": "WSJ",
    "tier": 1,
@@ -725,22 +825,6 @@
     "deal"
    ],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "18.18 万元！ 蔚来 萤火虫收藏版车型开售",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214164304a7295f75&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T08:26:05Z",
-   "tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -1621,22 +1705,6 @@
    "sec_filing": false
   },
   {
-   "id": "14db04851db23522",
-   "title": "Volkswagen loses Indian court fight over record $1.2 billion tax bill",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMl9HNlJ1ZFF5MWk2SnNXSWFNbS1RNGRacmY3TmMyV0dmTkR1WHBBWjlYZ3dzbUF4bHFlVG5XclBVUWp6a3JDN1NmOXd3YTVLLTFURElLV3dFNkhNQ2E5SWhoVTdvNUhkc3ZXLWhwRUNjeDRwTDRuT09xc3FaU3pBS3RWNVFTaUtybFlrZnBCUWo3cWlZaXBRY0ZlR0MyekNEQUkyRVhSdGFzLXNGUHN0eFpjN3Z1UmI2?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-14T07:17:01Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
    "id": "7c8f821cdf85ae4f",
    "title": "TotalEnergies SE UK Regulatory Announcement: Brazil: TotalEnergies Increases its Stake From 34% to 49% in Casa dos Ventos, Brazil’s No.1 Wind Power Company",
    "summary": "PARIS--(BUSINESS WIRE)-- As part of its partnership with FIP Salus, TotalEnergies (Paris:TTE) (LSE:TTE) (NYSE:TTE) announces that it has exercised its option to acquire an additional 15% equity share in Casa dos Ventos, raising TotalEnergies’ stake from 34% to 49%. The remaining 51% is held by FIP Salus, an investment vehicle owned by Mário Araripe, founder of Casa dos Ventos. As part of the transaction, TotalEnergies brings to Casa dos Ventos its 300 MW portfolio of operating renewable assets",
@@ -1968,7 +2036,7 @@
   },
   {
    "id": "675fa70dbdf07f4e",
-   "title": "京东与 沃尔玛 3倍市盈率之差，藏着中国电商最大的战略误判",
+   "title": "京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判",
    "summary": "",
    "link": "https://news.futunn.com/post/1007268407?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2711,7 +2779,7 @@
   },
   {
    "id": "ef34ca06d895da02",
-   "title": "微软故障接二连三：Azure云服务全球大面积宕机，暂排除网络攻击",
+   "title": "微软 故障接二连三：Azure云服务全球大面积宕机，暂排除网络攻击",
    "summary": "",
    "link": "https://news.futunn.com/post/1007264898?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3117,7 +3185,7 @@
   },
   {
    "id": "aa994fb00fd6d540",
-   "title": "GE航空航天密封件修复方案未通过测试，波音777X项目时间表蒙上阴影",
+   "title": "GE 航空航天密封件修复方案未通过测试，波音777X项目时间表蒙上阴影",
    "summary": "",
    "link": "https://news.futunn.com/post/1007263208?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3241,6 +3309,22 @@
     "financing"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车环球科技运作申请用于共享嵌入式系统的远程直接存储器访问模拟器专利，第一微控制器板与第二嵌入式系统的RDMA响应器模拟器通过通信链路进行电子通信",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214120731976262e5&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T03:51:58Z",
+   "tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -5098,242 +5182,9 @@
    "score": -1,
    "link_is_redirect": false,
    "sec_filing": false
-  },
-  {
-   "id": "3e3f1a5448e4228a",
-   "title": "股市必读：盛德鑫泰新发布《关于控股股东及实际控制人可转债持有比例变动达10%暨权益变动触及1%整数倍的提示性公告》",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007247120?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-13T21:47:13Z",
-   "tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "cf5922c5fa19fcfa",
-   "title": "FirstFT: Glitz and low expectations at Trump’s Miami G20 summit",
-   "summary": "Also in today’s newsletter: Kremlin-backed fintech laundered $10bn using Tether and Serbia steps up security after arms factory explosions Donald Trump",
-   "link": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-13T21:42:57Z",
-   "tickers": [],
-   "cats": [
-    "deal",
-    "incident"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-14T01:31:49.243984Z",
-   "id": "de31051734c3ee05",
-   "title": "Liberal new media group’s founders leave",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:31:49.245052Z",
-   "id": "7858e0a29fe37578",
-   "title": "Searchlight Institute launches new magazine",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:31:49.246400Z",
-   "id": "6d6936d14d409ebc",
-   "title": "Trump Floats Ivanka Trump as Possible UN Ambassador Nominee",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:31:49.429994Z",
-   "id": "4404fb0c0f79fd43",
-   "title": "生意太火也有烦恼！提前扫描、预付费终端双管齐下，开市客着力提升结账效率",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.158764Z",
-   "id": "674412935b9337a4",
-   "title": "Dario Amodei：AI 能治愈疾病，Anthropic 已发现潜在基因编辑与修复新机制",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.372111Z",
-   "id": "a854c1e3b3392b69",
-   "title": "Acorn Capital Investment Fund Ltd：净有形资产支持",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.597813Z",
-   "id": "124a5735c4856440",
-   "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.604589Z",
-   "id": "92111f41820eb3f4",
-   "title": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.608564Z",
-   "id": "fac27c285c109409",
-   "title": "衛星画像で見るセルビア・ベオグラード爆発の前後 被害の規模が明らかに",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.611045Z",
-   "id": "08bdc76239505e71",
-   "title": "セルビア爆薬工場で連続爆発、14人死亡 1700人超負傷 献血に長い列",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.612656Z",
-   "id": "0ed52452ad2932ca",
-   "title": "Iowa finds struggling Western Illinois remedy that ends losing streak",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.617439Z",
-   "id": "9d73a5289981df71",
-   "title": "Dollar firms as traders await slew of key central bank decisions",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.624794Z",
-   "id": "8e93218fd56f74cd",
-   "title": "Newsroom",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.674265Z",
-   "id": "d446ea1b73001f96",
-   "title": "Letter: The UK’s loss of listings is a national problem, not just a City one",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.675067Z",
-   "id": "6858e6a7f1444fd1",
-   "title": "Letter: AI and productivity at a video production company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.675886Z",
-   "id": "5bcc169472fbecd4",
-   "title": "Property asking prices fall as sellers offer Christmas bargains",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:40:52.676670Z",
-   "id": "16f5ad6155a2a091",
-   "title": "Letter: That piece would have been useful before Spain voted",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:50:52.228561Z",
-   "id": "0908553104136c18",
-   "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:50:52.235648Z",
-   "id": "599378dcb7f70766",
-   "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:50:52.680400Z",
-   "id": "934957758debdef3",
-   "title": "ASH2026 | Ascentage Pharma Presents Encouraging Antitumor Activity of PRC2/EED Inhibitor APG-5918 in R/R TCL in Its Oral Presentation",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-14T01:50:52.795583Z",
    "id": "a03fa62a95c3b753",
@@ -13166,6 +13017,206 @@
    "id": "5a03b114eca3ff6e",
    "title": "Keystone Education Group unveils major Educations.com upgrade to help students compare programs, schools and destinations",
    "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:47.953940Z",
+   "id": "bfdfa40b584a2486",
+   "title": "港股开盘，MINIMAX-W(00100.HK) 开涨 2.37%",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.038352Z",
+   "id": "8479523e4d9a6367",
+   "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.041861Z",
+   "id": "49e839e44ab3a611",
+   "title": "吉利德科学将于2026年12月15日除权除息，1股派股息0.82USD",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.056231Z",
+   "id": "d97488f231086009",
+   "title": "中钨高新(000657.SZ)：聘任李军为副总经理",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.069029Z",
+   "id": "2deba6f20b019ee3",
+   "title": "默沙东 将于2026年12月15日除权除息，1股派股息0.88USD",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.160590Z",
+   "id": "5980131ae3b215b3",
+   "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.439074Z",
+   "id": "3cf8de7cd5f627c7",
+   "title": "The Pavel Haas Quartet Receives the 2026 Antonín Dvořák Award, Celebrated at Prague Castle by Philharmonix and Josef Špaček",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.584933Z",
+   "id": "f0a4926d69207380",
+   "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.594792Z",
+   "id": "a69aaef312c16e84",
+   "title": "Mizuho axes primary private equity fundraising unit",
+   "source": "Private Equity News",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.602674Z",
+   "id": "d463471d8e1dab35",
+   "title": "Ferrari boss Vasseur steps down",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.608638Z",
+   "id": "ef00f9cc54aa06d9",
+   "title": "Spain academy approach paying dividends on and off the pitch, say LaLiga",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.612705Z",
+   "id": "e8512edb6fd1fb58",
+   "title": "What now for Asia's AI trade? Investors and governments have a rethink",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.649241Z",
+   "id": "dc9fd5b0f585f8da",
+   "title": "What now for Asia's AI trade? Investors and governments have a rethink",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.674523Z",
+   "id": "877906048381c3fa",
+   "title": "Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.682669Z",
+   "id": "0cfe89e9febdce56",
+   "title": "Transaction in Own Shares – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.705248Z",
+   "id": "ef82cebfacb4091c",
+   "title": "Newbury Pharmaceuticals strengthens existing partnership with new agreement for Ibrutinib tablets",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.707927Z",
+   "id": "ca71252422fdf8ef",
+   "title": "Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.710365Z",
+   "id": "061f075ac1adf59d",
+   "title": "Aberforth Geared Value & Income Trust Plc - Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.712202Z",
+   "id": "19c647fdbe9e8982",
+   "title": "Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:50:48.716984Z",
+   "id": "99c96aab181ead0b",
+   "title": "Samsung narrows SK Hynix's HBM lead to 9 points",
+   "source": "digitimes",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
