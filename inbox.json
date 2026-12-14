@@ -1,16 +1,46 @@
 {
- "updated_utc": "2026-12-14T01:20:51.577366Z",
+ "updated_utc": "2026-12-14T01:31:49.209651Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 4564,
-  "new": 4,
-  "candidates": 42,
-  "judged": 3,
+  "fetched": 4442,
+  "new": 5,
+  "candidates": 46,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "3d384b4b63833a88",
+   "title": "越南向美示好 越航33亿美元租用波音737",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007251593?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T01:18:57Z",
+   "tickers": [
+    "BA"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "ae69d7b5e2b0f4d4",
    "title": "24 Hour Home Care Data Breach Investigation: Edelson Lechtzin LLP Probes Potential Claims After Hacker Group Claims Theft of 46.6 GB From California In-Home Care Provider",
@@ -88,6 +118,23 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "778a5728958ff077",
+   "title": "AI产业链话语权VS业绩兑现：英伟达与 博通 的两种投资逻辑",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007251741?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T01:07:00Z",
+   "tickers": [
+    "AVGO",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": -1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -252,6 +299,22 @@
    "sec_filing": false
   },
   {
+   "id": "d8f484bc6d001525",
+   "title": "玻璃基板产业化进程提速， 博通 联手TOPPAN建试产线 目标明年投产",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007250000?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T00:47:00Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "f5ff55e40863f339",
    "title": "Expro to Buy Baker Hughes’ Subsea Business for $3.5 Billion",
    "summary": "Expro Ltd. will purchase Baker Hughes Co.’s subsea and flexible businesses for $3.5 billion, in a push by the Houston-based company to expand into the offshore oil and gas market.",
@@ -282,6 +345,22 @@
     "incident"
    ],
    "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "32da856ea39f8e8d",
+   "title": "Indian Coal Mine Explosion Traps About 40 Workers Underground",
+   "summary": "Rescue efforts are underway after an explosion in a coal mine in India left about 40 workers trapped underground.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/indian-coal-mine-explosion-traps-about-40-workers-underground",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-14T00:40:04Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -451,6 +530,22 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "fa6ae7321d2bd870",
+   "title": "BP brings down curtain on six decades in North Sea with $3.6bn asset sale",
+   "summary": "Oil major’s deal with London-listed Serica Energy will create the largest publicly owned company operating in UK waters",
+   "link": "https://www.ft.com/content/92d091a1-c303-4506-a122-774a6aeb3b4c?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-14T00:10:14Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -869,6 +964,25 @@
    ],
    "cats": [],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "【国际动态】正面硬刚英伟达！苏姿丰再出手： AMD 官宣收购机器人仿真企业 Robotec.ai，物理 AI 全栈版图成型",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214070908a43ab9ed&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-13T23:00:00Z",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -1327,7 +1441,7 @@
   },
   {
    "id": "5c39c43b1c0b4f9c",
-   "title": "高盛和摩根士丹利对标普500指数2027年目标位达成8,700共识。美国银行持不同意见",
+   "title": "高盛和摩根士丹利对标普500指数2027年目标位达成8,700共识。 美国银行 持不同意见",
    "summary": "",
    "link": "https://news.futunn.com/post/1007246513?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1526,7 +1640,7 @@
    "link": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
    "source": "NYT",
    "tier": 1,
-   "published_utc": "2026-12-13T17:56:46Z",
+   "published_utc": "2026-12-13T17:56:47Z",
    "tickers": [],
    "cats": [
     "reg"
@@ -1910,22 +2024,6 @@
    ],
    "cats": [],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "单量狂飙之后，京东外卖的操盘手为什么走了？",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261213225635a43a63f0&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-13T14:37:45Z",
-   "tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -4532,6 +4630,56 @@
    "id": "f149af806a1e17f1",
    "title": "Letter: Russia’s perception of Europe’s aggressiveness",
    "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:31:49.243116Z",
+   "id": "bfdfa40b584a2486",
+   "title": "港股开盘，MINIMAX-W(00100.HK) 开涨 2.37%",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:31:49.243984Z",
+   "id": "de31051734c3ee05",
+   "title": "Liberal new media group’s founders leave",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:31:49.245052Z",
+   "id": "7858e0a29fe37578",
+   "title": "Searchlight Institute launches new magazine",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:31:49.246400Z",
+   "id": "6d6936d14d409ebc",
+   "title": "Trump Floats Ivanka Trump as Possible UN Ambassador Nominee",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:31:49.429994Z",
+   "id": "4404fb0c0f79fd43",
+   "title": "生意太火也有烦恼！提前扫描、预付费终端双管齐下，开市客着力提升结账效率",
+   "source": "futu",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
