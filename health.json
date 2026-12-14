@@ -75,12 +75,12 @@
   "error": null
  },
  "sec-press": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
  },
  "sec-8k": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>"
  },
  "bbg-markets": {
   "fails": 0,
