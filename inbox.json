@@ -1,28 +1,49 @@
 {
- "updated_utc": "2026-12-14T01:31:49.209651Z",
+ "updated_utc": "2026-12-14T01:40:52.122259Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 4442,
-  "new": 5,
-  "candidates": 46,
-  "judged": 1,
+  "fetched": 4562,
+  "new": 4,
+  "candidates": 47,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "69fb25baa0498f03",
+   "title": "长城汽车港股大涨超14%，获超40亿海外税收补贴，占最近一期经审计净利润42.31%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007251846?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T01:34:00Z",
+   "tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "0e5a745792624d99",
+   "title": "分析：苹果取代 英伟达 成为标普500指数反弹最大贡献者",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007252020?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T01:29:51Z",
+   "tickers": [
+    "AAPL",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "3d384b4b63833a88",
    "title": "越南向美示好 越航33亿美元租用波音737",
@@ -106,6 +127,22 @@
    "sec_filing": false
   },
   {
+   "id": "674924721c8ae2dd",
+   "title": "蔚来 ：截至12月14日全国建成10054座充换电站",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007251240?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T01:11:42Z",
+   "tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "27c5540c92ac7f41",
    "title": "Meta 高管团队到访领益智造考察机器人产线与超级工厂",
    "summary": "",
@@ -123,7 +160,7 @@
   },
   {
    "id": "778a5728958ff077",
-   "title": "AI产业链话语权VS业绩兑现：英伟达与 博通 的两种投资逻辑",
+   "title": "AI产业链话语权VS业绩兑现： 英伟达 与博通的两种投资逻辑",
    "summary": "",
    "link": "https://news.futunn.com/post/1007251741?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -969,20 +1006,17 @@
   },
   {
    "id": "5c29f81d47fe557c",
-   "title": "【国际动态】正面硬刚英伟达！苏姿丰再出手： AMD 官宣收购机器人仿真企业 Robotec.ai，物理 AI 全栈版图成型",
+   "title": "蔚来 全新ET5T：从小众到主流，能开启旅行车时代吗？",
    "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214070908a43ab9ed&s=b",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214070601b61cd554&s=b",
    "source": "futu",
    "tier": 3,
    "published_utc": "2026-12-13T23:00:00Z",
    "tickers": [
-    "AMD",
-    "NVDA"
+    "NIO"
    ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -1696,6 +1730,22 @@
     "deal"
    ],
    "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a925bd309f52e8ea",
+   "title": "OpenAI和 甲骨文 掀翻AI金融风险第一张骨牌？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007252052?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-13T17:04:15Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -4680,6 +4730,136 @@
    "id": "4404fb0c0f79fd43",
    "title": "生意太火也有烦恼！提前扫描、预付费终端双管齐下，开市客着力提升结账效率",
    "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.158764Z",
+   "id": "674412935b9337a4",
+   "title": "Dario Amodei：AI 能治愈疾病，Anthropic 已发现潜在基因编辑与修复新机制",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.372111Z",
+   "id": "a854c1e3b3392b69",
+   "title": "Acorn Capital Investment Fund Ltd：净有形资产支持",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.597813Z",
+   "id": "124a5735c4856440",
+   "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.604589Z",
+   "id": "92111f41820eb3f4",
+   "title": "Australia marks anniversary of deadly Bondi shooting with tributes, calls for unity",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.608564Z",
+   "id": "fac27c285c109409",
+   "title": "衛星画像で見るセルビア・ベオグラード爆発の前後 被害の規模が明らかに",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.611045Z",
+   "id": "08bdc76239505e71",
+   "title": "セルビア爆薬工場で連続爆発、14人死亡 1700人超負傷 献血に長い列",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.612656Z",
+   "id": "0ed52452ad2932ca",
+   "title": "Iowa finds struggling Western Illinois remedy that ends losing streak",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.617439Z",
+   "id": "9d73a5289981df71",
+   "title": "Dollar firms as traders await slew of key central bank decisions",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.624794Z",
+   "id": "8e93218fd56f74cd",
+   "title": "Newsroom",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.674265Z",
+   "id": "d446ea1b73001f96",
+   "title": "Letter: The UK’s loss of listings is a national problem, not just a City one",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.675067Z",
+   "id": "6858e6a7f1444fd1",
+   "title": "Letter: AI and productivity at a video production company",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.675886Z",
+   "id": "5bcc169472fbecd4",
+   "title": "Property asking prices fall as sellers offer Christmas bargains",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T01:40:52.676670Z",
+   "id": "16f5ad6155a2a091",
+   "title": "Letter: That piece would have been useful before Spain voted",
+   "source": "Financial Times",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
