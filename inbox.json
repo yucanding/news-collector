@@ -1,16 +1,96 @@
 {
- "updated_utc": "2026-12-14T09:31:12.484595Z",
+ "updated_utc": "2026-12-14T09:41:36.913713Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 4688,
-  "new": 8,
+  "fetched": 4470,
+  "new": 5,
   "candidates": 83,
-  "judged": 3,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "4a221148041703e6",
+   "title": "本周重磅财报： 甲骨文 、美光科技即将登场",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007286785?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:38:49Z",
+   "tickers": [
+    "MU",
+    "ORCL"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "de013434a9b3c7d9",
+   "title": "Massachusetts Financial Services Company UK Regulatory Announcement: Form 8.3 MELROSE INDUSTRIES PLC",
+   "summary": "LONDON--(BUSINESS WIRE)-- FORM 8.3 PUBLIC OPENING POSITION DISCLOSURE/DEALING DISCLOSURE BY A PERSON WITH INTERESTS IN RELEVANT SECURITIES REPRESENTING 1% OR MORE Rule 8.3 of the Takeover Code (the “Code”) 1. KEY INFORMATION (a) Full name of discloser: Massachusetts Financial Services Company (b) Owner or controller of interests and short positions disclosed, if different from 1(a): The naming of nominee or vehicle companies is insufficient. For a trust, the trustee(s), settlor and beneficiari",
+   "link": "http://www.businesswire.com/news/home/20261214528844/en/Massachusetts-Financial-Services-Company-UK-Regulatory-Announcement-Form-8.3-MELROSE-INDUSTRIES-PLC/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-14T09:33:00Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "short"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e864e0d95df86272",
+   "title": "CybernaX Biotechnologies Licenses ELITE-Core Ionizable Lipids from Its EMBODY Platform to Merck KGaA, Darmstadt, Germany, on a Non-Exclusive Basis",
+   "summary": "NANJING, China, Dec. 14, 2026 /PRNewswire/ -- CybernaX Biotechnologies (together with its affiliates, \"CybernaX\") today announced that it has granted Merck KGaA, Darmstadt, Germany, a worldwide, non-exclusive license to selected proprietary ionizable lipids from the CybernaX ELITE-Core...",
+   "link": "https://www.prnewswire.com/news-releases/cybernax-biotechnologies-licenses-elite-core-ionizable-lipids-from-its-embody-platform-to-merck-kgaa-darmstadt-germany-on-a-non-exclusive-basis-302966471.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-14T09:32:00Z",
+   "tickers": [
+    "MRK"
+   ],
+   "cats": [
+    "scoop"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e5b1e153cc7fd6aa",
+   "title": "盖茨：黄仁勋并非不可替代，政府不该再插手 英伟达",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007286166?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:30:56Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "c1230bddd9342032",
    "title": "龙旗科技(09611.HK)12月14日耗资94.19万港元回购4.86万股",
@@ -95,7 +175,7 @@
    "id": "b5044d453499037c",
    "title": "Meta, Microsoft Suffer Outages Across Services",
    "summary": "The outages are the latest in a wave of tech disruptions that have affected millions of users and businesses across the globe.",
-   "link": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a?mod=rss_Technology",
+   "link": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a?mod=pls_whats_news_us_business_f",
    "source": "WSJ",
    "tier": 1,
    "published_utc": "2026-12-14T09:25:00Z",
@@ -219,6 +299,22 @@
     "deal"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "41b41332b1833b29",
+   "title": "美股异动丨 甲骨文 盘前涨近3% 即将发布财报",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007285066?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T09:16:06Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": -1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -629,6 +725,22 @@
     "deal"
    ],
    "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "18.18 万元！ 蔚来 萤火虫收藏版车型开售",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214164304a7295f75&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-14T08:26:05Z",
+   "tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -1856,7 +1968,7 @@
   },
   {
    "id": "675fa70dbdf07f4e",
-   "title": "京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判",
+   "title": "京东与 沃尔玛 3倍市盈率之差，藏着中国电商最大的战略误判",
    "summary": "",
    "link": "https://news.futunn.com/post/1007268407?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1936,23 +2048,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "Intel跌麻了、 AMD 分歧大！传统PC将被全面替代？",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214143948a7293404&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T06:36:58Z",
-   "tickers": [
-    "AMD",
-    "INTC"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -2616,7 +2711,7 @@
   },
   {
    "id": "ef34ca06d895da02",
-   "title": "微软 故障接二连三：Azure云服务全球大面积宕机，暂排除网络攻击",
+   "title": "微软故障接二连三：Azure云服务全球大面积宕机，暂排除网络攻击",
    "summary": "",
    "link": "https://news.futunn.com/post/1007264898?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5039,156 +5134,6 @@
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-14T01:20:51.902186Z",
-   "id": "8479523e4d9a6367",
-   "title": "三星与SK海力士的全球HBM市场份额差距进一步缩小",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:51.903154Z",
-   "id": "49e839e44ab3a611",
-   "title": "吉利德科学将于2026年12月15日除权除息，1股派股息0.82USD",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:51.914045Z",
-   "id": "2deba6f20b019ee3",
-   "title": "默沙东 将于2026年12月15日除权除息，1股派股息0.88USD",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:51.978909Z",
-   "id": "5980131ae3b215b3",
-   "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.178498Z",
-   "id": "1b7824fdc0b2cc81",
-   "title": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.198995Z",
-   "id": "063080c8c9a731af",
-   "title": "T-REX 2X Long AXTI Daily Target ETF (AXTU.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.202101Z",
-   "id": "f0a4926d69207380",
-   "title": "Earthquake in northwest China kills 14, state media reports",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.221981Z",
-   "id": "1fbced2b429bc4ec",
-   "title": "English Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.255374Z",
-   "id": "4d47dd98abc6d6aa",
-   "title": "Ampla Energia e Servicos SA (CBEE3.SA) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.291738Z",
-   "id": "57086b133489ce58",
-   "title": "Letter: Austrian forester offers a climate change perspective",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.292802Z",
-   "id": "b9336c3de1fc3f96",
-   "title": "Letter: Put a levy on social media posts, crypto and vaping",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.293846Z",
-   "id": "e4fd2bd677dcfec4",
-   "title": "Letter: Giving data centres the fish finger treatment",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.294747Z",
-   "id": "48a8f086928a69ee",
-   "title": "Letter: London bridges bottleneck",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:20:52.295765Z",
-   "id": "f149af806a1e17f1",
-   "title": "Letter: Russia’s perception of Europe’s aggressiveness",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-14T01:31:49.243116Z",
-   "id": "bfdfa40b584a2486",
-   "title": "港股开盘，MINIMAX-W(00100.HK) 开涨 2.37%",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-14T01:31:49.243984Z",
    "id": "de31051734c3ee05",
@@ -13071,6 +13016,156 @@
    "id": "16e1050fe9e8c395",
    "title": "Omdia: Global Semiconductor Revenue Forecast to Reach $1.9 Trillion in 2026 – Company Announcement",
    "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:36.947376Z",
+   "id": "590e537e08b48f5c",
+   "title": "Sterling Could Gain if BOE Raises Interest Rates",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:36.949898Z",
+   "id": "f2ee3c71b94c9b8d",
+   "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:36.950577Z",
+   "id": "f72059b503654152",
+   "title": "US Treasurys edge higher as investors weigh further rates hikes",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:36.982356Z",
+   "id": "c12957a99c9af375",
+   "title": "Gold Slips on Rate-Hike Bets, With Focus on PPI Data",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.116321Z",
+   "id": "569f51c89d8f1592",
+   "title": "Why Fairfax's Billionaire Watsa Finds India More Compelling Than AI",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.119047Z",
+   "id": "a02acf4005f57a87",
+   "title": "China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange",
+   "source": "SCMP",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.121803Z",
+   "id": "1c5c1c4c7ab67334",
+   "title": "Fall of the ‘aristocrats’: how surging supply sank China’s luxury fruit prices",
+   "source": "SCMP",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.123061Z",
+   "id": "6b59eae32eb343b0",
+   "title": "The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.123656Z",
+   "id": "b5ca7cc514cb50dd",
+   "title": "Killed in earthquake in China's Gansu: Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.183028Z",
+   "id": "24ba8c4ac1e1600e",
+   "title": "南向资金今日净买入超50亿港元 MINIMAX获买入居前",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.183593Z",
+   "id": "0976de3d16b39c25",
+   "title": "开明投资(00768.HK)11月末每股综合资产净值0.08港元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.184056Z",
+   "id": "ecca808c0d848d76",
+   "title": "开明投资：资产净值",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.184529Z",
+   "id": "1b3c70b622b94bd3",
+   "title": "中国创新投资：资产净值",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.484105Z",
+   "id": "60043c57fba43eab",
+   "title": "Workforce Business Services Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T09:41:37.492817Z",
+   "id": "5a03b114eca3ff6e",
+   "title": "Keystone Education Group unveils major Educations.com upgrade to help students compare programs, schools and destinations",
+   "source": "PR Newswire",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
