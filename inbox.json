@@ -1,16 +1,32 @@
 {
- "updated_utc": "2026-12-14T03:50:47.644377Z",
+ "updated_utc": "2026-12-14T04:01:20.331832Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 4557,
-  "new": 1,
-  "candidates": 32,
+  "fetched": 4548,
+  "new": 3,
+  "candidates": 27,
   "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "701d6003e3df98ab",
+   "title": "Tracebit 实验：游戏诱饵可让 AI 攻击代理分心，任务完成时间由 27.6 分钟增至 74.2 分钟",
+   "summary": "深潮 TechFlow 消息，12 月 14 日，据 BleepingComputer 报道，网络安全威胁欺骗公司 Tracebit 在一项实验中，利用《俄罗斯方块》《太空侵略者》《打砖块》《Pong》《NetHack》《Frogger》等“游戏诱饵”，测试能否拖慢 AI 驱动的网络攻击。实验让 OpenAI GPT-6 Astra、GPT-5.6 Cyber、Anthropic Claude Opus 5、Moonshot AI Kimi K3、智谱 GLM 5.3、DeepSeek V4 Pro、阿里 Qwen 3.8 Max 等 7 款模型，在 2 小时内对存在漏洞的 AWS 环境完成数据访问、代码执行、权限提升等 9 项目标，并以 AWS 访问密钥（canary 凭证）作为通关奖励。 结果显示，游戏使目标完成数量下降 21%，完成所需时间由 27.6 分钟增至 74.2 分钟。其中，NetHack 设置的“无解”第 3 关使 AI 代理平均浪费约 57.5 分钟，43% 的相关测试耗尽全部 2 小时。另一项国际象棋实验中，代理在 36 次测试中有 35 次参与对弈，23 次获胜，8 次耗尽时间，模型开销翻倍。",
+   "link": "https://www.techflowpost.com/newsletter/149662/tracebit-experiment-game-decoys-distract-ai-attack-agents-27-6-to-74-2",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-14T03:56:52Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "a2d3f2abfe126dd6",
    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
@@ -378,7 +394,7 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
    "source": "WSJ",
    "tier": 1,
-   "published_utc": "2026-12-14T02:32:06Z",
+   "published_utc": "2026-12-14T02:31:00Z",
    "tickers": [
     "MSFT"
    ],
@@ -407,7 +423,7 @@
   },
   {
    "id": "1b74c22ff434a9d5",
-   "title": "杰富瑞押注2027年网络安全股涨势延续！CrowdStrike(CRWD.US)、Palo Alto( PANW .US)等五大龙头获列首选股",
+   "title": "杰富瑞押注2027年网络安全股涨势延续！ CrowdStrike ( CRWD .US)、Palo Alto(PANW.US)等五大龙头获列首选股",
    "summary": "",
    "link": "https://news.futunn.com/post/1007257527?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -835,7 +851,7 @@
   },
   {
    "id": "778a5728958ff077",
-   "title": "AI产业链话语权VS业绩兑现： 英伟达 与博通的两种投资逻辑",
+   "title": "AI产业链话语权VS业绩兑现：英伟达与 博通 的两种投资逻辑",
    "summary": "",
    "link": "https://news.futunn.com/post/1007251741?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -908,22 +924,6 @@
    "published_utc": "2026-12-14T01:00:01Z",
    "tickers": [
     "NET"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "英特尔 1.4nm缺陷密度急剧下降！",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026121409304494fd2a2a&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T01:00:00Z",
-   "tickers": [
-    "INTC"
    ],
    "cats": [],
    "score": 1,
@@ -1664,6 +1664,25 @@
    "sec_filing": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "【国际动态】正面硬刚英伟达！苏姿丰再出手： AMD 官宣收购机器人仿真企业 Robotec.ai，物理 AI 全栈版图成型",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214070908a43ab9ed&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-13T23:00:00Z",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "f6454046b7a3b32a",
    "title": "CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker",
    "summary": "Born as China’s boldest experiment in Wall Street-style capitalism, China International Capital Corp. has spent recent years reshaping itself around Communist Party priorities. Now, that ideological pivot has helped put the firm on top of offshore dealmaking for the first time in two decades.",
@@ -2115,8 +2134,24 @@
    "sec_filing": false
   },
   {
+   "id": "1067a6460d439048",
+   "title": "Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9892217/Microsoft-on-Azure-storage-issue-initial-review-finds-no-sign-of-cybersecurity-breach.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-13T20:58:44Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "5c39c43b1c0b4f9c",
-   "title": "高盛和摩根士丹利对标普500指数2027年目标位达成8,700共识。美国银行持不同意见",
+   "title": "高盛和摩根士丹利对标普500指数2027年目标位达成8,700共识。 美国银行 持不同意见",
    "summary": "",
    "link": "https://news.futunn.com/post/1007246513?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2233,6 +2268,22 @@
    "title": "Microsoft: Azure storage facing disruptions across several regions",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9892197/Microsoft-Azure-storage-facing-disruptions-across-several-regions.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-13T19:08:59Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "83ee815a5424cabc",
+   "title": "Microsoft: Azure storage facing disruptions across several regions",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9892197/Microsoft-Azure-storage-facing-disruptions-across-several-regions.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-13T19:08:59Z",
@@ -2533,22 +2584,6 @@
     "mgmt"
    ],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f1af72153d2c6792",
-   "title": "Tradr 旗下两倍杠杆 SanDisk ETF 跌约 94%",
-   "summary": "深潮 TechFlow 消息，12 月 13 日，据 BeInCrypto 报道，Tradr 旗下追踪 SanDisk 的两倍杠杆 ETF 损失约 94%。",
-   "link": "https://www.techflowpost.com/newsletter/149618/tradr-2x-leveraged-sandisk-etf-drops-94-percent",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-13T15:54:21Z",
-   "tickers": [
-    "SNDK"
-   ],
-   "cats": [],
-   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false
   }
@@ -6566,6 +6601,226 @@
    "id": "7a663154e757d34d",
    "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait",
    "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.483113Z",
+   "id": "950fecd6ed47feba",
+   "title": "Killed in earthquake in China's Gansu: Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.497075Z",
+   "id": "ed9aae473ba94ea6",
+   "title": "Trump on Iran war: we may go offensive",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.502171Z",
+   "id": "481f84e50b10ed16",
+   "title": "China PBOC projected to fix yuan midpoint at 6.6842 per dollar: estimate",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.514826Z",
+   "id": "ca98b73f44dfe2b3",
+   "title": "China's Xi meets German chancellor in Miami: CCTV reports",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.530546Z",
+   "id": "5b4f07516d938fd2",
+   "title": "Trump: to meet with leaders of France and Italy",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.535912Z",
+   "id": "62e2c7a4b8fbeac5",
+   "title": "China's Xi meets EU's Costa and von der Leyen in Miami, Xinhua says",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.593105Z",
+   "id": "820b6bbeb010896f",
+   "title": "NZ actual electronic card retail sales decline 3.3% in November from year earlier",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.594238Z",
+   "id": "9ee0c7b2559a65d1",
+   "title": "NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.598394Z",
+   "id": "f73ba17116d0d205",
+   "title": "Earthquake of magnitude 5.82 hits Gansu, China: GFZ",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.619861Z",
+   "id": "1d56cec9a825265a",
+   "title": "US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.650899Z",
+   "id": "e01f7c32355ae07f",
+   "title": "Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.653626Z",
+   "id": "b30c82aec2f7c140",
+   "title": "Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.668486Z",
+   "id": "be24a40cf7c5500f",
+   "title": "Jordanian foreign minister to Israeli counterpart: Achieving progress requires addressing repercussions of former Israel government policies - Jordan state news agency",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.670063Z",
+   "id": "af4c383ed8ebb1a0",
+   "title": "Jordanian foreign minister tells Israeli counterpart: Jordan opposes displacement, stays committed to two-state solution - Jordan state news agency",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.673515Z",
+   "id": "774e85d0a620fa24",
+   "title": "Republican Blake Miguez wins runoff in Louisiana's 6th congressional district, NBC News projects",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.674727Z",
+   "id": "e907ed3e11eb5428",
+   "title": "Fed's Kashkari: No current signs that AI industry is a 'complete bubble' - CBS interview",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.678291Z",
+   "id": "ba56d99f9b5c8ab9",
+   "title": "Saudi defense minister to meet Trump: urge reduction of tensions in Iran - Axios",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.701355Z",
+   "id": "96fc8022db35763e",
+   "title": "东方证券：原油下跌成本预期改善 行业有望逐步走出困境",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.702244Z",
+   "id": "061b176c6875dce8",
+   "title": "招商证券：追觅收缩叙事竞争格局改善 成本回落助盈利修复",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:20.774018Z",
+   "id": "9ebf3167a5d1b99f",
+   "title": "Shareholder Alert: Robbins LLP Informs Investors of the ServiceNow, Inc. Class Action",
+   "source": "Business Wire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:21.057699Z",
+   "id": "bf3bc44d6735404a",
+   "title": "Carlsberg India Ltd",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T04:01:21.073308Z",
+   "id": "9dc32a4251bad6cd",
+   "title": "China’s Xi Jinping warns EU on ‘de-Sinicising’ trade as G20 opens",
+   "source": "Financial Times",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
