@@ -1,16 +1,44 @@
 {
- "updated_utc": "2026-12-14T04:50:47.978719Z",
+ "updated_utc": "2026-12-14T05:01:55.998840Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 4576,
-  "new": 3,
-  "candidates": 36,
-  "judged": 1,
+  "fetched": 4461,
+  "new": 1,
+  "candidates": 33,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "2d5e61248ad2255e",
+   "title": "In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market",
+   "summary": "This article was first published by The Korea Times in a partnership with the South China Morning Post. South Korea has long been a lucrative market for foreign luxury carmakers, from German stalwarts BMW and Mercedes-Benz to electric vehicle pioneer Tesla – and now China’s Zeekr wants a place in that club. For the five-year-old new energy premium marque, launched by Chinese automotive giant Geely, the challenge is clear: can it persuade Korea’s badge-conscious motorists to pay luxury car prices...",
+   "link": "https://www.scmp.com/business/china-evs/article/3377955/its-south-korean-venture-chinas-zeekr-seeks-spot-luxury-car-market",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-14T05:00:23Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "88c0372ed78541cc",
    "title": "Downdetector： Meta ( META .US)旗下Muse AI及WhatsApp等疑似死机",
@@ -143,7 +171,7 @@
   },
   {
    "id": "aa994fb00fd6d540",
-   "title": "GE 航空航天密封件修复方案未通过测试，波音777X项目时间表蒙上阴影",
+   "title": "GE航空航天密封件修复方案未通过测试，波音777X项目时间表蒙上阴影",
    "summary": "",
    "link": "https://news.futunn.com/post/1007263208?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -283,22 +311,6 @@
     "financing"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车环球科技运作申请用于共享嵌入式系统的远程直接存储器访问模拟器专利，第一微控制器板与第二嵌入式系统的RDMA响应器模拟器通过通信链路进行电子通信",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214120731976262e5&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T03:51:58Z",
-   "tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -796,7 +808,7 @@
   },
   {
    "id": "1b74c22ff434a9d5",
-   "title": "杰富瑞押注2027年网络安全股涨势延续！CrowdStrike(CRWD.US)、Palo Alto( PANW .US)等五大龙头获列首选股",
+   "title": "杰富瑞押注2027年网络安全股涨势延续！ CrowdStrike ( CRWD .US)、Palo Alto(PANW.US)等五大龙头获列首选股",
    "summary": "",
    "link": "https://news.futunn.com/post/1007257527?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2005,6 +2017,25 @@
    "sec_filing": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "【国际动态】正面硬刚英伟达！苏姿丰再出手： AMD 官宣收购机器人仿真企业 Robotec.ai，物理 AI 全栈版图成型",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261214070908a43ab9ed&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-13T23:00:00Z",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "f6454046b7a3b32a",
    "title": "CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker",
    "summary": "Born as China’s boldest experiment in Wall Street-style capitalism, China International Capital Corp. has spent recent years reshaping itself around Communist Party priorities. Now, that ideological pivot has helped put the firm on top of offshore dealmaking for the first time in two decades.",
@@ -2473,7 +2504,7 @@
   },
   {
    "id": "5c39c43b1c0b4f9c",
-   "title": "高盛和摩根士丹利对标普500指数2027年目标位达成8,700共识。美国银行持不同意见",
+   "title": "高盛和摩根士丹利对标普500指数2027年目标位达成8,700共识。 美国银行 持不同意见",
    "summary": "",
    "link": "https://news.futunn.com/post/1007246513?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2776,54 +2807,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "ac749ea46d058af4",
-   "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-   "summary": "Congress’s only physics Ph.D. wants to track where the chips are, but Jensen Huang has resisted.",
-   "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-13T17:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1f5e5843ccd4935d",
-   "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China -- WSJ",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007244856?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-13T17:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3d6868f9a01c00bd",
-   "title": "Somali Airlines Aircraft Arrive in Mogadishu Ahead of Relaunch",
-   "summary": "Three Somali Airlines aircraft landed at Mogadishu’s Aden Adde International Airport on Sunday as Somalia seeks to revive its national carrier, which has been grounded since the outbreak of civil war 35 years ago, state broadcaster SNTV reported.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/somali-airlines-aircraft-arrive-in-mogadishu-ahead-of-relaunch",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-13T16:56:30Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   }
@@ -7375,6 +7358,118 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.035049Z",
+   "id": "32e32bc0c2e2727a",
+   "title": "Russia strikes logistics center in Ukraine's Dnipropetrovsk region: Russian newswires cite defense ministry",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.036083Z",
+   "id": "b1bd90140556bb06",
+   "title": "Russia strikes four cargo ships in Black Sea used by Ukraine for military use, Russian newswires quote defence ministry",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.036760Z",
+   "id": "0a8deaaf0e9c6404",
+   "title": "Gansu earthquake death toll climbs to 59: China state media",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.048182Z",
+   "id": "70aad767d07ebdf4",
+   "title": "Help, our AI agents want to unionise.",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.247098Z",
+   "id": "7a6388e8a15d8f30",
+   "title": "Asian Stocks Rise on Tech Rebound",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.352670Z",
+   "id": "a5bf3dcc19b86a34",
+   "title": "Chinese Car Brands Win Over Majority of European Buyers in Just Two Years, Escalent Study Finds",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.355908Z",
+   "id": "584938a6b79a3348",
+   "title": "Selon une étude d’Escalent, les marques automobiles chinoises ont séduit la majorité des acheteurs européens en l’espace de deux ans",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.357995Z",
+   "id": "16fb7a484bf51a18",
+   "title": "Laut Escalent-Studie überzeugen chinesische Automarken die Mehrheit der europäischen Käufer in nur zwei Jahren",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.378245Z",
+   "id": "570ce9268c2383b2",
+   "title": "Compass Datacenters Invests in Statesville's Heritage and its Public Water System",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.380069Z",
+   "id": "8ab87369b87321e3",
+   "title": "Shanghai Electric Advances Power Solutions for AI Data Centers and Overseas Grid Upgrades",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-14T05:01:56.454535Z",
+   "id": "2d5e61248ad2255e",
+   "title": "In its South Korean venture, China’s Zeekr seeks a spot in the luxury car market",
+   "source": "SCMP",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "TSLA"
+   ]
   }
  ]
 }
