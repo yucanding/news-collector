@@ -748,7 +748,7 @@ def cluster(items):
 # ================================================================ Gemini
 EVENT_TYPES = ["mna", "short_report", "regulatory", "management", "contract_financing",
                "recall_incident", "supply_chain", "kuo", "reversal", "sales_record",
-               "scoop_other", "macro", "earnings", "rating", "commentary", "other"]
+               "scoop_other", "macro", "guidance", "earnings", "rating", "commentary", "other"]
 
 JUDGE_PROMPT = """你是美股突发新闻的“守门员”，服务一位只想收到极少量、高价值快讯的交易者。
 默认不推。逐条独立判定，不要因为本批已有一条可推就压低其他条目；多数批次 0 条可推是正常的。
@@ -788,7 +788,7 @@ OPEC 增产减产、关税与出口管制新规），即使不点名单一公司
 D. 排除：财报与指引本身一律否（财报中捆绑的全新实质事件可推，只写该事件；
 非财报日的指引下调/上调预警是例外，可推——包括公司主动公布的下一年/未来
 期间展望、量化金额的收入/利润影响（如专利到期 50 亿美元收入冲击），这类
-event_type 不得填 earnings，填 guidance_warn 或 other 之外的实质类型，按
+event_type 不得填 earnings，填 guidance，按
 量化影响大小判 importance）；分析师评级/目标价一律否，
 仅两个窄例外：首予覆盖且目标价偏离现价 30% 以上、或大行大幅下修目标价（40%+）
 并给出周期见顶/基本面恶化的实质论据；律所广告、营销稿、小额合作、常规产品发布、
