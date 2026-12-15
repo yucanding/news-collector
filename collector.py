@@ -151,9 +151,9 @@ TIER_DOMAINS = {
         "asia.nikkei.com", "theinformation.com"],
     2: ["cnbc.com", "axios.com", "semafor.com", "barrons.com", "theverge.com",
         "techcrunch.com", "digitimes.com", "trendforce.com", "statnews.com",
-        "fiercebiotech.com", "politico.com", "apnews.com"],
+        "fiercebiotech.com", "politico.com", "apnews.com", "stocktitan.net"],
     3: ["futunn.com", "moomoo.com", "yahoo.com", "investing.com", "benzinga.com",
-        "financialjuice.com", "marketwatch.com", "stocktitan.net", "msn.com"],
+        "financialjuice.com", "marketwatch.com", "msn.com"],
     9: ["fool.com", "zacks.com", "marketbeat.com", "simplywall.st",
         "investorplace.com", "247wallst.com", "insidermonkey.com",
         "seekingalpha.com", "gurufocus.com", "tipranks.com"],
@@ -164,7 +164,7 @@ TIER_NAMES = {
        r"new york times|nikkei asia|the information|路透|彭博",
     2: r"cnbc|axios|semafor|barron|the verge|techcrunch|digitimes|trendforce|"
        r"stat news|politico|associated press",
-    3: r"futu|富途|financialjuice|yahoo|investing\.com|benzinga|marketwatch|stocktitan",
+    3: r"futu|富途|financialjuice|yahoo|investing\.com|benzinga|marketwatch",
     9: r"motley fool|zacks|marketbeat|simply wall|investorplace|24/7 wall|"
        r"insider monkey|seeking alpha|gurufocus|tipranks",
 }
