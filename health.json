@@ -43,16 +43,16 @@
   "error": null
  },
  "gn-t1-exclusive": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-t1-mna": {
   "fails": 0,
   "error": null
  },
  "gn-wires": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-short": {
   "fails": 0,
@@ -119,6 +119,30 @@
   "error": null
  },
  "gn-ft": {
+  "fails": 0,
+  "error": null
+ },
+ "wsj-business": {
+  "fails": 0,
+  "error": null
+ },
+ "nyt-business": {
+  "fails": 0,
+  "error": null
+ },
+ "nyt-dealbook": {
+  "fails": 0,
+  "error": null
+ },
+ "cnbc-top": {
+  "fails": 0,
+  "error": null
+ },
+ "gn-t1-scoop2": {
+  "fails": 0,
+  "error": null
+ },
+ "gn-nyt-deals": {
   "fails": 0,
   "error": null
  }
