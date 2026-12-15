@@ -117,6 +117,7 @@ RSS_FEEDS = [
     ("prn-finance", "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss", "PR Newswire"),
     ("prn-tech", "https://www.prnewswire.com/rss/business-technology-latest-news/business-technology-latest-news-list.rss", "PR Newswire"),
     ("prn-health", "https://www.prnewswire.com/rss/health-latest-news/health-latest-news-list.rss", "PR Newswire"),
+    ("stocktitan", "https://www.stocktitan.net/rss", "StockTitan"),
     # 已删（地址本身没错，但 GitHub Actions 机房 IP 被挡，固定 404/403 拉不到）：
     # fda-press、ftc-press（404）、gnw-mna（403）
 ]
@@ -806,6 +807,10 @@ E. importance（1-5），只看“会不会马上动价格”。只有 4、5 可
 金额小或来源为社交媒体的传闻不推。早期阶段写明“早期、可能不成”。
 - 做空报告：写明做空方自述持仓，指控用“指控/称”，不得当事实。
 - 郭明錤/Jukan 等供应链爆料：写明“据其调查/据报道，尚未官宣”。
+- 临床数据类标题常只有药名/代号（如 Keyzelody (KSI-101) Meets Primary
+Endpoint）、不写公司名：这不代表主体不明或不重要，按核心临床数据公布
+本身判断重要性，根据药名/代号推断所属上市公司填 tickers，不确知留空；
+禁止以“未标注上市主体”为由压低 importance。
 - 未证实爆料保留来源限定词。reg 类须说清对具体公司/行业的可量化影响，否则否。
 - 同一主体同一主题的连续报道（如某公司调查/治理风波的第 N 个侧面）：
 <recent_pushed> 里已有同主题推送的，除非本条是实质新进展（被起诉、被处罚、
