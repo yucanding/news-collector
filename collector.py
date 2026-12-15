@@ -1098,17 +1098,25 @@ def gate(dec, item, pushed):
     refs = {p["ref"] for p in pushed}
     if dec.get("duplicate_of") in refs and dec.get("is_update") is not True:
         return f"重复事件 {dec['duplicate_of']}"
-    # is_update 硬闸：同 ticker + 同 event_type + 24 小时内已推过，且核心数字
-    # （金额/数量）与已推条目重合、无新数字的，视为换媒体重报，不看模型标记。
-    # 起因：TSLA 欧盟辅助驾驶 FT 版、沙特 F-35 Semafor 版均被模型标 is_update 重推。
+    # is_update 硬闸 v2：同 ticker + 24 小时内已推过同类事件，且无新事实的，
+    # 视为换媒体重报，不看模型标记。数字只比中文事件描述（英文标题有 G20
+    # 这类噪音数字）；旧记录缺 event_type 时不要求类型相等；无数字时看
+    # event_key；新出现状态词（确认/否认/终止/批准/完成等）视为真进展放行。
+    # 起因：TSLA 欧盟辅助驾驶 FT 版、沙特 F-35 Semafor 版被标 is_update 重推；
+    # v1 回放拦不住这两条、且会误拦官方确认同金额收购。
     if dec.get("is_update") is True and dec.get("event_type") != "macro":
         def _nums(text):
             return {n.replace(",", "") for n in
                     re.findall(r"\d[\d,]*\.?\d*", str(text or "")) if len(n) >= 2}
-        new_nums = _nums(item["title"] + " " + str(dec.get("event") or ""))
+        _state_words = ("确认", "否认", "终止", "批准", "完成", "敲定", "签署",
+                        "落地", "撤销", "叫停", "起诉", "处罚")
+        new_event = str(dec.get("event") or "")
+        new_nums = _nums(new_event)
         for p in pushed:
             shared = set(tickers) & set(p.get("tickers") or [])
-            if not shared or p.get("event_type") != dec.get("event_type"):
+            if not shared:
+                continue
+            if p.get("event_type") and p["event_type"] != dec.get("event_type"):
                 continue
             try:
                 pushed_at = datetime.fromisoformat(str(p.get("utc", "")).replace("Z", "+00:00"))
@@ -1116,9 +1124,16 @@ def gate(dec, item, pushed):
                     continue
             except Exception:
                 continue
-            old_nums = _nums(p.get("title", "") + " " + str(p.get("event") or ""))
-            if new_nums & old_nums and not (new_nums - old_nums):
-                return f"进展硬闸命中 {p['ref']}（核心数字无变化）"
+            old_event = str(p.get("event") or "")
+            if any(w in new_event and w not in old_event for w in _state_words):
+                continue
+            old_nums = _nums(old_event)
+            same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
+            if new_nums and old_nums:
+                if new_nums & old_nums and not (new_nums - old_nums):
+                    return f"进展硬闸命中 {p['ref']}（核心数字无变化）"
+            elif same_key:
+                return f"进展硬闸命中 {p['ref']}（同 event_key 无新事实）"
     if dec.get("is_update") is not True:
         for p in pushed:
             same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
