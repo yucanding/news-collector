@@ -1154,6 +1154,12 @@ def format_push(dec, item):
     lines.append(f"🧭 方向：{esc(direction)} {dir_emoji}")
     # 时间（ET）
     lines.append(f"🕐 时间：{et_str(item['published_utc'])} ET")
+    # 延迟：推送时刻 - 新闻原始发布时间，精确到秒
+    _pub = to_dt(item.get("published_utc"))
+    if _pub:
+        _lag = max(0, int((now_utc() - _pub).total_seconds()))
+        _lag_str = f"{_lag}秒" if _lag < 60 else f"{_lag // 60}分{_lag % 60}秒"
+        lines.append(f"⏱️ 延迟：{_lag_str}")
     # 来源：名字必须是可点击的链接
     source = str(dec.get("source_name") or "").strip()
     if not source or re.search(r"futu|富途|terminal|google", source, re.I):
