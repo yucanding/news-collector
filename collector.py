@@ -1099,7 +1099,7 @@ def resolve_google_url(url):
     """尽力把 Google News 跳转链接还原为原文链接（非官方接口，失败返回原链接）。"""
     try:
         art = urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]
-        page = http(f"https://news.google.com/rss/articles/{art}", timeout=10, retries=0)
+        page = http(f"https://news.google.com/rss/articles/{art}", timeout=10, retries=2)
         sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
         ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
         inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,'
@@ -1109,7 +1109,7 @@ def resolve_google_url(url):
             {"f.req": json.dumps([[["Fbv4je", inner]]])}).encode()
         res = http("https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body,
                    headers={**UA, "Content-Type": "application/x-www-form-urlencoded"},
-                   timeout=10, retries=0)
+                   timeout=10, retries=2)
         real = json.loads(json.loads(res.split("\n\n")[1])[0][2])[1]
         return real if str(real).startswith("http") else url
     except Exception as e:  # noqa: BLE001
@@ -1140,8 +1140,6 @@ def format_push(dec, item):
     note = ""
     if item["tier"] == 3:
         note = "（转述，非原始出处）"
-    elif "news.google.com" in item["link"]:
-        note = "（Google News 链接）"
     lines.append(f'🔗 来源：<a href="{esc(item["link"], quote=True)}">{esc(source)}</a>{esc(note)}')
     return "\n".join(lines)
 
