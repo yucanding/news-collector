@@ -1099,7 +1099,10 @@ def resolve_google_url(url):
     """尽力把 Google News 跳转链接还原为原文链接（非官方接口，失败返回原链接）。"""
     try:
         art = urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]
-        page = http(f"https://news.google.com/rss/articles/{art}", timeout=10, retries=2)
+        # 不带 hl/gl/ceid 时 Google 对机房 IP 直接 403（2026-12-15 实测：无参数 403、
+        # 带参数 200 且能取到 data-n-a-sg/ts）；http() 的重试只覆盖 429/5xx，救不了 403。
+        page = http(f"https://news.google.com/rss/articles/{art}"
+                    "?hl=en-US&gl=US&ceid=US:en", timeout=10, retries=2)
         sg = re.search(r'data-n-a-sg="([^"]+)"', page).group(1)
         ts = re.search(r'data-n-a-ts="([^"]+)"', page).group(1)
         inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,'
@@ -1292,6 +1295,8 @@ def process(candidates, older, now, deadline, status):
         if it["link_is_redirect"]:
             it["link"] = resolve_google_url(it["link"])
         record = {"utc": iso(now), "published_utc": it["published_utc"], "title": it["title"],
+                  # link_host 落盘供复盘核查：Google News 跳转链接是否还原成原文域名
+                  "link_host": urllib.parse.urlsplit(it["link"]).netloc,
                   "tickers": clean_tickers(dec, it), "event": str(dec["event"])[:200],
                   "event_key": str(dec.get("event_key", "")).lower(),
                   "event_type": dec.get("event_type"),
