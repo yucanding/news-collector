@@ -106,6 +106,10 @@ RSS_FEEDS = [
     ("bbg-markets", "https://feeds.bloomberg.com/markets/news.rss", "Bloomberg"),
     ("bbg-tech", "https://feeds.bloomberg.com/technology/news.rss", "Bloomberg"),
     ("wsj-markets", "https://feeds.a.dj.com/rss/RSSMarketsMain.xml", "WSJ"),
+    ("wsj-business", "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml", "WSJ"),
+    ("nyt-business", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", "New York Times"),
+    ("nyt-dealbook", "https://rss.nytimes.com/services/xml/rss/nyt/DealBook.xml", "New York Times"),
+    ("cnbc-top", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "CNBC"),
     ("bw-wire", "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJcFVJYWQ==", "Business Wire"),
     ("gnw-wire", "https://rss.globenewswire.com/RssFeed/country/United%20States/feedTitle/GlobeNewswire%20-%20News%20from%20United%20States", "GlobeNewswire"),
     ("prn-wire", "https://www.prnewswire.com/rss/news-releases-list.rss", "PR Newswire"),
@@ -117,7 +121,7 @@ RSS_FEEDS = [
     # fda-press、ftc-press（404）、gnw-mna（403）
 ]
 
-_T1_SITES = "(site:reuters.com OR site:bloomberg.com OR site:wsj.com OR site:ft.com)"
+_T1_SITES = "(site:reuters.com OR site:bloomberg.com OR site:wsj.com OR site:ft.com OR site:nytimes.com OR site:theinformation.com OR site:axios.com OR site:semafor.com OR site:asia.nikkei.com)"
 GOOGLE_NEWS_QUERIES = [
     ("gn-kuo-en", '"Ming-Chi Kuo"', "en"),
     ("gn-kuo-zh", "郭明錤", "zh"),
@@ -129,6 +133,8 @@ GOOGLE_NEWS_QUERIES = [
     ("gn-atm", '("at-the-market" OR "ATM offering" OR "secondary offering" OR "public offering of" OR "shares of common stock") (million OR billion)', "en"),
     ("gn-reuters", 'site:reuters.com (business OR markets OR technology)', "en"),
     ("gn-ft", 'site:ft.com (companies OR markets)', "en"),
+    ("gn-t1-scoop2", '(site:theinformation.com OR site:axios.com OR site:semafor.com OR site:cnbc.com) (exclusive OR "sources say" OR "people familiar" OR "in talks")', "en"),
+    ("gn-nyt-deals", 'site:nytimes.com (acquire OR merger OR takeover OR "in talks" OR deal)', "en"),
     ("gn-supply", '(site:digitimes.com OR site:trendforce.com OR site:asia.nikkei.com) (orders OR "price hike" OR shortage)', "en"),
 ]
 
