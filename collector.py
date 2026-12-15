@@ -231,10 +231,13 @@ BUCKETS = {
     "incident": (3, r"data breach|cyber ?attack|outage|explosion|grounded|bankruptcy|chapter 11|restate|"
                     r"halts? production", "", r"停产|爆炸|宕机|破产|网络攻击"),
     "scoop": (2, r"\bexclusive\b|scoop|people familiar with the matter", "", r"独家|知情人士"),
-    "macro": (3, r"\b(trump|white house|u\.s\. (government|administration|treasury|commerce))\b.{0,80}"
-                 r"\b(oil|crude|energy|lng|gas|tariff|trade deal|export|import|sanction|china|russia|iran|opec)\b|"
-                 r"\b(opec|oil (deal|exports?|shipments?)|crude (exports?|shipments?)|lng exports?)\b",
-              "", r"石油|原油|能源协议|贸易协议"),
+    "macro": (3, r"\b(trump|white house|washington|beijing|china|eu|european union|saudi arabia|us|"
+                 r"u\.s\. (government|administration|treasury|commerce))\b.{0,80}"
+                 r"\b(oil|crude|energy|lng|gas|tariffs?|trade deal|exports?|imports?|sanctions?|"
+                 r"china|russia|iran|opec|rare earths?|chips?|semiconductors?)\b|"
+                 r"\b(opec|oil (deal|exports?|shipments?)|crude (exports?|shipments?|prices?)|"
+                 r"lng exports?|export (ban|controls?)|bans? exports?|rare earths?)\b",
+              "", r"石油协议|原油协议|能源协议|贸易协议|关税|出口管制|稀土|制裁"),
 }
 
 SEC_ITEMS = {"1.01": "重大协议", "1.02": "重大协议终止", "1.03": "破产/接管",
@@ -744,7 +747,7 @@ def cluster(items):
 # ================================================================ Gemini
 EVENT_TYPES = ["mna", "short_report", "regulatory", "management", "contract_financing",
                "recall_incident", "supply_chain", "kuo", "reversal", "sales_record",
-               "scoop_other", "earnings", "rating", "commentary", "other"]
+               "scoop_other", "macro", "earnings", "rating", "commentary", "other"]
 
 JUDGE_PROMPT = """你是美股突发新闻的“守门员”，服务一位只想收到极少量、高价值快讯的交易者。
 默认不推。逐条独立判定，不要因为本批已有一条可推就压低其他条目；多数批次 0 条可推是正常的。
@@ -772,8 +775,10 @@ C. 规模：直接受影响的美股公司市值明显高于约 20 亿美元（l
 产业链级宏观新闻例外：政策/贸易/大宗商品类新事实（如美国拟向中国输送石油、
 OPEC 增产减产、关税与出口管制新规），即使不点名单一公司，只要对某个产业链
 （石油、天然气、芯片、稀土、航运等）有明确传导、可能带动板块异动，也可推；
-此时 large_cap=true，tickers 填该产业链最直接相关的 2-4 只美股龙头，
-event 写清政策动作，reason 写清传导到哪个产业链。纯表态、无具体动作或
+此时 event_type=macro、large_cap=true，tickers 填该产业链最直接相关的
+2-4 只美股龙头，direction 按 tickers 第一只龙头的方向填，event 写清政策
+动作，reason 写清传导到哪个产业链，event_key 用 产业链英文|macro|关键
+对象（如 oil|macro|china）。纯表态、无具体动作或
 时间表的宏观言论不推。
 唯一例外：单项约 10 亿美元以上的政府/军方合同或融资（gov_exception=true）。
 受影响业务须占该公司收入或估值的实质部分；只涉及占比极小的分支，
@@ -1069,7 +1074,7 @@ def gate(dec, item, pushed):
     if len(ev) < 6 or ev not in squash(item["title"] + " " + item["summary"]):
         return "原文证据对不上（疑似幻觉）"
     tickers = clean_tickers(dec, item)
-    if not tickers and dec.get("event_type") != "regulatory":
+    if not tickers and dec.get("event_type") not in ("regulatory", "macro"):
         return "无有效代码"
     refs = {p["ref"] for p in pushed}
     if dec.get("duplicate_of") in refs and dec.get("is_update") is not True:
@@ -1084,8 +1089,11 @@ def gate(dec, item, pushed):
                     similarity(item["title"], p.get("title", "")) >= 0.45 or
                     similarity(str(dec.get("event")), p.get("event", "")) >= 0.5)):
                 return f"代码去重命中 {p['ref']}"
-            # 同 ticker + 同 event_type + 6 小时窗口：同一事件跨媒体改写标题也只推第一条
-            if shared and p.get("event_type") and p["event_type"] == dec.get("event_type"):
+            # 同 ticker + 同 event_type + 6 小时窗口：同一事件跨媒体改写标题也只推第一条。
+            # macro 的 tickers 是产业链龙头而非事件主体，不适用此条（靠标题/event_key 去重），
+            # 否则一条石油宏观推送会挡住 6 小时内龙头公司的同类真实新闻。
+            if (dec.get("event_type") != "macro" and shared and p.get("event_type")
+                    and p["event_type"] == dec.get("event_type")):
                 try:
                     pushed_at = datetime.fromisoformat(str(p.get("utc", "")).replace("Z", "+00:00"))
                     if (now_utc() - pushed_at).total_seconds() < 6 * 3600:
