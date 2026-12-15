@@ -66,7 +66,7 @@ INBOX_MAX = 800             # 需覆盖 12 小时窗口，回锅旧闻检查靠�
 SEEN_KEEP_DAYS = 14
 PUSHED_KEEP_HOURS = 72
 DEDUP_HOURS = 24
-LOG_KEEP_LINES = 1500
+LOG_KEEP_LINES = 3000
 TERMINAL_STALE_MIN = 20
 
 BATCH_SIZE = 15             # 每轮送 Gemini 的最大条数（一次请求）
