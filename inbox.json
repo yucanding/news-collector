@@ -1,16 +1,99 @@
 {
- "updated_utc": "2026-12-15T09:21:28.787887Z",
+ "updated_utc": "2026-12-15T09:31:28.150448Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-scoop2": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 5038,
-  "new": 5,
-  "candidates": 88,
-  "judged": 3,
+  "fetched": 5017,
+  "new": 16,
+  "candidates": 93,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "1c320ecb7f1eda07",
+   "title": "第七大道(00797.HK)12月15日耗资516.05万港元回购520万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007395283?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-15T09:30:56Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "275983a16ced186d",
+   "title": "上海石油化工股份(00338.HK)12月15日耗资243.12万港元回购207万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007394522?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-15T09:25:21Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "811d256829e1a75d",
+   "title": "凯莱英医药集团（天津）股份有限公司（06821.HK）回购214,200股A股 耗资2,998.99万元",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007394927?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-15T09:23:25Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "899e789e61d22e54",
+   "title": "领益智造(01688.HK)12月15日耗资927.51万港元回购207.31万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007394234?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-15T09:21:09Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "45f639924765fcbb",
+   "title": "领益智造(01688)12月15日斥资约927.51万港元回购207.31万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007394444?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-15T09:20:54Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "96af0f68cc743a56",
    "title": "More Revelations Show Complex Web Surrounding Nvidia Chips in China",
@@ -76,6 +159,22 @@
    "sec_filing": false
   },
   {
+   "id": "ae25d3124fe00cb4",
+   "title": "亚马逊 全球开店重磅发布“开售即全球”2027出口跨境电商增长全战略",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007392574?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-15T09:06:46Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "4e933f779f8ebbf5",
    "title": "Mazda recalls more than 142,000 US vehicles over Takata air bag rupture risk, NHTSA says",
    "summary": "",
@@ -113,6 +212,22 @@
    "title": "UBS cuts ASML target price to €1800 from €2400",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9894644/UBS-cuts-ASML-target-price-to-1800-from-2400.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T09:04:16Z",
+   "tickers": [
+    "ASML"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "e566cc1eac5987ee",
+   "title": "UBS cuts ASML target price to €1800 from €2400",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894644/UBS-cuts-ASML-target-price-to-1800-from-2400.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-15T09:04:16Z",
@@ -287,6 +402,22 @@
    "sec_filing": false
   },
   {
+   "id": "c7c92a4c49a1c67a",
+   "title": "Hargreaves Lansdown delays new wealthy-client service plan after cyberattack, FT reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGJHYzgzSUlDalYxZlpTNnJpTTVQRzU3SjFKbXFjbUszWkszNS1JcHBmTFhPS2JiY2ZESXhKTGh2RmNIeWdNeF9zMlhJRUItZ3A3LUk0c1paS1Z4ZXhtU2hfcmJ3TnVHbkFzMk4teEJyMmRiMm5iVWFRV29xQ0V6c1NZYW5wd1lycFZMVUE0clI1UjlZT2NUcDl3Q3BXWmpHZ2dKNF9EUHh1UWN3eTluM1ZLV1pETUwxS0RzLTEzY3lqMUdscVF4T2F4SFY?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-15T08:59:16Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
    "id": "00a6b61242ce7c1d",
    "title": "WING ON CO(00289.HK)12月15日耗资22.24万港元回购1.8万股",
    "summary": "",
@@ -307,6 +438,24 @@
    "title": "BofA Survey: Cash levels at an uber low of 3.5%, December equity allocations up",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9894617/BofA-Survey-Cash-levels-at-an-uber-low-of-35-December-equity-allocations-up.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T08:54:25Z",
+   "tickers": [
+    "UBER"
+   ],
+   "cats": [
+    "supply"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "8a0288c1a1f6d3c9",
+   "title": "BofA Survey: Cash levels at an uber low of 3.5%, December equity allocations up",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894617/BofA-Survey-Cash-levels-at-an-uber-low-of-35-December-equity-allocations-up.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-15T08:54:25Z",
@@ -435,6 +584,22 @@
    "sec_filing": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "汽车芯片市场， AMD 悄然崛起",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612151651549764618c&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-15T08:46:02Z",
+   "tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "a22d4fa9e3c084f3",
    "title": "Zinco 完成 2500 万美元 A 轮融资，Left Lane",
    "summary": "深潮 TechFlow 消息，12 月 15 日，据 PR Newswire 报道，面向中小企业的 AI 原生专业服务公司 Zinco 完成 2500 万美元 A 轮融资，由 Left Lane Capital 领投，Concept Ventures 继续参投。Zinco 收购并整合西班牙多家成熟咨询公司，将其团队和客户接入统一的 AI 平台，为中小企业提供税务、会计和薪资等服务。 自 2025 年 1 月成立以来，Zinco 已完成 12 项收购，过去一年营收增长五倍，服务的中小企业超过 1.5 万家。Zinco 联合创始人 Álvaro Mato 表示，Zinco 保留人员与信任，并用 AI 重建其底层工作。Left Lane Capital 合伙人 Magnus Karnehm 表示，Zinco 的 AI 驱动运营提升是真实的，且未以客户留存或满意度为代价。",
@@ -500,7 +665,7 @@
   },
   {
    "id": "1802d2e49e70508e",
-   "title": "英伟达 ( NVDA .US)给亚马逊(AMZN.US)一年账期、Anthropic(ANT.US)替房东贴息……AI算力链条开始“接力兜底”",
+   "title": "英伟达(NVDA.US)给 亚马逊 ( AMZN .US)一年账期、Anthropic(ANT.US)替房东贴息……AI算力链条开始“接力兜底”",
    "summary": "",
    "link": "https://news.futunn.com/post/1007387752?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -942,6 +1107,22 @@
    "sec_filing": false
   },
   {
+   "id": "1193cb4f91319f3a",
+   "title": "Libya Hamada field output loss: 634k barrels as of December 14th - NOC",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894549/Libya-Hamada-field-output-loss-634k-barrels-as-of-December-14th---NOC.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T08:00:19Z",
+   "tickers": [
+    "NOC"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "098a9c25160999da",
    "title": "Cloudflare anuncia un acuerdo por más de 8600 millones de dólares con una de las principales empresas de inteligencia artificial",
    "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Cloudflare, Inc. (NYSE: NET), empresa líder en servicios de conectividad en la nube, anunció hoy la firma de un acuerdo de siete años por más de 8600 millones de dólares con una de las principales empresas de inteligencia artificial (IA) de Estados Unidos. El acuerdo incluye un contrato por 7900 millones de dólares para proporcionar infraestructura de computación basada en CPU y una ampliación del compromiso del cliente mediante un acuerdo de fondos preasignados",
@@ -1315,22 +1496,6 @@
    ],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c7c92a4c49a1c67a",
-   "title": "Hargreaves Lansdown delays new wealthy-client service plan after cyberattack, FT reports",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTGJHYzgzSUlDalYxZlpTNnJpTTVQRzU3SjFKbXFjbUszWkszNS1JcHBmTFhPS2JiY2ZESXhKTGh2RmNIeWdNeF9zMlhJRUItZ3A3LUk0c1paS1Z4ZXhtU2hfcmJ3TnVHbkFzMk4teEJyMmRiMm5iVWFRV29xQ0V6c1NZYW5wd1lycFZMVUE0clI1UjlZT2NUcDl3Q3BXWmpHZ2dKNF9EUHh1UWN3eTluM1ZLV1pETUwxS0RzLTEzY3lqMUdscVF4T2F4SFY?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-15T07:36:02Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -2045,7 +2210,7 @@
   },
   {
    "id": "126c12674db04c7e",
-   "title": "美银升级三只AI网络与光互连股：迈威尔( MRVL .US)超跌，Coherent(COHR.US)订单能见度清晰",
+   "title": "美银升级三只AI网络与光互连股：迈威尔(MRVL.US)超跌， Coherent ( COHR .US)订单能见度清晰",
    "summary": "",
    "link": "https://news.futunn.com/post/1007374761?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2148,6 +2313,23 @@
    "title": "Nvidia gives Amazon 'buy now, pay later' deal on chips - FT $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9894460/Nvidia-gives-Amazon-buy-now-pay-later-deal-on-chips---FT-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T06:47:48Z",
+   "tickers": [
+    "AMZN",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "58eb2b5a60eeda01",
+   "title": "Nvidia gives Amazon 'buy now, pay later' deal on chips - FT $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894460/Nvidia-gives-Amazon-buy-now-pay-later-deal-on-chips---FT-NVDA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-15T06:47:48Z",
@@ -2538,6 +2720,22 @@
    "sec_filing": false
   },
   {
+   "id": "f2a48ab1a15e188f",
+   "title": "Russia enforces export ban on liquefied hydrocarbon gases by non-producers until April 30: IFX",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894398/Russia-enforces-export-ban-on-liquefied-hydrocarbon-gases-by-non-producers-until-April-30-IFX.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T06:01:02Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "2683bb8e209e0648",
    "title": "Novartis receives FDA approval for Khondaya® (ianalumab), first targeted treatment for Sjögren's disease",
    "summary": "",
@@ -2607,6 +2805,22 @@
    "title": "India to issue 140 billion rupees of 7.71% GS 2066 bonds: DEA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9894395/India-to-issue-140-billion-rupees-of-771-GS-2066-bonds-DEA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T05:55:29Z",
+   "tickers": [
+    "GS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "c8ec62fcaa820341",
+   "title": "India to issue 140 billion rupees of 7.71% GS 2066 bonds: DEA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894395/India-to-issue-140-billion-rupees-of-771-GS-2066-bonds-DEA.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-15T05:55:29Z",
@@ -2701,7 +2915,7 @@
   },
   {
    "id": "a38974a2e46c085d",
-   "title": "英伟达大幅延长账期：亚马逊获364天AI芯片付款期限， Meta 获90天",
+   "title": "英伟达大幅延长账期： 亚马逊 获364天AI芯片付款期限，Meta获90天",
    "summary": "",
    "link": "https://news.futunn.com/post/1007367247?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2837,6 +3051,22 @@
    "title": "India foreign secy: trade pact with US will have extremely positive impact on India-US ties",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9894372/India-foreign-secy-trade-pact-with-US-will-have-extremely-positive-impact-on-India-US-ties.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T05:32:26Z",
+   "tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "db48ac3bad4245d1",
+   "title": "India foreign secy: trade pact with US will have extremely positive impact on India-US ties",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894372/India-foreign-secy-trade-pact-with-US-will-have-extremely-positive-impact-on-India-US-ties.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-15T05:32:26Z",
@@ -3068,10 +3298,44 @@
    "sec_filing": false
   },
   {
+   "id": "289f72047de8e1db",
+   "title": "In separate deal, Meta given 90 days to settle payment for Nvidia GPUs: FT",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894343/In-separate-deal-Meta-given-90-days-to-settle-payment-for-Nvidia-GPUs-FT.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T05:03:34Z",
+   "tickers": [
+    "META",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "43858979d1333701",
    "title": "Nvidia tells Amazon it can postpone chip payments for up to a year: FT",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9894317/Nvidia-tells-Amazon-it-can-postpone-chip-payments-for-up-to-a-year-FT.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T05:01:59Z",
+   "tickers": [
+    "AMZN",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "23651763da15b32b",
+   "title": "Nvidia tells Amazon it can postpone chip payments for up to a year: FT",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894317/Nvidia-tells-Amazon-it-can-postpone-chip-payments-for-up-to-a-year-FT.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-15T05:01:59Z",
@@ -3881,6 +4145,22 @@
    "sec_filing": false
   },
   {
+   "id": "94ad606229790798",
+   "title": "China’s statistics bureau: AI emerges as new driver for high-quality growth of China’s economy",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9894214/Chinas-statistics-bureau-AI-emerges-as-new-driver-for-high-quality-growth-of-Chinas-economy.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-15T03:14:11Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "234ecfeeae58afad",
    "title": "特斯拉 Model Y L正式登陆沙特",
    "summary": "",
@@ -4103,9 +4383,10 @@
    "published_utc": "2026-12-15T03:00:04Z",
    "tickers": [],
    "cats": [
-    "reg"
+    "reg",
+    "macro"
    ],
-   "score": -1,
+   "score": 0,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -4216,9 +4497,10 @@
    "published_utc": "2026-12-15T02:57:28Z",
    "tickers": [],
    "cats": [
-    "reg"
+    "reg",
+    "macro"
    ],
-   "score": -1,
+   "score": 0,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -5251,22 +5533,6 @@
    ],
    "cats": [],
    "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请方向盘调节系统及方法专利，基于用户在转向柱调节页面上所选择的选项来调节方向盘",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261215093526a72a5dff&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-15T01:24:08Z",
-   "tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -7801,7 +8067,7 @@
   },
   {
    "id": "2d71818050bfce8b",
-   "title": "US Futures Climb After Oracle Beat, Bitcoin Slumps: Markets Wrap",
+   "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
    "summary": "US equity-index futures rose after better-than-expected results from Oracle Corp. offered some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
    "source": "BBG",
@@ -8730,1692 +8996,9 @@
    "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
-  },
-  {
-   "id": "793963e4b67ba50c",
-   "title": "Cloudflare将第四季度调整后每股收益指引从$0.43上调至$0.49，预期为$0.38；将第四季度销售额指引从$8.45亿-$8.46亿上调至$8.75亿-$8.76亿，预期为$7.97673亿",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329746?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:35Z",
-   "tickers": [
-    "NET"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0a0452f2b1bc3258",
-   "title": "美国超微公司 期权聚焦：12月14日成交59.91万张，未平仓合约375.23万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329717?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "SMCI"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f6df6cb74b1eb932",
-   "title": "亚马逊 期权聚焦：12月14日成交53.27万张，未平仓合约487.14万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329728?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f8646e0afb14741f",
-   "title": "博通 期权聚焦：12月14日成交41.66万张，未平仓合约282.37万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329736?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2bd8f0c75a25a551",
-   "title": "Energy Services of America Reports Fourth Quarter and Full Year Fiscal 2026 Results",
-   "summary": "Records 12.3% Annual Revenue Increase and 10.5% Growth in Year-end Backlog HUNTINGTON, W. Va., Dec. 14, 2026 /PRNewswire/ -- Energy Services of America Corporation (the \"Company\" or \"Energy Services\") (Nasdaq: ESOA), today announced its results for its fourth quarter and fiscal year ended...",
-   "link": "https://www.prnewswire.com/news-releases/energy-services-of-america-reports-fourth-quarter-and-full-year-fiscal-2026-results-302966859.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "ESOA"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "af477a5de9ab6308",
-   "title": "NEBIUS 期权聚焦：12月14日成交13.58万张，未平仓合约205.24万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329861?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "NBIS"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9510bff3a66de477",
-   "title": "奈飞 期权聚焦：12月14日成交27.66万张，未平仓合约555.57万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329785?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "NFLX"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9a831fa44b80f132",
-   "title": "蔚来 期权聚焦：12月14日成交10.2万张，未平仓合约249.53万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329922?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "02ef4444d3aec294",
-   "title": "英伟达 期权聚焦：12月14日成交394.54万张，未平仓合约2,226.02万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329673?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "49e17855c38e0dbc",
-   "title": "甲骨文 期权聚焦：12月14日成交80.3万张，未平仓合约423.4万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329697?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "802659e6f7db2cef",
-   "title": "辉瑞 期权聚焦：12月14日成交11.5万张，未平仓合约232.6万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329882?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "PFE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b0e526a2bf90cc3e",
-   "title": "Palantir 期权聚焦：12月14日成交19.59万张，未平仓合约319.02万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329813?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "PLTR"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b83168f432b3c03f",
-   "title": "Rivian Automotive 期权聚焦：12月14日成交16.35万张，未平仓合约283.04万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329831?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "RIVN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "18a1c6db07ef3005",
-   "title": "超微电脑 期权聚焦：12月14日成交12.56万张，未平仓合约284.07万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329871?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "SMCI"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6350fd116e1a3a78",
-   "title": "闪迪 期权聚焦：12月14日成交37.46万张，未平仓合约783.44万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329735?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "SNDK"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "65daf0e8fa9877e2",
-   "title": "特斯拉 期权聚焦：12月14日成交221.2万张，未平仓合约598.45万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329679?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a06d3c923c387093",
-   "title": "台积电 期权聚焦：12月14日成交28.19万张，未平仓合约216.8万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329781?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "TSM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1f1f0cac0502827c",
-   "title": "沃尔玛 期权聚焦：12月14日成交9.32万张，未平仓合约132.94万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329931?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "WMT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "51140df7fbc9e165",
-   "title": "Cencora Completes EyeSouth Partners Transaction",
-   "summary": "CONSHOHOCKEN, Pa.--(BUSINESS WIRE)--Cencora, Inc. (NYSE: COR) today announced the closing of its transaction with EyeSouth Partners for approximately $900 million. Under the transaction, Cencora’s Retina Consultants of America, a leading network of retina practices, has added 50 retina physicians formerly with EyeSouth Partners.About CencoraCencora is a leading global pharmaceutical solutions organization centered on improving the lives of people and animals around the world. We partner with pha",
-   "link": "http://www.businesswire.com/news/home/20261214159758/en/Cencora-Completes-EyeSouth-Partners-Transaction/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "COR"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6461137624ac0039",
-   "title": "PLAYSTUDIOS Announces Final Results of Modified Dutch Auction Tender Offer",
-   "summary": "LAS VEGAS--(BUSINESS WIRE)--PLAYSTUDIOS, Inc. (NASDAQ: MYPS) (“PLAYSTUDIOS” or the “Company”), a developer and publisher of free-to-play mobile and social games and creator of the playAWARDS loyalty platform, today announced the final results of its modified “Dutch auction” tender offer (the “Tender Offer”) to purchase for cash up to $15 million of its outstanding shares of Class A common stock at a price per share of not less than $4.30 and not more than $5.50, less any applicable withholding",
-   "link": "http://www.businesswire.com/news/home/20261214902739/en/PLAYSTUDIOS-Announces-Final-Results-of-Modified-Dutch-Auction-Tender-Offer/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "MYPS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "91a0d64435b8edf2",
-   "title": "Mettler-Toledo International Inc. Announces CEO Transition",
-   "summary": "COLUMBUS, Ohio--(BUSINESS WIRE)--Mettler-Toledo International Inc. (NYSE: MTD) today announced that Patrick Kaltenbach, President and Chief Executive Officer, plans to retire from his role effective March 31, 2027. The Board of Directors has appointed Roland Rott, most recently President and CEO of GE HealthCare Imaging, as his successor. To support a seamless transition, Mr. Kaltenbach will remain with the Company as Executive Adviser through December 31, 2027. Roland Diggelmann, Chair of the",
-   "link": "http://www.businesswire.com/news/home/20261214154881/en/Mettler-Toledo-International-Inc.-Announces-CEO-Transition/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "GE",
-    "MTD"
-   ],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d9cc5160dbed36ab",
-   "title": "MindWalk Reports Second Quarter Fiscal 2027 Results; Secures Multi-Year ReefIQ™ Commitment from Teva Australia, Implements $4.0 Million Cost Reduction and Targets Positive Adjusted EBITDA Fiscal 2028",
-   "summary": "AUSTIN, Texas--(BUSINESS WIRE)---- $HYFT #ai--MindWalk Holdings Corp. (“MindWalk” or the “Company”) (NASDAQ: HYFT), a Bio-Native AI company, today reported financial results for the second quarter of fiscal year 2027, the three months ended October 31, 2026, and provided a review of recent business highlights. All amounts are in Canadian dollars and are presented on a continuing-operations basis unless otherwise noted. “In the second quarter we took decisive action to shape the future of the company: we rest",
-   "link": "http://www.businesswire.com/news/home/20261214747591/en/MindWalk-Reports-Second-Quarter-Fiscal-2027-Results-Secures-Multi-Year-ReefIQ%E2%84%A2-Commitment-from-Teva-Australia-Implements-4.0-Million-Cost-Reduction-and-Targets-Positive-Adjusted-EBITDA-Fiscal-2028/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "HYFT"
-   ],
-   "cats": [
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "36204c3692e008e4",
-   "title": "Japan Smaller Capitalization Fund, Inc. Announces $0.03251 Short-Term Capital Gains Distribution and $0.83239 Long-Term Capital Gains Distribution",
-   "summary": "Japan Smaller Capitalization Fund (NYSE: JOF) announces short-term and long-term capital gains distributions totaling $0.86490 per share.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421203/0/en/japan-smaller-capitalization-fund-inc-announces-0-03251-short-term-capital-gains-distribution-and-0-83239-long-term-capital-gains-distribution.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "JOF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "677cf825cc30f5be",
-   "title": "MindWalk Reports Second Quarter Fiscal 2027 Results; Secures Multi-Year ReefIQ™ Commitment from Teva Australia, Implements $4.0 Million Cost Reduction and Targets Positive Adjusted EBITDA Fiscal 2028",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNZkIwdm9HX2hOVlZ5cy0xc2lUNkRQTndFc2hhSk5MeHVHcm54VWI4RURBUUJTMll2YVhCUjMxSVVrMVFKYWRPNU5SNjg5V3o1ZFVzcHNRWFRHcFNrVzdhbGpxdUV3dDJiaVVLLTU5RjVlSUlsM0dFN0hqUjUxWDJ2U09rbVZEYzRJSUd3emtEOWFaYVJPM1VvaFkxelEydFUxekZURWp4cHRpbVJPY2paZ2dRbGhrbkFfdk5tVVZMQ0VvSlBoSi1SemVXSVdfRHJqZHNDSU5NR2VzMW5XYTFMZ0N0SWo1SEYwa1R1d3VzVDB6U0k4dnJWRENOODhsd3VVbm9rOXhjcEJSRG1JT09ORWQ1bnNWUkFxVjdfWU8tTzF6cXd0T3BFbHRsc1BWYU5QOTdUSkZzLXZDQVo0OHphdlFuMGRVVDRZNWxuWU9jNWdYWEpaWHl2YmpuZGtUajJKX3piYUI0cWNoLW00ZXZaZA?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "7cbf90c856c7a309",
-   "title": "MBX Biosciences Closes $460.2 Million Underwritten Public Offering of Common Stock",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGJkbmpzdmY1bTZENzl1bUJ4b3RzTjFUdGRETUVrQ2JTVF9PQ1lqNVJXUXdpNDVENFliX3pvdm05ZWdrRjJXbnZzbWc1cnhGSTlSZUJuVEc5dFQxM3FsZFRRVGk2WHBLR2xBTi1DZzBNMnFuaW1mbTJpbmgzWnFlMzlNS3F5Y2QtdUNFYU45amdaRXVLYUM1QnRKS1dqWFNiWXllZlRpMnFDQlRYMWNScHVLMmRpd1Jt?oc=5",
-   "source": "Quiver Quantitative",
-   "tier": null,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "MBX"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "0ce01edaef4a90e5",
-   "title": "MindWalk Reports Second Quarter Fiscal 2027 Results; Secures Multi-Year ReefIQ™ Commitment from Teva Australia, Implements $4.0 Million Cost Reduction and Targets Positive Adjusted EBITDA Fiscal 2028 – Company Announcement - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGJhbkdXRno4Z3lnLVBWcS1zNlR6VTZQUEZ6U2VPbG51d2JoTi12NWVybUIzRFBFbHBXYm1aVHRaQjFkbmRZaHMyNlBuZlFhT3BpaXg0ZTNHWnd1YWVlVU0xWEZoS25sMkRhT0xLZlNiT3ZsNHpmekhjRFA4aE9sbHoyQlBzcDB4MVBjVGlINzRDOHV4RzdpRVVHVmlOTFhGT3JtOTNn?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "3ab0779cf14d62e3",
-   "title": "谷歌-C 期权聚焦：12月14日成交14.66万张，未平仓合约201.12万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329843?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b368575f47f1ad16",
-   "title": "谷歌-A 期权聚焦：12月14日成交43.44万张，未平仓合约430.54万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329726?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "30648f60a543015f",
-   "title": "Robin hood 期权聚焦：12月14日成交11.26万张，未平仓合约190.94万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329905?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "HOOD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "cac4d8cb663915d3",
-   "title": "英特尔 期权聚焦：12月14日成交35.9万张，未平仓合约795.47万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329748?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4ee530b68caa656c",
-   "title": "摩根大通 期权聚焦：12月14日成交9.05万张，未平仓合约73.37万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329947?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "JPM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f56e5d69745e6474",
-   "title": "MARA Holdings期权聚焦：12月14日成交9.74万张，未平仓合约224.56万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329923?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "MARA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "808a1936ccd692ac",
-   "title": "Meta Platforms期权聚焦：12月14日成交54.76万张，未平仓合约285.35万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329714?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "META"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "bce33ba9ee3c83ea",
-   "title": "微软 期权聚焦：12月14日成交55.62万张，未平仓合约393.85万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329715?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e546e6a5bc155244",
-   "title": "美光科技期权聚焦：12月14日成交125.98万张，未平仓合约405.23万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329678?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "MU"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "3fd414d8e5776a5c",
-   "title": "苹果 期权聚焦：12月14日成交118.65万张，未平仓合约585.08万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329681?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "715386aedce16fca",
-   "title": "美国银行 期权聚焦：12月14日成交12.46万张，未平仓合约263.54万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329872?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "BAC"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "8f11648da8cefa64",
-   "title": "戴尔科技期权聚焦：12月14日成交7.85万张，未平仓合约86.93万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329990?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "DELL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4aa57701cd013510",
-   "title": "波音期权聚焦：12月14日成交13.78万张，未平仓合约115.14万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007329854?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-14T21:30:00Z",
-   "tickers": [
-    "BA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d0b3f08a83580e0f",
-   "title": "Oracle announces early completion of OpenAI data centre",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10RTBZWkI5VGxHaFV4dER3VVlGcGxEdklGMEtwckVkR3Rtdklwc1JKMUZRNHE3OG1LSmxJLUUtWTdMUHlMZmpzcGZIZDZON2ZJLU9EcHY1NEo1VWhmOUZDUEJsam95bEp1VWRNcUk2OE0?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-14T21:29:22Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "2b146094ac051766",
-   "title": "Oracle says it has completed major OpenAI data centre early",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORjZxWkhkblhyZzI5YjZQUjZzSTRNR3lMM2NOOU1hcENOQ1p6NzVoQlcyTERGNnJlVEZsUll3VzJ3T043UmJuWXRNZ0tRWldvaDhxWUFINVRsR3RQUE1zWU1YNkQ5ckViNElodnhyMUFaU0Z6YTJxc2pWVTB6S3NoVmYxdlE?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-14T21:29:22Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "0ac15e1d44f2051c",
-   "title": "Exclusive | How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zS2c3bDFqTExnZzNBY3p4NHdpTjFuQjdWSUVaOWhLOUtaWXcxdUl6RVFsdmpxTmdjc2Y3MmR0dnBKM2I4dWh2YzJVaVg5QkJZVDRsZ3o5MEItTXYydkRDNDZ3a0F6NUp0SUZVdktERQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-14T21:29:15Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "4c7741235663bace",
-   "title": "Yatra to Sell Controlling Stake to ixigo",
-   "summary": "The deal will bring together Yatra's corporate clients along with ixigo's AI products reimagining the corporate travel experience GURUGRAM, India, Dec. 14, 2026 /PRNewswire/ -- Yatra Online, Inc. (the \"Company\") (NASDAQ: YTRA), India's largest corporate travel services provider and one of...",
-   "link": "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:29:00Z",
-   "tickers": [
-    "YTRA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5829988d571b834e",
-   "title": "Strategy Raises Preferred Stock Buyback Cap to $5B",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMUNMdjZxNmtzdHNCS1ZoMDFucmVRc3htVzJKUXRHZy1KSy1xdG5xZThtQURlLW9DVExFdWZzZmFXMGU3M0NoMnFsTlN5aWZmaU5TcUpMU3VjNC02WlBPUXU4TjRRV3Nqb3JoWDRfY2E5dVpUTlpfTE9xcEViS001QzdjN3lvUF9n?oc=5",
-   "source": "The Defiant",
-   "tier": null,
-   "published_utc": "2026-12-14T21:27:24Z",
-   "tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "1bd7e60fff6401ea",
-   "title": "Vietnam strikes US trade deal with Boeing orders, tariff cuts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYko0Zk96VXdTYzh6TU1HX3dvMWVMcTNsMVk3YTJVZ3hqV0VmM2xSYlhibW1QVzRBOXN4Nm5QYjlyZjJWZzVKZEpONFpVR0owNVVseXlUTkFBVU1pYk9CMmJWM0dpQnJJamVJSk9kdXNZTXljaXVzQjZ4YkxlbXEwSm1sOTRrWDYzTFhtTFVFTVZBbFVTc19SajBKRFhjanM?oc=5",
-   "source": "Nikkei Asia",
-   "tier": 1,
-   "published_utc": "2026-12-14T21:27:00Z",
-   "tickers": [
-    "BA"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "0e7ab52696efbd08",
-   "title": "Google AI Tries to Save the Whales",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT1pnYnhXQkZ5d3dGQUkxTGlMWjFVLUZBUWFCRVFjeVlrY1BHNDVLRGZkUXdEN2phOWVzMlBpLWdHZWd0bXc2MFNJMDdETm4taXZ0dzc5S0FwejNOdHNGbXduVy1fUEYzd0JnaFh0M2dGeWotQVFmaTVSR2YweURMaENveTlFYWE0YW1MQktKU2RzVy1BanZ0Mnk0aTFwYWw5LVJ0M2x0aS1qNlA4ODdlNGgtS3ZGY2VpeUgxVFBoLVlGZzEyd2dmRFZzcjNtUQ?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-14T21:26:45Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "4edb6f2818442c82",
-   "title": "MBX Biosciences Announces Closing of Public Offering of",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOdDN6UF82YVl0d2ZLakc5N2JMZXpzekZqR0NKdkhqbmRFVlF1SXMzVTU1Z180RW53cDhBTmdlcW9qSkVrTFY5WUk3VV9tOVBDZElOV0ZBSkF3UkI1c2ZwdGJjM19vZ2hkLURBbTEzMnk4a3FNblZ1SktlWll6bzZicUNJSzJjbmhCZXdaZHhYdHZPSTFfQnVxN2tRWEkwM3ByekpnZkFIRm54ekIyelJJWGppdEJKR3VIX056SDhjV1AxT25WcWdfSlI2Zi12RXl2amZpckpVV3VpRzhxSTQ2WlZ5RXlONm5PLVI5NzdrNGpJWnQwaXRJNmZzYnZ2UFoyd2VQNmJndDJ0NkZGbHhRRm5GblVOdU5YQUhCQjVnRFU0NVAxWVhiX0U4SWx6clhFYWZlcGdWQlNLY3Qyd3c?oc=5",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:24:13Z",
-   "tickers": [
-    "MBX"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "bf71e4a7b061c7da",
-   "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
-   "summary": "The company said that its investment plans through fiscal year 2030 were fully funded with no need to raise additional capital.",
-   "link": "https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-14T21:24:00Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e55fb2610ff66b30",
-   "title": "MBX Biosciences Announces Closing of Public Offering of Common Stock Including Full Exercise of Underwriters’ Option to Purchase Additional Shares",
-   "summary": "CARMEL, Ind., and BURLINGTON, Mass., Dec. 14, 2026 (GLOBE NEWSWIRE) -- MBX Biosciences, Inc. (Nasdaq: MBX) (“MBX Biosciences” or the “Company”), a clinical-stage biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies for the treatment of endocrine and metabolic disorders, today announced the closing of its previously announced underwritten public offering of 6,054,750 shares of its common stock, which includes the exercise in full of the underwriters’ option to purchase up to 789,750 additional shares, at a public offering price of $76.00 per share. The gross proceeds to MBX Biosciences from the offering, before deducting underwriting discounts and commissions and other offering expenses, were approximately $460.2 million.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/14/3421201/0/en/mbx-biosciences-announces-closing-of-public-offering-of-common-stock-including-full-exercise-of-underwriters-option-to-purchase-additional-shares.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-14T21:24:00Z",
-   "tickers": [
-    "MBX"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "27d35013faf541d3",
-   "title": "甲骨文称云业务增长强劲，已完成得州数据中心建设",
-   "summary": "深潮 TechFlow 消息，12 月 15 日，据《华尔街日报》报道，甲骨文云业务增长强劲，并已完成得克萨斯州数据中心建设。该公司表示，其截至 2030 财年的投资计划资金已全部落实，无需额外筹资。",
-   "link": "https://www.techflowpost.com/newsletter/149753/newsflash-3abeee1816d5e3bc7afe",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-14T21:23:53Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-15T05:40:50.896866Z",
-   "id": "f4c9aef32438933f",
-   "title": "Dubai investment group failures leave thousands chasing their savings",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.267323Z",
-   "id": "41b332e79195217e",
-   "title": "期权大单追踪：一笔价值1730万美元的 NBIS 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.269020Z",
-   "id": "3722249e98f37670",
-   "title": "Toukei Computer Co Cuts FY Net View to Y7.86B",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.269055Z",
-   "id": "f058bc67f51fc777",
-   "title": "富瑞集团维持Cloudflare( NET .US)买入评级，维持目标价500美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.269091Z",
-   "id": "dcbd13fcf03030d8",
-   "title": "贝雅维持Cloudflare( NET .US)买入评级，上调目标价至425美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.278505Z",
-   "id": "4f11f76f7a4bc431",
-   "title": "期权大单追踪：一笔价值149万美元的 NOW 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.280219Z",
-   "id": "eaea6f4cf603d1a8",
-   "title": "News On Cosan S/A (CSANY) Now Under CSAN3.BR",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.286443Z",
-   "id": "7f50e75bd89c3c80",
-   "title": "期权大单追踪：一笔价值63万美元的 NVO 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.291890Z",
-   "id": "0c520127b94aeee9",
-   "title": "期权大单追踪：一笔价值230万美元的 PLTR 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.293541Z",
-   "id": "1a6f1a5e9bab4644",
-   "title": "期权大单追踪：一笔价值174万美元的 RIVN 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.294489Z",
-   "id": "0ce38efd70c2371c",
-   "title": "期权大单追踪：一笔价值395万美元的 SHOP 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.294516Z",
-   "id": "fecda4e5aa3f393a",
-   "title": "期权大单追踪：一笔价值188万美元的 SMCI 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.295338Z",
-   "id": "b92b5b2c16e14bb2",
-   "title": "期权大单追踪：一笔价值83万美元的 SNDK 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.296810Z",
-   "id": "e0bf0f5b711e85c2",
-   "title": "受雨雪天气影响 长江干线部分江段实施临时交通管制",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.297631Z",
-   "id": "0c86adc3649fd031",
-   "title": "期权大单追踪：一笔价值122万美元的 SNOW 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.300018Z",
-   "id": "ef5766a6148b673b",
-   "title": "期权大单追踪：一笔价值386万美元的 TSLA 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.301974Z",
-   "id": "809bab7e00922d71",
-   "title": "期权大单追踪：一笔价值4121万美元的 TSM 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.302840Z",
-   "id": "c6edb3259aa0028a",
-   "title": "期权大单追踪：一笔价值148万美元的 TTWO 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.302876Z",
-   "id": "0d94d0d625c97887",
-   "title": "杰富瑞维持对优步的买入评级，将目标价下调至$90",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.306719Z",
-   "id": "a8e58c2af35cf4d7",
-   "title": "Manycore Chairman Huang On Business Strategy",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:51.328933Z",
-   "id": "13388ad2bde1311a",
-   "title": "Xi Arrives for G20 Banquet Dinner at Mar-a-Lago",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.390591Z",
-   "id": "26e5e80365c8703a",
-   "title": "India says US trade deal will benefit textiles, drugs, farm exports",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.398239Z",
-   "id": "5d53952f7632b2a1",
-   "title": "NEWSLETTER: Known unknowns going into 2027",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.400184Z",
-   "id": "26b2532cc8cf27c9",
-   "title": "SoftBank-backed Oyo parent PRISM's $360 million IPO fully booked on final day of bidding",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.402933Z",
-   "id": "9cd69f12200970ee",
-   "title": "Stanford shoots 56.7% from floor, eases past Northern Colorado",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.405523Z",
-   "id": "2f0ca47216bcf152",
-   "title": "Sharpshooting Suns pull away late to beat Hawks",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.407252Z",
-   "id": "2851f295224a7eef",
-   "title": "LaMelo Ball shines in return from injury, sparks Wolves past Jazz",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.413266Z",
-   "id": "d8a481eda90d79da",
-   "title": "「早く帰りたい」インド航空大手で287便欠航・5万人超に影響、米マイクロソフトの障害で",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.417785Z",
-   "id": "c311dd197f0b055e",
-   "title": "Raymond James Selects LTM to Accelerate Technology Transformation – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.427229Z",
-   "id": "63d959ad66f99b23",
-   "title": "State Street explores deals for UBS businesses",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.441355Z",
-   "id": "24b1d0f54572b8b2",
-   "title": "G20 Summit Live Updates: Putin and Trump Spark Divisions Over Ukraine",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.445351Z",
-   "id": "2c720c724a194e55",
-   "title": "The Newcastle land dispute: A ‘ransom strip’ of tarmac, a burger van and a fence",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:40:52.446515Z",
-   "id": "da52e1600cb77c8e",
-   "title": "Trump’s ally, an anti-Qatar bank, a Conservative minister: Three things we missed from the Man City judgment",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.409012Z",
-   "id": "5272bb72ac833b08",
-   "title": "Saudi Arabia nov CPI rises 0.1% m/m: govt data",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.410261Z",
-   "id": "45b5d47c9c6038ab",
-   "title": "Saudi November CPI rises 1.7% year on year: government data",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.895733Z",
-   "id": "09f151db10e271c5",
-   "title": "期权大单追踪：一笔价值60万美元的 GE 牛市看涨期权价差建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.895802Z",
-   "id": "a6fdacd8785e27ad",
-   "title": "花旗上调 GE Vernova评级，看好其强劲盈利前景，股价应声大涨",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.896918Z",
-   "id": "d3a69575f1cfb6bd",
-   "title": "期权大单追踪：一笔价值119万美元的 GILD 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.903006Z",
-   "id": "94a1ddb4b7917eb4",
-   "title": "期权大单追踪：一笔价值28万美元的 GOOGL 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.905011Z",
-   "id": "b138694182154e71",
-   "title": "期权大单追踪：一笔价值2万美元的 GPN 看涨风险反转组合建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.906006Z",
-   "id": "906ac98d62de5989",
-   "title": "期权大单追踪：一笔价值54万美元的 HD 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.907037Z",
-   "id": "3ef2a10404bcad3d",
-   "title": "期权大单追踪：一笔价值46万美元的 HOOD 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.908091Z",
-   "id": "55046b22860dfdeb",
-   "title": "期权大单追踪：一笔价值18万美元的 HUM 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.909986Z",
-   "id": "52fe3aa409b759a0",
-   "title": "期权大单追踪：一笔价值2220万美元的 INTC 牛市看涨期权价差建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.912136Z",
-   "id": "d71efeb889aeeebf",
-   "title": "期权大单追踪：一笔价值8万美元的 INTU 牛市看涨期权价差建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.918683Z",
-   "id": "48853ccf2142f74a",
-   "title": "期权大单追踪：一笔价值91万美元的 JPM 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.920817Z",
-   "id": "cbc76c21e465dbad",
-   "title": "期权大单追踪：一笔价值26万美元的 KLAC 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.928003Z",
-   "id": "ec91bbc5432930f9",
-   "title": "期权大单追踪：一笔价值97万美元的 LRCX 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.934927Z",
-   "id": "21eeb44750968256",
-   "title": "期权大单追踪：一笔价值2225万美元的 MRK 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.936878Z",
-   "id": "e8c14d50e95e09bd",
-   "title": "期权大单追踪：一笔价值20万美元的 MS 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.942318Z",
-   "id": "780d341c73371cc0",
-   "title": "期权大单追踪：一笔价值10万美元的 MSTR 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.943341Z",
-   "id": "d79e28a1cb2ec854",
-   "title": "Wedbush绩前下调美光( MU .US)目标价至1200美元：财报有望超预期，但存储价格回落信号闪烁",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.943368Z",
-   "id": "a6d35c5b2a6eeec2",
-   "title": "期权大单追踪：一笔价值1695万美元的 MU 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:51.944400Z",
-   "id": "b40b9cf351c03263",
-   "title": "劳斯莱斯赢得价值$7.73亿的英国潜艇反应堆制造合同",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.106072Z",
-   "id": "6bc029cd1739bcbe",
-   "title": "GIGABYTE demonstra como a IA ganha forma por meio de infraestrutura integrada, experiência em implementação e novas experiências de computação voltadas para IA",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.110828Z",
-   "id": "242077fabfb26513",
-   "title": "GIGABYTE muestra cómo la IA cobra forma a través de una infraestructura integrada, pericia en implementación y experiencias emergentes de computación mediante IA",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.115405Z",
-   "id": "47041d42f5c8ae04",
-   "title": "GIGABYTE Shows How AI Takes Shape Through Integrated Infrastructure, Deployment Expertise, and Emerging AI Computing Experiences",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.120382Z",
-   "id": "8ee79dabc974c599",
-   "title": "GIGABYTE montre comment l’IA prend forme grâce à une infrastructure intégrée, à une expertise en matière de déploiement et à de nouvelles expériences informatiques basées sur l’IA",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.128744Z",
-   "id": "270863341a4c31d3",
-   "title": "GIGABYTE zeigt, wie integrierte Infrastruktur, Deployment-Expertise und neue KI-Computing-Erlebnisse der KI Gestalt verleihen",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.133250Z",
-   "id": "cd4ed9e110c7cad9",
-   "title": "Samenvatting: GIGABYTE demonstreert hoe AI vorm krijgt via geïntegreerde infrastructuur, implementatie-expertise en opkomende AI-computingervaringen",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.137785Z",
-   "id": "c092d137dcd9bdc6",
-   "title": "تستعرض GIGABYTE كيف يتجسد الذكاء الاصطناعي عبر بنية تحتية متكاملة وخبرة في النشر وتجارب ناشئة في حوسبة الذكاء الاصطناعي",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.228366Z",
-   "id": "39793838ff495272",
-   "title": "Responsible Flushing Alliance Applauds Passage of WIPPES Act, a Win for Keeping Communities Healthy",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.232267Z",
-   "id": "41227a330f45dd23",
-   "title": "Argonaut voegt PUPSIT toe om productie conform Bijlage 1 te ondersteunen",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.283662Z",
-   "id": "99e3502cf369ff31",
-   "title": "KBRA Assigns K1+ Rating to Cobb County School District, GA's Short-Term Construction Notes, Series 2027; Affirms K1+ Rating for Series 2026 Construction Notes and AAA Rating for Implied G.O. Credit",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.285924Z",
-   "id": "056ef4002a79e7b1",
-   "title": "Virginia G. Piper Charitable Trust Announces 2026 Class of Piper Fellows",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.317831Z",
-   "id": "b99f463255efda9d",
-   "title": "Riassunto: Diatech Pharmacogenetics e Illumina espandono la collaborazione per ampliare l’accesso internazionale alla medicina di precisione",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.322103Z",
-   "id": "2c69686847e06974",
-   "title": "Samenvatting: Diatech Pharmacogenetics en Illumina breiden samenwerking uit om wereldwijde toegang tot precisiegeneeskunde te vergroten",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.326194Z",
-   "id": "1f3010c43e50fd5f",
-   "title": "U-Haul CEO Joe Shoen Awarded Executive of the Year by Best in Biz",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.330516Z",
-   "id": "b6a6fed129ee2dca",
-   "title": "Resumen: Diatech Pharmacogenetics e Illumina extienden su colaboración para ampliar el acceso internacional a la medicina de precisión",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.330564Z",
-   "id": "62fd74e22c04cab1",
-   "title": "Packaging Corporation of America Declares Quarterly Dividend",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.335084Z",
-   "id": "8a853b5965938a89",
-   "title": "Rosen Law Firm Urges ServiceNow, Inc. (NYSE: NOW) Stockholders with Large Losses to Contact the Firm for Information About Their Rights",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.399385Z",
-   "id": "32ac34eccd451e9f",
-   "title": "General Mills Names Ben Irby Chief Marketing Officer",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.412636Z",
-   "id": "a5fe37a6ad6f118a",
-   "title": "TENX Deadline: Rosen Law Firm Urges Tenax Therapeutics, Inc. (NASDAQ: TENX) Stockholders to Contact the Firm for Information About Their Rights",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.417363Z",
-   "id": "9d1625f32f504136",
-   "title": "Lanny J. Davis LLC: Yim Leak ügyvédei tíz tényt mutatnak be az ENSZ-fellebbezésből és reagálnak Jacob Sims, Tom Wright és a Whale Hunting vádjaira",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.430936Z",
-   "id": "981df76f4a6df9ee",
-   "title": "KKR Real Estate Finance Trust Inc. Declares Quarterly Dividend of $0.10 Per Share of Common Stock",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.441456Z",
-   "id": "ebaa37f581ed5da7",
-   "title": "Universal Display Corporation Announces the Appointment of New Board Member",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.441499Z",
-   "id": "2ce90556e8514942",
-   "title": "EPR Properties Declares Monthly Dividend for Common Shareholders and Quarterly Dividends for Preferred Shareholders",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.480995Z",
-   "id": "f28eba97ebdcf8b9",
-   "title": "Albany Innovative Materials (formerly Albany International Corp.) Highlights Strategic Vision to Drive Long-Term Value Creation at its 2026 Investor Day",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.483000Z",
-   "id": "1fc0eef1819d1b35",
-   "title": "Anna Stevens to Join Stitch Fix as Chief People Officer",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.545819Z",
-   "id": "7f566f0abde38650",
-   "title": "Blue Paladin Adds Business Automation Services to Help Clients Streamline Operations",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.550581Z",
-   "id": "9aaefec2473c0981",
-   "title": "Lanny J. Davis LLC: Advogados de Yim Leak apresentam dez fatos do recurso à ONU e respondem às alegações de Jacob Sims, Tom Wright e da Whale Hunting",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.555541Z",
-   "id": "4b0d5065f37a355a",
-   "title": "Lanny J. Davis LLC: obrońcy Yima Leaka przedstawiają dziesięć faktów ze skargi złożonej do ONZ i odpowiadają na insynuacje Jacoba Simsa, Toma Wrighta i Whale Hunting",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.559798Z",
-   "id": "4b84b1fcf22d446f",
-   "title": "INVIDIとトランスビジョン（Transvision）が提携、インドネシアのストリーミング市場で広告収益の新たな機会を開拓へ",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.691545Z",
-   "id": "af76b8e440bbaff4",
-   "title": "Mori Memorial Foundation发布《2026年全球城市实力指数》报告",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.711650Z",
-   "id": "9b2a2bc9e58770ce",
-   "title": "شركة Datavault AI ترفع دعوى قضائية ضد Biconomy Exchange Ltd.‎ للمطالبة باسترداد نحو 837 عملة بيتكوين",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.718339Z",
-   "id": "6fb7b86031342f3c",
-   "title": "KENDELL Accelerates Growth Strategy with Two New Southeastern Locations",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-15T05:50:52.720733Z",
-   "id": "11d6e8ef1b3299bb",
-   "title": "epiq Animal Health and SupaMedPro Partner to Introduce a First-of-Its-Kind Rapid Canine Kidney Test to the Animal Health Industry",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-15T05:50:52.724741Z",
    "id": "e7f5d39e848d4271",
@@ -17571,6 +16154,876 @@
    "tickers": [
     "MCD"
    ]
+  },
+  {
+   "utc": "2026-12-15T09:31:28.175223Z",
+   "id": "df3e1bbe7ffb7757",
+   "title": "Italy's general government debt grew to €3.253 trillion in October",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.177060Z",
+   "id": "f35bc7cdeb2b3907",
+   "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.177674Z",
+   "id": "e3146d3ccbc96734",
+   "title": "EU's Foreign Minister Kallas: Hope to welcome Lapid to Brussels in January",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.178302Z",
+   "id": "9f08dedd1b5e247f",
+   "title": "EU's Foreign Minister Kallas: Palestinian elections long overdue, EU ready to help",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.178907Z",
+   "id": "0484fdf48db6363b",
+   "title": "EU's Foreign Minister Kallas: Urgent need to get humanitarian aid into Gaza",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.179588Z",
+   "id": "f73aca411e6f5ce3",
+   "title": "EU's Foreign Minister Kallas: There is an opportunity to put EU/Israel relations on a new footing",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.180233Z",
+   "id": "6c9c9839200f16ca",
+   "title": "EU's Foreign Minister Kallas: Recent Israel policies in the West Bank must be addressed",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.181089Z",
+   "id": "1a59c084ef4a4f16",
+   "title": "Berlin police start evicting historic squat after battle with UK landlord",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.182315Z",
+   "id": "56fb618f40521b8b",
+   "title": "EU's Von der Leyen to visit Serbia on Thursday after factory blast",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.191993Z",
+   "id": "693ae9fd4fbfe21b",
+   "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.192526Z",
+   "id": "9ca022feacb1fc13",
+   "title": "BofA survey: Record net 33% say gold is undervalued",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.193204Z",
+   "id": "2a95b80ff0907476",
+   "title": "BofA Survey: Sector rotation in Dec to healthcare, telecom & tech from energy, banks & utilities",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.193872Z",
+   "id": "38607cb73085bb07",
+   "title": "BofA survey: 'Long US$' becomes the most crowded trade for the first time since January 2023",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.195320Z",
+   "id": "1b6e4b866d637850",
+   "title": "BoFA survey: 43% say companies should use cash to improve the balance sheet, just 14% say they should lift capex, the lowest since April 2020",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.195913Z",
+   "id": "00cb668bb5d60cd0",
+   "title": "BofA Survey: 59% say Fed hiking cycle to end in Q1 2027, 85% before July",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.196573Z",
+   "id": "7d4e1b8d3ff725e5",
+   "title": "BofA Survey: Investor expectations of 'soft landing' rise to 59% from 50%; 4% see 'hard landing'",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.197375Z",
+   "id": "8b2f1e7588992326",
+   "title": "Iran's Revolutionary Guards' Navy: Two tankers caught fire last night after striking naval mines in the Strait of Hormuz - State Media",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.201949Z",
+   "id": "ed927cd0a9a24279",
+   "title": "UK PM Burnham, in a meeting with Indian PM Modi, pressed him for a resolution on Scotch whisky",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.204524Z",
+   "id": "c84913bcda594c15",
+   "title": "UKMTO: Received a report of an incident 11 nm west of Oman's Khasab, within the Strait of Hormuz, incident date December 14th",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.216199Z",
+   "id": "6a1f6d8272e8fe23",
+   "title": "Dollar Rises to Fresh 21-Month High in Show of FX Dominance",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.217986Z",
+   "id": "29ac70665c7d55a3",
+   "title": "Currency Strength Chart: Strongest: AUD, NZD, CAD, USD, GBP, CHF, EUR, GBP - Weakest",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.227097Z",
+   "id": "db1016c51a139a85",
+   "title": "Qatar appears to restart nearly all undamaged LNG trains",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.238252Z",
+   "id": "760bcb9db8340e17",
+   "title": "UK ONS: HMRC data issues since January 2026 have led to an issue that may be causing a 0.2 percentage point understatement of average weekly earnings growth",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.238894Z",
+   "id": "d13e4711570572db",
+   "title": "UK ONS: Vacancies survey suggests smaller firms may not be recruiting due to cost issues",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.257025Z",
+   "id": "6eac004574c2b1ec",
+   "title": "India to issue 190 billion rupees of 6.53% government securities maturing in 2031: DEA",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.261229Z",
+   "id": "f9841fd38b8f30cc",
+   "title": "Saudi civil defense: danger has passed in Jazan province",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.261747Z",
+   "id": "7e5df2651155547a",
+   "title": "Saudi Arabia nov CPI rises 0.1% m/m: govt data",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.262292Z",
+   "id": "4392e721a74de5a0",
+   "title": "Saudi November CPI rises 1.7% year on year: government data",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.265218Z",
+   "id": "9c970828b766b4c1",
+   "title": "Bank of Korea chief: fiscal spending next year to back demand side of inflation",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.266037Z",
+   "id": "2a7cf472f395f5f9",
+   "title": "FirstFT: State Street explores deals for UBS businesses",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.266691Z",
+   "id": "7f0d73c3066afcfe",
+   "title": "Russia and Ukraine to conduct POW exchange in Belarus on December 15-16, BelTA reports",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.268898Z",
+   "id": "61f84c24af73ac5f",
+   "title": "Saudi civil defense issues warning of possible risk in Jazan province",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.271005Z",
+   "id": "bfca78bbbd453215",
+   "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.272401Z",
+   "id": "5c3dff6575429aeb",
+   "title": "Masa Son’s AI stress test",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.274165Z",
+   "id": "204937847a1b9230",
+   "title": "Sensodyne maker Haleon needs a minty-fresh new approach",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.282467Z",
+   "id": "b048f05442172394",
+   "title": "Jet2 is taking a holiday flight through turbulence",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.283461Z",
+   "id": "1688cd708dbc7ed1",
+   "title": "‘There’s a lot more tequila in my life’: Alex Mahon moves on from TV",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.284497Z",
+   "id": "8873ef9d0ffaa160",
+   "title": "Scotland’s financial sector seeks to return to the top table",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.289493Z",
+   "id": "8368065bd77ac3d2",
+   "title": "Russia strikes power substations in Vinnytsia and Sumy regions: Ifax quotes defense ministry",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.290167Z",
+   "id": "34c86a849d098d44",
+   "title": "Russia hits Dnipro river bridge in Ukraine’s Zaporizhzhia: Ifax cites defense ministry",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.290867Z",
+   "id": "8dcd482e3c63e922",
+   "title": "offered no compromises to US on cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.291503Z",
+   "id": "8e2a6482e0f52647",
+   "title": "also offered no concessions to US for certain animal feed, groundnut, honey, tobacco",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.292206Z",
+   "id": "b9998d1addbc3503",
+   "title": "Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.292734Z",
+   "id": "669ea2be7b30a163",
+   "title": "No opening up of ethanol imports from US under deal",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.297509Z",
+   "id": "af6435401ddd6aad",
+   "title": "Korea's won drops 1% against dollar",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.298680Z",
+   "id": "e45d6f405144a2d6",
+   "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.304600Z",
+   "id": "c2f8ce0c2f8ab14e",
+   "title": "India foreign secy: anticipate much quicker progress on key aspects of India-US relations after this deal",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.305977Z",
+   "id": "6640be04a7ab1cb3",
+   "title": "India foreign secy: trade pact with US to have a highly beneficial effect on India-US ties",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.306600Z",
+   "id": "6feee0cd7e7ddb6b",
+   "title": "India trade minister: believes deal won’t require US Congress ratification",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.307207Z",
+   "id": "4cfc4aa928460f4c",
+   "title": "S.Korea Oct l-money supply up 47.4% y/y vs 7.0% in Sept: central bank",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.307869Z",
+   "id": "f9af1dd196614cc9",
+   "title": "Minister: also granted no discounts to us for some animal feed, groundnut, honey, tobacco",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.308484Z",
+   "id": "f7e8b723f9ac4393",
+   "title": "Minister: believe this deal won’t require approval from the US Congress",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.309167Z",
+   "id": "21245abe551a8330",
+   "title": "India trade minister: offered no concessions to US on some animal feed, groundnut, honey, tobacco",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.311370Z",
+   "id": "3393d5e4bb5795e5",
+   "title": "India trade minister: offered no compromises to US for cereals, rice, maize, millets, soya, meat, poultry, dairy, oilseeds",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.311885Z",
+   "id": "3a31ec529bfa80c9",
+   "title": "Opening of ethanol imports from US under deal",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.312464Z",
+   "id": "f2d96c81ba7da9cc",
+   "title": "India trade minister: no easing of ethanol imports from US under deal",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.313073Z",
+   "id": "90c457386f2b133d",
+   "title": "India trade minister: all genetically modified food products excluded from deal",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.313711Z",
+   "id": "d2e66b13bba856e7",
+   "title": "China's statistics bureau: AI emerges as new driver for high-quality economic growth",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.318789Z",
+   "id": "90edc2c09c14f20b",
+   "title": "Korea oct l-money supply climbs 7.4% y/y vs 7.0% in sept: c.bank",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.319432Z",
+   "id": "5f5135b1bd888121",
+   "title": "India trade minister: legal review of the deal to take two to two and a half months",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.320025Z",
+   "id": "7e14d7eeeef7e839",
+   "title": "S. Korea Oct M2 money supply rises 5.7% y/y vs 5.5% in Sept: central bank",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.320666Z",
+   "id": "19831c43c907602e",
+   "title": "Minister: legal review of deal would take two to two and a half months to complete",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.370916Z",
+   "id": "7da2d69c0299a963",
+   "title": "Japan’s Unused Oil Tanks Could Boost Southeast Asia’s Energy Security",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.402326Z",
+   "id": "d37bd1c5adadcfcc",
+   "title": "期权大单追踪：一笔价值29万美元的 ARM 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.407439Z",
+   "id": "930f43e671954969",
+   "title": "期权大单追踪：一笔价值2742万美元的 BA 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.408681Z",
+   "id": "f8546c82de11ed66",
+   "title": "阿里发布世界模型HappyOyster1.5",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.411156Z",
+   "id": "f1aa1818139da47f",
+   "title": "期权大单追踪：一笔价值154万美元的 BAC 卖出跨式期权组合建仓，预期股价波动放缓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.411672Z",
+   "id": "f2a4109ba62d8fe9",
+   "title": "君逸数码：产业基金规模增至3012.5万元，公司认缴比例降至9.9585%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.412196Z",
+   "id": "fcc54b71349d90b8",
+   "title": "汇通能源(600605.SH)：穿透之后，公司仅持有DeepSeek0.0075%的股权比例",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.412639Z",
+   "id": "a0b5b9ac5a18453a",
+   "title": "贝莱德对潍柴动力的多头持仓比例增至8.54%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.413142Z",
+   "id": "f9dff19749736832",
+   "title": "航亚科技：实控人严奇一致行动协议到期部分股东不续签，控制表决权比例降至22.91%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.414666Z",
+   "id": "f8bd8aa60689035d",
+   "title": "在12月结束前做好这件事，有望降低您2026年的税负",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.415906Z",
+   "id": "1bd3af5e3095efa6",
+   "title": "期权大单追踪：一笔价值37万美元的 COHR 看跌期权多头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.416414Z",
+   "id": "7454cfe7239d52ef",
+   "title": "期权大单追踪：一笔价值1996万美元的 COIN 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.419024Z",
+   "id": "fd2166e5671a7e05",
+   "title": "期权大单追踪：一笔价值274万美元的 CRM 看跌期权多头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.419047Z",
+   "id": "0925130ff9fe265b",
+   "title": "期权大单追踪：一笔价值205万美元的 DASH 看涨期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.644377Z",
+   "id": "6cb533e48df7a3a4",
+   "title": "SoftBank Corp. Unveils “AI INNOVENDOR” Brand Concept for Global Expansion",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.911786Z",
+   "id": "216432c6f584da40",
+   "title": "Newsroom",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.912354Z",
+   "id": "70b2dea695a70c83",
+   "title": "Eldridge Announces Financing for the Excelsior Hotel in Munich",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.929071Z",
+   "id": "06463108b9fd509f",
+   "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.945777Z",
+   "id": "e50b4ff4354d2eb1",
+   "title": "Hull climb into Premier League top six after win over Tottenham",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.947011Z",
+   "id": "3401fa9aa6d67664",
+   "title": "Trump administration asks court to let arch work begin, citing drone threat",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.949850Z",
+   "id": "1fa97ac1989a56fb",
+   "title": "Gen Z rallied across the world in 2026. A rocky road lies ahead",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.953864Z",
+   "id": "3f915890934a8860",
+   "title": "Transaction in Own Shares – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.964722Z",
+   "id": "ae8c383b8674876e",
+   "title": "Form 8.5 (EPT/RI), Melrose Industries PLC – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.974625Z",
+   "id": "1893acb4c1b4f179",
+   "title": "Reform UK’s very bad year",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-15T09:31:28.975689Z",
+   "id": "444d0ab3a313c70b",
+   "title": "Berlin police start evicting historic squat after battle with UK landlord",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
