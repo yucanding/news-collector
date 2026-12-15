@@ -231,6 +231,10 @@ BUCKETS = {
     "incident": (3, r"data breach|cyber ?attack|outage|explosion|grounded|bankruptcy|chapter 11|restate|"
                     r"halts? production", "", r"停产|爆炸|宕机|破产|网络攻击"),
     "scoop": (2, r"\bexclusive\b|scoop|people familiar with the matter", "", r"独家|知情人士"),
+    "macro": (3, r"\b(trump|white house|u\.s\. (government|administration|treasury|commerce))\b.{0,80}"
+                 r"\b(oil|crude|energy|lng|gas|tariff|trade deal|export|import|sanction|china|russia|iran|opec)\b|"
+                 r"\b(opec|oil (deal|exports?|shipments?)|crude (exports?|shipments?)|lng exports?)\b",
+              "", r"石油|原油|能源协议|贸易协议"),
 }
 
 SEC_ITEMS = {"1.01": "重大协议", "1.02": "重大协议终止", "1.03": "破产/接管",
@@ -765,6 +769,12 @@ A. 新事实：刚发生/刚确认/刚独家披露。观点、解读、回顾、
 监管批复、董事会批准），填 duplicate_of 并 push=false；“接近/临近/即将”不是新进展。
 B. 主体：新闻以某公司或某政策为主体，顺带提及不算。
 C. 规模：直接受影响的美股公司市值明显高于约 20 亿美元（large_cap=true），不确定即 false。
+产业链级宏观新闻例外：政策/贸易/大宗商品类新事实（如美国拟向中国输送石油、
+OPEC 增产减产、关税与出口管制新规），即使不点名单一公司，只要对某个产业链
+（石油、天然气、芯片、稀土、航运等）有明确传导、可能带动板块异动，也可推；
+此时 large_cap=true，tickers 填该产业链最直接相关的 2-4 只美股龙头，
+event 写清政策动作，reason 写清传导到哪个产业链。纯表态、无具体动作或
+时间表的宏观言论不推。
 唯一例外：单项约 10 亿美元以上的政府/军方合同或融资（gov_exception=true）。
 受影响业务须占该公司收入或估值的实质部分；只涉及占比极小的分支，
 即使公司市值大，importance 不得超过 3。判断订单/合同重要性时，
