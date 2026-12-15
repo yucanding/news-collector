@@ -175,7 +175,9 @@ HARD_NOISE_RE = re.compile(
     r"to (present|participate) (at|in)|conference call|webcast|"
     r"declares? (a )?(quarterly|monthly) (cash )?dividend|"
     r"目标价|期权大单|董事(售出|买入)|高管(售出|买入)|一图速览|受到投资者关注|"
-    r"options flow|unusual options|insider (sells|buys)|director (sells|buys)",
+    r"options flow|unusual options|insider (sells|buys)|director (sells|buys)|"
+    r"delayed (10-[qk]|annual report|quarterly report)|files? (its )?delayed|"
+    r"retention (bonus|award|grant|package)|留任(奖金|薪酬)|延迟(提交|归档).{0,20}(10-[qk]|财报)",
     re.I)
 # 软噪音：扣分，若同时有强事件词仍可进入模型
 SOFT_NOISE_RE = re.compile(
@@ -1066,6 +1068,14 @@ def gate(dec, item, pushed):
                     similarity(item["title"], p.get("title", "")) >= 0.45 or
                     similarity(str(dec.get("event")), p.get("event", "")) >= 0.5)):
                 return f"代码去重命中 {p['ref']}"
+            # 同 ticker + 同 event_type + 6 小时窗口：同一事件跨媒体改写标题也只推第一条
+            if shared and p.get("event_type") and p["event_type"] == dec.get("event_type"):
+                try:
+                    pushed_at = datetime.fromisoformat(str(p.get("utc", "")).replace("Z", "+00:00"))
+                    if (now_utc() - pushed_at).total_seconds() < 6 * 3600:
+                        return f"同事件去重命中 {p['ref']}"
+                except Exception:
+                    pass
     return None
 
 
@@ -1280,6 +1290,7 @@ def process(candidates, older, now, deadline, status):
         record = {"utc": iso(now), "published_utc": it["published_utc"], "title": it["title"],
                   "tickers": clean_tickers(dec, it), "event": str(dec["event"])[:200],
                   "event_key": str(dec.get("event_key", "")).lower(),
+                  "event_type": dec.get("event_type"),
                   "text": format_push(dec, it)}
         deliver(iid, record)
         recent.append({**record, "ref": f"N{len(recent) + 1}"})  # 同批内也做代码去重
