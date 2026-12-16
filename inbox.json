@@ -1,16 +1,66 @@
 {
- "updated_utc": "2026-12-16T06:21:34.771915Z",
+ "updated_utc": "2026-12-16T06:31:29.554924Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 5231,
-  "new": 4,
-  "candidates": 61,
-  "judged": 3,
+  "fetched": 5143,
+  "new": 5,
+  "candidates": 63,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "f2ed751459976f1a",
+   "title": "意法半导体将向 亚马逊 云科技供应用于云光互连的激光产品",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007502045?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T06:22:39Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2b94f85ece7c6688",
+   "title": "DP World's Potential Stake Sale in London Terminal",
+   "summary": "Dubai’s DP World is evaluating a range of options including potentially selling a minority stake in its London Gateway terminal to fund the spending required to transform it into the UK’s largest container port. Bloomberg News' Omar El Chmouri discusses with Abeer Abu Omar on Horizons Middle East & Africa. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-16T06:21:16Z",
+   "tickers": [],
+   "cats": [
+    "activist"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1399cacd37fd1ec4",
+   "title": "意法半导体与 亚马逊 云服务达成第二份多年期、数十亿美元规模的协议",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007501484?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T06:17:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "40ff787826ff8196",
    "title": "STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers | STM Stock News",
@@ -25,6 +75,22 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "633ada05c5e5f475",
+   "title": "大模型迭代催化端侧AI爆发，汇顶科技涨停，消费电子ETF汇添富(159178)指数强势涨超2%！郭明錤",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83VHdXWE9aVlJDd29qVzE5RnoySWprRTVDbzh5MGEtR1M1ZmVOQWdMYXJTNzFmQ2s5NFptTFhXUk5FdVN6bUhWNC1DUEYtcHdqUU1rcFRULUM?oc=5",
+   "source": "Jiemian.com",
+   "tier": null,
+   "published_utc": "2026-12-16T06:14:44Z",
+   "tickers": [],
+   "cats": [
+    "kuo"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -234,22 +300,6 @@
    "published_utc": "2026-12-16T05:44:53Z",
    "tickers": [
     "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请利用线控转向系统对道路条件进行实时分类的系统和方法专利，能够对道路条件进行实时分类",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261216135504a72c2ab7&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T05:42:21Z",
-   "tickers": [
-    "GM"
    ],
    "cats": [],
    "score": 1,
@@ -747,6 +797,22 @@
    "source": "Financial Times",
    "tier": 1,
    "published_utc": "2026-12-16T04:57:01Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "357a1f4793ca17fe",
+   "title": "Nvidia stock halves from October’s record high",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51UEw2dUZETzdyVXlTWnpRVHJjMU5CcTl2WWtETWsyOU1EYVpnRm45SGNROFJEQkdPZkU0OFpsa3dxV2s0czZweFRiZ3hYZjQtQ2p2Y3lmdTFZUE9wMjFaREhhanJDMUZSejhmOWpvQTU?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-16T04:54:42Z",
    "tickers": [
     "NVDA"
    ],
@@ -2156,7 +2222,7 @@
   },
   {
    "id": "28fc5f703b9d4a9a",
-   "title": "杰富瑞更新2027年“核心精选股”名单 亚马逊 ( AMZN .US)、Anthropic(ANT)、博通(AVGO.US)等入选",
+   "title": "杰富瑞更新2027年“核心精选股”名单 亚马逊(AMZN.US)、Anthropic(ANT)、 博通 ( AVGO .US)等入选",
    "summary": "",
    "link": "https://news.futunn.com/post/1007482162?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3614,6 +3680,22 @@
    ],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "把脑电芯片藏进日常帽子，Sabi联手 AMD 探索脑机接口本地大模型",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261216083621976554f5&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T00:30:00Z",
+   "tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false
   },
   {
@@ -5086,7 +5168,7 @@
   },
   {
    "id": "ff07e870b86d0f49",
-   "title": "Bankers Who Rode Asia Data Center Boom Brace for Sharp Slowdown",
+   "title": "Bankers Who Rode Data Center Boom Brace for Deal Slowdown",
    "summary": "Bankers who reaped the most from Southeast Asia’s data center boom are beginning to fret about a slowdown in deals and smaller bonuses, after US chip curbs upended one of their most lucrative pipelines.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-15/bankers-who-rode-asia-data-center-boom-brace-for-sharp-slowdown",
    "source": "BBG",
@@ -11981,466 +12063,9 @@
    "score": 5,
    "link_is_redirect": true,
    "sec_filing": false
-  },
-  {
-   "id": "e262805e464277f3",
-   "title": "Immunome, Inc. Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Immunome, Inc. (IMNM)",
-   "summary": "A 67% rate of grade 3-or-higher adverse events in preliminary IM-1021 lymphoma data came out the same day IMNM shares lost about 11%. Shareholders holding losses are urged to come forward. NEW YORK, Dec. 15, 2026 /PRNewswire/ -- On December 14, Immunome, Inc. (NASDAQ: IMNM) released...",
-   "link": "https://www.prnewswire.com/news-releases/immunome-inc-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-immunome-inc-imnm-302968102.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T18:31:00Z",
-   "tickers": [
-    "IMNM"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fd3e955d700a2b6c",
-   "title": "The Taiwan Fund, Inc. Declares Distributions",
-   "summary": "BOSTON, Dec. 15, 2026 /PRNewswire/ -- The Board of Directors of The Taiwan Fund, Inc. (NYSE: TWN) (the \"Fund\") has declared capital gains distributions in the aggregate amount of $18.2429 per share. The distributions are comprised of long-term capital gains of $8.8640 per share and...",
-   "link": "https://www.prnewswire.com/news-releases/the-taiwan-fund-inc-declares-distributions-302968231.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T18:31:00Z",
-   "tickers": [
-    "TWN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6f004cda4fe51b5d",
-   "title": "Synopsys to Showcase AI-Powered Engineering Advancements at CES 2027",
-   "summary": "SUNNYVALE, Calif., Dec. 15, 2026 /PRNewswire/ -- Synopsys, Inc. (NASDAQ: SNPS) will exhibit at CES 2027, January 6–9 in Las Vegas, showcasing the company's latest silicon-to-systems engineering solutions that advance the development of software-defined, intelligent systems. The Synopsys...",
-   "link": "https://www.prnewswire.com/news-releases/synopsys-to-showcase-ai-powered-engineering-advancements-at-ces-2027-302968232.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T18:31:00Z",
-   "tickers": [
-    "SNPS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e189e45043c422de",
-   "title": "Breakingviews - COMMENTARY: Oracle gets a wish from the AI monkey’s paw",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTVF1VlQtazhWVElkYmhrM0s5WDF0SDFCWUV0S19HNmZhQnFnSUVOWFp0Vm1NU2lReTVVbkphM1lvamhDSVp5aXR3ZjZ1aS0tVXBWckJRV3k2cHI0TlZ0QTZ4MVZqcTNkckdJZGM4a3psS3l4dURjR2FGakVZaC12MVhoTGpETm1KXzltNUJKOWlEOGtQRVdB?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-15T18:30:45Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "4a5a7d68e5f243f7",
-   "title": "USTR Greer: Expect Trump and Xi to talk about AI, trade, Russia and Iran",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895370/USTR-Greer-Expect-Trump-and-Xi-to-talk-about-AI-trade-Russia-and-Iran.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:28:16Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fbacf6da08b9c230",
-   "title": "USTR Greer: Expect Trump and Xi to talk about AI, trade, Russia and Iran",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895370/USTR-Greer-Expect-Trump-and-Xi-to-talk-about-AI-trade-Russia-and-Iran.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:28:16Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "92266eec9cc3971d",
-   "title": "USTR Greer: Expect Trump and Xi to talk about AI, trade, Russia and Iran.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895368/USTR-Greer-Expect-Trump-and-Xi-to-talk-about-AI-trade-Russia-and-Iran.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:27:56Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "dc86f6eae9e473c3",
-   "title": "USTR Greer: Expect Trump and Xi to talk about AI, trade, Russia and Iran.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895368/USTR-Greer-Expect-Trump-and-Xi-to-talk-about-AI-trade-Russia-and-Iran.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:27:56Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "72180d0cf8f3461e",
-   "title": "摩根大通称 微软 股价或上涨46%——为何其看好回调机会",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007444043?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:27:43Z",
-   "tickers": [
-    "JPM",
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "bf2d32146f0fc94f",
-   "title": "Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWHNtUC1OWGU3b213SUh5ck5VbW15czgtd1J1WUE5aVotMzRzakZwNjkybWl1MWFpMGdCbkR4bWU2TmhmVlZRNkk2bGtkZkEzNnRLS0g4b25hUXZtTGZlUHZEci1DMnZ5UWJ3QVlSRzBPdHN2a2UzamtBVjRKZ0s0dTdZVmtRMXEwdF91SkNxQUh1dEtuM0V4QWUtYmxPWHJ5dXBTWVFOYUJTY2ZrSTE5X1J5U1g4VHpSZFNTNEE3X2l5LVBYZGxfMWNHa2luVlVRRXlLdzEwa1NhcktiYTB5QVJNcWI1bEI5MVlWalBoR0xXZHZocHc?oc=5",
-   "source": "The Globe and Mail",
-   "tier": null,
-   "published_utc": "2026-12-15T18:27:40Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "92fb53bc207cddd3",
-   "title": "Shell Prepares to Tap Milei’s RIGI for Argentina Shale Drilling",
-   "summary": "Shell Plc is preparing its first application to Argentina’s key investor initiative for oil acreage it operates in the country’s booming shale patch, according to people familiar with the matter.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/shell-prepares-to-tap-milei-s-rigi-for-argentina-shale-drilling",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-15T18:27:16Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "bd656ae170162a7b",
-   "title": "USTR Greer: Export controls are not part of China negotiations",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895367/USTR-Greer-Export-controls-are-not-part-of-China-negotiations.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:26:47Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d2d8666622e6a565",
-   "title": "USTR Greer: Export controls are not part of China negotiations",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895367/USTR-Greer-Export-controls-are-not-part-of-China-negotiations.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:26:47Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "792f5d269bcf7890",
-   "title": "USTR Greer: Want to see more rare earths come to the US from China - Fox News",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895363/USTR-Greer-Want-to-see-more-rare-earths-come-to-the-US-from-China---Fox-News.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:25:39Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5740f9a1d4961ad3",
-   "title": "USTR Greer: Want to see more rare earths come to the US from China - Fox News",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895363/USTR-Greer-Want-to-see-more-rare-earths-come-to-the-US-from-China---Fox-News.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T18:25:39Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "dc80fa797162aa56",
-   "title": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
-   "summary": "Acquisition creates an area the size of Mallorca for a group of investors as debate grows over rural land use",
-   "link": "https://www.ft.com/content/89d4acd9-e09f-41d9-8bc7-6ae5b8d41123?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-15T18:25:12Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "68d6f0cf4e5df9a7",
-   "title": "The outlook for Nvidia looks increasingly challenged, says Seaport's Jay Goldberg",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRDZfWEhQaUFYM1VXcDk3QTdSeVVOdldaV2RjVklPQ3hFNmh6dkpZRHBwTllSdEQtSkNGSy1PblUyOFJxb0ZmaWxPVHVUM0Yzb3RLM0JZekh2cjVBTmpKem9rcXhMaDR2QjhyenNYMEs4NUpCYS14RkItM0pMQ2t6YlRycHpkQXFuelljTExab01faWlCbGRaOGwzR0YyTkxVNzVJWDZDM3ZsVklMS253WXVOUjEyR01fcTluZXEzbw?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-15T18:23:33Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-16T04:06:38.411724Z",
-   "id": "6ca92a3a054907d8",
-   "title": "Sansera Engineering Limited",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.388526Z",
-   "id": "2f9f4e62785e7944",
-   "title": "Trump exchanged views on Japan, Korean Peninsula: Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.389262Z",
-   "id": "26514c2e115bbeb8",
-   "title": "Both sides agreed to proceed with chip collaboration: Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.391049Z",
-   "id": "b38a827166749b29",
-   "title": "China finance ministry offers 6-month bills at 1.0159% yield: traders",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.391599Z",
-   "id": "1e813bd0b5dfd97a",
-   "title": "Xi outlines China's stance on Taiwan: Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.392216Z",
-   "id": "f23d43a44fffb4c9",
-   "title": "Should respect each other's essential interests, key concerns: Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.392897Z",
-   "id": "7480812e2fb2f074",
-   "title": "China, U.S. should stay dedicated to constructive strategic stability relationship: Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.393555Z",
-   "id": "bb3aa7afeddfb378",
-   "title": "Xi: this year marks a historic, landmark year in China-US relations - Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.717896Z",
-   "id": "7cbdca6fd2e4ae97",
-   "title": "《大行》高盛调整汽车相关股目标价 上调福耀、敏实评级至「买入」 零跑、小鹏降级至「中性」",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.845506Z",
-   "id": "f7ab13cd191737cb",
-   "title": "Venture Global与PetroChina宣布签署为期20年的液化天然气购销协议",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:34.850182Z",
-   "id": "1eb2de0a21698f9c",
-   "title": "Samenvatting: NetJets beschikt nu over grootste vloot in privéluchtvaart die is uitgerust met satelliet-wifi",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:35.527351Z",
-   "id": "00ae1444ceadcef3",
-   "title": "New eBook From Mouser and Texas Instruments Reviews AI Data Center Infrastructure Challenges and Needs",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:35.784081Z",
-   "id": "409a0cbb50965e2d",
-   "title": "Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:35.786064Z",
-   "id": "4d1b0bb8ff566d0b",
-   "title": "Trump administration extends Obamacare enrollment period",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:35.815420Z",
-   "id": "c55e5bde58f41bce",
-   "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca.’",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:11:35.873189Z",
-   "id": "3eb64e61e9486cc1",
-   "title": "高盛预计美联储将于 2027年 1 月加息 25 个基点，此前预测为 3 月加息",
-   "source": "TechFlow",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "GS"
-   ]
-  },
-  {
-   "utc": "2026-12-16T04:21:28.934330Z",
-   "id": "f25910ceb71fdfe9",
-   "title": "汇丰将通用汽车评级上调至买入，目标价105美元。",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T04:21:29.839820Z",
-   "id": "cbe4c03a4ee429b3",
-   "title": "Breakaway Peak Launches Founder Coaching Service with Executive Coach Geo K. Hunter",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-16T04:21:29.844236Z",
    "id": "47ede20ab960f9db",
@@ -20264,6 +19889,186 @@
    "id": "468f0dad6aa54dc3",
    "title": "Late Night Pokes Fun at Trump’s Hometown Hospitality",
    "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:29.599772Z",
+   "id": "745bd3de1d14c49f",
+   "title": "Malaysia’s Anwar Approval Rating Rises as Election Looms",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:29.916351Z",
+   "id": "33ce339c03b9f773",
+   "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:29.929340Z",
+   "id": "8158076001b6a17c",
+   "title": "Tech Leads Rebound in Stocks as Treasuries Slip: Markets Wrap",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:29.938213Z",
+   "id": "fdd414b93e06028b",
+   "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:29.958562Z",
+   "id": "9038b4e07a38b180",
+   "title": "We wish you a miserable Christmas",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:29.967336Z",
+   "id": "dac6425acd30ccff",
+   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:29.993931Z",
+   "id": "cee1dc009d37ad04",
+   "title": "How falling oil prices can take pressure off the Fed and help stocks",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:30.023013Z",
+   "id": "5d622e6d8f5dd639",
+   "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:30.062548Z",
+   "id": "d11de79e8323d6fe",
+   "title": "【券商聚焦】广发证券：家电需求承压，建议把握出海及成本缓解逻辑",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:30.274581Z",
+   "id": "6760b66258c3dc7b",
+   "title": "NetJets exploite désormais la plus grande flotte d’avions privés équipés du Wi-Fi par satellite",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.084195Z",
+   "id": "ffe78138aea93983",
+   "title": "1911 GOLD PROVIDES UPDATE ON BROKERED LIFE OFFERING | AUMBF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.197605Z",
+   "id": "8912f2ccbabb6796",
+   "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.199386Z",
+   "id": "e114a767148e4ac1",
+   "title": "UK's Burnham to extend BBC licence fee to all households at lower rate",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.201277Z",
+   "id": "ebd82e7996de95ce",
+   "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.204833Z",
+   "id": "cdf74f9345f1daf1",
+   "title": "STMicro to buy Almae laser chip technology capacity",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.209146Z",
+   "id": "9ff46fc0ceaabb46",
+   "title": "EU's Starlink rival to offer alternative to Starshield, Eutelsat CEO says",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.245703Z",
+   "id": "f8a07f45df56aef9",
+   "title": "France’s divided left vies for a shot at the Élysée",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T06:31:31.262942Z",
+   "id": "483e8f6caaf85d52",
+   "title": "Andy Burnham’s Manchester City problem",
+   "source": "Financial Times",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
