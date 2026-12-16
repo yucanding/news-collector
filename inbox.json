@@ -1,12 +1,26 @@
 {
- "updated_utc": "2026-12-16T05:11:33.704188Z",
+ "updated_utc": "2026-12-16T05:21:35.785988Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-atm": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-reuters": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 5246,
-  "new": 1,
-  "candidates": 74,
+  "fetched": 4868,
+  "new": 5,
+  "candidates": 68,
   "judged": 1,
   "pushed": 0
  },
@@ -16,6 +30,23 @@
    "title": "EU and UK near steel tariff agreement: Brussels trade negotiator",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9896208/EU-and-UK-near-steel-tariff-agreement-Brussels-trade-negotiator.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-16T05:02:49Z",
+   "tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "a87d44d45e6a365b",
+   "title": "EU and UK near steel tariff agreement: Brussels trade negotiator",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9896208/EU-and-UK-near-steel-tariff-agreement-Brussels-trade-negotiator.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-16T05:02:49Z",
@@ -455,6 +486,22 @@
    "sec_filing": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车高层重磅洗牌！70后高管上位，CEO接班人选浮出水面",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261216122921b6203883&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T04:16:35Z",
+   "tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "eeff26c9d6766b1d",
    "title": "Big Short’s Michael Burry: China tech firms valued lower than even Depression-era stocks",
    "summary": "US hedge fund manager Michael Burry reaffirmed his long position on Hong Kong-listed Chinese technology stocks, saying that the companies are trading at valuations so low they have no precedent, not even during the Great Depression in the US. Burry, who rose to stardom for his successful bet against the US property market before the 2008 global financial crisis, highlighted the beaten-down valuations of a wide range of stocks from JD.com to Tencent Holdings in the latest post on his Substack...",
@@ -555,6 +602,22 @@
    "title": "Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor - The Information",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9896145/Fireworks-approaches-32-billion-valuation-in-funding-round-led-by-Atreides-Valor---The-Information.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-16T04:12:09Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "43b41285ba727e46",
+   "title": "Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor - The Information",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9896145/Fireworks-approaches-32-billion-valuation-in-funding-round-led-by-Atreides-Valor---The-Information.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-16T04:12:09Z",
@@ -680,6 +743,22 @@
    "sec_filing": false
   },
   {
+   "id": "45fea1336cbaf682",
+   "title": "Trump has in-depth exchange on China-U.S. relations, common concerns, and reaches key consensus: Xinhua",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9896137/Trump-has-in-depth-exchange-on-China-US-relations-common-concerns-and-reaches-key-consensus-Xinhua.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-16T04:05:14Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
    "id": "42657d5d8841d9e2",
    "title": "Nvidia’s Huang Admits Sex With More Foreign Women, NYT Says",
    "summary": "Nvidia Chief Executive Officer Jensen Huang disclosed more affairs with foreign nationals during a closed-door hearing with US lawmakers last week, the New York Times reported. Bloomberg’s Minmin Low breaks down the news. (Source: Bloomberg)",
@@ -734,6 +813,38 @@
    "title": "New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions - WSJ",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-16T03:57:59Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "14e5016f59ad4c75",
+   "title": "Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns - NYT",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9896129/Nvidia-CEO-Jensen-Huang-admits-to-relations-with-more-foreign-women-sparking-concerns---NYT.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-16T03:57:59Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "b99f10828d0cddc5",
+   "title": "New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions - WSJ",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-16T03:57:59Z",
@@ -1428,22 +1539,6 @@
    "published_utc": "2026-12-16T02:52:00Z",
    "tickers": [
     "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 汽车科技申请电驱系统短路故障处理方法及装置专利，使电机进入或保持第一安全状态",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612161106359850d780&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T02:50:56Z",
-   "tickers": [
-    "NIO"
    ],
    "cats": [],
    "score": 1,
@@ -13019,1090 +13114,9 @@
    "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
-  },
-  {
-   "id": "98a0099f3cf646ff",
-   "title": "SGNL Launches “The Bridge: From Here to There,” a Six-Month Experience for Professionals Ready to Trust Themselves",
-   "summary": "The Bridge offers direct access to SGNL Co-Architects Jen Randle and Denise Nelsen, whose collective experience spans Nike, Starbucks, Pinterest, & more",
-   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422024/0/en/sgnl-launches-the-bridge-from-here-to-there-a-six-month-experience-for-professionals-ready-to-trust-themselves.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T17:20:00Z",
-   "tickers": [
-    "NKE",
-    "SBUX"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d19c3d4e41bbec28",
-   "title": "Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-15T17:19:25Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "0ccb2c4055f0de74",
-   "title": "Samenvatting: Een miljard redenen om te 'tappen': Tap to Phone van Visa overschrijdt wereldwijd 1 miljard transacties",
-   "summary": "SAN FRANCISCO--(BUSINESS WIRE)--Visa (NYSE: V) maakte vandaag bekend dat Tap to Phone in 2026 de kaap van 1 miljard transacties heeft overschreden, nu bedrijven compatibele mobiele apparaten in toenemende mate omzetten in een eenvoudige, flexibele manier om contactloze betalingen te aanvaarden. Tap to Phone wordt door meer dan 25 miljoen actieve Visa-aanvaardende mobiele apparaten ondersteund in meer dan 100 marktsegmenten*, en helpt bedrijven van elke omvang om kennis te maken met klanten die",
-   "link": "http://www.businesswire.com/news/home/20261215598345/nl/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-15T17:18:00Z",
-   "tickers": [
-    "V"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b45dcbf4ab503356",
-   "title": "FDA、Angel Aligner向けの新しい3層素材「SuperElastic™」にクリアランスを付与",
-   "summary": "米カリフォルニア州サンクレメンテ--(BUSINESS WIRE)--（ビジネスワイヤ） -- 透明アライナー分野を世界的にリードする エンジェルアライン・テクノロジー（6699.HK、以下「エンジェルアライン」、http://www.angelaligner.com）は、独自に開発した新しい3層構造のアライナー素材「SuperElastic™（MC-SE™）」に、米国食品医薬品局（FDA）が510(k)クリアランスを付与したと発表しました。これにより、エンジェルアラインは米国の矯正歯科医にMC-SEを提供できるようになります。 透明アライナーは、FDAによってクラスII医療機器に分類されており、米国で販売するには510(k)市販前届出の手続きが必要です。この手続きでは、FDAが製造業者の届出を審査し、安全性と有効性の面で、合法的に販売されている先行機器（プレディケートデバイス）と実質的に同等であると判断した場合にクリアランスを付与します。今回のクリアランスは、FDAが2018年1月に初代Angel Align Systemに付与した510(k)クリアランスに続くものです。 MC-S",
-   "link": "http://www.businesswire.com/news/home/20261214557235/ja/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-15T17:18:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d63bd9c66fdcfb09",
-   "title": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWxybDg3dEtMT0MySHVfWURYNUt2T1NaSGtLM1VuWFNnaHEwbG9kTGh0bmFTajdGc2dtWmU2R3pscUxyM2lkdmtaWkt3QkdmVllkblB6NkczWmlCLUl6ellrMTNkRjJ3WktCVUVwMFo2YkxnRVJydXAzMEJVTlhUaVhab1pDeEdGTGZlbmpObm9MTVpkdGJtT3FJMGI4Wl9tVXJQLU50cHpOYVdCdUdlT3A3eHBUaEF2UlNlYlF3?oc=5",
-   "source": "Nasdaq",
-   "tier": null,
-   "published_utc": "2026-12-15T17:18:00Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-16T02:51:28.346135Z",
-   "id": "b2de10d0334186aa",
-   "title": "Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.347897Z",
-   "id": "289ab4181bdebb10",
-   "title": "Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.350984Z",
-   "id": "1d98f1f42b2df3ef",
-   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.353126Z",
-   "id": "6239913df7437ab0",
-   "title": "Anthropic 联创 Jack Clark：圣诞节多睡会儿，2027 年 AI 将快 10 倍",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.354325Z",
-   "id": "fe24ff7ad632d2aa",
-   "title": "alkami technology: product, engineering, and support to operate as single unit under Benjamin Conant, chief product and technology officer",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.355292Z",
-   "id": "f7d454abfc042dae",
-   "title": "Alkami Technology combines commercial, operations, and growth teams under Nathaniel Harley",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.356587Z",
-   "id": "4acdb6886e323048",
-   "title": "Latest Oil Market News and Analysis for Dec. 16",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.357591Z",
-   "id": "683c198649d24151",
-   "title": "马斯克：希望本周开始向美国儿童分发 SpaceX 股份",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.363973Z",
-   "id": "d04826fd3702f7bf",
-   "title": "The Live Conversation: How culture, sports and design drive long-term growth",
-   "source": "SCMP",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.364882Z",
-   "id": "5f35bc7d840f2e71",
-   "title": "Korea's Nov unemployment rate unadjusted 2.6% vs 2.5% in Oct: data ministry",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.365868Z",
-   "id": "7a008ff757e4cc49",
-   "title": "S.Korea's November employment rises 94,000 year on year vs 139,000 in October: data ministry",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.369767Z",
-   "id": "919ec40f815e7ae5",
-   "title": "Trump to Be Deposed in BBC Case in January",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.371946Z",
-   "id": "e8032f40c7bdf6f4",
-   "title": "Lawmakers Challenge TikTok US on ByteDance Relationship",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.374603Z",
-   "id": "e6ae40f358e4edd2",
-   "title": "New Hacks Hit Australia as Woolworths Crisis Enters Week Two",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.427628Z",
-   "id": "9b99f768aafca35a",
-   "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.440359Z",
-   "id": "21aa61a1863d7a84",
-   "title": "美股收盘三大股指集体收跌，道指跌 1.62%，英伟达跌 3.6%",
-   "source": "TechFlow",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.466718Z",
-   "id": "fb8aecebc247571a",
-   "title": "OpenAI makes year-end DC sweep",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.495774Z",
-   "id": "f1b1e692f480329e",
-   "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.497231Z",
-   "id": "11138c12f839da6e",
-   "title": "$DKNG $FLUT CALIFORNIA AG FILES PRELIMINARY INJUNCTION AGAINST KALSHI TO BLOCK ILLEGAL SPORTS BETTING",
-   "source": "X",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.508264Z",
-   "id": "ed7940aea4e1ea4d",
-   "title": "Border Patrol Agent Charged in Minnesota Killing of Pretti",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.511134Z",
-   "id": "d85924e80d3ebf4b",
-   "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.525738Z",
-   "id": "6caa93cbcdd7bd74",
-   "title": "Xi, Takaichi Hold Longest Public Exchange Since Diplomatic Spat",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.533659Z",
-   "id": "61049e7afa5c98c8",
-   "title": "UK proposal to reduce EV target risks clash with Scotland, Wales and N Ireland",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.556532Z",
-   "id": "a14c2fa5f664fb9d",
-   "title": "Volvo Car Confirms Talks With Geely on Belgium, China Factories",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.559282Z",
-   "id": "868cb62b3345caba",
-   "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.560364Z",
-   "id": "3bb2d3de9054c5fa",
-   "title": "Mistral 获法国政府担保 2.29 亿欧元基础设施贷款",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.566680Z",
-   "id": "e2c668ddaaf89031",
-   "title": "美元创 21 个月新高，加密货币下跌",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.572694Z",
-   "id": "1a59c084ef4a4f16",
-   "title": "Berlin police clash with activists during eviction of historic squat",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.589050Z",
-   "id": "cf1c6a42550f8fb4",
-   "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.590298Z",
-   "id": "037ad98dd41d0bde",
-   "title": "Italian judge censured for using AI to help write rulings",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.592797Z",
-   "id": "97cb01956704a8ec",
-   "title": "A 'readable history' of a global currency",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.597297Z",
-   "id": "8a32dca611a96bc5",
-   "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.598461Z",
-   "id": "a216435859a14272",
-   "title": "交易平台 Public Pro 开放候补名单，将内置 AI 功能",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.625401Z",
-   "id": "8ef785c0056a4cb7",
-   "title": "期权大单追踪：一笔价值2014万美元的 GOOGL 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.686651Z",
-   "id": "7c5f7bd2ce15636c",
-   "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:28.792072Z",
-   "id": "80a2c93cb3dd541a",
-   "title": "شركتا Venture Global وPetroChina تعلنان عن اتفاقية بيع وشراء للغاز الطبيعي المسال (LNG) لمدة 20 عامًا",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.061069Z",
-   "id": "9da3338737cfce18",
-   "title": "Nuix Achieves ISO/IEC 42001 Certification for Independently Verified AI Governance",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.352315Z",
-   "id": "32390358827f0d65",
-   "title": "BlackRock Joins AQR in Offering Hedge Fund With Income-Tax Break",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.358006Z",
-   "id": "72a08c620cc54239",
-   "title": "Three Salvadoran soldiers killed in Haiti gang raid",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.362467Z",
-   "id": "63c4262c5fb732df",
-   "title": "L'Oreal, Essilux near stake deal valuing Armani at €5.3 billion, sources say",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.369304Z",
-   "id": "3782c997ce1e1da8",
-   "title": "Ukraine and Russia swap 500 POWs each in first day of major exchange",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.371869Z",
-   "id": "b037d9b54f16b16e",
-   "title": "Opinion | The Remedy to Venezuela’s Empty Oil Fortune",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.376150Z",
-   "id": "896d17102ac6d27f",
-   "title": "DigitalOcean Targets 60% Growth as AI Business Surges, CFO Says",
-   "source": "TradingView",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T02:51:30.398462Z",
-   "id": "85f7c0528928a176",
-   "title": "COMMENTARY: China's steel output to hit 8-year low, but it could be worse",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.446168Z",
-   "id": "7daea55d688662ee",
-   "title": "China's onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.454012Z",
-   "id": "a05cae8cb33b480d",
-   "title": "India Tax Squeezes Traders in World’s Costliest Stock Futures Market",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.468995Z",
-   "id": "b1a401d79b1cfc60",
-   "title": "Taiwan overnight interbank rate opens at 0.805% versus previous session at 0.805%",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.496630Z",
-   "id": "e66473498d381cc1",
-   "title": "Japan S&P Global December flash manufacturing PMI at 54.8 vs 53.6 in November",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.500007Z",
-   "id": "9811ce8faa5a530e",
-   "title": "US Treasury's Bessent confirms extension of swap line with Argentina",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.503756Z",
-   "id": "223a38ee940f7598",
-   "title": "Nikkei Falls 2.4%, Tracking Wall Street Losses",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.511456Z",
-   "id": "fe945e1b20777d06",
-   "title": "Trump allies race to shield his Lincoln Memorial project from a Democratic roadblock",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.514524Z",
-   "id": "9bf23088df66ecbb",
-   "title": "China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.516367Z",
-   "id": "3495aa0c389529df",
-   "title": "Every UK household to pay £150 levy to fund the BBC",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.528261Z",
-   "id": "17968838ea2a3e39",
-   "title": "Freebuff 获 1500 万美元 A 轮融资",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.529833Z",
-   "id": "17293dac4f6c6dc4",
-   "title": "Asia’s capex supercycle lives on",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.544141Z",
-   "id": "db9a703f1d63ed44",
-   "title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.565455Z",
-   "id": "2a78183d1dbcdf4e",
-   "title": "Roblox’s New AI Video Game Tool Pits Quality Vs. Quantity",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.573037Z",
-   "id": "e0e47762eff56977",
-   "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.639998Z",
-   "id": "de1c04573871af68",
-   "title": "Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.642613Z",
-   "id": "f0e7b7c4ab4da1e2",
-   "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.649653Z",
-   "id": "6fb66c959104c3df",
-   "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.665953Z",
-   "id": "083eac665f13a6e8",
-   "title": "Trump: there is a chance we will do them jointly",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.671016Z",
-   "id": "b2e038c74790c66d",
-   "title": "German lawmakers approve move to ‘opt-out’ organ donation system",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.672310Z",
-   "id": "bcfe271ed3b31f3f",
-   "title": "Grand jury declines to indict former FBI director James Comey over classified leak last week: source",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.679864Z",
-   "id": "6c2bdd2adbd92c41",
-   "title": "US approves blood test to detect cancer",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.681687Z",
-   "id": "3cc4be320d89092a",
-   "title": "Trump rejects calls for global AI regulatory body",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.682668Z",
-   "id": "d1a44b964ea999d2",
-   "title": "Trump: Venezuela to free all political detainees",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.684720Z",
-   "id": "8788692e96555f94",
-   "title": "BP to cut oil production by 200,000 barrels in 2027",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.691841Z",
-   "id": "850602899f64c4e7",
-   "title": "President Trump Hosts a Press Conference",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.694900Z",
-   "id": "230b7770836d03df",
-   "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.698993Z",
-   "id": "d28abc259ed33496",
-   "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.701831Z",
-   "id": "b62660bc6c974db7",
-   "title": "US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.704978Z",
-   "id": "911b50951a7da7be",
-   "title": "US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.706155Z",
-   "id": "41a3e411d358b3d9",
-   "title": "US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.713873Z",
-   "id": "7f5832edbe0f4e6c",
-   "title": "Oil Futures Extend Decline on Oversupply Expectations",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.714755Z",
-   "id": "00ee3390234aa819",
-   "title": "BoC's Macklem press conference ends",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.950858Z",
-   "id": "bfef6c267dcff670",
-   "title": "CCORF维持 艾伯维公司 ( ABBV .US)买入评级，维持目标价338美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.956950Z",
-   "id": "e6be72dd85628535",
-   "title": "TD Cowen维持 安进 ( AMGN .US)买入评级，维持目标价531美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.965677Z",
-   "id": "ad707a576790ed16",
-   "title": "Krystal Biotech表示，将于12月16日市场开盘前公布KB111单臂治疗Hailey-Hailey病的研究结果",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.969609Z",
-   "id": "fa601fe51051d7b9",
-   "title": "期权大单追踪：一笔价值15万美元的 AVGO 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.971357Z",
-   "id": "dc0fdec7bcef70c9",
-   "title": "期权大单追踪：一笔价值980万美元的 BA 看跌期权对角价差组合建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.976943Z",
-   "id": "192926342d4390ba",
-   "title": "字节跳动CEO梁汝波：视频生成占字节所有生成token比例为1.4%",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.977754Z",
-   "id": "280f069f677dcfca",
-   "title": "融资客看好8股 买入占成交比例超三成",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.981695Z",
-   "id": "6f43d0fc9e9ba66a",
-   "title": "民主党加码AI监管“再添一计”！拟对数据中心用电征税，运营商及云巨头恐买单",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.982537Z",
-   "id": "dc6d91d4e5882afc",
-   "title": "美国众议院未能通过程序性规则，国防法案再陷僵局",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.983400Z",
-   "id": "aa73f15be024d912",
-   "title": "美媒：特朗普考虑任命普尔特出任驻联合国大使",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.984446Z",
-   "id": "74c02cbf004eec69",
-   "title": "在小笔对冲网络安全的风险！比尔·阿克曼最新交流，AI热点、美股回撤和当下持仓无所不谈……",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.987496Z",
-   "id": "944bac85bfef52bd",
-   "title": "期权大单追踪：一笔价值141万美元的 COHR 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.991708Z",
-   "id": "80f40f78cf2aca80",
-   "title": "期权大单追踪：一笔价值249万美元的 COIN 牛市看跌期权价差建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.993685Z",
-   "id": "a717014c246a2583",
-   "title": "期权大单追踪：一笔价值472万美元的 COST 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.994656Z",
-   "id": "fac1f697c3ac981f",
-   "title": "大和证券将好市多的目标价从$950调整至$1,010",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.996737Z",
-   "id": "cf774393b0cf52e1",
-   "title": "KeyBanc下调 赛富时 ( CRM .US)至卖出评级，目标价145美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:29.996829Z",
-   "id": "ae4ff5a3132100d7",
-   "title": "期权大单追踪：一笔价值16万美元的 DASH 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:30.071572Z",
-   "id": "1a3602e0f84b1580",
-   "title": "Elon Musk Wants to Be Your Phone Carrier",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:30.179708Z",
-   "id": "346560d945f37bce",
-   "title": "Kioxia Develops KIOXIA EG8 Series PCIe® 5.0 Client SSDs Featuring BiCS FLASH™ Generation 8 QLC Flash Memory",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:30.183855Z",
-   "id": "f9a309811b6cfdd4",
-   "title": "キオクシア：第8世代BiCS FLASH™ QLC フラッシュメモリを採用したPCIe® 5.0対応クライアントSSD「KIOXIA EG8シリーズ」を開発",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:30.260139Z",
-   "id": "5c455b3d4ce82c48",
-   "title": "Em que julgamento se baseia a sua conformidade (compliance) com criptoativos? A Elliptic alerta contra o uso de dados não verificados",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:30.268538Z",
-   "id": "e6cbe0658429823e",
-   "title": "Riassunto: Su quale giudizio si basa la conformità normativa per le proprie attività sulle criptovalute? Elliptic mette in guardia dai dati non verificati.",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:30.272641Z",
-   "id": "1b34ece1a7e3400f",
-   "title": "Auf wessen Einschätzung basiert Ihre Krypto-Compliance? Elliptic warnt vor ungeprüften Daten",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T03:01:30.276895Z",
-   "id": "299236225ec27979",
-   "title": "Qui détermine votre conformité en matière de cryptomonnaies ? Elliptic met en garde contre les données non vérifiées",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-16T03:01:31.632878Z",
    "id": "3380c16747f6cb96",
@@ -21112,6 +20126,1006 @@
    "id": "6a93cc3e29bba19d",
    "title": "A duck pie to rival the Christmas roast",
    "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.786047Z",
+   "id": "c604ce72e6a94660",
+   "title": "伯恩斯坦研报：维持甲骨文「跑赢大盘」评级，目标价上调至 331 美元",
+   "source": "TechFlow",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.820076Z",
+   "id": "321e5d1c69790f59",
+   "title": "Russian defence ministry: conducted extensive strike on Ukraine’s military targets",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.842001Z",
+   "id": "46c4898eaa9aaebb",
+   "title": "India HSBC December manufacturing flash PMI at 56.5, beats forecast 55.9",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.842706Z",
+   "id": "bf013b316fda7881",
+   "title": "India HSBC December composite flash PMI at 58.2, surpassing forecast of 56.5",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.843399Z",
+   "id": "f055bd055653936f",
+   "title": "India HSBC December services flash PMI at 57.6, beating forecast 55.8",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.859102Z",
+   "id": "04682cf4814d6b6a",
+   "title": "South Korea official: potential Trump-Kim discussions may arise at Lee-Trump summit",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.870628Z",
+   "id": "4af3fb8fa89f1468",
+   "title": "Trump exchanged views on Japan, Korean Peninsula: Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.871278Z",
+   "id": "fa424b3c9e7f480c",
+   "title": "Both sides agreed to proceed with chip collaboration: Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.872863Z",
+   "id": "0951577c2b89361f",
+   "title": "China finance ministry offers 6-month bills at 1.0159% yield: traders",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.873458Z",
+   "id": "9ab55d952f18f555",
+   "title": "Xi outlines China's stance on Taiwan: Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.874151Z",
+   "id": "6ad1e7bf9934f625",
+   "title": "Should respect each other's essential interests, key concerns: Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.874920Z",
+   "id": "ff19ca7788249eaf",
+   "title": "China, U.S. should stay dedicated to constructive strategic stability relationship: Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.875627Z",
+   "id": "32b3ede7843cc400",
+   "title": "Xi: this year marks a historic, landmark year in China-US relations - Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.882568Z",
+   "id": "5a60fe76de394b6b",
+   "title": "Missile strike on industrial site in Russia's Perm injures five, governor says",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.886202Z",
+   "id": "80f157fa7ecfccb0",
+   "title": "China's onshore yuan declines to 6.711 per dollar, lowest since Sept. 28",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.887402Z",
+   "id": "c8fedee4ed79980c",
+   "title": "China finance ministry offers 2-month bills at 0.9401% yield: traders",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.888306Z",
+   "id": "d99d2d2bc9a68c78",
+   "title": "Taiwan stocks gain over 2%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.900927Z",
+   "id": "52121eb8c632afb0",
+   "title": "Taiwan stocks rebound to trade 1% higher",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.911982Z",
+   "id": "762f9d935f10e81c",
+   "title": "Billionaire Villar’s Vista Land Pays Bond, Dodges Default",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.912724Z",
+   "id": "a004239f34fcf9bc",
+   "title": "China finance ministry auctions 1-month deposits at 1.30% yield: statement",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.921197Z",
+   "id": "42940371a75abd94",
+   "title": "China's offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.936684Z",
+   "id": "df3a155215564578",
+   "title": "China's onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.940625Z",
+   "id": "0c85bfa28f59ea2d",
+   "title": "South Korea's won drops 1% against dollar",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.941419Z",
+   "id": "e7afc6c116fd9335",
+   "title": "China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.947680Z",
+   "id": "f5cfb1d98cd01f9c",
+   "title": "Taiwan shares fall over 2%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.949730Z",
+   "id": "bf3034643ae04c63",
+   "title": "Taiwan overnight interbank rate opens at 0.805% versus previous session at 0.805%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.960067Z",
+   "id": "86060ec4108a1c20",
+   "title": "South Korea's Lee to meet Trump at Mar-a-Lago: Blue House official",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.961837Z",
+   "id": "2f335c41a417a1d3",
+   "title": "South Korea's won drops 1% against dollar",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.965868Z",
+   "id": "baa2b1f2f6fa32bf",
+   "title": "Japan S&P Global December flash manufacturing PMI at 54.8 vs 53.6 in November",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.967994Z",
+   "id": "2fac49ee3d0a5725",
+   "title": "US Treasury's Bessent confirms extension of swap line with Argentina",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.974570Z",
+   "id": "5ca2d81bc16b47a5",
+   "title": "China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.992437Z",
+   "id": "02d67a29518d401b",
+   "title": "OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.993086Z",
+   "id": "33d3e3088dd3adb6",
+   "title": "Japan Nov exports rise 11.5% year/year: MOF (poll 15.1%)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.995353Z",
+   "id": "35fe16f4e0ccd0d2",
+   "title": "Japan Oct core machinery orders rise 6.6% yr/yr, missing poll of 9.5%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.995994Z",
+   "id": "c8c42610f0ee833f",
+   "title": "Japan Nov exports to Asia climb 15.5% year/year: MOF",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.996593Z",
+   "id": "6ab954f8f038af5d",
+   "title": "Japan Nov exports to China rise 8.8% year/year: MOF",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.997206Z",
+   "id": "5a28228991bd35b8",
+   "title": "Japan Nov exports to EU climb 8.9% year/year: MOF",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.997928Z",
+   "id": "094de9edc6f5468c",
+   "title": "Japan Nov trade balance -1.22 trillion yen: MOF (poll: -602.1 billion yen)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.998676Z",
+   "id": "8cf66c52afb7c7e4",
+   "title": "Japan Nov imports rise 27.5% year/year, Ministry of Finance: poll forecast 25.7%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.999364Z",
+   "id": "42cb4bfaf8cb8f3d",
+   "title": "Japan Oct core machinery orders rise 0.5% m/m versus 1.3% forecast",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:35.999988Z",
+   "id": "8637d01d6d33d04b",
+   "title": "Japan November exports to US rise 6.6% year on year: MOF",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.000747Z",
+   "id": "b521d1f70ca69951",
+   "title": "IMF staff report: trims Argentina 2027 GDP growth forecast to 3.0% from 3.5% in October WEO",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.002493Z",
+   "id": "60250f44af16b1ce",
+   "title": "IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.005212Z",
+   "id": "da736c87caa3a7f7",
+   "title": "Gold Falls as Sticky US Inflation Reinforces Rate-Hike Outlook",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.006036Z",
+   "id": "0c407432eb9eaa59",
+   "title": "IMF staff report: Argentina's cash primary surplus projected at 1.4% of GDP in 2026, stable in 2027",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.006829Z",
+   "id": "6808d321e6190cfe",
+   "title": "IMF staff report: projects Argentina's end-2027 inflation at 20% versus previous 12.5% estimate",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.007579Z",
+   "id": "93c998b34c920e24",
+   "title": "IMF staff report: Argentina missed end-June primary surplus goal by 574 billion pesos",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.011554Z",
+   "id": "8710edac8459a436",
+   "title": "Japan PM Takaichi: told China's Xi Japan ready to assist in earthquake relief efforts",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.013977Z",
+   "id": "90488cd8e3cc837e",
+   "title": "IMF: Argentina implements further changes to draw new investment flows",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.014719Z",
+   "id": "bd2609535e7895f3",
+   "title": "IMF on Argentina: alterations to fx regime since second review have been limited",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.016278Z",
+   "id": "b1d9952460ce7e08",
+   "title": "IMF on Argentina: also approved waiver for missing end-June 2026 performance target",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.017182Z",
+   "id": "d734cd54c0f4bd0f",
+   "title": "IMF: structural and institutional reform agenda in Argentina has intensified with approval of enhanced central bank charter",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.017930Z",
+   "id": "9576b4d1f5cc85d4",
+   "title": "IMF on Argentina: board decision allows immediate payout of about $900 million",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.018751Z",
+   "id": "e812bd6ce4d8d366",
+   "title": "IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.019475Z",
+   "id": "fe6091b74177e2e5",
+   "title": "Japan PM Takaichi tells Trump Japan to reveal new national security strategy soon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.021249Z",
+   "id": "56b80945ef3a47a7",
+   "title": "Japan PM Takaichi: outlined Japan’s planned update to national security strategy to President Trump",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.022107Z",
+   "id": "0030e8a7dc1a3814",
+   "title": "Australian court directs two Cofco subsidiaries to pay A$15 million for manipulating wheat futures prices",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.022922Z",
+   "id": "8f72f40f490c6bb2",
+   "title": "Japan PM Takaichi calls on EU to treat Japan-made electric vehicles same as those built in EU",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.023702Z",
+   "id": "2ced3e257b7e5545",
+   "title": "Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.024603Z",
+   "id": "0f88b978591d532e",
+   "title": "Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.029939Z",
+   "id": "6265a8f741bd032f",
+   "title": "alkami technology: product, engineering, and support to operate as single unit under Benjamin Conant, chief product and technology officer",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.030702Z",
+   "id": "5de1c89d141ef351",
+   "title": "Alkami Technology combines commercial, operations, and growth teams under Nathaniel Harley",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.038707Z",
+   "id": "5d1d36f9d10de33d",
+   "title": "Korea's Nov unemployment rate unadjusted 2.6% vs 2.5% in Oct: data ministry",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.039500Z",
+   "id": "49135803d4eefa9a",
+   "title": "S.Korea's November employment rises 94,000 year on year vs 139,000 in October: data ministry",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.045236Z",
+   "id": "b1dd0bfa0a050d70",
+   "title": "Trump: Zelenskiy must face an election",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.047481Z",
+   "id": "0c21847e40a82543",
+   "title": "Trump on Zelenskiy: If he wants to resign, let him",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.049071Z",
+   "id": "14d9bcdd788d0968",
+   "title": "Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.064384Z",
+   "id": "8004cf4de633da00",
+   "title": "Trump: there is a chance we will do them jointly",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.068400Z",
+   "id": "57d717c5859977e4",
+   "title": "Grand jury declines to indict former FBI director James Comey over classified leak last week: source",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.073635Z",
+   "id": "fee33cf77ccf354a",
+   "title": "Trump: Venezuela to free all political detainees",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.078666Z",
+   "id": "e24fd4edc33ba579",
+   "title": "President Trump Hosts a Press Conference",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.085085Z",
+   "id": "a11891e1e05398c0",
+   "title": "US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.087066Z",
+   "id": "0fe0e0096202047e",
+   "title": "US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.087766Z",
+   "id": "aeef3be00543fa56",
+   "title": "US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.089430Z",
+   "id": "714eb2c4b00f091d",
+   "title": "Anthropic: Believe embedded evaluation should be required across the industry, urge policymakers to pass such laws in 2027. $ANT",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.209783Z",
+   "id": "fb5b187c7c4e34d6",
+   "title": "Takaichi Gets 90-Second Chat With Xi",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.864333Z",
+   "id": "64e3389427174f48",
+   "title": "Citibank UK Regulatory Announcement: FRN Variable Rate Fix",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.866343Z",
+   "id": "9a55c770330365b7",
+   "title": "Citibank UK Regulatory Announcement: FRN Variable Rate Fix",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.871761Z",
+   "id": "10944af859cb2fd6",
+   "title": "エスティ ローダー カンパニーズのナディーン・グラフ、欧州化粧品工業会（Cosmetics Europe）の副会長に選出",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:36.874363Z",
+   "id": "4e3fd23ceb37e6ce",
+   "title": "GridCARE Selected by U.S. Department of Energy to Power American Competitiveness",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.013793Z",
+   "id": "17711bc4e38da474",
+   "title": "LightSpeed Studios Launches Kubee, an AI-Powered Platform to Build, Publish, and Remix Games",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.066483Z",
+   "id": "37c3cd009c785d94",
+   "title": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.122416Z",
+   "id": "fc26baf492373c56",
+   "title": "GSMA Hosts New Calling Data Channel Roundtable in Hangzhou, Driving Global Ecosystem Collaboration and Terminal Consensus",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.124602Z",
+   "id": "a80e66cfc3a70bb6",
+   "title": "Huawei и Shaoxing Converter Station заключили партнерское соглашение по модернизации эксплуатации и технического обслуживания UHV с помощью синергии вычислительной сети",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.148861Z",
+   "id": "4c3eb3145b68e30b",
+   "title": "Glaucoma Research Foundation to Present Its Highest Honor to Pioneering Glaucoma Researcher David J. Calkins, PhD",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.154685Z",
+   "id": "6e0e25c4e10e1fce",
+   "title": "Encompass Health Rehabilitation Hospital of Southeast Tennessee at Cleveland now open",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.163903Z",
+   "id": "bd0ae835af1f72df",
+   "title": "Debut Poetry Collection Celebrates the Body's Quiet Strength Through Grief, Trauma, and Healing",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.178716Z",
+   "id": "55a0dc9f3b6bb31e",
+   "title": "SKYDANCE DECLARES QUARTERLY CASH DIVIDEND | SKYD Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.179415Z",
+   "id": "669f09c601c8c1ce",
+   "title": "LaFleur Minerals Announces Leadership Transition | LFLRF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.201159Z",
+   "id": "fde056db04b34deb",
+   "title": "Darling Ingredients Announces Mutual Decision to Conclude Joint Venture Discussions with Tessenderlo Group; Reaffirms Strong Stand-Alone Growth for Food Segment | DAR Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.201905Z",
+   "id": "8451eb0174bd3fe1",
+   "title": "8x8 Secures New Term Loan Facility of Up to $300 Million | EGHT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.202644Z",
+   "id": "41f2218a2c55f5f1",
+   "title": "Trinity Biotech Announces Transition from Nasdaq to OTC Market | TRIB Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.214071Z",
+   "id": "c1419344c0ac6ad2",
+   "title": "Cascadero Copper Announces Extension to Sale of Cascadero Minerals | CCEDF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.214746Z",
+   "id": "66c87acde23fb005",
+   "title": "Karim Mansour to Join BD as EVP & President, Europe | BDX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.215625Z",
+   "id": "4b3f1ae042271c2d",
+   "title": "Safeguard Scientifics Announces Reconstituted Board of Directors and Appointment of Executive Officers | PKOH Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.216457Z",
+   "id": "8afed381ebd95522",
+   "title": "Distribution Solutions Group Aligns CEO Leadership Across Lawson Products and TestEquity | DSGR Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.217266Z",
+   "id": "e7fb244c727f9575",
+   "title": "Nocopi Technologies Closes 2026 with Year-End Executive Appointments | NNUP Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.218033Z",
+   "id": "ab327c6ef95ebec2",
+   "title": "DTF Tax-Free Income 2028 Term Fund Inc. Announces Distributions | DTF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.243236Z",
+   "id": "e28e67bb3ed37181",
+   "title": "Genasys Inc. Reports Fiscal Fourth Quarter and Full Year 2026 Results | GNSS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T05:21:37.244688Z",
+   "id": "f3308d79c89c8d7a",
+   "title": "Credicorp Ltd.: Credicorp’s 2027 Quarterly Earnings Releases | BAP Stock News",
+   "source": "StockTitan",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
