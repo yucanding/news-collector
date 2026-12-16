@@ -1,16 +1,209 @@
 {
- "updated_utc": "2026-12-16T09:51:28.893061Z",
+ "updated_utc": "2026-12-16T10:02:25.705743Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 5257,
-  "new": 4,
-  "candidates": 88,
-  "judged": 1,
+  "fetched": 4876,
+  "new": 12,
+  "candidates": 92,
+  "judged": 5,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b69b477e4af38c35",
+   "title": "“危及生命的情况”：NASA的贾里德·艾萨克曼承认波音星际客机事故系因“判断失误”，飞船预计2027年重返太空",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007530761?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T10:00:17Z",
+   "tickers": [
+    "BA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "891000f14f01cad5",
+   "title": "Geopolitics eclipses costs as top 2027 worry for Hong Kong, Singapore businesses: survey",
+   "summary": "Geopolitical risks remain the top concern for businesses in Hong Kong and Singapore heading into 2027, with many already feeling the impact of rising costs this year, according to a new survey. A combined 46 per cent of businesses cited geopolitical issues – including US tariffs, US-China tensions and conflicts in the Middle East – as their biggest worry for next year, Hong Kong-based corporate services provider Statrys said in a report published this week. The findings were based on a survey of...",
+   "link": "https://www.scmp.com/business/companies/article/3378267/geopolitics-eclipses-costs-top-2027-worry-hong-kong-singapore-businesses-survey",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-16T10:00:11Z",
+   "tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7858f9c80dfb7b73",
+   "title": "Nvidia’s Huang and President Trump Could Have a Rough 2027",
+   "summary": "Nvidia’s CEO and his allies in Washington are learning that anger over his behavior — and his rehiring — won’t just blow over.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-and-president-trump-could-have-a-rough-2027",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-16T10:00:10Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "25f3b75883c817d8",
+   "title": "Imperial Brands 董事会据报拒绝 Altria 初步收购提议",
+   "summary": "深潮 TechFlow 消息，12 月 16 日，据《华尔街日报》报道，Davidoff 香烟制造商 Imperial Brands 董事会拒绝了 Altria 的初步收购提议。报道传出后，Imperial Brands 股价接近十年高位。",
+   "link": "https://www.techflowpost.com/newsletter/150013/imperial-brands-altria-aafe9172f71c0542d09c",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-16T09:56:53Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "1f69b8a868c5c5ed",
+   "title": "微泰医疗-B(02235)12月16日斥资约4.62万港元回购7000股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007530374?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T09:56:47Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "2f648a9a3f746c6b",
+   "title": "华兴资本控股(01911.HK)12月16日耗资14.34万港元回购3.48万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007530261?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T09:55:55Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5f79a629a7204046",
+   "title": "天域半导体(02658)12月16日耗资约34.72万港元回购8750股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007530295?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T09:55:30Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "22d7e3482efb23e5",
+   "title": "Imperial Brands Shares Hit Multi-Year Highs on Altria Bid Rejection Report",
+   "summary": "Shares were trading at near ten-year highs following a report that the Davidoff cigarette maker’s board had rejected an initial takeover offer proposal from Altria Group and Japan Tobacco.",
+   "link": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-16T09:55:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7bdf0013ca1fe9df",
+   "title": "市场传闻：英伟达向甲骨文、 亚马逊 提供优惠融资及宽松付款条款",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007530106?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T09:52:07Z",
+   "tickers": [
+    "AMZN",
+    "NVDA",
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "fa14006012814101",
+   "title": "猫眼娱乐(01896.HK)12月16日耗资141.48万港元回购45万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007529873?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T09:51:56Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "7c39290aaeecf6ff",
+   "title": "中国旺旺(00151)12月16日斥资约411.78万港元回购175.6万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007530162?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T09:51:07Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "afb069afdeaf0b73",
    "title": "美光科技异动期权指南：盘前升逾3%，财报前HBM涨价预期发酵",
@@ -26,6 +219,22 @@
     "supply"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5fc860fb644d8e03",
+   "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+   "summary": "BYD Co. warned about the potential impact of higher UK tariffs, as the government weighs extra levies on Chinese electric vehicles that have become commonplace on British roads.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-16T09:47:40Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -58,22 +267,6 @@
     "financing"
    ],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请用于高电压接头的自保持防电弧隔离帽专利，防电弧",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612161747129766091d&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T09:36:48Z",
-   "tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -977,6 +1170,24 @@
     "scoop"
    ],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "GDDR6 显存成本大涨，曝 AMD Radeon RX 9000 系列显卡计划 2027 年 Q1 涨价",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261216163843a43e6660&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-16T08:37:38Z",
+   "tickers": [
+    "AMD"
+   ],
+   "cats": [
+    "supply"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -8776,480 +8987,9 @@
    "score": 1,
    "link_is_redirect": false,
    "sec_filing": false
-  },
-  {
-   "id": "4df74f08651df417",
-   "title": "CoreWeave获43亿美元贷款，为 Meta 佐治亚数据中心购近6万块英伟达GPU",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007457857?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-15T22:01:27Z",
-   "tickers": [
-    "META",
-    "NVDA"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2699caf2e9a9cceb",
-   "title": "OFS Credit Updates Up to $200M At-the-Market Offering",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb1M1bk41YnNMTmxNUzlDWTVvZmRDb1pRNmxqdHN5ZVdvREpNem5LM05aallpbmVwVFRVSGpmd29YU0RETVdpLTBzelpxLUJlX2VXUV93UThzSDFaSFFEeWV1RHVsbDRBc1BvekhWRkEyVmpfaTRqSWV0M3A1WkgtOGRQS0laRmUtMGg2enlGbUdfQ2ZRR0VxUEJhVkFnN2hpUWxSOUxGcWFyREk1Qlp1eW8weFN0RUtiRlNINDN0dkU2N1BaRHp1RkY5TQ?oc=5",
-   "source": "StockTitan",
-   "tier": null,
-   "published_utc": "2026-12-15T22:01:11Z",
-   "tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "7e9c0209791f1ce2",
-   "title": "CoreWeave获43亿美元贷款，为Meta佐治亚数据中心购近6万块 英伟达 GPU",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1007457605?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-15T22:00:10Z",
-   "tickers": [
-    "META",
-    "NVDA"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "0d5a32a4e3b38a88",
-   "title": "Farmers & Merchants Bancorp, Inc. Declares 2026 Fourth-Quarter Cash Dividend",
-   "summary": "ARCHBOLD, Ohio, Dec. 15, 2026 (GLOBE NEWSWIRE) -- The Board of Directors of Farmers & Merchants Bancorp, Inc., (Nasdaq: FMAO) the holding company of F&M Bank, with total assets of $3.60 billion at September 30, 2026, today announced that it has approved the Company’s quarterly cash dividend of $0.24 per share, a $0.01 per share, or 4.3% year-over-year increase. The fourth-quarter dividend will be paid on January 20, 2027, to shareholders of record as of December 28, 2026.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/15/3422203/0/en/farmers-merchants-bancorp-inc-declares-2026-fourth-quarter-cash-dividend.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T22:00:00Z",
-   "tickers": [
-    "FMAO"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a73c5ab37c563a68",
-   "title": "BSR REIT Announces December 2026 Cash Distribution",
-   "summary": "LITTLE ROCK, Ark. and TORONTO, Dec. 15, 2026 /PRNewswire/ -- BSR Real Estate Investment Trust (the \"REIT\") (NYSE: BSRT), (TSX: BSRT.UN) today announced a cash distribution of US$0.0467 per REIT unit for the month of December 2026, representing US$0.56 per REIT unit on an annualized basis....",
-   "link": "https://www.prnewswire.com/news-releases/bsr-reit-announces-december-2026-cash-distribution-302967454.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T22:00:00Z",
-   "tickers": [
-    "BSRT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "29de56a3ca9942ef",
-   "title": "CIVISTA BANCSHARES, INC. ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE DATE",
-   "summary": "SANDUSKY, Ohio, Dec. 15, 2026 /PRNewswire/ -- Civista Bancshares, Inc. (NASDAQ:CIVB) (\"Civista\") announced today that it will issue its fourth quarter 2026 financial results prior to market open on Thursday, January 28, 2027. Civista Bancshares, Inc. will also host a conference call and...",
-   "link": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-announces-fourth-quarter-2026-earnings-release-date-302968360.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T22:00:00Z",
-   "tickers": [
-    "CIVB"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "94d484ef1b84f3b3",
-   "title": "Dow Jones Top Company Headlines at 5 PM ET: Tesla's Future Hangs on Self-Driving. Europe Is About to Test That Bet. | AstraZeneca ...",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007457030?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-15T22:00:00Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e79439c1bbef52a8",
-   "title": "“黄仁勋溢价”悉数蒸发！ 英伟达 ( NVDA .US)股价较历史高点腰斩 市场押注进一步下跌",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007459442?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-15T22:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a975f997ed54c52a",
-   "title": "Trump: Will talk about AI with China’s President Xi.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895682/Trump-Will-talk-about-AI-with-Chinas-President-Xi.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T21:59:07Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e91af19dd7f7f87a",
-   "title": "Trump: Will talk about AI with China’s President Xi.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9895682/Trump-Will-talk-about-AI-with-Chinas-President-Xi.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-15T21:59:07Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1246c2a0339f7d49",
-   "title": "英伟达股价较高点下跌超 50%，黄仁勋身家缩水 1000 亿美元",
-   "summary": "深潮 TechFlow 消息，12 月 16 日，据 Bitget，英伟达股价较此前高点下跌超过 50%，黄仁勋身家已缩水 1000 亿美元。英伟达股价周二收盘跌破 120 美元，为 2025 年 5 月以来首次。",
-   "link": "https://www.techflowpost.com/newsletter/149939/50-1000-14e7b5b53462ffaffb0d",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-15T21:59:06Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "90c6bf7ebee67fa1",
-   "title": "KBRA Assigns A- Ratings With Stable Outlook to Saturn Funding Trust's Senior and Subordinated Secured Securities",
-   "summary": "NEW YORK--(BUSINESS WIRE)-- #creditratingagency--KBRA assigns A- issue ratings to approximately $29.5 billion of Saturn Funding Trust's Senior Secured Securities (Class A-2 and Class A-3) and $2.6 billion of Subordinated Secured Securities (Class B). The Outlook is Stable. Saturn Funding Trust is a newly formed, bankruptcy remote special purpose entity and an indirect wholly owned subsidiary of WHCO Intermediate Holdings LP (WHCO), an existing third-party asset-backed lending entity unaffiliated with Space Explorati",
-   "link": "http://www.businesswire.com/news/home/20261215889295/en/KBRA-Assigns-A--Ratings-With-Stable-Outlook-to-Saturn-Funding-Trusts-Senior-and-Subordinated-Secured-Securities/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-15T21:56:00Z",
-   "tickers": [],
-   "cats": [
-    "deal",
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d7b2ea1b22bf22a7",
-   "title": "JELD-WEN Receives NYSE Notice Regarding Continued Listing Standard",
-   "summary": "CHARLOTTE, N.C., Dec. 15, 2026 /PRNewswire/ -- JELD-WEN Holding, Inc. (NYSE: JELD) (the \"Company\") today announced that the New York Stock Exchange (NYSE) has notified the Company that it is no longer in compliance with the NYSE's continued listing minimum price criteria set forth in...",
-   "link": "https://www.prnewswire.com/news-releases/jeld-wen-receives-nyse-notice-regarding-continued-listing-standard-302967905.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T21:55:00Z",
-   "tickers": [
-    "JELD"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6cf843d906b24c40",
-   "title": "Telix Files TLX250-Px (Zircaix®) BLA with U.S. FDA",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR1hDQXczT2piMldPSDF4c01MWWFvT2lHTE0xdVozOUdIRVJsWjdMMDE3VFR0VUN2V3RvUU5NTjdCM3JnVkU3UkRjUHlubDR1UDFCSnIwaXhrZUI2WnVURWp5LTJXTzc1ZTYwMDFuT0R5TkZOUkZrN1JmYUJ3YTBIbFB1d2h0cHdIWURueHVjWGMtWHVCOXQyWXFxR1J1YXhpWXlRRWFzdlZOUGczRUt1VVdNaVN2LVdjTWc?oc=5",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-15T21:54:20Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "f57c183e6366be29",
-   "title": "Telix Files TLX250-Px (Zircaix®) BLA with U.S. FDA | TLX Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/TLX/telix-files-tlx250-px-zircaix-bla-with-u-s-6vroev0h4smb.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-15T21:54:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-16T07:01:29.438833Z",
-   "id": "93be10569832e0ef",
-   "title": "ベンチャー・グローバルと中国石油、20年間のLNG売買契約を発表",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:29.534913Z",
-   "id": "511d82580974b780",
-   "title": "Atila BioSystems、ScreenFire® HPV RSアッセイを用いた女性4万9,000人超の研究がランセット誌に掲載、世界の子宮頸がん検診を前進",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:29.967661Z",
-   "id": "7caf9f50559701a1",
-   "title": "Guggenheim Announces Receipt of Declination Letter from Department of Justice",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:29.996709Z",
-   "id": "1d61cd2169a9fd6b",
-   "title": "Integrum ESG Brings Ethical Screening In-House",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:29.999002Z",
-   "id": "031acdbc4c3fcc65",
-   "title": "Airtel Money partners with TerraPay to simplify cross-border payments",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:30.001284Z",
-   "id": "ee9dcee2fb418978",
-   "title": "Airtel Money partners with TerraPay to simplify cross-border payments",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:30.003926Z",
-   "id": "7598a42c921575dc",
-   "title": "EQT broadens access to some of Europe's most innovative tech companies for individual investors, with new vehicle investing alongside Scaleup Europe Fund",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:30.119636Z",
-   "id": "3399e6ea00d970a5",
-   "title": "Cyient Recognized by Frost & Sullivan for Global Innovation Leadership in Intelligent Lifecycle Engineering",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:30.185215Z",
-   "id": "06a1050e45e3b64d",
-   "title": "Robo.ai Inc. Announces Extraordinary General Meeting on December 22, 2026 | AIIO Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:30.310704Z",
-   "id": "1fbced2b429bc4ec",
-   "title": "English Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:30.333241Z",
-   "id": "56bc55997d8976bd",
-   "title": "War-driven LNG squeeze drives up Asian coal power even as China uses less",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:01:30.417236Z",
-   "id": "9c159b447ce56293",
-   "title": "Robo.ai Inc. Announces Extraordinary General Meeting on December 22, 2026",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "AIIO"
-   ]
-  },
-  {
-   "utc": "2026-12-16T07:06:34.822869Z",
-   "id": "a856c9d2e1adadbe",
-   "title": "日本贸易逆差扩大，进口增速超过出口",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.824074Z",
-   "id": "eaea766177f92200",
-   "title": "期权大单追踪：一笔价值11万美元的 GILD 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.829364Z",
-   "id": "40976551350544ca",
-   "title": "期权大单追踪：一笔价值12万美元的 HUM 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.830464Z",
-   "id": "4df89144fa8d9f4d",
-   "title": "期权大单追踪：一笔价值30万美元的 INTC 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.834406Z",
-   "id": "01e8a78077b75a4b",
-   "title": "期权大单追踪：一笔价值25万美元的 JPM 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.837401Z",
-   "id": "027a00037a6ec0cc",
-   "title": "期权大单追踪：一笔价值12万美元的 LI 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.838918Z",
-   "id": "7c95f940ba71b7ee",
-   "title": "利特米(01936)存仓市值总计6000万港元 股东将2500万股股票存入钜亨证券",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.840062Z",
-   "id": "78509f7b6f5456dc",
-   "title": "期权大单追踪：一笔价值42万美元的 MARA 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.845967Z",
-   "id": "c7e0321204899d55",
-   "title": "迈威尔科技 期权聚焦：12月15日成交9.79万张，未平仓合约194.27万张",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T07:06:34.849184Z",
-   "id": "6aa074e64c4ed867",
-   "title": "Strategy 反思：STRC发行过量，本应留现金",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-16T07:06:34.849749Z",
    "id": "8f4fae4d8eedc1b3",
@@ -17045,6 +16785,226 @@
    "id": "c55e5bde58f41bce",
    "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca.’",
    "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.744918Z",
+   "id": "18b828f6be7c93cd",
+   "title": "US Allies Are Building Spy Agencies to Counter American Unreliability",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.824710Z",
+   "id": "0af2f3781523184c",
+   "title": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.870037Z",
+   "id": "dce1bfc4d66b4e2e",
+   "title": "汇丰拟因交通银行会计处理变化减记 85 亿美元权益",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.871435Z",
+   "id": "bfc41f777a777e96",
+   "title": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.915086Z",
+   "id": "6a5be3fbb87f3c3c",
+   "title": "China finance ministry auctions 1-month deposits at 1.30% yield: statement",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.921993Z",
+   "id": "c8f66d601c6c642a",
+   "title": "China's offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.935537Z",
+   "id": "4d2d3a9535c12f9f",
+   "title": "South Korea's won drops 1% against dollar",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.936307Z",
+   "id": "2cd42ae2a527bbab",
+   "title": "China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:25.953749Z",
+   "id": "d99281af818cff19",
+   "title": "South Korea's Lee to meet Trump at Mar-a-Lago: Blue House official",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.029994Z",
+   "id": "ff54d06b7bf813d9",
+   "title": "花旗维持 艾伯维公司 ( ABBV .US)持有评级，维持目标价295美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.047867Z",
+   "id": "e3b7e8f10bac8732",
+   "title": "华翔股份：持股5%以上股东因可交债换股持股比例降至6.61%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.048388Z",
+   "id": "29152afcaabccdd9",
+   "title": "爱奇艺拟调整ADS兑换比例，20股并1股",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.051916Z",
+   "id": "599c1dd3f905d08a",
+   "title": "Peter Schiff痛批中国汽车禁令法案为“糟糕的立法”，称其迫使美国人“多花钱”购车",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.053099Z",
+   "id": "4e464c9512a6fd74",
+   "title": "巴克莱银行上调卡特彼勒( CAT .US)至买入评级，下调目标价至625美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.062007Z",
+   "id": "d8848acebadc78cb",
+   "title": "KeyBanc维持 赛富时 ( CRM .US)卖出评级，维持目标价145美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.150371Z",
+   "id": "77c17c48918c9f49",
+   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.151985Z",
+   "id": "357437a809d22ed7",
+   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.153617Z",
+   "id": "0de7049e880aa5bf",
+   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.242528Z",
+   "id": "a6953a0f1c468d85",
+   "title": "TWG Global Issues Statement",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.245321Z",
+   "id": "f42b0979ced9a654",
+   "title": "Department of Justice Issues Declination Letter to Delaware Life, Clear Spring Life and Gainbridge Life",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.294806Z",
+   "id": "25d4f04ce1fc06da",
+   "title": "ネットジェッツ、プライベート航空業界で最大規模の衛星Wi-Fi搭載フリートを運航",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T10:02:26.613261Z",
+   "id": "c484ced26a1ee789",
+   "title": "HanchorBio Appoints Weilong Zhou as Chief Financial Officer",
+   "source": "PR Newswire",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
