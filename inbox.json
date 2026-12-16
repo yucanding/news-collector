@@ -1,16 +1,49 @@
 {
- "updated_utc": "2026-12-16T19:31:29.962179Z",
+ "updated_utc": "2026-12-16T19:37:37.814871Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 5398,
-  "new": 9,
-  "candidates": 120,
-  "judged": 5,
+  "fetched": 5012,
+  "new": 0,
+  "candidates": 113,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "27865349da7a1005",
+   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+   "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-16T19:33:04Z",
+   "tickers": [
+    "PFG"
+   ],
+   "cats": [
+    "incident",
+    "scoop"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false
+  },
   {
    "id": "7a7a1d3f6a88b049",
    "title": "热门板块速睇：美股盘中半导体精选走强， 美国超微公司 领涨",
@@ -40,25 +73,6 @@
     "macro"
    ],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "27865349da7a1005",
-   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-   "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-   "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-16T19:29:03Z",
-   "tickers": [
-    "PFG"
-   ],
-   "cats": [
-    "incident",
-    "scoop"
-   ],
-   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false
   },
@@ -666,7 +680,7 @@
   },
   {
    "id": "029b7a690b3f7781",
-   "title": "无股息的AI概念股？Direxion推出的新版亚马逊、 苹果 、微软ETF瞄准20%收益率",
+   "title": "无股息的AI概念股？Direxion推出的新版亚马逊、苹果、 微软 ETF瞄准20%收益率",
    "summary": "",
    "link": "https://news.futunn.com/post/1007578439?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8152,7 +8166,7 @@
   },
   {
    "id": "1eb767042697bacd",
-   "title": "“SaaS末日确实存在”：Joseph Carlson抛售 赛富时 、财捷，买入价值$186,000的Meta股票",
+   "title": "“SaaS末日确实存在”：Joseph Carlson抛售赛富时、 财捷 ，买入价值$186,000的Meta股票",
    "summary": "",
    "link": "https://news.futunn.com/post/1007555086?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8382,7 +8396,7 @@
   },
   {
    "id": "df6960667ec6e545",
-   "title": "亚马逊 、Tradeweb Markets、慧与科技等：CNBC《最后交易》",
+   "title": "亚马逊、Tradeweb Markets、 慧与科技 等：CNBC《最后交易》",
    "summary": "",
    "link": "https://news.futunn.com/post/1007554117?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -13149,2400 +13163,6 @@
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-16T19:07:45.181526Z",
-   "id": "02b0a01a388141cd",
-   "title": "Morningstar Integrates CRE Analytics into Hebbia’s AI Platform | MORN Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:07:45.182718Z",
-   "id": "454925ccea1f3eb4",
-   "title": "Share of Rate-Locked Accessible Equity in U.S. Jumps to Nearly 96 Percent, Reaching a Record $12.6 Trillion in Third Quarter of 2026, First American Data & Analytics Finds | FAF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:07:45.183621Z",
-   "id": "103e57ef42e85a65",
-   "title": "BKV Corporation Announces $300 Million Series A Mandatory Convertible Preferred Stock Investment by Banpu | BKV Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:07:45.233292Z",
-   "id": "786796ae1caf9207",
-   "title": "JetBlue Expands LaGuardia Service as It Continues to Build the Best East Coast Leisure Network",
-   "source": "Business Wire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "JBLU"
-   ]
-  },
-  {
-   "utc": "2026-12-16T19:07:45.240071Z",
-   "id": "cd8308e1cbd6c4f3",
-   "title": "Kaplan Fox Encourages Trip.com Group Limited (NASDAQ: TCOM) Investors with Losses to Contact the Firm Before January 25, 2027",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "TCOM"
-   ]
-  },
-  {
-   "utc": "2026-12-16T19:07:45.261258Z",
-   "id": "e865a962c66d5407",
-   "title": "$DUOL competition from $GOOGL Google launching AI powered language learning GOOGLE EXPANDS INTO AI-POWERED LANGUAGE LEARNING WITH GEMINI NOTEBOOK, TURNING VOCABULARY NOTES INTO IMMERSIVE AUDIO LESSONS",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-16T19:07:45.264771Z",
-   "id": "65f891c3e636e303",
-   "title": "$NVDA MEGASPEED IMPORTED $787M OF NVIDIA TOP-END CHIPS INTO MALAYSIA — SOURCES - CNN",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-16T19:07:45.271061Z",
-   "id": "efbd393590dea95f",
-   "title": "$ENPH $FSLR NEW HOUSE BILL SEEKS FEDERAL GRANTS AND LOANS TO EXPAND U.S. SOLAR COMPONENT MANUFACTURING - FILING",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "BILL"
-   ]
-  },
-  {
-   "utc": "2026-12-16T19:07:45.275742Z",
-   "id": "ec0ece8650846ca4",
-   "title": "$COIN $IBIT cracked by chinese researchers CHINESE RESEARCHER USES OPENAI'S GPT-6.3 ASTRA TO DEVELOP NEW NON-QUANTUM METHOD TO ATTACK ENCRYPTION UNDERPINNING BITCOIN AND MODERN INTERNET — SOURCES - FT",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "COIN"
-   ]
-  },
-  {
-   "utc": "2026-12-16T19:07:45.278910Z",
-   "id": "a6751193f8a46551",
-   "title": "Meta 开始在美国智能眼镜中测试 Muse 语音唤醒功能",
-   "source": "TechFlow",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "META"
-   ]
-  },
-  {
-   "utc": "2026-12-16T19:11:38.595617Z",
-   "id": "5578315e9a591cc8",
-   "title": "Venezuela's PDVSA Head Hector Obregon: Venezuela has exported an average of 22 million barrels of oil per month this year",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.596758Z",
-   "id": "ed2bcde0c2d9b7cb",
-   "title": "Amended college sports bill likely to make it to Trump’s desk",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.600697Z",
-   "id": "92e27a577ed60840",
-   "title": "US Treasury Secretary Bessent to speak at Miami forum at 2 pm - Treasury",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.604840Z",
-   "id": "a8d3eec09ce978a7",
-   "title": "AI is moving faster than the world can digest it",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.617647Z",
-   "id": "136fc0c71c8bce8f",
-   "title": "EU Leaders Will Commit to ‘Substantially Reduce’ Russian Visas",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.621630Z",
-   "id": "d9c7f5c469ed19f4",
-   "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.745597Z",
-   "id": "d54cc5a85f2e54ad",
-   "title": "Treasuries Slide on Data as Yield Curve Extends Steepening",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.803266Z",
-   "id": "5763cfcb18b40d53",
-   "title": "OpenAI faces resistance from some banks on an expanded credit line; some banks are wary about exposure to AI firms with a long path to profit - Sources.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.805105Z",
-   "id": "16ab8f31264b0ab3",
-   "title": "China's President Xi concludes G20 trip, leaves Miami for Beijing - CCTV.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.806494Z",
-   "id": "33c36c36a63a5a04",
-   "title": "US Business Inventories MoM Actual 0.7% (Forecast 0.7%, Previous 0.5%)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.807172Z",
-   "id": "0698fafd06edacc0",
-   "title": "US NAHB Housing Market Index Actual 24 (Forecast 25, Previous 25)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.809163Z",
-   "id": "cf6c8ccaf1c0f900",
-   "title": "Fed's Bowman: Important to adjust policy gradually when we do",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.810969Z",
-   "id": "30ff6d372cbaecbd",
-   "title": "Fed's Bowman: We don't have the ability to collect all data on AI debt",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.812435Z",
-   "id": "c2b352657dd06599",
-   "title": "Supreme Court to Consider Ban on High-Capacity Gun Magazines",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.817814Z",
-   "id": "88f23169d0084de3",
-   "title": "US S&P Manufacturing PMI Flash Actual 52.2 (Forecast 54, Previous 53.8)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.818488Z",
-   "id": "4d5c0f9e41d11ac9",
-   "title": "US S&P Composite PMI Flash Actual 51.3 (Forecast 54.2, Previous 53.7)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.819167Z",
-   "id": "4d5229439852a33d",
-   "title": "US S&P Services PMI Flash Actual 51.7 (Forecast 54.4, Previous 53.8)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.819865Z",
-   "id": "668f0df11f0f4e1c",
-   "title": "Fed's Bowman: Expect to see inflation relax as energy prices ebb",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.821308Z",
-   "id": "08c22f6827d62e9f",
-   "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.825652Z",
-   "id": "759a01923f751799",
-   "title": "AI build-out ‘more than twice as expensive as the telecoms bubble’",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.826283Z",
-   "id": "5224ccf813885124",
-   "title": "Fed's Bowman: There is no dynamism in the job market.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.829681Z",
-   "id": "d16da1f2eb2c18dd",
-   "title": "Supreme Court to Review Trump’s $83 Million Carroll Verdict",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.830362Z",
-   "id": "dcda76e8766ecba7",
-   "title": "Fed's Bowman: Fed rate hikes are tightening financial conditions.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.831711Z",
-   "id": "a3c77999b21746f6",
-   "title": "Liga MX: fin del descenso desata batalla política en México",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:38.832867Z",
-   "id": "104fa70d291900c5",
-   "title": "Genesis’s Latest Luxury Car Campaign Just Got Shortlisted for an Oscar",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.017155Z",
-   "id": "3757e2af02bb540f",
-   "title": "Stifel维持对Cloudflare的买入评级，将目标价上调至$410",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.017742Z",
-   "id": "bbbe83abf4e22501",
-   "title": "卓悦控股(00653)完成发行1344万股配售股份 净筹约930万港元",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.017767Z",
-   "id": "85a08943aea5dfde",
-   "title": "大单撬动AI智能体增长想象，伯恩斯坦上调Cloudflare目标价至363美元，维持“与大市持平”评级",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.017812Z",
-   "id": "9062c7e89ebef571",
-   "title": "Reddit、 奈飞 位列大盘通信服务股中动量评级最弱之列",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.019137Z",
-   "id": "8b675b1c4fe581fb",
-   "title": "摩根大通维持 奈飞 ( NFLX .US)买入评级，维持目标价81美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.021872Z",
-   "id": "e6a6c36940335b95",
-   "title": "耐克 第二财季前瞻：值得关注的要点",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.024413Z",
-   "id": "85288ae3dec3d426",
-   "title": "Service Now 股价创多年新低：抛售潮背后的原因是什么？",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.025024Z",
-   "id": "68f0b8c243b33ee0",
-   "title": "Anthropic表示，Claude for Outlook现已在所有付费套餐中全面上线",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.030409Z",
-   "id": "41d8ed3eae3ec4dd",
-   "title": "英伟达和 甲骨文 位列动量评级最弱的大盘科技股之中",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.033197Z",
-   "id": "e27cda8f55a7f9fa",
-   "title": "摩根大通维持 Palo Alto Networks ( PANW .US)买入评级，上调目标价至493美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.033222Z",
-   "id": "2dd9e41b7fb6c202",
-   "title": "今日大行评级 | 派杰投资首予Anthropic目标价170美元， Palo Alto Networks 获斯迪富看高至510美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.034067Z",
-   "id": "0550169554d0a5fb",
-   "title": "更新：摩根士丹利将 辉瑞 目标价从26美元下调至24美元，维持“与大市持平”评级",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.034637Z",
-   "id": "3bba0fadb689b2ac",
-   "title": "富瑞集团维持 辉瑞 ( PFE .US)买入评级，维持目标价37美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.034665Z",
-   "id": "f0e8527862cb8f90",
-   "title": "Leerink Partners维持 辉瑞 ( PFE .US)持有评级，上调目标价至28美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.036048Z",
-   "id": "f4c0d4e4037429a2",
-   "title": "瑞穗证券维持 Palantir ( PLTR .US)买入评级，下调目标价至230美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.036075Z",
-   "id": "0f022f03c886dda5",
-   "title": "瑞穗证券将 Palantir Technologies的目标价从$245调整至$230",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.037361Z",
-   "id": "592d5c0ca9f345b5",
-   "title": "坎托·菲茨杰拉德维持 闪迪 ( SNDK .US)买入评级，下调目标价至170美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.037949Z",
-   "id": "29bba7d4fbc9a827",
-   "title": "Cantor Fitzgerald维持对SanDisk的增持评级，将目标价下调至$170",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.037994Z",
-   "id": "0a0aa3ec4efb53e1",
-   "title": "报道称， Snow flake竞争对手Databricks在新一轮$40亿融资后估值达到$2,360亿",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.038504Z",
-   "id": "dd0281457f635874",
-   "title": "明起新一轮雨雪冰冻天气将影响南方地区",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.039066Z",
-   "id": "99b49044cdc75613",
-   "title": "“尔滨”冰雪大世界开园“点燃”冰雪游 相关景区门票、机票酒店热度攀升",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.041479Z",
-   "id": "c99e5ff2cb01c6d0",
-   "title": "摩根士丹利维持 特斯拉 ( TSLA .US)持有评级，维持目标价440美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.042768Z",
-   "id": "5836edb7b3f60644",
-   "title": "LiqTech International与Promak签署分销协议，将在土耳其推广QlariFlow陶瓷膜过滤系统",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.043404Z",
-   "id": "e98f952483072d7a",
-   "title": "LiqTech与Promak Ltd. Sti达成合作，以扩大QlariFlow™在土耳其的分销网络",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.045333Z",
-   "id": "dd3f6f7ecdf58339",
-   "title": "午间市场必读：美国零售销售停滞， 联合健康 因2027年展望股价大跌，以及其他要闻",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.045361Z",
-   "id": "1cea1f267b3f65a8",
-   "title": "高盛集团维持 联合健康 ( UNH .US)买入评级，目标价506美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.047405Z",
-   "id": "9e033737bfe429b6",
-   "title": "储亿银行维持 富国银行 ( WFC .US)买入评级，上调目标价至96美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.047437Z",
-   "id": "1a7382ad9cec73e6",
-   "title": "高盛集团下调 小鹏集团 ( XPEV .US)至持有评级，下调目标价至9.1美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.085188Z",
-   "id": "769fa8b483fe9a30",
-   "title": "Palmer Luckey's Bank Signs Deal With Taiwan Fund to Counter China",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.130319Z",
-   "id": "4212960d617adf17",
-   "title": "Play Connections: DealBook Edition",
-   "source": "New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.131178Z",
-   "id": "230288b5edf8d3b7",
-   "title": "Sign up for DealBook",
-   "source": "New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.176050Z",
-   "id": "1dc78b0f0fe6a082",
-   "title": "AHF i ONE® Condoms dostarczą Ukrainie 1,3 mln prezerwatyw",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.204121Z",
-   "id": "a94d37511d016bdd",
-   "title": "Oxford Bank Earns Spot on the Detroit Free Press 2026 Michigan Top Workplaces List",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.206933Z",
-   "id": "ef8bd7356158a775",
-   "title": "حصول شركة SLB OneSubsea على عقدها السادس على التوالي لتوريد الكابلات السرية من شركة ExxonMobil Guyana Limited",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.208401Z",
-   "id": "d819113256f91fa7",
-   "title": "Pydantic Logfire Adds Frontend Observability, Bringing the Browser, Backend and AI Agents Into One Trace",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.209470Z",
-   "id": "77b7a9d7322c612b",
-   "title": "Altria Declares Regular Quarterly Dividend of $1.11 Per Share",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.258812Z",
-   "id": "816e5be898320351",
-   "title": "Cloudinary's 2026 Black Friday Cyber Monday Data Reveals the Hidden Complexity Commerce Brands Face Managing Visual Media",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.261546Z",
-   "id": "7143b57581e60b56",
-   "title": "UKG to Showcase How Retailers Can Improve Profitability and Frontline Productivity at NRF 2027",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.290243Z",
-   "id": "36c5fb60eaa2f1ec",
-   "title": "KBRA Comments on FCA Motor Finance Redress Scheme; UK Auto ABS Outlook Unchanged",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.295850Z",
-   "id": "d52ae1610c634c5c",
-   "title": "AM Best Affirms Credit Ratings of Continental Reinsurance Plc",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.762954Z",
-   "id": "aad4cec62d59091f",
-   "title": "McAfee Launches McAfee Sentry, A Free Safer Browser That Puts Online Safety First",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.989095Z",
-   "id": "2b507283a7217475",
-   "title": "Patent Partners William Kramer and Jon Thielbar Join Dorsey in Chicago",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.997125Z",
-   "id": "b8feeec8d877b30f",
-   "title": "City of Everett Approves $280 Million Revenue Agreement With Jupiter Power for Trimount Energy Storage Facility",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:39.999960Z",
-   "id": "b4ba3b1c9c3b91b9",
-   "title": "RE:CIRCLE Organics Releases 2025 Sustainability Report: Company Avoided 33% More Emissions Than in 2024",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.000005Z",
-   "id": "b663e469d41b459b",
-   "title": "RioCan Real Estate Investment Trust Schedules Fourth Quarter 2026 Earnings Release, Conference Call and Webcast",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.001452Z",
-   "id": "ddaee0035ddfa7b6",
-   "title": "The Toro Company Reports Record Fourth-Quarter and Full-Year Fiscal 2026 Financial Results",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.004446Z",
-   "id": "ce62568ab2b0ed43",
-   "title": "La Fiducie de placement immobilier Propriétés de Choix déclare une distribution en espèces pour le mois de décembre 2026",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.005912Z",
-   "id": "1b3f428829681815",
-   "title": "Globality Named a Leader in IDC MarketScape for Worldwide AI-Enabled Sourcing Application 2026",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.010347Z",
-   "id": "e1561f60a5bbcd26",
-   "title": "FORDIVINE Personal Brand Statistics 2026: 65.7% of People Posting 3+ Times a Week Rate Their Content Low at Bringing In Leads",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.010388Z",
-   "id": "98e5cd9ec98b2c6e",
-   "title": "Eve Partners With Tavrn to Power Medical Records Retrieval for Plaintiff Law Firms",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.013351Z",
-   "id": "103375d21d67b473",
-   "title": "Choice Properties Real Estate Investment Trust Declares Cash Distribution for the Month of December, 2026",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.016217Z",
-   "id": "c52e22da8f51e70b",
-   "title": "New Study Finds Everbridge High Velocity Critical Event Management Delivered 375% ROI for Organizations",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.017969Z",
-   "id": "db790b99b2b1e4a5",
-   "title": "From \"Post-Luxury\" Craft to Neo-Brutalism: Dreamstime Unveils 2027 Visual Forecast as Brands Pivot Toward Tactile, Human-First Design",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.026167Z",
-   "id": "24003da3c165196d",
-   "title": "テレハウス・カナダ、2026年DCDアワードで「Editor's Choice - Data Center Project of the Year」を受賞",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.028719Z",
-   "id": "f39b8c51d93e1a50",
-   "title": "Telehouse Canada 榮獲 2026 年 DCD 獎「編輯之選——年度資料中心專案」大獎",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.031302Z",
-   "id": "56c7ad5d10e8d708",
-   "title": "Telehouse Canada 荣膺 2026 年 DCD 大奖“编辑之选——年度数据中心项目”奖",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.034148Z",
-   "id": "7e231afa2071260b",
-   "title": "Telehouse Canada recibe el premio Editor's Choice al Proyecto de Centro de Datos del Año en los DCD Awards 2026",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.037041Z",
-   "id": "1a045f8cc641494b",
-   "title": "Telehouse Canada gewinnt die „Editor’s Choice – Data Center Project of the Year“-Auszeichnung bei den DCD Awards 2026",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.039901Z",
-   "id": "720ba1eb20d34617",
-   "title": "Agentic Hacking with dissectos' HydraVision at CES: dSPACE automates cybersecurity testing and validates vulnerabilities on real hardware",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.045206Z",
-   "id": "53feb3cb48b08a06",
-   "title": "Amydis Publishes Potential to Detect Molecular Hallmarks of ALS from the Eye",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.046759Z",
-   "id": "06ca3be342fada27",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.048391Z",
-   "id": "4e121c4145d79ac8",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.049886Z",
-   "id": "13618e1c8374106d",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.051463Z",
-   "id": "6535245135d59e74",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.057273Z",
-   "id": "a4fa207c46bb4c4b",
-   "title": "AppraisalWorks Rebrands as Archer Collateral, Reflecting Evolution into a Comprehensive Collateral Management Platform",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.058787Z",
-   "id": "1391307afca94ab6",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.060381Z",
-   "id": "84ef72aa1c74f52f",
-   "title": "Ameresco and Klickitat Valley Health Announce Completion of Solar Carport and Ground Source Heat Pump Projects",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.063333Z",
-   "id": "98dfc2dfc9ed92bf",
-   "title": "Arrowbase Technologies Launches ArrowIQ™, an Intelligent Title and Valuation Review Platform That Automates Collateral Review and Identifies Exceptions",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.066219Z",
-   "id": "3e4387cefbbe6b9f",
-   "title": "Sectigo Helps Accelerate Post-Quantum Cryptography Readiness for All With Early Access Program, Free Community Tools and Shared PQC Readiness Registry",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.102219Z",
-   "id": "03f59c421dcd1e02",
-   "title": "5 Million Downloads in About 1 Year Since Launch: Tabelog's Multilingual App for Travelers to Japan",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.105161Z",
-   "id": "b2cec5a66d0e10ed",
-   "title": "FreeWheel Renews Agreement with Monumental Sports Network to Power Ad Delivery Across Capitals, Wizards, and Mystics Coverage",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.105188Z",
-   "id": "a7513166d9ab2fdc",
-   "title": "Freeport Declares Quarterly Cash Dividends on Common Stock",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.110691Z",
-   "id": "23df61e477adab8e",
-   "title": "LRN Corporation Wins Gold in Brandon Hall Group’s Excellence in Technology Awards",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.112216Z",
-   "id": "517b2f1ecff6598d",
-   "title": "In the Largest Study of Its Kind, AI Grader CoGrader Agrees With Human Scorers 90% of the Time",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.114854Z",
-   "id": "0ff4cd67de912749",
-   "title": "Doctronic and Utah's Office of Artificial Intelligence Policy Renew Regulatory Sandbox",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.120471Z",
-   "id": "b3ac895807b867bc",
-   "title": "AtriCure to Participate in the J.P. Morgan 45th Annual Healthcare Conference",
-   "source": "Business Wire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.171463Z",
-   "id": "ddfc00a446951a7e",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.173009Z",
-   "id": "d445fce3b6cc23e2",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.185156Z",
-   "id": "a9ffc8f489e3c84f",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.190628Z",
-   "id": "71afedb5297e7129",
-   "title": "Metro Community Federal Credit Union Selects Access Softek for Five-Year Digital Banking Partnership",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.194860Z",
-   "id": "86e1dde35c034271",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.201663Z",
-   "id": "5b89057d43d0a9cc",
-   "title": "Dess Wants to End the Post Meeting Minutes Scramble for Boards",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.204699Z",
-   "id": "b782745fab62710b",
-   "title": "Resumen: Sansu Beverage renueva las tapas de sus bebidas con I'm green™ bio-based: el polietileno de base biológica de Braskem",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.207438Z",
-   "id": "c2d7ffab4071b363",
-   "title": "Samenvatting: Sansu Beverage kiest voor Braskems polyethyleen I'm green™ bio-based voor drankdoppen",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.213009Z",
-   "id": "5931c98327bcf43f",
-   "title": "Plaud contrata Sahil Kumar para liderar produtos de software e IA, e Bryce Poll para liderar as operações globais",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.215844Z",
-   "id": "764cd22ead69e05f",
-   "title": "Plaud da la bienvenida a Sahil Kumar como líder de Productos de Software e IA y a Bryce Poll como responsable de Operaciones Globales",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.220069Z",
-   "id": "c8952ed9e34c5bda",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.221748Z",
-   "id": "617764437109e6b5",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.223283Z",
-   "id": "3d4406d1fc45ffd3",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.224896Z",
-   "id": "ae1e89f407507ead",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.226445Z",
-   "id": "919dfaec224c2b03",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.234881Z",
-   "id": "1c7d2398d24b7990",
-   "title": "Wiley Announces Quarterly Dividend; Company Recently Reported Strong Q2 Growth and Momentum in Research and AI",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.237560Z",
-   "id": "c8ecec80eb8fa322",
-   "title": "Property.ca Names John Dowbiggin President as Brokerage Prepares to Expand Across Canada",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.285825Z",
-   "id": "6bfdc28175c9f71a",
-   "title": "HealthTrust Honors Five Colleagues With President Core Value Awards",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.293343Z",
-   "id": "ae3af854ea828bf0",
-   "title": "Magnum Insurance Enhances Agent and Customer Confidence in Roadside Assistance with Way Advantage",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.294453Z",
-   "id": "54a7fb313bed9c46",
-   "title": "The Winn-Dixie Company donates $100,000 to Blessings in a Backpack",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.300410Z",
-   "id": "28127210b564ea93",
-   "title": "Better and B Singh Capital Sign Agreement for Sale of Birmingham Bank; PRA Approval Process Underway",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.303100Z",
-   "id": "5ae0ff02f05accf0",
-   "title": "Lightshift Energy Announces Battery Storage Project for Dominion Energy Virginia in Hampton",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.305810Z",
-   "id": "4844abd12db1d6d9",
-   "title": "RackWare Outlines Post-Quantum Cryptography Safe Zone Approach to Enterprise Modernization",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.309899Z",
-   "id": "d79466961079c180",
-   "title": "Pebblebrook Hotel Trust Repays $350 Million of Convertible Senior Notes at Maturity",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.315357Z",
-   "id": "5428659bfce8bd0f",
-   "title": "SEEQC Announces Commercial Foundry Agreement with Great Sky to Rapidly Prototype Next-Generation Superconducting AI Chips",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.320751Z",
-   "id": "ade2fb1e47fd7a66",
-   "title": "Canada Goose Announces Commercial Leadership Succession",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.329032Z",
-   "id": "9578ba44517aff96",
-   "title": "Xcimer Energy and Platte River Power Authority Launch Collaboration to Explore First-of-a-Kind Commercial Laser Fusion Power Plant",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.337313Z",
-   "id": "7009e9a5bf32b9de",
-   "title": "Dunkin’® Rings in 2027 with New Banana Milk, Protein Dairy and More Ways to Start the Day",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.339992Z",
-   "id": "86e183a71eb6af05",
-   "title": "Telecom Operators Lead on AI Maturity, Yet Scaling Raises the Bar for Proving Value",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.341555Z",
-   "id": "6d1dce155ef99443",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.345890Z",
-   "id": "05d87c63d064db17",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.350383Z",
-   "id": "6f68cfc739a25366",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.352993Z",
-   "id": "0e98f62f4fc30824",
-   "title": "Geviti Launches Clinician-Guided Peptide Program in Response to Patient Demand",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.354639Z",
-   "id": "5bc906cf9639b98b",
-   "title": "Phreesia and FORCE Show How Personalized Education Can Support Precision Care for People Facing Hereditary Cancer Risk",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.356262Z",
-   "id": "36f31e2a643ab871",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.357864Z",
-   "id": "60d2bdf17856f63c",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.360609Z",
-   "id": "1ebfb32d9e8c8b3d",
-   "title": "Westinghouse and TVO Achieve First Deployment of ATLAS™ Fuel in Olkiluoto 3",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.362262Z",
-   "id": "7a774e43ac3935a4",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.367078Z",
-   "id": "2e3e2b92638a0933",
-   "title": "Eaton advances flexible power infrastructure with the launch of the industry’s first UL-certified medium-voltage solid-state transformer",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.368442Z",
-   "id": "e17577df65f919da",
-   "title": "BankUnited Promotes Deputy General Counsel to the Role of General Counsel",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.369598Z",
-   "id": "d01c5ecbfc8e3220",
-   "title": "Jacobs selected for major capacity expansion at Orlando International Airport",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.373890Z",
-   "id": "7b2a3c6a6074de70",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.375326Z",
-   "id": "40fb7f44fbb0b9e2",
-   "title": "NGL Energy Partners LP Announces Quarterly Cash Distribution for the Class B, Class C, and Class D Preferred Units",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.393538Z",
-   "id": "523ea0713a411051",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.404596Z",
-   "id": "8d610dacd3068c66",
-   "title": "Redwood Trust, Inc. Announces the Waiver of Conditions to and Extension of Its Exchange Offer",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.414278Z",
-   "id": "3d187ebd55cd6738",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.415911Z",
-   "id": "7fa23827ec754b31",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.417419Z",
-   "id": "3687c2bc4f620ea0",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.419067Z",
-   "id": "b802e2689c9e03b4",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.420766Z",
-   "id": "573888510ecdfa70",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.426736Z",
-   "id": "80c8a31a730b3778",
-   "title": "Telehouse Canada conquista o prêmio \"Editor's Choice - Data Center Project of the Year\" (Escolha do Editor – Projeto de Data Center do Ano) no DCD Awards 2026",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.429675Z",
-   "id": "3a0e53a065bd4cc3",
-   "title": "Telehouse Canada remporte le prix « Editor’s Choice – Data Center Project of the Year » lors des DCD Awards 2026",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.432392Z",
-   "id": "b0ec5d5a2f362f02",
-   "title": "Samenvatting: Telehouse Canada wint Editor's Choice - Data Center Project of the Year tijdens de 2026 DCD Awards",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.435273Z",
-   "id": "a5855bf9cbd7eff9",
-   "title": "VinFast Canada Presents Holiday Donation to Food Banks Canada, Delivering 100,000 Meals to Support Canadian Families This Season",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.501021Z",
-   "id": "a185abeff37145bb",
-   "title": "Knack RCM and Experity Partner to Advance AI-Enabled Revenue Cycle Management for On-Demand Care",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.502441Z",
-   "id": "525528f503569f5d",
-   "title": "FreeCast to Introduce Online Partnership-to-Revenue Tracker for Enterprise Deployments",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.504067Z",
-   "id": "8afe6777932cf973",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.505652Z",
-   "id": "7677a3125aa78abf",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.507273Z",
-   "id": "77c17c48918c9f49",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.508866Z",
-   "id": "357437a809d22ed7",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.510475Z",
-   "id": "0de7049e880aa5bf",
-   "title": "First Trust Global Funds PLC UK Regulatory Announcement: Net Asset Value(s)",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.513027Z",
-   "id": "26840fc2ea3ab209",
-   "title": "SLB OneSubsea、エクソンモービル・ガイアナから6回連続となるアンビリカル契約を受注",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.518445Z",
-   "id": "f5810abf957a754a",
-   "title": "Portal Biotech Appoints Nobel Laureate Thomas Südhof to Its Scientific Advisory Board",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.521732Z",
-   "id": "6e91063ace6e71fd",
-   "title": "Nidec Announces Disclaimer of Review Conclusion for the Financial Results for the First Quarter of the Fiscal Year Ending March 31, 2027, and the Semi-Annual Securities Report for the Fiscal Year Endi",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.532993Z",
-   "id": "9d7245ff26aec5cc",
-   "title": "Nidec Announces the Record of Impairment Losses on Non-financial Assets, Reversal of Provisions for Loss of Contract and Special Investigation and Related Expenses",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.538566Z",
-   "id": "c4b6e2731dddd317",
-   "title": "The Media Trust Calls for Industry-Wide Action to Keep Illegal Gambling Operators Out of Digital Advertising",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.542803Z",
-   "id": "0350f29bbe5a5ff8",
-   "title": "European Firms Adopt AI-Enabled Network Operations",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.545736Z",
-   "id": "1ce28759d520e72f",
-   "title": "Smoke Free Sweden: Sweden Goes Smoke-free 14 Years Ahead of EU Deadline as Europe Risks Missing the Mark by Decades",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.548633Z",
-   "id": "b5519c7700eee0f6",
-   "title": "Nidec Announces Completion of Submission of the Semi-Annual Securities Report for the Fiscal Year Ending March 31, 2027",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.550153Z",
-   "id": "c079d4b7cd51954d",
-   "title": "Quit Like Sweden: Sweden Goes Smoke-Free 14 Years Ahead of EU Target, New Official Figures Show.",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.553497Z",
-   "id": "280f5895ec060e81",
-   "title": "Nidec Announces Differences between Forecast of Consolidated Financial Performance and Actual Results for the Second Quarter of the Fiscal Year Ending March 31, 2027, and Revision to the Forecast of F",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.555252Z",
-   "id": "8e9a3c77d7c2cc7d",
-   "title": "LifeArc and JCR Pharmaceuticals Partner to Create Novel Blood-Brain Barrier-Penetrating Monoclonal Antibody for the Treatment of Alzheimer’s Disease",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.588583Z",
-   "id": "f4c5bcc90869c710",
-   "title": "Manhattan Public Adjuster Republic Claims Associates Opens Free Thanksgiving Storm Claim Reviews for Property Owners Facing a January 25 Flood Proof of Loss Deadline",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.666735Z",
-   "id": "f698e954dcdf8b33",
-   "title": "Aster lanza Smart Money, aportando inteligencia de trading avanzada a los mercados multiplataforma",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.711650Z",
-   "id": "bc7db8e6c5a123f5",
-   "title": "BirchStreet Partners with Workday to Unify Hospitality Finance and Property Operations",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.713401Z",
-   "id": "a403dac2419e80d5",
-   "title": "Attain Partners and Greg Baroni Named 2026 NVTC Tech100 Honorees",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.730973Z",
-   "id": "2c104196b8ffbb47",
-   "title": "Ribo und Bayer starten strategische Zusammenarbeit im Bereich herzgerichteter siRNA",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.732949Z",
-   "id": "8a72a0decb7a430f",
-   "title": "National Counseling Group and PracticeWise Partner to Strengthen Youth Behavioral Health Care Ahead of Virginia's Redesign",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.770661Z",
-   "id": "172d66573ade56b0",
-   "title": "United's Most Premium Regional Jet Takes Flight This Month | UAL Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.776167Z",
-   "id": "2607dae9397f7f6d",
-   "title": "The InterGroup Corporation Announces Financial Milestone at Its Hilton San Francisco Financial District Hotel Investment | INTG Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.860379Z",
-   "id": "32602a90ccccbfb9",
-   "title": "Ex-Lloyd’s CEO sues for £10mn over cycling brain injury",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.870081Z",
-   "id": "da6f327dfe6ae7db",
-   "title": "Romanian fighter jet shoots down aerial target after airspace breach",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.872830Z",
-   "id": "986289fc286e3ab0",
-   "title": "Brazil Commodity Traders Get New Tool to Fend Off Farm Defaults",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.874792Z",
-   "id": "d1f179ff071d6468",
-   "title": "Saudi’s PIF to Unite EA and Savvy to Create Video Game Giant",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.876744Z",
-   "id": "77c2b64a90e1a902",
-   "title": "OpenAI Executives Discussed Springtime IPO",
-   "source": "The Information",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.877403Z",
-   "id": "0f3fb0b7034b329a",
-   "title": "OpenAI Says More Websites Grant Access to ChatGPT AI Agents",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.880958Z",
-   "id": "ee07666433925d6d",
-   "title": "Stellantis Suppliers Facing Some Payment Delays Into 2027",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.881718Z",
-   "id": "038c7ab2ec6bbd6d",
-   "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.883749Z",
-   "id": "afcd454288d2fee7",
-   "title": "Replit Buys Small Coding Rival, Paying $6.5 Million Per Employee",
-   "source": "The Information",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.886217Z",
-   "id": "faec489db5bfa7f3",
-   "title": "Residential Building, Real Estate News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.886782Z",
-   "id": "42b353b5b2b01b15",
-   "title": "Personnel Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.888094Z",
-   "id": "a5ec2eea7b41ff5d",
-   "title": "Altria Update on Possible Offer for Imperial Brands plc",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.888704Z",
-   "id": "639611a1908047e2",
-   "title": "Internet Technology Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.889158Z",
-   "id": "4eea3107d763ca3c",
-   "title": "Newsroom",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.890299Z",
-   "id": "e0c1fca5b23753be",
-   "title": "Health Technology Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.891102Z",
-   "id": "7119a5760c19695f",
-   "title": "Standard Communities Enters Wisconsin to Preserve Affordability of Lakeside Towers Senior Community",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.891720Z",
-   "id": "14f2828a9b3d985a",
-   "title": "Telecommunications Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.893154Z",
-   "id": "33b33b24fb930601",
-   "title": "Environment Updates, Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.893764Z",
-   "id": "0ac8dc5951752b74",
-   "title": "Advertising Industry Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.894210Z",
-   "id": "b2e755f313515bef",
-   "title": "Newsroom",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.897291Z",
-   "id": "7f9bded7cfa39861",
-   "title": "Wednesday's ETF with Unusual Volume: BBEM",
-   "source": "Nasdaq",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.897903Z",
-   "id": "3f3ef2c2b9dd14c3",
-   "title": "Why Cerebras Stock Is Soaring Today",
-   "source": "Nasdaq",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.899345Z",
-   "id": "bd8a11f04a0170f8",
-   "title": "Canadian Market Remains Weak; First Majestic Silver Down Sharply",
-   "source": "Nasdaq",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.900089Z",
-   "id": "03c76828a1d6f3fa",
-   "title": "Kalshi asks US Supreme Court to intervene in prediction markets disputes",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.901475Z",
-   "id": "a5c3ad7f1e95fbd5",
-   "title": "Britain's Tesco to trial grocery deliveries by drone",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.905251Z",
-   "id": "043a90860ad03fd4",
-   "title": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.909749Z",
-   "id": "732ab94b1c3e9e14",
-   "title": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.910450Z",
-   "id": "e114a767148e4ac1",
-   "title": "Britain to replace BBC licence with £150 household levy from 2028",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.911227Z",
-   "id": "9a06fe22ad62a2f7",
-   "title": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.913340Z",
-   "id": "ced0101ecac20ff4",
-   "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.914038Z",
-   "id": "86b6732b1029c642",
-   "title": "Dominica heads to polls as Skerrit looks to extend 22-year premiership",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.914692Z",
-   "id": "fe5f89ad5720a4ff",
-   "title": "Emerging markets lose their shine as Fed tests two-year rally",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.916115Z",
-   "id": "9c78dd3ae7185ded",
-   "title": "Italy's Seco sees AI boom driving revenue up 39% in 2027",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.917505Z",
-   "id": "64dbd32a132a5b22",
-   "title": "Tradr 2X Long WDC Daily ETF (WDCX.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.918962Z",
-   "id": "944b51dcfe9cc45b",
-   "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.920490Z",
-   "id": "bf11a63c150c5200",
-   "title": "Czech Senate votes to soften refinery tax, but lower house likely to reject changes",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.921239Z",
-   "id": "8b57d318d185bc22",
-   "title": "Congo suspends French-language broadcaster over report on president's family",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.922718Z",
-   "id": "ad48c220c6f11f04",
-   "title": "Macquarie Technology Group Limited (MAQ.AX) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.923675Z",
-   "id": "f23ede39aa3927df",
-   "title": "Transcript - Reuters",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.925074Z",
-   "id": "3ea2d0fd54677a10",
-   "title": "EU countries to vote on 'Made in Europe' proposal dropping Japan, South Korea",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.927453Z",
-   "id": "a338c39d3c5600f9",
-   "title": "PSG beat Mamelodi Sundowns to retain Intercontinental Cup",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.928747Z",
-   "id": "558077efae60b5da",
-   "title": "Missouri assistant to miss game after vulgar posts",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.930002Z",
-   "id": "7022deaed4db8b07",
-   "title": "French government survives no-confidence votes",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.930656Z",
-   "id": "6f39e62e5f451809",
-   "title": "Cowboys' Jerry Jones on Bill Belichick: 'Someone I do respect'",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.931440Z",
-   "id": "cebd4c567adbff79",
-   "title": "Spain not hosting 2030 World Cup final would be 'unfair and unacceptable', says Louzan",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.932250Z",
-   "id": "cd5533e5b9023570",
-   "title": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-16T19:11:40.932274Z",
-   "id": "a6f0cbc2cc9e079f",
-   "title": "Lions star RB Jahmyr Gibbs (ankle) to participate in walkthrough",
-   "source": "Reuters",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-16T19:11:40.933606Z",
    "id": "cb87e37bfe017379",
@@ -21177,6 +18797,2392 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.848016Z",
+   "id": "ca11311ccc0e74ac",
+   "title": "NYMEX Nat Gas Jan Futures at $3.8970/MMBTU",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.848852Z",
+   "id": "e24e5c6df51e60f1",
+   "title": "NYMEX diesel Dec. Futures at $3.2417 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.849478Z",
+   "id": "e52749fd03fe3e98",
+   "title": "NYMEX gasoline Dec, Futures at $2.4068 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.851371Z",
+   "id": "e1754f538b4d2e37",
+   "title": "NYMEX WTI crude Jan. futures settle at $78.34",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.853053Z",
+   "id": "fac87e27d5079cf3",
+   "title": "Bessent: US growth not just in AI this year, it's balanced",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.853807Z",
+   "id": "3658474852ec3275",
+   "title": "US Treasury Secretary Bessent: US will end up with 3% economic growth for 2026",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.865576Z",
+   "id": "facf423f0c05fd0f",
+   "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.868861Z",
+   "id": "a916223a0cd95859",
+   "title": "Wall Street under pressure as 2026 gains slip away",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.870235Z",
+   "id": "9d8080fdd49aec8b",
+   "title": "Lawmakers call for probe into Commerce Sec. Lutnick.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.870944Z",
+   "id": "11bffc829d2cd852",
+   "title": "Canada's PM Carney: There will be more talks between the two sides.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.872021Z",
+   "id": "8ca2da2005165e4e",
+   "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.873441Z",
+   "id": "8b92b054b4f56c25",
+   "title": "WATCH LIVE: US Treasury Secretary Bessent Speaks",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.888654Z",
+   "id": "6fe691b047f9f995",
+   "title": "States Sue AI Developers Over ‘Increasingly Dangerous’ Models",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.894374Z",
+   "id": "8065213fe90c868b",
+   "title": "The Race to Control AI Has Less Than A Year Left, Ex-Cyber Director Says",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.895490Z",
+   "id": "9158c839c75136a4",
+   "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.897809Z",
+   "id": "0635a6cb692a1360",
+   "title": "US ‘debanking’ probe alleges political bias but finds no legal violations",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.907286Z",
+   "id": "c98e768fb0e30da4",
+   "title": "Fitch Ratings: US default activity eases in November, but credit risk builds for 2027",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.909198Z",
+   "id": "42d02286a4cb6a02",
+   "title": "Fitch Ratings: US private credit default rate declined to 5.8% in November 2026",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.911852Z",
+   "id": "03ae7eb1d7537fe4",
+   "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.919499Z",
+   "id": "765fafe6fa83e56f",
+   "title": "Le Pen would beat Lisnard 51%-49% in the French vote runoff -IFOP Poll",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.920526Z",
+   "id": "b667f66575b6786c",
+   "title": "We're buying more of this high-quality stock as its sell-off continues",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.921188Z",
+   "id": "45857c1f678d4321",
+   "title": "Russia's Novak and Kuwait Oil Minister discuss energy cooperation",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.927137Z",
+   "id": "f9e7e2a9e059bd2b",
+   "title": "Giorgio Armani Sells 15% Stake to L’Oreal, EssilorLuxottica, Heirs Following Designer’s Death Last Year",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.928093Z",
+   "id": "d04811a08aec01a5",
+   "title": "The Dollar Is On an AI-Fueled Bull Run",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.933595Z",
+   "id": "7efc994c1950cf79",
+   "title": "Influencers Told to Take Down Ads for Online Public School Giant",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.962345Z",
+   "id": "51980fc98d022d02",
+   "title": "Chile Taps ‘Chicago Boy’ Fontaine for Central Bank Board",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.968103Z",
+   "id": "643a404286b47444",
+   "title": "The Fed's \"family fight,\" in two speeches",
+   "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.973541Z",
+   "id": "f4525168829ba313",
+   "title": "Defuse a tense work conversation in just 5 words, says expert: It makes people ‘less defensive’",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.977767Z",
+   "id": "58f107340c51795e",
+   "title": "Think smarter; work better",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.978520Z",
+   "id": "fd272f19242a122d",
+   "title": "Iran's IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday - Tasnim.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.990904Z",
+   "id": "1e35feba7ae8a961",
+   "title": "Holiday spending is off to a strong start",
+   "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.998451Z",
+   "id": "f97117192f458c13",
+   "title": "UKMTO: Vessel reportedly hit by projectile on December 16th",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.999091Z",
+   "id": "802840c334bf8138",
+   "title": "UKMTO gets report confirming attack on tanker off Djibouti",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:37.999888Z",
+   "id": "fe3d192c20350f64",
+   "title": "What I got wrong in 2026",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.004065Z",
+   "id": "d37b32ac9dba0418",
+   "title": "US 30-Year Bonds Offer Value as the Fed Puts a Cap on Yields",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.005916Z",
+   "id": "c30a3760099f7068",
+   "title": "OpenAI executives have discussed making its IPO filing public as early as late February - The Information",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.006819Z",
+   "id": "1b8ed2b53cc76f04",
+   "title": "OPENAI EXECUTIVES DISCUSSED FEBRUARY IPO: INFORMATION",
+   "source": "X",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.007465Z",
+   "id": "786ab99ad167220f",
+   "title": "OpenAI executives discussed springtime IPO - The Information.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.008300Z",
+   "id": "dbdb0b44e1ed0953",
+   "title": "OPENAI EXECUTIVES DISCUSSED SPRINGTIME IPO: INFORMATION",
+   "source": "X",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.009193Z",
+   "id": "7d78179570ff030c",
+   "title": "英国促成哈萨克斯坦和乌兹别克斯坦企业赴伦敦上市，价值最高达 830 亿美元",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.013734Z",
+   "id": "48ead78de55bf44e",
+   "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.014880Z",
+   "id": "dc633b24051f5c7f",
+   "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.016015Z",
+   "id": "fbc9524f6dbf8c10",
+   "title": "Top Fed official warns of threat to financial stability from AI boom",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.017330Z",
+   "id": "f2c9a77b3ee77ea4",
+   "title": "U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.020261Z",
+   "id": "098391cdd2bfeeec",
+   "title": "NYPD Speeds Up Deployment of 200 Subway Cops After Fatal Beating",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.020958Z",
+   "id": "ebd2b7f6bca39f58",
+   "title": "Iran's President: We are at economic war with the US and EU - Tasnim",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.024632Z",
+   "id": "24a3758f8532dc58",
+   "title": "Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.030525Z",
+   "id": "648f3f6ccfdee3c2",
+   "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.034751Z",
+   "id": "bf67b44e10706287",
+   "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.038787Z",
+   "id": "7cd01e42a232ab66",
+   "title": "French Economy to grow 0.3% in 4Q/2026 - INSEE",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.040900Z",
+   "id": "67f5f69f27efeca5",
+   "title": "French unemployment to rise to 8.5% by mid 2027 - INSEE",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.041564Z",
+   "id": "6d1c2deb9ac4ccc4",
+   "title": "French economy to grow 0.1% each in Q1 and Q2 2027 - INSEE",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.044715Z",
+   "id": "ae83621b485aae10",
+   "title": "美国财务自动化平台 Ramp 完成 30 亿美元融资，估值达 780 亿美元",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.049039Z",
+   "id": "e4176cc676049c90",
+   "title": "Arm: Working with partners to bring the model hardware standard to more devices & developer tools as we prepare to open source it",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.049705Z",
+   "id": "d13ec50d0c5b5ab1",
+   "title": "Workers with Bodycams Are Training AI to Do Their Jobs",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.054630Z",
+   "id": "b598e9b702b7f5da",
+   "title": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.056045Z",
+   "id": "1e063aebaee3a9de",
+   "title": "美国议员提出对大型 AI 数据中心用电征税",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.057327Z",
+   "id": "c7d8948f7fb2701c",
+   "title": "AI filmmaking risks turning us into passive consumers of culture",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.058392Z",
+   "id": "b017d6d0246289f5",
+   "title": "Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.061220Z",
+   "id": "32c9632654a1b8d6",
+   "title": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in UAE.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.062428Z",
+   "id": "dd68041978956da0",
+   "title": "US Housing Recession Is Hitting Markets from Boston to Austin",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.065817Z",
+   "id": "873d4ad4d085667f",
+   "title": "Jeffries set to release framework for Democratic AI legislation",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.067212Z",
+   "id": "f4af0362c673cfda",
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.069404Z",
+   "id": "dad02c3a5010c2d0",
+   "title": "Samsung's new Texas fabs will make advanced chips at the 2-nanometer node or better - CNBC.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.070975Z",
+   "id": "458e6ebe4a663f8d",
+   "title": "German, French industry groups call for united European response to stop US MATCH Act - Joint Statement.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.072484Z",
+   "id": "d9b3ac4ed5788a09",
+   "title": "Samsung ups Texas investment to $133b; to build three more chip fabs in Texas - CNBC",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.073110Z",
+   "id": "dda3c7548722070e",
+   "title": "Crypto Fear and Greed Index: 6/100 = Extreme Fear",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.073706Z",
+   "id": "9236f82413d6f198",
+   "title": "Fear and Greed Index: 21/100 = Extreme Fear",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.075152Z",
+   "id": "6791a3aa8471206e",
+   "title": "Supreme Court agrees to hear appeal in E. Jean Carroll defamation case:",
+   "source": "TRUMP-TS",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.077402Z",
+   "id": "97570a1f94e8cb15",
+   "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.078832Z",
+   "id": "a8a76b76ae726760",
+   "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.080008Z",
+   "id": "aa0c9d7360d68bd1",
+   "title": "Saudi oil loadings in Persian Gulf highest in three weeks despite surge of Iranian tanker attacks; four supertankers seen berthed at Ras Tanura, most since Nov. 22 - Satellite images.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.082028Z",
+   "id": "7682ca690aea7342",
+   "title": "China's Wang Yi: Xi's G20 trip strengthens global ties - Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.082742Z",
+   "id": "5fff2d78967953fc",
+   "title": "China's Wang Yi: Xi and Trump agree to expand list of cooperation.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.083406Z",
+   "id": "1b4008f66b5cdcf2",
+   "title": "China's Wang Yi: Xi and Trump agree to keep dialogue on trade",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.097508Z",
+   "id": "2feb658dbf611886",
+   "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.131103Z",
+   "id": "5b4487f048ec33db",
+   "title": "How Hackers Are Stealing Your Deepest Secrets",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.147506Z",
+   "id": "173e55cbd5a9fca6",
+   "title": "美国 11 月零售销售环比持平，符合预期，核心零售升 0.7% 高于预期",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.148577Z",
+   "id": "c30331346010361e",
+   "title": "South African poet Serote dies aged 82",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.150621Z",
+   "id": "a634ff1b70a71ecf",
+   "title": "阿克苏诺贝尔与艾仕得公布 250 亿美元合并后管理架构",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.151608Z",
+   "id": "a3f1ffb8a42dd5e5",
+   "title": "South Africa's inflation nears three-year high",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.152851Z",
+   "id": "5c32022a9391eb57",
+   "title": "Nigeria offers oil refineries stake to Chinese consortium",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.154077Z",
+   "id": "daa61fe516a9246f",
+   "title": "Senegal's president passes budget by decree",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.154967Z",
+   "id": "9a6d46e51d8c97ca",
+   "title": "美国 11 月零售销售月率录得 0%，前值 0.3%，预期 0.00%",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.159037Z",
+   "id": "51dea4eb315fe703",
+   "title": "Japan and China’s 90-second meeting hailed as major breakthrough",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.159954Z",
+   "id": "96e202afa8786fc3",
+   "title": "Why strongmen are so weak abroad",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.167827Z",
+   "id": "63b0e9159425cee3",
+   "title": "Scale, not innovation, could decide the AI assistant race",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.174287Z",
+   "id": "83b56bd0aa9a9312",
+   "title": "SpaceX Veteran Shuns Defense Cash in Bet on Planetary Spacecraft",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.178083Z",
+   "id": "abce1889dfa8a46c",
+   "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.178094Z",
+   "id": "f6ff5f9a80d6c4a2",
+   "title": "美股盘前：股指期货多数上涨，纳指期货涨约 1.3%，Worthington 财报后涨约 17%",
+   "source": "TechFlow",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.180671Z",
+   "id": "ea7285c18406219c",
+   "title": "Poland Sets Up Joint Venture With Foxconn to Build Electric Cars",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.182953Z",
+   "id": "cb6ce759f095d39b",
+   "title": "Evri hit with UK fraud probe over driver payments",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.186716Z",
+   "id": "95e66b6862bc4765",
+   "title": "DR Congo's mine ownership push puts $550M in Chinese loans at risk",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.187694Z",
+   "id": "8d576855654ffc5f",
+   "title": "Corporate America to boost prices sharply again in 2027",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.189543Z",
+   "id": "ebc425a6dcfefe8f",
+   "title": "大众汽车批准奥迪在美国建设新工厂",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.191618Z",
+   "id": "a823cbbb7473afd0",
+   "title": "Volkswagen Approves New Audi Plant in U.S.",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.192880Z",
+   "id": "ef7c8ffd37aaa80e",
+   "title": "Canada, Mexico and Brazil to Launch Trade Group to Curb Dependence on U.S.",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.197068Z",
+   "id": "78e7969810171a9d",
+   "title": "Three Tips for CFOs Seeking the CEO Role",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.198307Z",
+   "id": "2388371eb60a3457",
+   "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.199417Z",
+   "id": "8bf33ed657d13449",
+   "title": "The world should tell China to strengthen its currency",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.201842Z",
+   "id": "049576791da7bd4e",
+   "title": "France challenges Italy over EU plans for green vehicle industry",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.205258Z",
+   "id": "3414bffdec7001ee",
+   "title": "Fractured G20 meeting concludes with few results",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.206063Z",
+   "id": "fe37436b12e31b5a",
+   "title": "Trillion Dollar Companies Will Be Mediocre Investments",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.210223Z",
+   "id": "488a8871e8e1fc6e",
+   "title": "FirstFT: US rebuffs Ukraine at fractious G20 summit",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.215255Z",
+   "id": "217c64510727409c",
+   "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.216306Z",
+   "id": "4b9b27058ed42d10",
+   "title": "Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.217350Z",
+   "id": "10380c4a3ff0753f",
+   "title": "What Turns Americans Into Entrepreneurs",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.219643Z",
+   "id": "71438af1ddd10151",
+   "title": "特朗普：美国愿向中国出口更多芯片",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.221071Z",
+   "id": "556e91dc4ce7aadc",
+   "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.226032Z",
+   "id": "2d179f807f02d7c8",
+   "title": "Volkswagen Pay Talks Fail, Increasing Risk of Strikes in January",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.226912Z",
+   "id": "4fb1d4114d5d94e9",
+   "title": "Americans increasingly favor government-run healthcare, poll finds",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.229472Z",
+   "id": "bfa2af8f335128e3",
+   "title": "Leading progressive Democrat wants to make AI money toxic",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.230549Z",
+   "id": "8556a123bd03e636",
+   "title": "SNAP, Medicaid delays undermine conservatives’ priorities",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.231703Z",
+   "id": "f11a343ad4a0dcf0",
+   "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.249906Z",
+   "id": "4b99e368476c030a",
+   "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+   "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.249918Z",
+   "id": "1b1973d8c3114cb0",
+   "title": "Stock Market Today: Stocks Rise in Midday Trading",
+   "source": "WSJ",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.257853Z",
+   "id": "7436c5561719cf92",
+   "title": "Historic majority of Americans back government-run health care",
+   "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.259048Z",
+   "id": "fd8e7c98727fbf04",
+   "title": "Samsung Freezes Pay for Executives in Struggling Units",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.261384Z",
+   "id": "223a38ee940f7598",
+   "title": "European Indexes Decline, Following U.S., Asia",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.264327Z",
+   "id": "49b6ea58ee1d673a",
+   "title": "Vitalik：防御措施受限于广泛采用，加速顶级 AI 并非支持自由",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.265902Z",
+   "id": "5026b54edeec79fa",
+   "title": "Zara Owner Tops LVMH as Europe’s Most Valuable Fashion Stock",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.267364Z",
+   "id": "832481803f2b610d",
+   "title": "BT Group’s Rescue Deal for Telecom Rival TalkTalk Cleared by U.K. Government",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.305041Z",
+   "id": "672deb3c151a1654",
+   "title": "Evercore维持 Meta Platforms( META .US)买入评级，维持目标价870美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.318059Z",
+   "id": "f50e1fd23b94dfb7",
+   "title": "贝雅维持美光科技( MU .US)买入评级，维持目标价1,520美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.318097Z",
+   "id": "6e34c16ec394bda1",
+   "title": "Seeking Alpha提问：投资者应关注美光科技财报中的哪些要点？",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.451262Z",
+   "id": "ff2d782f36ab99f1",
+   "title": "AM Best Affirms Credit Ratings of Bahamas First Holdings Limited’s Operating Subsidiaries",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.453857Z",
+   "id": "bdbe9f0731167308",
+   "title": "Paubox Launches MCP Connector and Plugin in Claude Directory",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.470536Z",
+   "id": "84a791df24f5844d",
+   "title": "Wabash Accelerates Trailer Parts Identification in Under 60 Seconds with AI-Powered Technology",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.471763Z",
+   "id": "aa309bca90eb4931",
+   "title": "CoLab Ranks #69 on Y Combinator’s 2026 Top 100 Companies List",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.474520Z",
+   "id": "0e55e0c8e476319c",
+   "title": "Avangrid Foundation Awards $55,000 to Support Essential Healthcare Services in Connecticut Communities",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.477642Z",
+   "id": "a9e0d1306461ead5",
+   "title": "VinFast Canada remet un don à Banques alimentaires Canada à l’occasion des Fêtes, apportant ainsi 100 000 repas en soutien aux familles canadiennes cette année",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.480429Z",
+   "id": "ec6fe79260e76e42",
+   "title": "Organizace AHF a ONE® Condoms dodají na Ukrajinu 1,3 milionu kondomů",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.483194Z",
+   "id": "fcc68024e5c74a91",
+   "title": "Az AHF és a ONE® Condoms 1,3 millió óvszert juttat el Ukrajnába",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.551200Z",
+   "id": "1bfa4cdfca6de3b6",
+   "title": "Samenvatting: Scientist.com maakt de winnaars bekend van de eerste editie van de Supplier Sustainability Awards",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.553969Z",
+   "id": "9be08e7dc5d2ffbc",
+   "title": "Resumen: Scientist.com da a conocer a los ganadores de su primera edición de los Supplier Sustainability Awards",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.556687Z",
+   "id": "aba579e306f6387a",
+   "title": "Scientist.com gibt die Gewinner seiner ersten „Supplier Sustainability Awards“ bekannt",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.559348Z",
+   "id": "712a88e14772cd33",
+   "title": "Riassunto: Scientist.com annuncia i vincitori dei suoi primi Supplier Sustainability Awards",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.562121Z",
+   "id": "c2eb5dd92ceca8cb",
+   "title": "Scientist.com annonce les lauréats de la première édition de ses Supplier Sustainability Awards",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:38.585446Z",
+   "id": "28419800166ec26e",
+   "title": "Manifold and Eve’s Ark Partner to Turn Rescued Women’s Health Data Into New Discoveries",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.866392Z",
+   "id": "b39e42c1e67d54da",
+   "title": "Brandywine Realty Trust Announces Quarterly Common Dividend, and Confirms Fourth Quarter 2026 Earnings Release and Conference Call",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.882578Z",
+   "id": "0f187ffbc11c6493",
+   "title": "ROSEN, TOP RANKED GLOBAL COUNSEL, Encourages SRX Global Inc. f/k/a SRx Health Solutions, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - SRXH",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.884710Z",
+   "id": "b7453b108bbda6eb",
+   "title": "YES Communities’ Tennessee Team Supports More Than 6,000 Families",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.885848Z",
+   "id": "252990c8cf62bf94",
+   "title": "Vector at CES 2027: Open Ecosystem Approach in Action",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.885866Z",
+   "id": "f5ac873e8c5258e9",
+   "title": "CRTO Shareholders: Amparo Law Firm PLLC Is Investigating Whether Criteo's $27.50-Per-Share Sale to AppLovin Delivers the Best Value for Shareholders",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.890549Z",
+   "id": "975cb1b13cdfba08",
+   "title": "Digbi Health Publishes Large-Scale Study Linking Gut Microbiome and Genetic Risk to Obesity, Advancing Precision Biology based Chronic Disease Care",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.895259Z",
+   "id": "4b583fbc4bc73bf6",
+   "title": "Bicycle Sales and Service Experts Craig Cooper, Tina Allen & Marquise Allen Compare E-Bike Classes",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.897157Z",
+   "id": "99bfc95e778ab648",
+   "title": "Talks For Christ Celebrates 400 Podcast Interviews, Helping Others Share the Gospel of Jesus Christ",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.919578Z",
+   "id": "bd85210827fb36d3",
+   "title": "Global Study Finds Younger Generations Lead Demand and Engagement in Professional Coaching Across International Markets",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.921527Z",
+   "id": "541c23652a415f71",
+   "title": "Federal Data Underscore Need to Sustain Progress, Monitor Emerging Trends and Strengthen Action on Youth Substance Use",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.923493Z",
+   "id": "60bc931c12c705bd",
+   "title": "La histórica ciudad portuaria de Quanzhou mantiene su apertura e impulsa la vitalidad urbana en la nueva era",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.925453Z",
+   "id": "1c4f3603a3d9e046",
+   "title": "Folds of Honor Seeks Year-End Support for 8,300 Military and First Responder Families Awaiting Scholarships",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.929317Z",
+   "id": "c0ef6aac79009209",
+   "title": "GeoComm Helps South Central Iowa Regional 911 Move from ArcMap to ArcGIS Pro While Keeping Critical Workflows",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.936909Z",
+   "id": "9c4b74d8f34425f9",
+   "title": "ServiceLink Names Jim Gladden and Dave Howard Division Presidents of Origination Title and Valuation Divisions",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.940623Z",
+   "id": "30a9a5c665c880fe",
+   "title": "Florida Realtors® Signs Cooperation Agreement with France's SNPI",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.942612Z",
+   "id": "213669552c80a99e",
+   "title": "Bravo Property Trust Finances $15.6 Million Construction Loan for 14-Story Multifamily Development in New York, NY",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.961235Z",
+   "id": "7c951dfea5fa15f9",
+   "title": "In HelloNation, Real Estate Experts Chris Thayer and Bart Hickman Explain What Makes Lake Shafer Ideal for a Second Home",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.965204Z",
+   "id": "5323cc6728663e71",
+   "title": "Active Dental Announces Year-End Patient Education Initiative to Help Dallas-Fort Worth Families Make the Most of Their Dental Benefits",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.968886Z",
+   "id": "fcee7675089f42bf",
+   "title": "In HelloNation, Insurance Expert Shawn Hellebuyck Explains the Value of Business Insurance in Arizona",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.979928Z",
+   "id": "f524ed2ed4122ace",
+   "title": "Brose Sets Course for Profitable Growth",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.983723Z",
+   "id": "fd35b12bc9629caa",
+   "title": "CGTN: Čínska vízia sveta zdieľanej energetickej hojnosti na G20",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.987333Z",
+   "id": "87349d5581b803de",
+   "title": "BMI Imaging Becomes an Accessibility On-Demand™ Certified Partner",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.989264Z",
+   "id": "92f77b4d7c098536",
+   "title": "CGTN: Čínská vize světa sdíleného energetického dostatku na summitu G20",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.991213Z",
+   "id": "294539d00cafd240",
+   "title": "CGTN: Chiny przedstawiają na szczycie G20 wizję świata, w którym energii wystarcza dla wszystkich",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.993140Z",
+   "id": "f5c267aa2f500da2",
+   "title": "Driverless Rideshare, EVs Under $50,000 and a Plant's Second Life Headline a Busy Auto Week",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:39.994956Z",
+   "id": "fe7e24fd2f9df42c",
+   "title": "SAAZ Celebrates First Images from NASA's Nancy Grace Roman Space Telescope",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.006009Z",
+   "id": "13d389ca41f742b1",
+   "title": "Beyond Wireless Charging: Etherdyne Showcases a Cord-Free Future at CES 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.022878Z",
+   "id": "895813cd5a679599",
+   "title": "Ribo et Bayer lancent une collaboration stratégique sur les ARNsi ciblant le cœur",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.025040Z",
+   "id": "849dd424474c6232",
+   "title": "Capstone étend considérablement ses activités de conseil en matière de soins de santé dans l'UE face à l'intensification de l'impact des politiques publiques",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.026916Z",
+   "id": "1c3c08b259b20df8",
+   "title": "Ribo y Bayer lanzan una colaboración estratégica para el desarrollo de siRNA dirigidos al corazón",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.032812Z",
+   "id": "705829a5de61a59e",
+   "title": "Scanbo® and York University Receive $940,000 in Mitacs Accelerate Funding to Advance AI-Powered Brain Injury and Infection Triage for Defence",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.044396Z",
+   "id": "8e7ee2edcebb3be6",
+   "title": "Beverly Hills Plastic Surgeon Dr. Kameron Rezzadeh Opens New Office in the Camden Medical Arts Building",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.044445Z",
+   "id": "e90feb0c77eb7352",
+   "title": "Brandywine Realty Trust Announces Quarterly Common Dividend, and Confirms Fourth Quarter 2026 Earnings Release and Conference Call | BDN Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.045354Z",
+   "id": "286cc46a26568253",
+   "title": "Motorola Solutions Strengthens U.S. Military Airspace Defense with up to $200 Million Counter-Drone Award | MSI Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.047039Z",
+   "id": "c96d01f907c9e0ac",
+   "title": "Wabash Accelerates Trailer Parts Identification in Under 60 Seconds with AI-Powered Technology | WNC Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.047765Z",
+   "id": "97d63d270f8eab43",
+   "title": "First Financial Corporation Increases Quarterly Dividend 12.5% | THFF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.050884Z",
+   "id": "41f441b00560c01b",
+   "title": "King Global Announces Independent Stockpile Survey Results at the Black Canyon Project, Arizona | KGLDF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.051605Z",
+   "id": "2c470bdcac50dd50",
+   "title": "Altria Declares Regular Quarterly Dividend of $1.11 Per Share | MO Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.057892Z",
+   "id": "a7595623a35439f8",
+   "title": "Portsmouth Square, Inc. Announces Financial Milestone at Hilton San Francisco Financial District | PRSI Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.058788Z",
+   "id": "f7e683b3a93fbf23",
+   "title": "New Jersey American Water President Addresses ASCE 2026 Report Card for New Jersey's Infrastructure | AWK Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.059645Z",
+   "id": "d6558aec3e07d746",
+   "title": "JetBlue Expands LaGuardia Service as It Continues to Build the Best East Coast Leisure Network | JBLU Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.061824Z",
+   "id": "e00a74a9624ba2bb",
+   "title": "Marriott International Announces Technology and Commercial Leadership Changes | MAR Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.062539Z",
+   "id": "355f862a8231d516",
+   "title": "Altria Update on Possible Offer for Imperial Brands plc | MO Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.066974Z",
+   "id": "a5a8a4ada892bc03",
+   "title": "TelyRx Joins Team Novo as Sponsor of New Junior Cycling Team | TELYF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.068890Z",
+   "id": "6f7215fa2393c0e7",
+   "title": "Applications Open for $2.5 Million XPRIZE Wildfire Impact Pilot Program to Support Field Testing of Emerging Technologies | PCG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.071006Z",
+   "id": "bf307a6ebaaba559",
+   "title": "Edward “Woody” Maher Jr. and Matthew Pullen Return to Cushman & Wakefield as Executive Vice Chairs to Co-Head Boston Capital Markets and Life Sciences Practice for the Americas | CWK Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.071908Z",
+   "id": "409c6e691dd686d3",
+   "title": "Freightos Concludes 2026 Annual General Meeting with Shareholder Support for Board and Strategic Direction | CRGO Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.072636Z",
+   "id": "9dc519ec43b1af9b",
+   "title": "HAFNIA LIMITED: Ex Dividend on The Oslo Stock Exchange Tomorrow | HAFN Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.073531Z",
+   "id": "67ac93159c491bcc",
+   "title": "Australian Oilseeds Holdings Limited Announces 80-for-1 Share Consolidation Effective December 18, 2026 | COOT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.075402Z",
+   "id": "f44c3a01e74a8559",
+   "title": "Toll Brothers Announces Model Home Grand Opening at Townes at Main Street in North Brunswick, New Jersey | TOL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.077071Z",
+   "id": "0634a58782882c0a",
+   "title": "First BanCorp to Announce 4Q 2026 Results on January 27, 2027 | FBP Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.078028Z",
+   "id": "7a4c93cfd72a9eae",
+   "title": "LeanDNA Customers Carrier Montilla and Radius Aerospace Win 2026 Supply Chain Excellence Awards in Europe and the U.S. | CARR Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.078812Z",
+   "id": "dedfcf7cf8757ea6",
+   "title": "Dodge Brings NASCAR Comeback to Fans With Two New Custom Racing Jackets | STLA Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.080406Z",
+   "id": "8fce4aed3b3b2c9a",
+   "title": "Keysight Showcases What It Takes to Make AI Real at CES 2027 | KEYS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.083112Z",
+   "id": "74cc1748e48c21ca",
+   "title": "Nexalin Announces Pricing of $3.5 Million Follow-On Offering | NXL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.085058Z",
+   "id": "6c5ee9fc05a2b356",
+   "title": "Smart Eye Appoints Viktor Siewertz as Chief Financial Officer | SMTEF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.085787Z",
+   "id": "1af318584751951b",
+   "title": "DigiKey Releases New Aerospace and Exploration Video Series | SWKS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.086408Z",
+   "id": "582c7052e31fa113",
+   "title": "RENN Fund, Inc. Year End Distribution | RCG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.087484Z",
+   "id": "7da8d0d55387ec24",
+   "title": "Rhode Island Energy Completes Installation of Landis+Gyr's Revelo Meters for Electric Customers to Unlock Efficiencies in Electric Distribution Grid | PPL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.089866Z",
+   "id": "40be16757c015469",
+   "title": "Toll Brothers Announces New Luxury Townhome Community Coming Soon to Phoenixville, Pennsylvania | TOL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.090879Z",
+   "id": "3a4fed7cff49d80f",
+   "title": "J-Star Holding Announces Key Commercial Contract Dates for Houston Property and Progress on Supply Chain and Customer Scheduling | YMAT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.091706Z",
+   "id": "4ba06ba6f2119a3b",
+   "title": "SEGG Media Reports Third-Quarter Revenue of $2.6 Million, Up 1,794% From a Year Earlier | SEGG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.092623Z",
+   "id": "4c8404f06712a1c4",
+   "title": "Xfinity Makes Getting Connected Easier Than Ever with Free Same-Day Delivery of Mobile Devices Nationwide | CMCSA Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.093581Z",
+   "id": "89902cebfb7d4ce3",
+   "title": "Bluerock Names Robert Speidel and Michael Roman to Bluerock Capital Markets, Growing Firm's National Distribution Team | BRG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.095735Z",
+   "id": "5a8bb84256e24238",
+   "title": "Gyre Therapeutics’ CONPRAY™ (hydropirfenidone) Granted Approval in China for the Treatment of Significant Liver Fibrosis and Early-Stage Cirrhosis in Adult Patients with Chronic Hepatitis B | GYRE Sto",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.097167Z",
+   "id": "e6b842f59429b7b7",
+   "title": "Post-Offer Intention Statements | SEUSF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.098101Z",
+   "id": "beadcfb9c062de27",
+   "title": "Major North American Railway Renews Software License and Support Agreement with Actelis Networks for Three Years | ASNS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.099006Z",
+   "id": "37f43eceb1523c8f",
+   "title": "Power-Ready Data Centers Could Bring AI Capacity Online Faster in 2027, HyperFRAME Research Finds | QMLS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.099920Z",
+   "id": "570a72667abbf08e",
+   "title": "Rhino Bitcoin Issues Update on Post-Quantum Cryptography Developments, Confirms Customer Accounts Unaffected | RHNO Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.101107Z",
+   "id": "e067a91b9247178f",
+   "title": "Philips Avent launches its first-ever fully hands-free, wearable warming electric breast pump to the U.S. and Canada, designed with moms in mind, emphasizing comfort and freedom | PHG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.101975Z",
+   "id": "171d501aaafba8d9",
+   "title": "Aeva to Showcase Latest 4D LiDAR Solutions for Automotive, Defense and Robotics at CES 2027 | AEVA Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.102910Z",
+   "id": "bbcb796fa78ca89a",
+   "title": "TPM by S&P Global to convene shipping and supply chain leaders in Long Beach, February 28-March 3, 2027 | SPGI Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.103857Z",
+   "id": "3bb1f64bcec15d4c",
+   "title": "HM Intersects Copper-Bearing Massive Sulphides at the 3B-Zone and Old Mine Zone at the Lewis Pilley's Project | HMEXF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.104738Z",
+   "id": "46fae8a0fbc04ace",
+   "title": "WATT HOME™ Backup Power Now Available to Pittsburgh-Area Homeowners Through 1-Tom-Plumber | WTRG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.105485Z",
+   "id": "df4f4920e8b72804",
+   "title": "Tyler Technologies Celebrates 2026 Corporate and Innovation Awards | TYL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.106370Z",
+   "id": "fc49473d74cd1d39",
+   "title": "SKYX and Deako Sign Master Channel Partner Agreement with Vivint, a Leading Home Security Company | SKYX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.107317Z",
+   "id": "4745191d64834d2d",
+   "title": "Sunday Lake Gold Closes a Defining Year with a Strengthened Balance Sheet and Clear Path Forward for Fenelon | SLGCF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.108166Z",
+   "id": "afb30af46e6c40d3",
+   "title": "GenFlat and PMAC Successfully Demonstrate Collapsible Shipping Container Technology in Antigua | GFLT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.109028Z",
+   "id": "cb5a345e006289fa",
+   "title": "PharmaCyte Biotech Reports Continued Strong Cash and Asset Position for Second Fiscal Quarter | PMCB Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.109043Z",
+   "id": "8d62fc088ac8f3d2",
+   "title": "Co-Diagnostics to Participate in Virtual Fireside Chat on December 16, 2026 | CODX Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.111215Z",
+   "id": "b7c47c67ec2bd863",
+   "title": "Ethan Allen Continues Execution of 100-Day Plan Under New Leadership | ETD Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.112029Z",
+   "id": "49439f5f04afae36",
+   "title": "Spinnova and On Explore the Use of Textile Waste-Based Fibers in Future Products | ONON Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.112907Z",
+   "id": "6cec0eb105458c3f",
+   "title": "Lifeward Secures ReWalk® Exoskeleton Distribution with Nation’s Leading Mobility Network | LFWD Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.113545Z",
+   "id": "8ee1e9197d1a9e27",
+   "title": "Accurately estimating wildfire risk | MCY Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.114399Z",
+   "id": "df53048e3262c779",
+   "title": "In Finland, Bitcoin Mining Heat Is Helping a Family Greenhouse Grow Tulips for Christmas | CAN Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.115382Z",
+   "id": "2538377942154539",
+   "title": "Nauticus Robotics™ Announces Strategic Initiative to Unlock Technology Value and Accelerate Offshore Services Growth | KITT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.115413Z",
+   "id": "956f904969609f88",
+   "title": "Citizens Financial Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details | CFG Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.116301Z",
+   "id": "0578168390548e76",
+   "title": "The J.M. Smucker Co. Portfolio Offers Holiday Flavors and Festive Favorites to Celebrate the Season | SJM Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.117178Z",
+   "id": "4de80756777d1452",
+   "title": "Most Employees are Keeping Their Medical Plans for 2027 as Supplemental Coverage Enrollment Rises | ALIT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.117959Z",
+   "id": "78b8913b14fafedf",
+   "title": "KeyBank Recognized as One of the Country's Leading SBA Lenders for FY 2026 | KEY Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.120320Z",
+   "id": "624d902c965c2c1c",
+   "title": "Stakeholder Gold Receives First Taj Mahal Quartzite Payment, Accelerates Commercialization of Brazilian Quarries | SKHRF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.122066Z",
+   "id": "e8bcc36d620159ed",
+   "title": "Lowe's Launches New Corporate Venture Capital Program | LOW Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.122839Z",
+   "id": "7057791b60d21e17",
+   "title": "Securitize Launches Three Institutional Tokenized Funds on Injective | SECZ Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.124601Z",
+   "id": "c2621468f9d6cd1d",
+   "title": "Terray Therapeutics Announces $157 Million Oversubscribed Series C Financing to Advance Agentic AI-Empowered Small Molecule Drug Discovery | CYTK Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.125357Z",
+   "id": "89ffa5925f8466df",
+   "title": "Leidos missile sensor advances U.S. Army precision strike capabilities | LDOS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.126529Z",
+   "id": "5b4ac538582963b4",
+   "title": "10x Genomics Announces Collaboration to Advance Research in Diagnostic Applications of Single Cell and Spatial Technologies Across Pancreatic, Kidney and Prostate Cancers | TXG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-16T19:37:40.186122Z",
+   "id": "ec3432918b08a26a",
+   "title": "Xcel Energy Inc. Board Declares Dividend on Common Stock",
+   "source": "Business Wire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "XEL"
+   ]
+  },
+  {
+   "utc": "2026-12-16T19:37:40.189477Z",
+   "id": "a7b6b97d436882b1",
+   "title": "Kaplan Fox Reminds Investors of Freedom Holding Corp. (NASDAQ: FRHC) to Contact the Firm Regarding an Investigation of Potential Securities Law Violations",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "FRHC"
+   ]
+  },
+  {
+   "utc": "2026-12-16T19:37:40.191978Z",
+   "id": "fcca8930cd16df4d",
+   "title": "First Financial Corporation Increases Quarterly Dividend 12.5%",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "THFF"
+   ]
   }
  ]
 }
