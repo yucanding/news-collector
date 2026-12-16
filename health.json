@@ -35,32 +35,32 @@
   "alerted": "2026-11-27T04:10:48.987202Z"
  },
  "gn-kuo-en": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-kuo-zh": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-t1-exclusive": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-t1-mna": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-wires": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "fails": 2,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-short": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-supply": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gemini": {
   "fails": 0,
@@ -107,20 +107,20 @@
   "error": null
  },
  "gn-clinical": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-atm": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-reuters": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-ft": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "wsj-business": {
   "fails": 0,
@@ -139,12 +139,12 @@
   "error": null
  },
  "gn-t1-scoop2": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "gn-nyt-deals": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "stocktitan": {
   "fails": 0,
