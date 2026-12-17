@@ -1,31 +1,36 @@
 {
- "updated_utc": "2026-12-17T23:37:18.751883Z",
+ "updated_utc": "2026-12-17T23:41:20.938040Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
   "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "counts": {
-  "fetched": 1277,
-  "new": 6,
-  "candidates": 133,
+  "fetched": 1659,
+  "new": 9,
+  "candidates": 137,
   "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "a91af8080ced2fc9",
+   "title": "Serina Therapeutics Reports Positive Unblinded Results from First Two Single-Dose Cohorts of SER-252 Registrational Study in Advanced Parkinson’s Disease",
+   "summary": "– In unblinded analyses, 8 of 12 patients who received SER-252 (3 of 6 in Cohort 1; 5 of 6 in Cohort 2) transitioned from the practically defined “OFF” state to full “ON” after a single subcutaneous dose, most within two hours, with a median “ON” duration of 11 hours (up to 48 hours) without their usual Parkinson’s medications –",
+   "link": "https://www.globenewswire.com/news-release/2026/12/17/3424137/0/en/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinson-s-disease.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-17T23:40:00Z",
+   "tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "575fc698da8df848",
    "title": "美光科技：公司2027年高带宽内存产能全部售罄，价格与供货规模均已敲定",
@@ -237,6 +242,23 @@
    "updated_article": false
   },
   {
+   "id": "81d630671be1c0ee",
+   "title": "Old National Bancorp Announces $700 million Share Repurchase Program",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2lEdGY3bmZJeXBMblJIck9vMXdHb2xMSlgwN0Y4OUNzVmkwN3QzRjBGSkl4ZW9Rd0YxUHV3eEl6eC1uQlNILVd2WUhHN09JTVUtWE1OMnNLU19yQ2NGYVdmdElnMGdBTXJkM2NPOE92NklVYm1jVWFfTUtqTzZzUV8wZHNWdmFGclUzVi01NERvRmFmeHFGSVoxbFZELWFV?oc=5",
+   "source": "Nasdaq",
+   "tier": null,
+   "published_utc": "2026-12-17T23:19:00Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "77d72d65a29a28ca",
    "title": "Texas Heritage National Bank and First Capital Bank Announce Agreement for Acquisition, Bringing Together Two Community Banking Traditions",
    "summary": "",
@@ -328,6 +350,23 @@
    "title": "Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9899729/Samsung-Electronics-partners-with-Nvidia-to-introduce-HDR10-gaming-and-HDR10-adaptive-to-GeForce-Now-launching-in-H1-2027.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-17T23:06:35Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c611393c286337b9",
+   "title": "Samsung Electronics: partners with Nvidia to introduce HDR10+ gaming and HDR10+ adaptive to GeForce Now, launching in H1 2027",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9899729/Samsung-Electronics-partners-with-Nvidia-to-introduce-HDR10-gaming-and-HDR10-adaptive-to-GeForce-Now-launching-in-H1-2027.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-17T23:06:35Z",
@@ -491,6 +530,23 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ccd40ef3fb67a2d0",
+   "title": "耐克 重申2027财年业绩展望，Q2财季毛利率同比改善，管理层坦言复苏仍需时日",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007714799?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T22:57:00Z",
+   "tickers": [
+    "NKE"
+   ],
+   "cats": [],
+   "score": -1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1548,6 +1604,23 @@
    "updated_article": false
   },
   {
+   "id": "cef586f1e0b7e3f0",
+   "title": "Arca: Frontier's members Stripe, Shopify, Workday, Anthropic and others to buy about 170,771 tonnes of permanent CO2 removal from Carbon for $84 million",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9899675/Arca-Frontiers-members-Stripe-Shopify-Workday-Anthropic-and-others-to-buy-about-170771-tonnes-of-permanent-CO2-removal-from-Carbon-for-84-million.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-17T22:04:36Z",
+   "tickers": [
+    "SHOP"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "9d338fbd832ccd73",
    "title": "隔夜美股 | 三大指数年内收益转正 费半涨超8% 英伟达 ( NVDA .US)涨11.75%",
    "summary": "",
@@ -2054,6 +2127,24 @@
    "updated_article": false
   },
   {
+   "id": "aa759f413b5a5b68",
+   "title": "Micron has made advanced payments to ASML for litho tools $MU",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9899647/Micron-has-made-advanced-payments-to-ASML-for-litho-tools-MU.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-17T21:51:40Z",
+   "tickers": [
+    "ASML",
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "ff6a05f1d4f986b8",
    "title": "卢特尼克国会听证为 英伟达 风波辩护，称黄仁勋不应被起诉，预告AI芯片“自毁”规则",
    "summary": "",
@@ -2122,6 +2213,23 @@
    "updated_article": false
   },
   {
+   "id": "bdceb290a9742643",
+   "title": "FTC and DOJ seek to clear uncertainty about reporting requirements for 'significant technology and talent transfers'.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9899632/FTC-and-DOJ-seek-to-clear-uncertainty-about-reporting-requirements-for-significant-technology-and-talent-transfers.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-17T21:46:24Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b9c563f23a631236",
    "title": "‘Acquihire’ Deals Must Face Antitrust Scrutiny, US Agencies Say",
    "summary": "US regulators said companies that acquire only the employees and technology of another firm must still notify the federal government and submit to mandatory antitrust review — a policy change likely to impact the ability of artificial intelligence companies to harvest talent and technology from promising startups.",
@@ -2152,6 +2260,23 @@
     "financing"
    ],
    "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d670f099c7459202",
+   "title": "Oruka Therapeutics closes $920M public offering of common stock By Investing.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0hRYVZGMExyMURfdkJGdGZTTkhTb2hyVVUyRGFScUx2NVAyTk1KaF9SZGFCazh0NzcxYklqSkc0Z3k3UlNvLVd3VnVSaWx3cURGazlBWnVINmlaTDdvM0pUcTg1UWJKZHV3enpOQlpmRnpyRU1kR09yRkU1U2NkZHZ0YmxWNjVXQzNXajFWeG5aa1dPNktZMkZrUTFvN0ljU1BMamRySFpVeVBxWDFjUzZtSEtaRGVKd2hGdm1nMS0?oc=5",
+   "source": "Investing.com Canada",
+   "tier": 3,
+   "published_utc": "2026-12-17T21:45:05Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -3450,6 +3575,23 @@
    "title": "Micron: Demand in pc, consumer markets declining $MU",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-17T21:20:06Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "214b35c437fb7f72",
+   "title": "Micron: Demand in pc, consumer markets declining $MU",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9899610/Micron-Demand-in-pc-consumer-markets-declining-MU.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-17T21:20:06Z",
@@ -8387,7 +8529,7 @@
   },
   {
    "id": "fa85fa83b94921fe",
-   "title": "在CNBC直播中，Jim Lebenthal宣布已卖出 Adobe ；增持甲骨文",
+   "title": "在CNBC直播中，Jim Lebenthal宣布已卖出Adobe；增持 甲骨文",
    "summary": "",
    "link": "https://news.futunn.com/post/1007696632?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8459,7 +8601,7 @@
   },
   {
    "id": "0566b932c70cac82",
-   "title": "美国司法部周三发布的报告发现， 摩根大通 、Capital One、美国银行、富国银行和TD因政治和宗教信仰拒绝提供服务",
+   "title": "美国司法部周三发布的报告发现，摩根大通、Capital One、美国银行、 富国银行 和TD因政治和宗教信仰拒绝提供服务",
    "summary": "",
    "link": "https://news.futunn.com/post/1007696217?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10375,24 +10517,6 @@
    ],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "台积电 英特尔 长电同一天亮牌，先进封装三条路已经分岔",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026121800453397680d56&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T16:26:00Z",
-   "tickers": [
-    "INTC",
-    "TSM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -12983,6 +13107,23 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 汽车，成立新公司",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217233442950300c9&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T15:08:38Z",
+   "tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "343eb0702fd3da2a",
    "title": "$KLAR $WMT expanded integration, express checkout with Klarna and automatic orders CODE SCOOP | WALMART APP CODE HINTS AT DEEPER KLARNA INTEGRATION INTO ‘BUY NOW’ EXPRESS CHECKOUT WITH AUTOMATIC ORDER PLACEMENT - APP CODE",
    "summary": "$KLAR $WMT expanded integration, express checkout with Klarna and automatic orders CODE SCOOP | WALMART APP CODE HINTS AT DEEPER KLARNA INTEGRATION INTO ‘BUY NOW’ EXPRESS CHECKOUT WITH AUTOMATIC ORDER PLACEMENT - APP CODE",
@@ -13761,876 +13902,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "23bad21dd226f5bc",
-   "title": "US Commerce Secretary Lutnick: Didn't talk to Jensen after Alice was detained $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899047/US-Commerce-Secretary-Lutnick-Didnt-talk-to-Jensen-after-Alice-was-detained-NVDA.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:46:41Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f047c37465352db8",
-   "title": "US Commerce Secretary Lutnick: I learned commerce was investigating Megaspeed for chip smuggling from the New York Times.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899046/US-Commerce-Secretary-Lutnick-I-learned-commerce-was-investigating-Megaspeed-for-chip-smuggling-from-the-New-York-Times.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:46:33Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f695f36b54d1701f",
-   "title": "US Commerce Secretary Lutnick: I learned commerce was investigating Megaspeed for chip smuggling from the New York Times.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899046/US-Commerce-Secretary-Lutnick-I-learned-commerce-was-investigating-Megaspeed-for-chip-smuggling-from-the-New-York-Times.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:46:33Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e32278e4b55cd454",
-   "title": "India's Juniper Green Energy to invest $3.5 billion in Gujarat",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSjhKT29QRFZneWNPS3VwR2QyVmpiNDJVdnlOSUFjZTF2bUh5NVdSdGtYYnZVSHpibXhpQ3gwc0dKb1lURExTVlAtaG53YzhRS3A5X2N1SnZzZ0h3aHhDNjBXeTl2ZEl1cU5taE1TZ3BRTVU1U1hCLUhWM04zbWlsUUZwNGZJNGJzTzRNazNwMUtQYjFHYXptSUJUQUdqS3lKMURKWXBOeVk?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-17T14:46:17Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c3e4def87f1dfc8b",
-   "title": "马斯克称SpaceX股票捐赠或于下周二发放，面向已激活的儿童特朗普账户",
-   "summary": "深潮 TechFlow 消息，12 月 17 日，据CNBC报道，马斯克表示，美国财政部可能于下周二开始向已激活的儿童特朗普账户（Trump Accounts）发放SpaceX股票。根据此前公布的计划，SpaceX将向每个已激活账户捐赠1股A类普通股，马斯克也承诺追加等额捐赠。不过，目前尚不清楚此次发放的股票具体由马斯克个人还是SpaceX提供，或由双方共同承担。此外，SpaceX首席运营官Gwynne Shotwell及其丈夫此前承诺捐赠超过200万股SpaceX股票，定向支持居住在家庭收入中位数不超过5.7万美元地区的11至17岁儿童。Shotwell于12月10日表示，这部分股票已开始发放。特朗普账户方面，截至12月14日，账户数量已超过2800万个，累计获得逾100亿美元资金。",
-   "link": "https://www.techflowpost.com/newsletter/150240/musk-spacex-stock-donation-childrens-trump-accounts",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-17T14:45:36Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8cebbb0dff3aabbf",
-   "title": "Dow's 400-Point Rally Led By Gains In Shares Of NVIDIA Corp., Microsoft",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007682712?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:45:00Z",
-   "tickers": [
-    "MSFT",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8006a027a7830ff7",
-   "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
-   "summary": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
-   "link": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
-   "source": "New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-17T14:44:48Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "91d8edf54ae0cac2",
-   "title": "US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899035/US-Commerce-Secretary-Lutnick-gives-Dell-as-an-example-of-mid-stream-packager-of-chips-DELL.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:44:40Z",
-   "tickers": [
-    "DELL"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d119b43b2ee12315",
-   "title": "US Commerce Secretary Lutnick gives Dell as an example of mid-stream packager of chips. $DELL",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899035/US-Commerce-Secretary-Lutnick-gives-Dell-as-an-example-of-mid-stream-packager-of-chips-DELL.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:44:40Z",
-   "tickers": [
-    "DELL"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T21:36:26.484633Z",
-   "id": "78f8c1df0d0dcea5",
-   "title": "Payments firm Block agrees to $964 million US settlement over Cash App",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.487949Z",
-   "id": "99427dcb8aba0572",
-   "title": "CDC deputy director steps down from role, Bloomberg News reports",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.493550Z",
-   "id": "7f5f3837e9fef6c3",
-   "title": "Photos of the week",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.501812Z",
-   "id": "f7f9f4e9ce76a155",
-   "title": "Schneider subsidiary MLS expands CNG fleet to nearly 100 trucks – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.505711Z",
-   "id": "ebe7dfe45b3e04af",
-   "title": "Tri-Continental Corporation Announces Increase in Size of Board of Directors by One, Corresponding Addition of a New Independent Director, and Change in Interested Director – Company Announcement - FT",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.518995Z",
-   "id": "e53527e931a89a5a",
-   "title": "GitLab 19.7 Helps Teams Reduce Risk as Agents Work Across Every Step of Software Delivery",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.522178Z",
-   "id": "6401cc6896b51ca8",
-   "title": "Granite Subsidiary Warren Paving Lands Runway Expansion Project at Gulfport-Biloxi International Airport",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.523055Z",
-   "id": "1b119a324445871c",
-   "title": "MetLife Announces New Leadership Roles to Advance New Frontier Strategy",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.525968Z",
-   "id": "368140299f35378e",
-   "title": "Chimera Declares $0.30 Per Share Fourth Quarter 2026 Common Stock Dividend – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.529262Z",
-   "id": "b7363e1655737877",
-   "title": "The Toro Company Names Michael C. Midby Chief Supply Chain Officer",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.553417Z",
-   "id": "48a28e550a23e5c5",
-   "title": "Weyerhaeuser to Release Fourth Quarter Results on January 28 – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.555837Z",
-   "id": "a4eb6ffc9b186b35",
-   "title": "Valuno publishes video presentation and provides clarifications on the Q1 2026/2027 interim report",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.563574Z",
-   "id": "e0a43ba4d1f9dabd",
-   "title": "Nuggets-Clippers trade grades: How does Aaron Gordon’s departure help Denver? - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.569691Z",
-   "id": "7e115aa8f5fe44ee",
-   "title": "Video: Opinion | If Scaring People on Climate Change Didn’t Work, What Will?",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.678357Z",
-   "id": "7391337b6892749f",
-   "title": "PLUMAS BANCORP ANNOUNCES STOCK REPURCHASE PROGRAM EXTENSION",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "PLBC"
-   ]
-  },
-  {
-   "utc": "2026-12-17T21:36:26.680629Z",
-   "id": "af407bcbb43e7efd",
-   "title": "Donegal Group Inc. Announces Quarterly Dividend",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "DGICA",
-    "DGICB"
-   ]
-  },
-  {
-   "utc": "2026-12-17T21:36:26.756768Z",
-   "id": "0dbb8dab88f36d6a",
-   "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
-   "source": "Bloomberg",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "MU"
-   ]
-  },
-  {
-   "utc": "2026-12-17T21:41:21.713007Z",
-   "id": "da7d707bc3fcbb7f",
-   "title": "Chalmers on 2027 Outlook, Woolworths Warns, Aussie Dollar: Australia Briefing",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.743467Z",
-   "id": "ef5453b1d364f62a",
-   "title": "Stocks Rally After Weeks of Steep Losses",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.832157Z",
-   "id": "19353f5331d132f3",
-   "title": "TRUMP: WOULD VETO DEMOCRATS HIGHER TAX PROPOSAL",
-   "source": "X",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.833913Z",
-   "id": "355beea4d4ea6d7c",
-   "title": "TRUMP: DISAPPOINTED SO FAR WITH WARSH AS FED CHAIRMAN",
-   "source": "X",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.851864Z",
-   "id": "3f15d253d894894d",
-   "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.894952Z",
-   "id": "5148ff15469fbabc",
-   "title": "European Central Bank Raises Rates for Third Time This Year",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.905143Z",
-   "id": "a2e2514b27f384b1",
-   "title": "Last-Minute Import Surge Pushes Busiest U.S. Ports Toward Record Year",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.915099Z",
-   "id": "01b39a1dcddbbe69",
-   "title": "Jeep Maker Stellantis Was in Disarray. Now It’s Getting Even Worse.",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.964447Z",
-   "id": "4f717ae0b4d3de05",
-   "title": "US Commerce Secretary Lutnick hearing is over.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.965271Z",
-   "id": "287479c26b1a7799",
-   "title": "US AG Blanche: Not aware of any immediate Alice Huang charges.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.966101Z",
-   "id": "efd6aa807b235123",
-   "title": "US Senator Tim Scott: Will propose codifying the affiliates rule.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.967336Z",
-   "id": "192e7b86ebf7ae17",
-   "title": "AT&T 拟支付 5900 万美元和解客户数据保护指控",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.973844Z",
-   "id": "bafd24073b6b65be",
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:21.975661Z",
-   "id": "724032bc266e21b4",
-   "title": "AT&T to Pay $59 Million to Settle Allegations It Failed to Protect Customer Data",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.086119Z",
-   "id": "e581c8fb4dc63e39",
-   "title": "Why Women at the Top of Europe’s Central Bank Are a Rare Sight",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.100582Z",
-   "id": "60373861f0e72008",
-   "title": "The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow highly political State and local prosecutors, DAs, an",
-   "source": "TRUMP-TS",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.102337Z",
-   "id": "b36eb88082fb7a93",
-   "title": "美联储监管副主席鲍曼：不反对取消利率预期点阵图，称其常与主席表态相矛盾",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.148203Z",
-   "id": "a87ad9a1323074b9",
-   "title": "Donald Trump vetoes bill to release more Epstein files",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.165257Z",
-   "id": "b7ff5645260a5e29",
-   "title": "美国至12月12日当周初请失业金人数18.1万人，预期19.5万人",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.166363Z",
-   "id": "8d75b63929ecf309",
-   "title": "中国 AI 巨头拟缩减与三星、SK 海力士的内存芯片交易",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.167463Z",
-   "id": "91b1feaa1671b6a0",
-   "title": "Centrists reignite ‘public option’ debate",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.180820Z",
-   "id": "051be20e3302fc57",
-   "title": "Congress Approves New Air-Safety Mandates After Deadly D.C. Midair Crash",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.213012Z",
-   "id": "202d56e4342a9dbb",
-   "title": "US Commerce Secretary Howard Lutnick faces Congress",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.217103Z",
-   "id": "12108491a480778b",
-   "title": "美联储哈马克：2027年仍需加息“几次”",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.218743Z",
-   "id": "e00dd0c4c137c3f1",
-   "title": "Trump’s golf course fails BAAJA’s first courtroom test",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.220099Z",
-   "id": "f1906fefeb0accab",
-   "title": "Currys Shares Plunge on Subdued Sales Growth Ahead of Festive Shopping Rush",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.236651Z",
-   "id": "7f35babb158b83a4",
-   "title": "Brazil Central Bank Halves 2027 GDP Forecast as Rates Bite",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.239455Z",
-   "id": "798a8eedacf9c52d",
-   "title": "Record radiation levels detected near DRC's cobalt mines",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.277740Z",
-   "id": "88a65528af314e07",
-   "title": "Xi Charmed Trump But Now Faces Bigger Showdown With Congress",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.291488Z",
-   "id": "a916223a0cd95859",
-   "title": "Wall Street under pressure as 2026 gains slip away",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.316001Z",
-   "id": "de97f68c25ab1acc",
-   "title": "AUB Reaffirms FY27 Underlying Net Profit Guidance",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.318023Z",
-   "id": "37817c981ef010e1",
-   "title": "72年来首次！美国净国际移民人数转负，人口增速创历史新低",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.318762Z",
-   "id": "05777d4f3eba58a2",
-   "title": "Optical Cable股价飙升，因公司季度净销售额创历史新高",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.319539Z",
-   "id": "afe052c7f070cf79",
-   "title": "Netflix Stock's 55% Plunge Is a Buying Opportunity -- Barrons.com",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.320275Z",
-   "id": "69b07759a5be8e8b",
-   "title": "Canaccord Genuity将 奈飞 的目标价从$110调整至$90，维持买入评级",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.325395Z",
-   "id": "782a06948f1fa3f0",
-   "title": "摩根士丹利维持 诺斯罗普格鲁曼 ( NOC .US)买入评级，维持目标价627美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.326238Z",
-   "id": "9b7ec33499f2c21a",
-   "title": "Helport AI表示，来自一家未具名的东南亚金融科技客户的11月收入超过$25万，目前已有超过300个AI债务催收代理在运行",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.327632Z",
-   "id": "df4d6b451e4e8d8c",
-   "title": "Anthropic表示，基于Claude构建产品的公司现在可以向符合条件的客户提供零数据保留服务",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.328531Z",
-   "id": "159fe997ebf78aa0",
-   "title": "Jeep Maker Stellantis Was in Disarray. Now It's Getting Even Worse. -- WSJ",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.329248Z",
-   "id": "2666610f182eb627",
-   "title": "在CNBC直播中，Malcolm Ethridge宣布增持Service Now",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.335249Z",
-   "id": "69a9def1d0a856b8",
-   "title": "Energy Transfer为 甲骨文 -OpenAI新墨西哥州数据中心建设的天然气管道项目获联邦能源监管委员会批准",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.338311Z",
-   "id": "5fa4da4332a15f1a",
-   "title": "Capital One Securities将 Palo Alto Networks 的目标价从$430调整至$514",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.338355Z",
-   "id": "dd92e976789754f1",
-   "title": "Press Release: Pfizer Invites Public to View and Listen to Webcast of February 2 Conference Call With Analysts",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.338397Z",
-   "id": "5d762c49cc0ebe07",
-   "title": "Argus将 辉瑞 的目标价从$40调整至$34",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.338434Z",
-   "id": "7c5a08bf5a028df3",
-   "title": "一图速览 辉瑞 ( PFE .US)今日评级，最高看至37美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.339209Z",
-   "id": "270b9dbc5282746c",
-   "title": "卖方分析师评级调整：CMG、 PLTR 、CMG、VRSN",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.339251Z",
-   "id": "9020e7600fce9c54",
-   "title": "今日大行评级 | 富国集团降美光科技评级至持有，瑞穗证券削 Palantir 目标价至230美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.347481Z",
-   "id": "22196f7c59ffc2e9",
-   "title": "富国集团首予 闪迪 ( SNDK .US)持有评级，目标价100美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.347509Z",
-   "id": "4aebb3f7c7c54dab",
-   "title": "Stocks to Watch on Thursday: Nvidia, Sandisk, Micron -- WSJ",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.348686Z",
-   "id": "2fdf9e3dc65a74e7",
-   "title": "国家防减救灾委办公室、应急管理部调度部署新一轮大范围雨雪冰冻天气防范应对工作",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.348732Z",
-   "id": "9d291514f8a41a38",
-   "title": "摩根士丹利维持 Snow flake( SNOW .US)买入评级，下调目标价至425美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.349975Z",
-   "id": "dd3b70e3945618e8",
-   "title": "Aebi Schmidt集团将为挪威铁路网络提供第三台高性能除雪车，价值超过1,000万美元",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:41:22.358941Z",
-   "id": "3e9f5d5a6fa55a43",
-   "title": "Piper Sandler将 联合健康 的目标价从$504调整至$507",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T21:41:22.358972Z",
    "id": "7c58432bd40d6d99",
@@ -21986,6 +21260,706 @@
    "id": "33a8b01c4a044d8e",
    "title": "Altigen Technologies Reports Full Year and Fourth Quarter Fiscal 2026 Results | ATGN Stock News",
    "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:20.974038Z",
+   "id": "eb0a72c2c8123ad7",
+   "title": "Japan core CPI climbs at fastest rate since November 2025",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:20.976461Z",
+   "id": "13c30272cd6e534e",
+   "title": "Japan Nov nationwide core-core CPI excluding fresh food, energy prices rises 2.2% yr/yr: govt",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:20.977295Z",
+   "id": "889de160e43a08af",
+   "title": "Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:20.978118Z",
+   "id": "40924eaa10538b06",
+   "title": "Japan Nov CPI excluding fresh food, energy rises 2.2% yr/yr: govt",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:20.978892Z",
+   "id": "4e43a993ec1bb700",
+   "title": "Japan Nov Nationwide overall CPI rises 2.5% yr/yr: govt",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.010462Z",
+   "id": "f72c6c6978badad5",
+   "title": "IMF: first review under Bolivia’s 36-month extended fund facility triggers immediate US$214 million disbursement",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.011440Z",
+   "id": "7bf709212c2173f4",
+   "title": "IMF: executive board completes initial review of 36-month extended fund facility for Bolivia",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.022520Z",
+   "id": "8a23319ba6868b8f",
+   "title": "Alkaidsemi Shanghai Technologies plans 18.9 million h-shares in global offering",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.025047Z",
+   "id": "c9bd79de20c63d61",
+   "title": "Claude: certified queries and live sharing in Claude data now broadly accessible - website",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.043598Z",
+   "id": "af5c1229e1dc7244",
+   "title": "Saudi civil defence: danger has passed in Najran province",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.045758Z",
+   "id": "0cf67eff7cc30f32",
+   "title": "Saudi civil defense issues warning of possible threat in Najran region",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.046484Z",
+   "id": "3407a4adf236cd76",
+   "title": "LFL: core financial systems remained unaffected",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.047269Z",
+   "id": "86748a6d5e280ad6",
+   "title": "Saudi Arabia warns of possible threat in Najran province",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.048043Z",
+   "id": "488c4e670cf24311",
+   "title": "LFL: disabled in-store and distribution center systems",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.050421Z",
+   "id": "e5dea8d047652e18",
+   "title": "Lfl reports unauthorized access to IT environment on Nov. 27",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.051436Z",
+   "id": "576f2444b6cbf9d6",
+   "title": "Fitch revises outlook on New American Funding LLC’s US RMBS servicer to stable: affirms ratings",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.105208Z",
+   "id": "da16fd5c433c5a9e",
+   "title": "Mercor CEO: We’re ending sales to China this month",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.143848Z",
+   "id": "6ec0bf7dcdc2e7f2",
+   "title": "US Senators probe 'favored' SpaceX treatment in broadband program. $SPCX",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.173623Z",
+   "id": "26aa2a2051ad4a34",
+   "title": "Friday FX Options Expiries",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.176517Z",
+   "id": "433ee0ce094bebbe",
+   "title": "Trump concludes remarks",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.177313Z",
+   "id": "03538f01f19aadfb",
+   "title": "US money-market fund assets fall to $8.07 trillion at ICI.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.180219Z",
+   "id": "e4fd30502c4a6e15",
+   "title": "Moolenaar writes to Scale AI, Surge AI, Mercor and AfterQuery",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.184182Z",
+   "id": "0600fcb069a2cc82",
+   "title": "Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.184965Z",
+   "id": "64fc093599f585d4",
+   "title": "Israeli PM Eisenkot meets with CENTCOM Commander Cooper.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.201427Z",
+   "id": "d43a1694716491e2",
+   "title": "Trump: Lutnick defended himself very well.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.202221Z",
+   "id": "e824f75abe49c3f2",
+   "title": "Brent crude futures settle at $89.66/bbl, up $3.48, 4.04%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.204266Z",
+   "id": "582f3b87d8ffac73",
+   "title": "WATCH LIVE: Trump Speaks",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.205167Z",
+   "id": "f8a51335451ab3e5",
+   "title": "Claude: Launches enterprise frontier safeguards with zero data retention in beta.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.206194Z",
+   "id": "e24cbef12ee8d7f8",
+   "title": "Claude: Companies building products on Claude can now offer their eligible customers zero data retention",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.213528Z",
+   "id": "9686342e746bb49d",
+   "title": "NYMEX Nat Gas January futures settle at $3.6070/MMBTU.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.214332Z",
+   "id": "19d117e7228115e3",
+   "title": "NYMEX diesel January futures settle at $3.3443 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.215188Z",
+   "id": "205717c01128a325",
+   "title": "NYMEX gasoline January futures settle at $2.4621 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.216052Z",
+   "id": "841ab2ae183af344",
+   "title": "NYMEX WTI crude futures settle at $81.51 a barrel, up $3.17, 4.05%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.255136Z",
+   "id": "b9151a6f7b6bf66a",
+   "title": "Fitch Ratings: North American private credit conditions weaken modestly in Q3 2026",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.262472Z",
+   "id": "011d95281012b924",
+   "title": "Iran claims vessel hit mine, caught fire in Eastern Hormuz - IRNA",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.267010Z",
+   "id": "7015c211d1c65efa",
+   "title": "Anthropic: Live translation available in beta on iPhone & Android for Pro, Max, Ultra plans $ANT",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.268211Z",
+   "id": "7626f8355d41a918",
+   "title": "Anthropic: Launching Quick Write in beta in the Claude desktop app; available on Free, Pro, Max & Ultra plans, not yet on Team or Enterprise $ANT",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.287187Z",
+   "id": "3c59ef37533374f6",
+   "title": "US State Department takes some systems offline following 'potential security incident' - Internal Memo.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.292560Z",
+   "id": "06cb185aec5e11dd",
+   "title": "US Commerce Secretary Lutnick hearing is over.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.293375Z",
+   "id": "97ce0f7945fa194a",
+   "title": "US AG Blanche: Not aware of any immediate Alice Huang charges.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.294205Z",
+   "id": "2e382d9e9252a0a9",
+   "title": "US Senator Tim Scott: Will propose codifying the affiliates rule.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.312023Z",
+   "id": "4f6fed2a9abeda05",
+   "title": "UK's PM Burnham: Have developed good personal relations with Trump.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.312977Z",
+   "id": "51866c2007c8a0db",
+   "title": "US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.316585Z",
+   "id": "2c3371728842d7d4",
+   "title": "Israeli FM Lapid visited Abu Dhabi, met with Emirati FM - Axios.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.317440Z",
+   "id": "ce85a6d6ccfb437b",
+   "title": "Fitch Ratings: Rising AI use could pressure European banks' deposit costs",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.323697Z",
+   "id": "df2e4a22c060f929",
+   "title": "UK's PM Burnham: The UK state is quite bloated at the national level.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.335533Z",
+   "id": "a56705cd496c894c",
+   "title": "US Commerce Secretary Lutnick: Never asked staff to delay, narrow, or discontinue probe or enforcement action involving Megaspeed",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.339008Z",
+   "id": "b3d47b46ca75aa1c",
+   "title": "US 4-Week Bill Auction",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.339809Z",
+   "id": "724dfedf9a3b11fa",
+   "title": "Traders add to BoE rate bets; favor three 25bps hikes next year.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.340638Z",
+   "id": "b901c9c4b0bfd979",
+   "title": "US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.341474Z",
+   "id": "763d73d41bb87d37",
+   "title": "US 4-Week Bill Bid-to-Cover Actual 2.94 (Forecast -, Previous 2.920)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.344439Z",
+   "id": "e6451ddd779509c1",
+   "title": "UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in the UAE.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.524843Z",
+   "id": "ec9142739bbd2394",
+   "title": "加皇资本市场维持 耐克 ( NKE .US)持有评级，维持目标价40美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.524860Z",
+   "id": "e876e52ac266cddc",
+   "title": "Stocks to Watch: Micron, Nike, Progress Software",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.660294Z",
+   "id": "4212960d617adf17",
+   "title": "Play Connections: DealBook Edition",
+   "source": "New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.661322Z",
+   "id": "230288b5edf8d3b7",
+   "title": "Sign up for DealBook",
+   "source": "New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.717865Z",
+   "id": "ebde25a3229b1759",
+   "title": "Crazy 88 MMA’s Pairin Pamela Sullivan Wins Brown Belt Gold at 2026 IBJJF No-Gi World Championship",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.885127Z",
+   "id": "b85cb4684ad8ac71",
+   "title": "Sono Bello Introduces ArmEX, Expanding Its Body Contouring Portfolio",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.961461Z",
+   "id": "bcaa83f0f9f3c96e",
+   "title": "Kura Oncology to Present at the 45th Annual J.P. Morgan Healthcare Conference | KURA Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.963945Z",
+   "id": "111ddb7a4e25c9e7",
+   "title": "Kingsmen Completes Drone Airborne Magnetic and LiDAR Surveys Las Coloradas Project, Chihuahua, Mexico | KNGRF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:21.965209Z",
+   "id": "c7ebc8ca11459011",
+   "title": "FibroBiologics Announces Recent $1.9 Million Raise as Company Continues Momentum and Advancements Ahead of Interim Clinical Data Readout | FBLG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.034017Z",
+   "id": "4a61bcb390666eed",
+   "title": "Italy Summons Stellantis to Meet as Fiat-Maker’s Outlook Weakens",
+   "source": "Bloomberg.com",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.037450Z",
+   "id": "b3806c85bd15382e",
+   "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.072174Z",
+   "id": "0fc151b7e60ac7c6",
+   "title": "Ban on Chinese cars makes US auto market envy of the world",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.080150Z",
+   "id": "cca6a82564e9f3a0",
+   "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.093761Z",
+   "id": "d321dc44d6c488ea",
+   "title": "Musk's X cannot obtain info on Media Matters' donors, US appeals court rules",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.095474Z",
+   "id": "445fdc01e7a80841",
+   "title": "Endrick seeks Real Madrid exit as Mourinho praise fails to ease frustration",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.097314Z",
+   "id": "62838652f3da6d8d",
+   "title": "Two air traffic controllers who left work before New York crash not fired, union says",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.108799Z",
+   "id": "77f50488ec0e2357",
+   "title": "US Senate votes to override Trump's veto of Epstein bill",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:41:22.141909Z",
+   "id": "1ad4a103d37a89ac",
+   "title": "Rick Bowness steps away from Blue Jackets’ bench for third time with recurring health issues",
+   "source": "The New York Times",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
