@@ -1,31 +1,35 @@
 {
- "updated_utc": "2026-12-17T08:02:08.695023Z",
+ "updated_utc": "2026-12-17T08:06:23.781819Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
  },
  "counts": {
-  "fetched": 1239,
+  "fetched": 1629,
   "new": 3,
-  "candidates": 53,
+  "candidates": 56,
   "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "4b990f231066a63e",
+   "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+   "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+   "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-17T08:01:06Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "4200fc53709bebd7",
    "title": "ATRenew Opens Dubai Office and Operation Center at DAFZ, Expanding Its Global Distribution Network",
@@ -61,6 +65,23 @@
    "updated_article": false
   },
   {
+   "id": "0749f214b7b11e47",
+   "title": "Copper Quest Acquires Two Past Producing Gold-Silver Mines, Expanding Copper Quest's Flagship Gold Property to 4,987 Hectares | IMIMF Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/IMIMF/copper-quest-acquires-two-past-producing-gold-silver-mines-expanding-kmu1qb8vxptb.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-17T08:00:00Z",
+   "tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "674df1d120e2697b",
    "title": "SK 海力士已完成 20 万亿韩元的股票回购",
    "summary": "深潮 TechFlow 消息，12 月 17 日，据韩联社报道，SK 海力士已完成 20 万亿韩元的股票回购。",
@@ -73,6 +94,24 @@
     "financing"
    ],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "29a23a35ebf153ad",
+   "title": "日经指数大涨，因美光与苹果达成协议、美国芯片出口报告引发科技股反弹",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007636384?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T07:51:48Z",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -108,6 +147,24 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dbd557956e8ac23a",
+   "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-17T07:38:31Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -181,6 +238,23 @@
    "updated_article": false
   },
   {
+   "id": "a4dd1c15757d9abf",
+   "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-17T07:23:06Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "a97e0b2949a42fe6",
    "title": "China's MofCom: China, US to implement further trade truce.",
    "summary": "",
@@ -249,24 +323,6 @@
    "updated_article": false
   },
   {
-   "id": "dbd557956e8ac23a",
-   "title": "Imperial Brands rejects $36.74 billion takeover bid from Altria, Japan Tobacco",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRm9LRS1oR1paam1wNDZPRTNCWVFNdjJiamZvRTFWUHg0SmZjbzR2T1hzdEgwbjNKcTNsMGhhYjFlRndGVVZveWVCWU43d2pLRjhCNXN4ZzVvbGJwY2ltS3hkTDNEZVdSaU5ZZ3Q5LS1qX3dNNGI3YWRjRko3Ql9tYkR5S1hVU2s2dDFCYy1VUmJETFl6RUlycXBQUHBrZUd4SVlyaVhoc2Y4bjBoS21TUS03dm9OZDAtSV9OV2Z4NC1uWXl6U1BCem54dw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-17T07:15:34Z",
-   "tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5e21d64d2c93c10b",
    "title": "India Mine Toll Climbs to 33 as Rescuers Push Deeper Underground",
    "summary": "Rescuers have found the remains of 15 more miners trapped deep inside a coal pit in eastern India after a massive explosion on Sunday, in what already ranks as one of India’s worst such disasters in years.",
@@ -280,6 +336,23 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7526ce1dfe65de9d",
+   "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbzR6ZUszZXlRREphaTRxVzMtM0JYa29HQnVRR0ZCT0tBbWtmSU42TWNnWVNnb3Y4TXRLY0xKT2F0V2JfMDNDaW9TRXFsd0xnOWpyaTRNQUpYbzlXOXFIcDJFczRQRW1Ndm1QWXNJbUd6c241NlRhRUdtQnhJUTJpUEhJbTY?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-17T07:11:47Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1695,7 +1768,7 @@
   },
   {
    "id": "757db9327e119bf6",
-   "title": "白宫《超级智能协议》拟扩容，特朗普称 亚马逊 、微软获准签署",
+   "title": "白宫《超级智能协议》拟扩容，特朗普称亚马逊、 微软 获准签署",
    "summary": "",
    "link": "https://news.futunn.com/post/1007615363?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2182,7 +2255,7 @@
   },
   {
    "id": "546328de0dff393a",
-   "title": "KeyBanc企业软件评级分化：赛富时遭降、 Adobe 获升，两者估值差距“过大”",
+   "title": "KeyBanc企业软件评级分化：赛富时遭降、Adobe获升，两者估值差距“过大”",
    "summary": "",
    "link": "https://news.futunn.com/post/1007617502?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2554,24 +2627,6 @@
    "published_utc": "2026-12-17T03:03:25Z",
    "tickers": [
     "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "英特尔反击 AMD X3D的大招！Nova Lake裸片首次曝光：28核心、144MB大缓存",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217110126a43f7393&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T02:59:35Z",
-   "tickers": [
-    "AMD",
-    "INTC"
    ],
    "cats": [],
    "score": 1,
@@ -3019,6 +3074,24 @@
    ],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车新总裁人选敲定，前特斯拉高管将上任",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217103252976708b1&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T02:18:41Z",
+   "tickers": [
+    "GM",
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4291,23 +4364,6 @@
    "updated_article": false
   },
   {
-   "id": "a4dd1c15757d9abf",
-   "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-17T00:15:25Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "8d26258b72642b56",
    "title": "First-in-Class ITGB4-Targeting ADC CS5006 Achieves Dual Milestones: First Patient Enrollment in Australia and IND Approval in China",
    "summary": "SUZHOU, China, Dec. 16, 2026 /PRNewswire/ -- CStone Pharmaceuticals (\"CStone,\" HKEX: 2616), an innovation-driven biopharmaceutical company focused on the research and development of therapies for oncology, immunology, inflammation, and other key disease areas, today announced that CS5006,...",
@@ -4321,23 +4377,6 @@
    ],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7526ce1dfe65de9d",
-   "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbzR6ZUszZXlRREphaTRxVzMtM0JYa29HQnVRR0ZCT0tBbWtmSU42TWNnWVNnb3Y4TXRLY0xKT2F0V2JfMDNDaW9TRXFsd0xnOWpyaTRNQUpYbzlXOXFIcDJFczRQRW1Ndm1QWXNJbUd6c241NlRhRUdtQnhJUTJpUEhJbTY?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-17T00:14:01Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -10230,505 +10269,9 @@
    "score": 2,
    "link_is_redirect": false,
    "sec_filing": false
-  },
-  {
-   "id": "f2543c49e4540cc6",
-   "title": "Vail Resorts Board Says It’s Reviewing Shareholder Vote Results",
-   "summary": "Bloomberg’s Mengqi Sun joins Dani Burger on “Bloomberg Deals.” Vail Resorts’ board of directors said it’s reviewing initial election results showing the company had fended off a challenge to the current board by activist investor Oasis Management because that tally didn’t include the votes of a large shareholder. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/vail-resorts-board-reviews-shareholder-vote-results-video",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:06:01Z",
-   "tickers": [],
-   "cats": [
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "04affbce65c95358",
-   "title": "Karim Mansour s'apprête à rejoindre BD en tant que vice-président exécutif et président pour l'Europe",
-   "summary": "FRANKLIN LAKES, N.J., 16 décembre 2026 /PRNewswire/ -- BD (Becton, Dickinson and Company) (NYSE : BDX), une entreprise mondiale de premier plan dans le domaine des technologies médicales, a annoncé aujourd'hui la nomination de Karim Mansour au poste de vice-président exécutif et de...",
-   "link": "https://www.prnewswire.com/news-releases/karim-mansour-sapprete-a-rejoindre-bd-en-tant-que-vice-president-executif-et-president-pour-leurope-302969797.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:06:00Z",
-   "tickers": [
-    "BDX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d83101ff2cf6def5",
-   "title": "Riassunto: vVARDIS raggiunge l'importante traguardo dei 5 milioni di denti trattati con Curodont® negli USA, mentre sono oltre 30.000 gli studi dentistici negli USA che hanno acquistato il prodotto",
-   "summary": "ZUG, Svizzera--(BUSINESS WIRE)--vVARDIS (NYSE: VVVV), una società svizzera sanitaria attiva nel settore delle tecnologie mediche dentali, ha annunciato oggi di aver raggiunto un importante nuovo traguardo nella crescita del suo prodotto senza trapanatura negli USA, Curodont® Repair Fluoride Plus. Oltre 5 milioni di denti negli USA sono stati trattati con Curodont®, in aumento rispetto ai 3,5 milioni di denti registrati a giugno 2026, mentre il numero di studi dentistici negli USA che hanno acqu",
-   "link": "http://www.businesswire.com/news/home/20261216198581/it/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:06:00Z",
-   "tickers": [
-    "VVVV"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "08e964047538f1ef",
-   "title": "Samenvatting: vVARDIS bereikt een belangrijke mijlpaal: meer dan 5 miljoen tanden behandeld met Curodont® in de V.S. nu het aantal Amerikaanse tandartspraktijken die het product hebben gekocht de piek van 30.000 overschrijdt",
-   "summary": "ZUG, Zwitserland--(BUSINESS WIRE)--vVARDIS (NYSE: VVVV), een Zwitsers gezondheidszorgbedrijf in de tandheelkundige medtechsector, maakte vandaag belangrijke nieuwe mijlpalen bekend in de groei van Curodont® Repair Fluoride Plus, het product zonder boren dat het bedrijf in de V.S. op de markt brengt. In de V.S. zijn nu meer dan 5 miljoen tanden met Curodont® behandeld, een stijging ten opzichte van 3,5 miljoen tanden in juni 2026. Het aantal tandartspraktijken in de V.S. die Curodont® hebben gek",
-   "link": "http://www.businesswire.com/news/home/20261216349355/nl/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:06:00Z",
-   "tickers": [
-    "VVVV"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7dbb7c790b316abd",
-   "title": "Apple Vision Pro vanishes from 99% of U.S. Apple Retail Stores amid anemic demand",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd3pJbjQ4cFN3WkoteFVuOEk2OXZvcW9neEhacVpZNmk2ZEZFY2JDRWduQTdYUUMtNi1MY09XWF8zZ2wySDVJT2E5U2R3VjVJOGdUaGx6MmtZeG1aYUEwSGFDSjEzWGN1cmc4alFfNEhleTNWU2ZPQ0FLYmRUTktpbjhzWEZFSTVvcEg4NW9uQkdZdkVWV1k4ZFgwWmlHM3VsYmNUa0EzZEo4cFA5YWo4b1BQN1lLYVHSAbwBQVVfeXFMTmQ0V0Fza1RvRzhFcVBQU0J1MUpxc1UyWm1BbkZldjZ3aVZZVExUZktaWEJsQXlmbVh0UDUyQ19zMjhLQlk0UjFtSkJJaXdoX1lJMTlnRnMyaXVBTUwyNS11OEVMa3RKTzBpc0lSRjZfT1hJeWRSNjF4MUM0WFFNX0d3bmtWMGU4VnQwbkRLNGo1b3pQWTFBOU9BeUlPaHdSME1WV0JEZm5wQkx0N21FVXpuYmp2bVRYcVcyak0?oc=5",
-   "source": "MacDailyNews",
-   "tier": null,
-   "published_utc": "2026-12-16T20:05:40Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "6fa857586b559556",
-   "title": "别管盈利超预期了： 甲骨文 债券仍在发出9%的警告信号",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007581768?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T20:05:13Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f52500aff9ffb589",
-   "title": "vVARDIS franchit un cap important : plus de cinq millions de dents traitées avec le Curodont® aux États-Unis, tandis que le nombre de cabinets dentaires américains ayant acheté le produit dépasse les 30 000 unités",
-   "summary": "ZOUG, Suisse--(BUSINESS WIRE)--vVARDIS (NYSE : VVVV), société suisse de santé du secteur des technologies médicales dentaires, annonce aujourd’hui de nouveaux jalons importants dans la croissance de son produit sans fraisage aux États-Unis, le Curodont® Repair Fluoride Plus. Plus de cinq millions de dents ont désormais été traitées avec le Curodont® aux États-Unis, contre 3,5 millions en juin 2026, tandis que le nombre de cabinets dentaires américains ayant acheté le Curodont® depuis son lancem",
-   "link": "http://www.businesswire.com/news/home/20261216068207/fr/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:05:00Z",
-   "tickers": [
-    "VVVV"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7766f910577b763f",
-   "title": "vVARDIS erreicht bedeutenden Meilenstein: Mehr als 5 Millionen Zähne wurden in den USA mit Curodont® behandelt, während die Zahl der US-Zahnarztpraxen, die das Produkt erworben haben, die Marke von 30.000 überschritten hat",
-   "summary": "ZUG, Schweiz--(BUSINESS WIRE)--vVARDIS (NYSE: VVVV), ein Schweizer Gesundheitsunternehmen im Bereich der dentalen Medizintechnik, gab heute bedeutende neue Meilensteine beim Wachstum seines bohrfreien Produkts in den USA, Curodont® Repair Fluoride Plus, bekannt. Mehr als 5 Millionen Zähne in den USA wurden inzwischen mit Curodont® behandelt, gegenüber 3,5 Millionen Zähnen im Juni 2026, während die Zahl der US-Zahnarztpraxen, die Curodont® sseit seiner Markteinführung in den USA 2024 erworben ha",
-   "link": "http://www.businesswire.com/news/home/20261216542980/de/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:05:00Z",
-   "tickers": [
-    "VVVV"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1b7512061930c3ac",
-   "title": "Resumen: vVARDIS alcanza un logro significativo al tratar más de 5 millones de dientes con Curodont® en EE. UU., mientras que el número de clínicas dentales estadounidenses que han adquirido el producto supera las 30 000",
-   "summary": "ZUG, Suiza--(BUSINESS WIRE)--vVARDIS (NYSE: VVVV), una empresa suiza del sector sanitario especializada en tecnología médica dental, ha anunciado hoy nuevos hitos significativos en el crecimiento de su producto sin taladro en EE. UU., Curodont® Repair Fluoride Plus. Ya se han tratado más de 5 millones de dientes en EE. UU. con Curodont®, frente a los 3,5 millones de dientes registrados en junio de 2026, mientras que el número de clínicas dentales estadounidenses que han adquirido Curodont® desd",
-   "link": "http://www.businesswire.com/news/home/20261216928573/es/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:05:00Z",
-   "tickers": [
-    "VVVV"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "bbf1e4c692d308af",
-   "title": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzJmSEc0amZ3Q0RwMlN3QnJoZmpJb2g4cnUxZGhVZTdRNGgwMGR6eGJOZ1Q4YWZ3QkY3ZkMtZjdsejIybVJuam5ZNGhYcGpHN1hJVkRFb1UxTE1uNHVuMkZzVU9DM3FlSWxQczNoMFM2YW5hYlhKZzZYcUp2SnlKaWduRExZOVR4eVJ2RUZWZVRpZkEtSDc1T1lKeFhmbzRWM1JMOFRLX0tpT1otbDJGdXVNUzdZZmxsOFNkd0doTy1KbnM?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:03:01Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "de97734f42d5d1f2",
-   "title": "BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm",
-   "summary": "Glencore Plc, Canada’s Alimentation Couche-Tard Inc., Brazil’s J&F, Grupo Votorantim and funds from the private equity asset management unit from BTG Pactual are potential bidders looking at Raizen SA’s fuel distribution business, according to a person familiar with the matter, as the sugar and ethanol producer prepares to kick off a sale process.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/btg-j-f-among-bidders-looking-at-raizen-s-8-billion-fuel-arm",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:02:42Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f4e065b575a29035",
-   "title": "BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmJLekdXTXhFMXVOS052VTg4dkg1dlJZemxSMFhndWN5SElfblZYeTRLSk8yTjJJTDZXS0hsMzNMNVI0MjRuUG5FSG1lYmEtWFRRektCRll0Y1BQaVI0cUozT21VZmluSW5RX3F6Y3NabFd3aWdXNC1KLWpfR1pjT0JBbzlnamtUeHdpUHRHTzlUenVIRW0xQ2lCVWd6ZDBQS19oWGMwQ3ZEblRHYUZ3Vg?oc=5",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:02:42Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b61f68a4ff709acb",
-   "title": "$RIVN $TSLA EXCLUSIVE: PUSH TO RESTORE $3,500 EV TAX CREDITS ACROSS 8–10 ADDITIONAL U.S. STATES IN 2027, INCLUDING MICHIGAN AND POTENTIALLY TEXAS — THE INFORMATION",
-   "summary": "$RIVN $TSLA EXCLUSIVE: PUSH TO RESTORE $3,500 EV TAX CREDITS ACROSS 8–10 ADDITIONAL U.S. STATES IN 2027, INCLUDING MICHIGAN AND POTENTIALLY TEXAS — THE INFORMATION",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2133291655105229241#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-16T20:02:19Z",
-   "tickers": [
-    "RIVN",
-    "TSLA"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T03:21:27.402295Z",
-   "id": "e83427b535dcbe89",
-   "title": "Kelly Oubre Jr. pours in 33 as Pacers knock off Warriors",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:31.471665Z",
-   "id": "344dcff45827c663",
-   "title": "Thailand’s Stocks on Brink of Fourth Year of Foreign Outflows",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.025602Z",
-   "id": "58a906a8263b10d6",
-   "title": "Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.195517Z",
-   "id": "1fe211e2336c90fa",
-   "title": "Lahontan Gold Confirms Filing of Santa Fe Preliminary Economic Assessment & Technical Report | LGCXF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.273632Z",
-   "id": "64bbac154fe76af2",
-   "title": "OpenAI硬件预期发酵！消费电子板块走强，国光电器8天4板",
-   "source": "证券之星",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.299010Z",
-   "id": "c949bfc91f692ff9",
-   "title": "RH Investigation Notice: RH Investigated for Securities Violations After Consumer Demand Issues Lead to 23% Stock Drop – Investors Urged to Contact BFA Law",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.316745Z",
-   "id": "00d5fb0076648690",
-   "title": "Canada's Porter Airlines reaches tentative deal with pilots after strike notice",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.318860Z",
-   "id": "e68694177744dc04",
-   "title": "South Korean President Lee's approval rating falls below 30% in three polls",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.343465Z",
-   "id": "7f9ff48c0c08c8bf",
-   "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:31:32.393816Z",
-   "id": "d12ad5320d1372b4",
-   "title": "黄仁勋身家腰斩，净资产缩水至 1000 亿美元",
-   "source": "TechFlow",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-17T03:36:23.234120Z",
-   "id": "7079e1b1cd02c7ab",
-   "title": "PAG Bids for Chinese Developer Agile’s Property Management Arm",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:23.322323Z",
-   "id": "ef620d11c1469d5f",
-   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:23.363161Z",
-   "id": "6d96d02f94bab41b",
-   "title": "Hang Seng Index expected to hit up to 27,000 points by end of 2027: survey",
-   "source": "SCMP",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:23.388805Z",
-   "id": "f8bb26674480a2cb",
-   "title": "Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this te",
-   "source": "TRUMP-TS",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:24.354068Z",
-   "id": "02b722e37e6b759d",
-   "title": "Newsroom",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:24.390235Z",
-   "id": "e2d27a0f6daa523a",
-   "title": "James Harden throws down first dunk of season as Cavs crunch Magic",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:24.394160Z",
-   "id": "500fdd9a36fa5e5d",
-   "title": "Jayson Tatum pours in 36, lifts Celtics to 14th straight win over Wizards",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:24.413574Z",
-   "id": "5742073fd480297b",
-   "title": "USD-JPY could be in low-150s in the next 18 months: Standard Chartered",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:36:24.416794Z",
-   "id": "03419eba492d429c",
-   "title": "Japan to see more non-AI earnings growth, banks to recover as BOJ normalizes policy: SocGen",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.262491Z",
-   "id": "6a404db20922f53f",
-   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.373499Z",
-   "id": "8de1d425393f0dd7",
-   "title": "Texas Grid Plans to Delay Data Center Reviews Until April",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.374857Z",
-   "id": "7e8176877cbcec76",
-   "title": "Anthropic 将帮助 TeraWulf 支付数据中心债券利息",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.376373Z",
-   "id": "fbea3179ef5de862",
-   "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.377376Z",
-   "id": "f517d8ab7ac46724",
-   "title": "EU's Costa: next EU leaders meeting to debate 7-year budget set for January 21",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.383863Z",
-   "id": "457ea0c0c5eeac47",
-   "title": "Accused fraudster used as conduit to Iran met with Vance and Bessent",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.385903Z",
-   "id": "7a07d683b5c23f92",
-   "title": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.387296Z",
-   "id": "27820ff1858a70bf",
-   "title": "Latest Oil Market News and Analysis for Dec. 17",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:41:24.790391Z",
-   "id": "918c033607eda4b5",
-   "title": "TD Cowen维持 联合健康 ( UNH .US)买入评级，维持目标价455美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T03:41:24.945419Z",
    "id": "aa33be91ef618cb5",
@@ -18464,6 +18007,286 @@
    "tickers": [
     "RERE"
    ]
+  },
+  {
+   "utc": "2026-12-17T08:06:23.831476Z",
+   "id": "10748d8e01d77749",
+   "title": "Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:23.835058Z",
+   "id": "c5e91451bb02ce91",
+   "title": "Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.017036Z",
+   "id": "1c0006cfb577f57d",
+   "title": "‘My Blood Pressure Really Spiked’: Taiwan’s Tough Stock Rescue",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.357361Z",
+   "id": "21607b81773fdf68",
+   "title": "江盐集团(601065.SH)：聘任法务总监李仕文为公司董事会秘书",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.593059Z",
+   "id": "1a4fc9d1e1470b19",
+   "title": "Vivici ouvre la voie à plus de 5 000 tonnes par an de protéines Vivitein™ grâce à un partenariat de fabrication de dix ans avec Symbiotec",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.596316Z",
+   "id": "87d1b66b47ea7fcb",
+   "title": "Vivici asegura el camino hacia más de 5.000 toneladas anuales de proteínas Vivitein™ con una alianza de producción a 10 años con Symbiotec",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.604511Z",
+   "id": "ec04290acd74f677",
+   "title": "VESTIS TEAMSTERS LAUNCH STRIKE",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.610301Z",
+   "id": "9d06b9a804578c1b",
+   "title": "Vivici secures path to over 5,000 tonnes a year of Vivitein™ proteins in 10-year manufacturing partnership with Symbiotec",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.613426Z",
+   "id": "1858e7cfbe330bd3",
+   "title": "Vivici secures path to over 5,000 tonnes a year of Vivitein™ proteins in 10-year manufacturing partnership with Symbiotec",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.958044Z",
+   "id": "2d29e346d68f7fde",
+   "title": "Texas Pipeline Raises $300 Million in Private Debt for Expansion",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.968163Z",
+   "id": "d013c35c10c150ee",
+   "title": "Cybercriminals Took an N.J. Town for $3.3 Million. Now Taxpayers Are on the Hook.",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.987343Z",
+   "id": "22264eeb8ad45348",
+   "title": "Listed Company Expands Beyond Original Industry into 3 Billion Yuan Monkey Breeding Business",
+   "source": "36Kr",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.990862Z",
+   "id": "639a3009a6de510d",
+   "title": "Restaurant Brands International CEO sells $2.27M in shares By Investing.com",
+   "source": "Investing.com Canada",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:24.998709Z",
+   "id": "99c2790f136218df",
+   "title": "Indian rupee slips as corporate dollar bids rise alongside oil, dollar",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.002008Z",
+   "id": "567dd45cc7359e9a",
+   "title": "More than 20 injured as Russian strikes batter southeastern Ukraine",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.004009Z",
+   "id": "0b7250e3ab3f0615",
+   "title": "India coal mine blast toll rises to 33, dozens trapped",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.015094Z",
+   "id": "3158a2690376d9ec",
+   "title": "Corgi China 2X Daily ETF (CCPX.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.019394Z",
+   "id": "0ba42fcfc4d24c8e",
+   "title": "UK's Bunzl forecasts moderate 2027 revenue growth as uncertainty persists",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.026761Z",
+   "id": "c990c45a5a1d2395",
+   "title": "Malaysia PM says bid to topple government 'on hold'",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.035288Z",
+   "id": "b82334e019eb702e",
+   "title": "Top 25 roundup: No. 2 Texas tops Memphis to remain undefeated",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.040645Z",
+   "id": "4cb4dbf6d9500b66",
+   "title": "ゼレンスキー氏、贈られた子犬との思い出に涙 「靴をかじる」と笑顔も",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.046223Z",
+   "id": "6a64f2a597fdf9a3",
+   "title": "ATRenew Opens Dubai Office and Operation Center at DAFZ, Expanding Its Global Distribution Network",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.049890Z",
+   "id": "ac74a704d38ac0e9",
+   "title": "Lyko Group AB (publ) changes Certified Adviser to Svensk Kapitalmarknadsgranskning AB – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.073152Z",
+   "id": "91e7579928ae8d64",
+   "title": "Janus Henderson EUR AAA CLO Active Core UCITS ETF - Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.083136Z",
+   "id": "553e8b87a98f8cb8",
+   "title": "Lyko Group AB (publ) byter Certified Adviser till Svensk Kapitalmarknadsgranskning AB – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.104026Z",
+   "id": "0cfa78f673e39e41",
+   "title": "Wolters Kluwer appoints Kevin Cohn to lead Libra by Wolters Kluwer – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.112292Z",
+   "id": "c8e49e0faae7e4f4",
+   "title": "ExxonMobil Reaches Final Investment Decision on Papua LNG – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:06:25.132803Z",
+   "id": "697d71dd21a45ae3",
+   "title": "Louisiana Tech Bulldogs vs Memphis Tigers Box Score - January 02, 2027 - The Athletic",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
