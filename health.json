@@ -35,8 +35,8 @@
   "alerted": "2026-11-27T04:10:48.987202Z"
  },
  "gn-kuo-en": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-kuo-zh": {
   "fails": 0,
@@ -51,8 +51,8 @@
   "error": null
  },
  "gn-wires": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "fails": 0,
+  "error": null
  },
  "gn-short": {
   "fails": 0,
@@ -95,7 +95,7 @@
   "error": null
  },
  "bw-wire": {
-  "fails": 124,
+  "fails": 125,
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  "gnw-wire": {
