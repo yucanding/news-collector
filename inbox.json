@@ -1,16 +1,15 @@
 {
- "updated_utc": "2026-12-17T09:01:23.804072Z",
+ "updated_utc": "2026-12-17T09:06:24.300804Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
  },
  "counts": {
   "fetched": 1619,
-  "new": 8,
-  "candidates": 55,
-  "judged": 1,
+  "new": 4,
+  "candidates": 51,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
@@ -28,6 +27,57 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a92bfdd8c660941b",
+   "title": "European Firms Seek Business Value from Google Cloud AI | III Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/III/european-firms-seek-business-value-from-google-cloud-e9l089djxhji.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-17T09:00:00Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6abe224ebedb4b8d",
+   "title": "Share Buyback Transaction Details December 10 – December 16, 2026 | WTKWY Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/WTKWY/share-buyback-transaction-details-december-10-december-16-m1d1gw89i24j.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-17T09:00:00Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4363afc290b29ba4",
+   "title": "European Firms Seek Business Value from Google Cloud AI – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSVdwQVhTcGdkVDU4bC1uWHVjbTdPeFJhd0JjU255NDhNYnFBVFF6Y3ZlMzJBUTJZY2k2b2RIN3hfQ3pHbjdrRWVKSVpVY2NuWVhHLVJyWEJRbUNJSldtZFF0VmotcnUwNS1LeE83QkJ0WnZvd1VGU0NtSnJRcldnVXZCQVNFVzI4dWRTRDVzOUZnckVSTW5FWXFVNmcxTGdER0o4XzZ3?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-17T09:00:00Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -633,6 +683,23 @@
    "updated_article": false
   },
   {
+   "id": "a5392dfba99691db",
+   "title": "East West Bancorp Announces Completion of 2025 Share Repurchase Program and Authorization of New $500 Million Share Repurchase Program",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTW1BOG12S3FJdkRJblhSWTRXbHVrSDJrTER1dU9JeHUwbi1zdGMxamNlc2JDV2N3TUpnR05GRThJQ005V211czd3SFB6WUlRbTAtVm0tclNoc2VCN3AtTk5pcjJsejNzc2d3ZmhZUFVFRTh4aXdNTFNpYXo1blRENXVBN1Q2Ym5WZXdVX3dBUWpGS1V6TWlUOW5fMEQxY3A5d2ROcjluaVZoaWZVV0I0NUQtTHRMWk45?oc=5",
+   "source": "TMCnet",
+   "tier": null,
+   "published_utc": "2026-12-17T07:25:28Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "dc1ad1a98353968b",
    "title": "Royal Bank of Canada voltooit de overname van Yarra Capital Management",
    "summary": "De overname vergroot de aanwezigheid van RBC Global Asset Management in Australië en de regio Azië-Pacific TORONTO, 17 december 2026 /PRNewswire/ -- Royal Bank of Canada (RBC) (TSX:RY) (NYSE:RY) heeft vandaag bekendgemaakt dat het de overname heeft afgerond van Yarra Capital Management...",
@@ -787,7 +854,7 @@
   },
   {
    "id": "d1fc2f3c7ddb5d6e",
-   "title": "Imperial Rejects £29 Billion Bid From Altria, Japan Tobacco",
+   "title": "Imperial Rejects Third Bid From Altria, Japan Tobacco",
    "summary": "Imperial Brands Plc rejected a third takeover approach worth £28.8 billion ($36.8 billion) from Altria Group Inc. and Japan Tobacco Inc., saying it undervalued the business but signaled it was open to a deal.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-17/imperial-brands-rejects-takeover-bid-from-altria-japan-tobacco",
    "source": "BBG",
@@ -2718,7 +2785,7 @@
   },
   {
    "id": "546328de0dff393a",
-   "title": "KeyBanc企业软件评级分化：赛富时遭降、 Adobe 获升，两者估值差距“过大”",
+   "title": "KeyBanc企业软件评级分化：赛富时遭降、Adobe获升，两者估值差距“过大”",
    "summary": "",
    "link": "https://news.futunn.com/post/1007617502?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3090,24 +3157,6 @@
    "published_utc": "2026-12-17T03:03:25Z",
    "tickers": [
     "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "英特尔反击 AMD X3D的大招！Nova Lake裸片首次曝光：28核心、144MB大缓存",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217110126a43f7393&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T02:59:35Z",
-   "tickers": [
-    "AMD",
-    "INTC"
    ],
    "cats": [],
    "score": 1,
@@ -3555,6 +3604,24 @@
    ],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车新总裁人选敲定，前特斯拉高管将上任",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217103252976708b1&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T02:18:41Z",
+   "tickers": [
+    "GM",
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -8927,814 +8994,9 @@
    "score": -1,
    "link_is_redirect": false,
    "sec_filing": false
-  },
-  {
-   "id": "20b62b47b67b4542",
-   "title": "Trump: China's Xi and I discussed AI guardrails during Tuesday night dinner - Interview",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897547/Trump-Chinas-Xi-and-I-discussed-AI-guardrails-during-Tuesday-night-dinner---Interview.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T21:06:22Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1414937b0d96c7f0",
-   "title": "Trump: China's Xi and I discussed AI guardrails during Tuesday night dinner - Interview",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897547/Trump-Chinas-Xi-and-I-discussed-AI-guardrails-during-Tuesday-night-dinner---Interview.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T21:06:22Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e1168f49999cfbf9",
-   "title": "Meta 明年1月起为员工设定每月AI Token预算，以控制内部AI成本",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1007584674?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T21:06:04Z",
-   "tickers": [
-    "META"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e57b8dc6da1e2f18",
-   "title": "Allison Completes Partial Redemption of 4.750% Senior Notes due 2027",
-   "summary": "INDIANAPOLIS, Dec. 16, 2026 /PRNewswire/ -- Allison Transmission Holdings, Inc. (NYSE: ALSN) (\"Allison\" or the \"Company\") announced the completion of its partial redemption of $150 million aggregate principal amount of its 4.750% Senior Notes due 2027 (the \"notes\") on December 15, 2026...",
-   "link": "https://www.prnewswire.com/news-releases/allison-completes-partial-redemption-of-4-750-senior-notes-due-2027--302969487.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "ALSN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2a030342b7516f77",
-   "title": "AAR to announce second quarter fiscal year 2027 results on January 6, 2027",
-   "summary": "WOOD DALE, Ill., Dec. 16, 2026 /PRNewswire/ -- AAR CORP. (NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it will release financial results for its second quarter of fiscal year 2027, ended November 30, 2026, after the close...",
-   "link": "https://www.prnewswire.com/news-releases/aar-to-announce-second-quarter-fiscal-year-2027-results-on-january-6-2027-302968316.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "AIR"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4ba7b4f33e2f7721",
-   "title": "Happen, Inc. Appoints Jag Duggal to Board of Directors",
-   "summary": "Duggal Brings Product Leadership Expertise from Nubank, Meta, and Google SAN FRANCISCO, Dec. 16, 2026 /PRNewswire/ -- Happen, Inc. (Nasdaq: HAPN), parent company of Happen Bank, a digital bank built for the Motivated Middle, today announced that Jag Duggal has been appointed to its Board...",
-   "link": "https://www.prnewswire.com/news-releases/happen-inc-appoints-jag-duggal-to-board-of-directors-302969827.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "GOOGL",
-    "HAPN",
-    "META"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bf07ad033e9996d2",
-   "title": "ICF Achieves Select Partner Status in Anthropic's Claude Partner Network",
-   "summary": "Will Use Claude to Advance Deployment of Responsible AI at Scale for Mission-Critical Applications RESTON, Va., Dec. 16, 2026 /PRNewswire/ -- ICF (NASDAQ: ICFI), a leading global solutions and technology provider, today announced it is a Select Partner in the Claude Partner Network...",
-   "link": "https://www.prnewswire.com/news-releases/icf-achieves-select-partner-status-in-anthropics-claude-partner-network-302969497.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "ICFI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "ce57d771fc9720bb",
-   "title": "The Andersons, Inc. Completes Acquisition of Harvestone Low Carbon Partners",
-   "summary": "Expands Renewables platform and enhances access to Canadian low-carbon ethanol markets; expected to be immediately accretive to EPS and cash flows MAUMEE, Ohio, Dec. 16, 2026 /PRNewswire/ -- The Andersons, Inc. (NASDAQ: ANDE) today announced that it has successfully completed its...",
-   "link": "https://www.prnewswire.com/news-releases/the-andersons-inc-completes-acquisition-of-harvestone-low-carbon-partners-302969813.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "ANDE"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4249b9787a363c82",
-   "title": "The Andersons, Inc. Completes Acquisition of Harvestone Low Carbon Partners | ANDE Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/ANDE/the-andersons-inc-completes-acquisition-of-harvestone-low-carbon-ww68rsfs3jw1.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d9eebe3cbffdf205",
-   "title": "Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersodetug in Tumor Hyperinsulinism | RZLT Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/RZLT/rezolute-announces-positive-results-for-the-fully-analyzed-primary-9pqa5f9ygcss.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4a94aa4e38e8ff4f",
-   "title": "Trump Media & Technology Group and TAE Technologies Close Merger | DJT Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/DJT/trump-media-technology-group-and-tae-technologies-close-ogejaezvoxwu.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "78de2c40e8e85bff",
-   "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc. | JUSH Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/JUSH/james-cacioppo-acquires-additional-securities-of-jushi-holdings-gz8qccl0ygr4.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2a5ff15934ced484",
-   "title": "Dyne Therapeutics Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
-   "summary": "WALTHAM, Mass., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Dyne Therapeutics, Inc. (Nasdaq: DYN), a clinical-stage company focused on delivering functional improvement for people living with genetically driven neuromuscular diseases, today announced that it has granted inducement equity awards to 17 newly hired employees. The awards were made as an inducement material to the newly hired employees’ acceptance of employment with Dyne in accordance with Nasdaq Listing Rule 5635(c)(4).",
-   "link": "https://www.globenewswire.com/news-release/2026/12/16/3423118/0/en/dyne-therapeutics-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "DYN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "14209f89fadd0d68",
-   "title": "James Cacioppo Acquires Additional Securities of Jushi Holdings Inc.",
-   "summary": "BOCA RATON, Fla., Dec. 16, 2026 (GLOBE NEWSWIRE) -- James Cacioppo, Chief Executive Officer, Chairman, and Founder of Jushi Holdings Inc. (the \" Company \"), announced today that, on December 16, 2026, he acquired 23,809,524 units of the Company (the \" Units \") for a price of US$0.42 per Unit and an aggregate purchase price of US$10,000,000 pursuant to a registered direct offering by the Company (the \" Offering \"). Each Unit consists of one share of common stock of the Company (\" Common Stock \") and one-half of one warrant to purchase Common Stock (each whole warrant, a \" Warrant \"). Each Warrant has an exercise price of US$0.65 per share and is immediately exercisable and expires on December 16, 2031.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/16/3423120/0/en/james-cacioppo-acquires-additional-securities-of-jushi-holdings-inc.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9b378db4d6433f3d",
-   "title": "Mineralys Therapeutics Reports Inducement Awards Under Nasdaq Listing Rule 5635(c)(4)",
-   "summary": "RADNOR, Pa., Dec. 16, 2026 (GLOBE NEWSWIRE) -- Mineralys Therapeutics, Inc. (Nasdaq: MLYS), a biopharmaceutical company focused on developing medicines to target hypertension and aldosterone-related adverse outcomes in comorbid conditions such as chronic kidney disease, obstructive sleep apnea and other diseases driven by dysregulated aldosterone, announced today that, on December 14, 2026, the Compensation Committee of Mineralys’ Board of Directors granted an inducement stock option award covering 14,880 shares and an inducement restricted stock unit award covering 11,160 shares of Mineralys common stock to a new non-executive employee.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/16/3423122/0/en/mineralys-therapeutics-reports-inducement-awards-under-nasdaq-listing-rule-5635-c-4.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "MLYS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fb88360e7275683d",
-   "title": "Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersodetug in Tumor Hyperinsulinism",
-   "summary": "14 of 16 participants met the responder criterion and primary efficacy endpoint achieved (88% [95% CI 62-98%]; p",
-   "link": "https://www.globenewswire.com/news-release/2026/12/16/3423123/0/en/rezolute-announces-positive-results-for-the-fully-analyzed-primary-efficacy-endpoint-from-its-completed-phase-3-uplift-study-of-ersodetug-in-tumor-hyperinsulinism.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "21ddf78ad227637c",
-   "title": "Trump Media & Technology Group and TAE Technologies Close Merger",
-   "summary": "Trump Media & Technology Group and TAE Technologies Close Merger",
-   "link": "https://www.globenewswire.com/news-release/2026/12/16/3423128/0/en/trump-media-technology-group-and-tae-technologies-close-merger.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b3fdecf8507b535c",
-   "title": "MillerKnoll, Inc. Reports Second Quarter Fiscal 2027 Results",
-   "summary": "ZEELAND, Mich., Dec. 16, 2026 /PRNewswire/ -- MillerKnoll, Inc. (NASDAQ: MLKN), a growth-oriented small-cap value company in the industrial and consumer sectors, today reported results for the second quarter fiscal 2027 ended November 28, 2026. Visit the Company's investor relations...",
-   "link": "https://www.prnewswire.com/news-releases/millerknoll-inc-reports-second-quarter-fiscal-2027-results-302969777.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "MLKN"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9fbcbdb952a031d7",
-   "title": "Alarm.com Releases Full Lineup of Prism Series® Cameras with Native Platform Integration and Proactive Deterrence",
-   "summary": "TYSONS, Va.--(BUSINESS WIRE)--Alarm.com (Nasdaq: ALRM), the leading platform for intelligently connected properties, today announced that the complete seven-camera lineup of its Prism Series® is now available. With three new turret models joining dome and bullet form factors, Prism cameras are designed for commercial use and strengthen and streamline monitoring with high-resolution imaging, built-in proactive deterrence, and full integration with the Alarm.com for Business platform. Prism camer",
-   "link": "http://www.businesswire.com/news/home/20261216355249/en/Alarm.com-Releases-Full-Lineup-of-Prism-Series%C2%AE-Cameras-with-Native-Platform-Integration-and-Proactive-Deterrence/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [
-    "ALRM"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "280051ba17f8dd51",
-   "title": "The Andersons, Inc. Completes Acquisition of Harvestone Low Carbon Partners – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmVxaS12alhKTWs2VVB5eGNjTGo5WUlMd0NKSklodWdwNEhTQXFQa09LZHhDdlRjOVZidjh4ZFRSRGk4RFd1Z01IQU45eDNKcWxJTkpEQml4NlZOcjUyLVNiRlBhNVFZb21xaVcyZ0NUb0EyNDFFRjNYY0l1UVdONTAybjhaNF9wSXBWeXFSS0RZVXBVeEhkUA?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "cfb5e74206e68b3d",
-   "title": "Rezolute Announces Positive Results for the Fully Analyzed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNNkl1OUdGaFJ0VFJGMEx5VUczMm9sTVYydnBtTFpsVDR3eEFLYVNDXy05OERGQ2pYTVE0ZFRCMXZQS2tuNU9GaEJwU1EyRkszOTNzX281bXdnZ3N1NjlTMU8tLUlrTDRsNzdjVXZ6OTVwU1dtVUIxUEp0TnZReURtREk3MTlGMVJOUVFYOXpmbENncnNuT1ZqRHpGc2oza2JEWHh0cGJ4dE43dUhtZS1iMHE0ajA0T3drUTlLTW5CZkx2SkJvTGhPOWo4M0lRcXNQeXJXakl4ZXhTNDZWamxpVV85YzVLdmFZYWV3eEVrejVCd3lpZ1hzOF9SWHBUT1U3TDFhX1Y1cVRwQnl6a3ZwR3B1UDJpci1hc21PSXRveFBvam1CZldfSnRtUi1HVnN4aFlnRXRoVXJ5U0hidmx3dmJ5eUpPOW5kc0xJUWRSX2dYaDct?oc=5",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:05:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "712fc6a915b0ab42",
-   "title": "埃隆·马斯克曾表示将收购“他们所有的芯片”。如今，三星和 台积电 正计划在德克萨斯州投资1560亿美元。",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007584521?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T21:02:07Z",
-   "tickers": [
-    "TSM"
-   ],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "817d21e39355c5f9",
-   "title": "TCOM Investors Have Opportunity to Lead Trip.com Group Limited Securities Fraud Lawsuit",
-   "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of American Depositary Shares (\"ADS\") of Trip.com Group Limited (NASDAQ: TCOM) between April 30, 2024 and June 24, 2026, inclusive (the \"Class Period\"), of the important...",
-   "link": "https://www.prnewswire.com/news-releases/tcom-investors-have-opportunity-to-lead-tripcom-group-limited-securities-fraud-lawsuit-302969649.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:02:00Z",
-   "tickers": [
-    "TCOM"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a1e2231f85744b2d",
-   "title": "Fluor Awarded Project Management Consulting Contract for Integrated Refinery and Petrochemical Project in Azerbaijan | FLR Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/FLR/fluor-awarded-project-management-consulting-contract-for-integrated-du9gy9eph41f.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-16T21:02:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "30a9d740af6a64fc",
-   "title": "Fluor Awarded Project Management Consulting Contract for Integrated Refinery and Petrochemical Project in Azerbaijan",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQ0x2UlcwaHdfRnNyR2loV3FpZ013TU1Xbi00a3QtVk9qOTl0U1VmVTVYOVE1YXR1bGNMdEpLTlZzYnlrSkgzc0FSODIwdHNKeVkzS2l2NFNVN2VYQnFaVHZMUzBoemgyU1VNSVpodGZmbFlLQ21hOWNYVEJBVFhnSFZ2SHdweWNzQ3RkajlQd2lfaEEyZjY2SnpScm81UEZqMXNTMVhzOGg1SU9jZjRQbWFoSl9JRjlKY3plMmtCUWF3UDc2SHkyaGllVDdZN0ZvR1NtLXVoNG80eWdxRFgtSXgzbFJkMWpsQlEzanNkRXRNaHVvZE4yMHktVFF0MEpyMTI0?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:02:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "f036a0c17a78c28f",
-   "title": "Fluor Awarded Project Management Consulting Contract for Integrated Refinery and Petrochemical Project in Azerbaijan",
-   "summary": "IRVING, Texas--(BUSINESS WIRE)-- #EnergySolutions--Fluor Awarded Project Management Consulting Contract for Integrated Refinery and Petrochemical Project in Azerbaijan",
-   "link": "http://www.businesswire.com/news/home/20261216486964/en/Fluor-Awarded-Project-Management-Consulting-Contract-for-Integrated-Refinery-and-Petrochemical-Project-in-Azerbaijan/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T21:02:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "2ce6148df449c9b1",
-   "title": "Fluor Awarded Project Management Consulting Contract for Integrated Refinery and Petrochemical Project in Azerbaijan – Company Announcement - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkdwX0JpbFpjZzQ1WDRZYUU3YmN2VExNVkduY2FNZ3dObWtlVk1LOHdSVkl0OVZrMXpGZDBILXE5d0x3TnY4XzJ5WWx0R1dmcVFaaWh4RzdtZEdHT2xCbXlGTGNpRVhUMVNGTkZ3VlpRVGFWUlJZbl9zdDNpc203NEZHb3RTZ0l5alY4Sm1qM19wbVM0UWstaTY0YlJNb2pNM2xocXdn?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-16T21:02:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T05:01:25.098927Z",
-   "id": "2e534fa358ead5e1",
-   "title": "Lennar Reports Fourth Quarter and Fiscal 2026 Results | LEN Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.101335Z",
-   "id": "e51c1bf1e6239663",
-   "title": "Steel Dynamics Provides Fourth Quarter 2026 Earnings Guidance | STLD Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.102464Z",
-   "id": "aca22041adc75cea",
-   "title": "Ralph A. LaRossa appointed to Truist Board of Directors | TFC Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.219616Z",
-   "id": "f461bf019616cd78",
-   "title": "SpaceX eases Musk lock-up restrictions so he can fund child Trump Accounts",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.229898Z",
-   "id": "9caaeaf98f83f639",
-   "title": "Utah survives Portland rally after building 21-point lead",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.235987Z",
-   "id": "21cf78c0df5b9bad",
-   "title": "Minnesota snaps 4-game skid, beats Texas Southern",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.248779Z",
-   "id": "82bfb690ebd706b8",
-   "title": "Rockets extend Bucks’ losing streak to five games",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.260051Z",
-   "id": "ecc9b5325d23af39",
-   "title": "The 11 best games of 2026",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.272134Z",
-   "id": "1dfe37a074ce8a4f",
-   "title": "Kalley Huang",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:01:25.273030Z",
-   "id": "a60cb9913ae5161c",
-   "title": "Trump Vetoes Epstein Files Bill",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.957532Z",
-   "id": "09f42da2255ab3cc",
-   "title": "Trump: H.R. 185 is plainly unconstitutional",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.958886Z",
-   "id": "3b26ff2e4d5e5ef5",
-   "title": "Trump: I will not approve laws penalizing witnesses who helped law enforcement",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.960128Z",
-   "id": "ba8cbb9d22566934",
-   "title": "Trump: legislation wouldn’t adequately safeguard personal or identifying data of innocent witnesses",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.962866Z",
-   "id": "ec00f5c7e86180eb",
-   "title": "Hong Kong’s Skyscrapers Get a Horizontal Rival in Central Yards Development",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.965002Z",
-   "id": "f392082474c53d72",
-   "title": "Taiwan shares gain over 4%",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.966014Z",
-   "id": "6704915a65003d84",
-   "title": "Trump: H.R. 185 billion wouldn't lead to more public transparency",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.967469Z",
-   "id": "58edb1e8f9f58caa",
-   "title": "Data Center Boom Fuels Thailand and Vietnam AI Tech Exports",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.968575Z",
-   "id": "61cd77ee8d019b56",
-   "title": "Trump: returning without my approval H.R. 185, the Epstein Files transparency act II",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.971698Z",
-   "id": "847b67a01f08d116",
-   "title": "Manchester City Defense In Cheating Scandal Is Getting Surreal",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.973440Z",
-   "id": "5901dfaaf1ce5472",
-   "title": "Lapland Tourism Boom is Causing Problems in Santa's Village",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.975182Z",
-   "id": "0f3076c527d62d6c",
-   "title": "The World Isn’t Ready for the Decline of People",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.977556Z",
-   "id": "025b0badd98b7a08",
-   "title": "China’s Envision Has a Plan for Green Data Centers",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.979086Z",
-   "id": "ea13cf6b601e1742",
-   "title": "Norway’s Stoltenberg Says Control of Arctic Is Vital for NATO",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.982134Z",
-   "id": "ff62c711e77c2958",
-   "title": "Britain Has Seen the Light on the AI Apocalypse",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.984230Z",
-   "id": "dfd5936b9d178356",
-   "title": "Giorgia Meloni, Marine Le Pen and Santiago Abascal Are Preparing an EU Bonfire",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.990208Z",
-   "id": "eeceb734ee1effcb",
-   "title": "Donald Trump steps up pressure campaign on Cuba",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.992261Z",
-   "id": "a6aafff3dd61b642",
-   "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.995680Z",
-   "id": "187743f89748d00d",
-   "title": "Tokyo Cold Snap Is Set to Push Up Energy Demand Next Week",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:26.997602Z",
-   "id": "21d267cc69be8383",
-   "title": "Trump Vetoes Bill to Compel the Release of More Epstein Files",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:27.544150Z",
-   "id": "c7a6f82ca8272c81",
-   "title": "Former NATO Chief on War, Putin and Trump",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:27.956470Z",
-   "id": "77bc307a3a5d61ad",
-   "title": "Alcoa Corporation Announces Pricing Terms of Offers to Purchase for Cash Certain Outstanding Securities Listed Below | AA Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:27.957626Z",
-   "id": "a3ea9e99c2d8c489",
-   "title": "Jefferies to Release its Fourth-Quarter and Annual 2026 Financial Results on January 6, 2027 | JEF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:27.957650Z",
-   "id": "e992ab1954379964",
-   "title": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results | JNJ Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:27.958626Z",
-   "id": "59138f3f402c256b",
-   "title": "Civeo Corporation Files Shelf Registration Statement | CVEO Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:27.959712Z",
-   "id": "a04e690ac8d153a5",
-   "title": "Apogee Enterprises Announces Date for Fiscal 2027 Third Quarter Results | APOG Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T05:06:27.960787Z",
-   "id": "8174e08781a1dc21",
-   "title": "Phillips 66 to announce fourth-quarter and full-year financial results | PSX Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T05:06:27.961983Z",
    "id": "1084f776b950a589",
@@ -17388,6 +16650,366 @@
    "tickers": [
     "CTSH"
    ]
+  },
+  {
+   "utc": "2026-12-17T09:06:24.351322Z",
+   "id": "727502ee9a53267b",
+   "title": "日本交易所集团正商讨组建交易时长研讨小组",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:24.356810Z",
+   "id": "cc670b3c50583d45",
+   "title": "Norway Votes Out Nobel Peace Prize Head After Criticism",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:24.536976Z",
+   "id": "1b3b306344e0835f",
+   "title": "Trump vetoes bill calling for release of more Epstein files",
+   "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:24.538395Z",
+   "id": "9301b6ba299e8cbb",
+   "title": "US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:24.731859Z",
+   "id": "27820ff1858a70bf",
+   "title": "Latest Oil Market News and Analysis for Dec. 17",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:24.894837Z",
+   "id": "675546429be67d6b",
+   "title": "受芯片股提振，亚洲股市普遍上涨；投资者关注美光科技财报",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.213525Z",
+   "id": "83d6e172110b98bd",
+   "title": "Crowe Global Accelerates Growth in Southeast Asia with New Member Firms in Singapore and Malaysia",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.315990Z",
+   "id": "a8c54e05f01b5964",
+   "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.329927Z",
+   "id": "e49a48d89ba8bf8d",
+   "title": "Grande Portage Advances 2027 Exploration Plans with Filing of U.S. Forest Service Operations Plan and Drill Permit Application | GPTRF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.331353Z",
+   "id": "373ee1f5e91ce13f",
+   "title": "Cognizant and Vodafone Business Announce Strategic Partnership to Drive UK Enterprise Transformation | CTSH Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.332493Z",
+   "id": "a8ed77db3db3fef5",
+   "title": "Emerson and SOCAR Extend Strategic Relationship | EMR Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.335166Z",
+   "id": "f9ab2cc36df36f39",
+   "title": "FreeCast Opens the Door to the Crypto Economy with MediaPay’s All-in-One Streaming Subscription Management | CAST Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.336272Z",
+   "id": "a89a2980e6bda3a6",
+   "title": "Letter to Shareholders End of Year Review | TMASF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.386673Z",
+   "id": "915ccfe26ccc8e6d",
+   "title": "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600 | ICE Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.388050Z",
+   "id": "20ee898bb2255a2e",
+   "title": "Investar Holding Corporation Declares Quarterly Common and Preferred Stock Cash Dividends | ISTR Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.389670Z",
+   "id": "37dc40cd4e312a39",
+   "title": "Gran Tierra Energy Inc. Announces Leadership Appointments and Right-Sized G&A to Deliver Its Canada and Azerbaijan Growth Portfolio | GTE Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.390754Z",
+   "id": "fc0c757c0cf6db41",
+   "title": "CGI files 2026 Annual Disclosure Documents | GIB Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.392273Z",
+   "id": "ec51e643351aaca4",
+   "title": "Modern Mobility Aids (MDRM) Partners with Transcend Eyes Hospital to Bring Telehealth Primary Care to Rural Kenya | MDRM Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.393899Z",
+   "id": "45867dc1f0e57555",
+   "title": "Gran Tierra Energy Inc. Completes Sale of Colombian and Ecuadorian Businesses and Announces Fully Funded, Debt-Free 2027 Program | GTE Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.395483Z",
+   "id": "cac7bbdcb9dd71eb",
+   "title": "Correction: Natural Grocers® Opens Its Doors in McAllen, Texas, With a Grand Opening Celebration on December 16, 2026 | NGVC Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.396756Z",
+   "id": "f0bf9a4846d4ca97",
+   "title": "Liberty Defense Grants Restricted Share Units to Directors of the Company | DETX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.397847Z",
+   "id": "deb4a70fb6413367",
+   "title": "AutoZone Authorizes Additional Stock Repurchase | AZO Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.405812Z",
+   "id": "1962fde44ec31379",
+   "title": "AN2 Therapeutics, Inc. Reports Inducement Grant under Listing Rule 5635(c)(4) | ANTX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.406925Z",
+   "id": "2c05ea2ab38b41bd",
+   "title": "Miata Metals Announces Grant of Stock Options | MMETF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.408345Z",
+   "id": "bfc551db76e1d7d3",
+   "title": "J-Star Holding Co., Ltd. Regains Compliance with Nasdaq Minimum Publicly Held Shares Requirement | YMAT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.416272Z",
+   "id": "3b90e80146ab097b",
+   "title": "FULTON FINANCIAL CORPORATION APPOINTS EXECUTIVES TO CHIEF OPERATING OFFICER, CHIEF RISK OFFICER ROLES | FULT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.503577Z",
+   "id": "a113d98fa14e2ced",
+   "title": "Most Gulf markets gain as investors weigh Fed signals, maritime risks",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.507816Z",
+   "id": "c40f7139aa665bf1",
+   "title": "Immunovia AB (publ) (IMMNOV.ST) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.521167Z",
+   "id": "549e7df10ec236ea",
+   "title": "Warburg Pincus, founding family offer to take OrbusNeich private at $740 million valuation",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.522260Z",
+   "id": "6e4e91c21c65f273",
+   "title": "Philippine VP Duterte set to be convicted in impeachment trial",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.587135Z",
+   "id": "9646c9fb91cef94e",
+   "title": "Save the date: RVRC Group Capital Markets Day 22 March 2027 – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.588295Z",
+   "id": "676c9a603b4d2c0a",
+   "title": "Emerson and SOCAR Extend Strategic Relationship – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.591803Z",
+   "id": "ff1c5bbc611db8d2",
+   "title": "Save the date: RVRC Groups kapitalmarknadsdag 22 mars 2027 – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.598920Z",
+   "id": "6da9904d9e29f808",
+   "title": "FreeCast Opens the Door to the Crypto Economy with MediaPay's All-in-One Streaming Subscription Management",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.600221Z",
+   "id": "4be8c5ed20c298c4",
+   "title": "Cognizant and Vodafone Business Announce Strategic Partnership to Drive UK Enterprise Transformation",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T09:06:25.627367Z",
+   "id": "507eb841bd63b621",
+   "title": "Fortune Electric transformer orders stretch to 2030 despite AI supply chain valuation correction",
+   "source": "digitimes",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
