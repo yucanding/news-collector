@@ -1,21 +1,57 @@
 {
- "updated_utc": "2026-12-17T04:51:21.141352Z",
+ "updated_utc": "2026-12-17T05:01:23.905044Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "counts": {
-  "fetched": 1591,
-  "new": 4,
-  "candidates": 51,
-  "judged": 1,
+  "fetched": 1603,
+  "new": 2,
+  "candidates": 50,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
   {
+   "id": "9c080f2e9d947c83",
+   "title": "AI drives office demand in China’s tech hubs – but only in certain districts",
+   "summary": "China’s artificial intelligence boom is supporting office demand in some of its biggest technology hubs, but a shortage of suitable premium space in selected districts has yet to translate into a broader recovery in a market weighed down by vacant buildings and new supply. Mainland China had 620,000 AI-skilled professionals in 2026, the third-largest pool globally after India and the United States, according to CBRE’s 2026 Global Tech Talent Guidebook published on Wednesday. But it led in...",
+   "link": "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-17T05:00:21Z",
+   "tickers": [],
+   "cats": [
+    "supply",
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3f0fbe88620eb843",
+   "title": "China Creates Space Surveillance Agency as Rivalry With US Grows",
+   "summary": "China has set up two new agencies overseeing the safety and surveillance of space, adding capabilities with potential military applications as it vies with the US for global supremacy.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/china-creates-space-surveillance-agency-as-rivalry-with-us-grows",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-17T04:50:49Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "757db9327e119bf6",
-   "title": "白宫《超级智能协议》拟扩容，特朗普称亚马逊、 微软 获准签署",
+   "title": "白宫《超级智能协议》拟扩容，特朗普称 亚马逊 、微软获准签署",
    "summary": "",
    "link": "https://news.futunn.com/post/1007615363?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -28,6 +64,23 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "20ee25a6513b63f0",
+   "title": "California police nab more than $200 million in stolen Nvidia chips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-17T04:41:16Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -310,6 +363,23 @@
    "updated_article": false
   },
   {
+   "id": "f37c5d5532521789",
+   "title": "Santos, partners approve $13.85 billion investment for Papua LNG project",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-17T03:59:41Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "aa9664f0ae4df077",
    "title": "Horizon Fixture Group to acquire Hontech Group for NT$14.6 billion, expanding AI data center power business",
    "summary": "",
@@ -414,7 +484,7 @@
   },
   {
    "id": "546328de0dff393a",
-   "title": "KeyBanc企业软件评级分化：赛富时(CRM.US)遭降、Adobe(ADBE.US)获升，两者估值差距“过大”",
+   "title": "KeyBanc企业软件评级分化：赛富时(CRM.US)遭降、 Adobe ( ADBE .US)获升，两者估值差距“过大”",
    "summary": "",
    "link": "https://news.futunn.com/post/1007617502?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -812,6 +882,24 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "英特尔反击 AMD X3D的大招！Nova Lake裸片首次曝光：28核心、144MB大缓存",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217110126a43f7393&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T02:59:35Z",
+   "tickers": [
+    "AMD",
+    "INTC"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "74db72d8ac29c93a",
    "title": "伯恩斯坦警告 亚马逊 ( AMZN .US)云业务面临双重压力：非AI业务放缓，AI业务或拖累利润率",
    "summary": "",
@@ -847,7 +935,7 @@
   },
   {
    "id": "0905766666887bad",
-   "title": "AI安全担忧愈演愈烈！特朗普官宣： 微软 和亚马逊加入白宫AI协议",
+   "title": "AI安全担忧愈演愈烈！特朗普官宣：微软和 亚马逊 加入白宫AI协议",
    "summary": "",
    "link": "https://news.futunn.com/post/1007613664?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1010,7 +1098,7 @@
   },
   {
    "id": "6f557e1d3a5893fc",
-   "title": "Cathie Wood继续减持英伟达，Ark同时削减 Meta 、Palantir和亚马逊持仓",
+   "title": "Cathie Wood继续减持英伟达，Ark同时削减Meta、Palantir和 亚马逊 持仓",
    "summary": "",
    "link": "https://news.futunn.com/post/1007611222?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1025,23 +1113,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f37c5d5532521789",
-   "title": "Santos, partners approve $13.85 billion investment for Papua LNG project",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-17T02:35:51Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1268,24 +1339,6 @@
    ],
    "score": 3,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车新总裁人选敲定，前特斯拉高管将上任",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217103252976708b1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T02:18:41Z",
-   "tickers": [
-    "GM",
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2438,7 +2491,7 @@
   },
   {
    "id": "656525cb64366b1d",
-   "title": "Anthropic携手Arm推进物理AI标准，AWS、 甲骨文 等参与",
+   "title": "Anthropic携手 Arm 推进物理AI标准，AWS、甲骨文等参与",
    "summary": "",
    "link": "https://news.futunn.com/post/1007596975?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2679,7 +2732,7 @@
   {
    "id": "13387c5ef9dca076",
    "title": "BCE reports results of Series AK and AL preferred share conversions",
-   "summary": "MONTREAL, Dec. 16, 2026 /CNW/ -- BCE Inc. (TSX: BCE) (NYSE: BCE) today announced that all of its floating-rate Cumulative Redeemable First Preferred Shares, Series AL (\"Series AL Preferred Shares\") will be converted on December 31, 2026, on a one-for-one basis, into fixed-rate Cumulative...",
+   "summary": "MONTREAL, Dec. 16, 2026 /PRNewswire/ -- BCE Inc. (TSX: BCE) (NYSE: BCE) today announced that all of its floating-rate Cumulative Redeemable First Preferred Shares, Series AL (\"Series AL Preferred Shares\") will be converted on December 31, 2026, on a one-for-one basis, into fixed-rate...",
    "link": "https://www.prnewswire.com/news-releases/bce-reports-results-of-series-ak-and-al-preferred-share-conversions-302969980.html",
    "source": "PR Newswire",
    "tier": 0,
@@ -4182,23 +4235,6 @@
    "sec_filing": false
   },
   {
-   "id": "6fc73844750d2259",
-   "title": "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHVHNSRXBXZlduNWFqd1FwWU9zOWVtOHN4ZXh3UDRFblFqZV9ydllUblFKLWIyeEFFTGFkd3VZc0dxTVRZZUJMRDRvVno5em4ybmxtUG1IQUxsYXlJdXRoYzZLX1M1RTJFekFZT1JWbkVFVm9JSjZBeVNn?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-16T22:22:28Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "1ace173a1935980b",
    "title": "LV Petroleum Surpasses 250 Restaurant Operations, Accelerating National Expansion with New Bojangles, Sbarro and Starbucks Locations",
    "summary": "Four restaurant openings across Arizona, Georgia, Ohio and Colorado highlight the company's continued growth, strategic brand partnerships and commitment to the communities it serves. LAS VEGAS, Dec. 16, 2026 /PRNewswire/ -- LV Petroleum LLC continues to accelerate its national expansion,...",
@@ -4255,7 +4291,7 @@
   },
   {
    "id": "0e2ccb223c146db1",
-   "title": "成交额 TOP20｜美光大涨近8%，签苹果85亿美元内存大单，将于周四盘后放榜；SpaceX联手博通自研AI芯片、 台积电 代工；谷歌发布最强网络安全AI模型",
+   "title": "成交额 TOP20｜美光大涨近8%，签 苹果 85亿美元内存大单，将于周四盘后放榜；SpaceX联手博通自研AI芯片、台积电代工；谷歌发布最强网络安全AI模型",
    "summary": "",
    "link": "https://news.futunn.com/post/1007589539?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4829,6 +4865,23 @@
    "score": 3,
    "link_is_redirect": true,
    "sec_filing": false
+  },
+  {
+   "id": "6fc73844750d2259",
+   "title": "Jensen Huang and Nvidia face scrutiny over Megaspeed timeline",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHVHNSRXBXZlduNWFqd1FwWU9zOWVtOHN4ZXh3UDRFblFqZV9ydllUblFKLWIyeEFFTGFkd3VZc0dxTVRZZUJMRDRvVno5em4ybmxtUG1IQUxsYXlJdXRoYzZLX1M1RTJFekFZT1JWbkVFVm9JSjZBeVNn?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-16T21:51:52Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
   },
   {
    "id": "a9c43d9de3c51b6f",
@@ -6112,22 +6165,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "20ee25a6513b63f0",
-   "title": "California police nab more than $200 million in stolen Nvidia chips",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-16T21:19:34Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false
   },
   {
@@ -12225,1070 +12262,9 @@
    "score": 2,
    "link_is_redirect": false,
    "sec_filing": false
-  },
-  {
-   "id": "b3f1ac74b55d9400",
-   "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-16T17:00:17Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "fabeea0b5ae00ea6",
-   "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
-   "summary": "The dollar touched the highest level since April 2, 2025, when President Donald Trump unveiled tariffs.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-16T17:00:12Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fde770be2ebaae0f",
-   "title": "市场传闻：雪佛龙获得与 微软 数据中心相关的发电厂在德州的空气排放许可",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007572528?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "6cc94835fb4a7635",
-   "title": "Jack in the Box and Sprite® Are Bringing the Chill With an Exclusive New Smashberry Flavor",
-   "summary": "SAN DIEGO--(BUSINESS WIRE)-- #cravings--Things are getting a whole lot cooler at Jack in the Box (NASDAQ: JACK). The famously out-of-the-box brand is teaming up with Sprite® to introduce Sprite® Chill Smashberry, an all-new exclusive beverage coming soon to Jack locations, with nationwide availability starting January 8.The new drink combines Sprite’s iconic lemon-lime flavor with a bold berry twist and a distinctive cooling sensation that delivers a refreshing “Chill” with every sip. And unlike most buzzy",
-   "link": "http://www.businesswire.com/news/home/20261216626229/en/Jack-in-the-Box-and-Sprite%C2%AE-Are-Bringing-the-Chill-With-an-Exclusive-New-Smashberry-Flavor/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "JACK"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "20c82d0ea2d8ee5f",
-   "title": "CookUnity Crosses $1 Billion in Annual Recurring Revenue as Chefs Build Million-Dollar Businesses on Its Marketplace",
-   "summary": "NEW YORK--(BUSINESS WIRE)--CookUnity, the first chef-led meal delivery marketplace, announced that it surpassed $1 billion in annual recurring revenue (ARR), achieving 50% year-over-year growth. CookUnity's model is built for both consumers and chefs, pairing a marketplace focused on culinary creativity and variety with vertically integrated infrastructure that supports chefs and their teams. This milestone follows two recent announcements: the addition of renowned chef José Andrés as the lates",
-   "link": "http://www.businesswire.com/news/home/20261216849652/en/CookUnity-Crosses-1-Billion-in-Annual-Recurring-Revenue-as-Chefs-Build-Million-Dollar-Businesses-on-Its-Marketplace/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "9dbfe176fa8d005e",
-   "title": "ADOCIA Signs a Research Collaboration Agreement on BioChaperone® Platform with a Leading Global Pharmaceutical Company",
-   "summary": "LYON, France--(BUSINESS WIRE)-- #BIOTECH--Regulatory News: Adocia (Euronext Paris: FR0011184241 – ADOC, the “Company”), a clinical-stage biopharmaceutical company focused on the research and development of innovative therapeutic solutions for the treatment of metabolic diseases including diabetes and obesity, announces the signing of a non-exclusive research collaboration agreement to enable a leading global pharmaceutical company to evaluate Adocia’s BioChaperone® platform with an unlimited number of com",
-   "link": "http://www.businesswire.com/news/home/20261216607258/en/ADOCIA-Signs-a-Research-Collaboration-Agreement-on-BioChaperone%C2%AE-Platform-with-a-Leading-Global-Pharmaceutical-Company/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "40ed87a7a3b3d420",
-   "title": "Slalom Closes 2026 with 10 Partner of the Year Awards and more than 60 Recognitions Worldwide",
-   "summary": "Awards from Amazon Web Services, Box, Databricks, GitHub, Google Cloud, Microsoft, Salesforce and Snowflake join a Forbes inclusion on America’s Best Management Consulting Firms list Awards from Amazon Web Services, Box, Databricks, GitHub, Google Cloud, Microsoft, Salesforce and Snowflake join a Forbes inclusion on America’s Best Management Consulting Firms list",
-   "link": "https://www.globenewswire.com/news-release/2026/12/16/3422972/0/en/slalom-closes-2026-with-10-partner-of-the-year-awards-and-more-than-60-recognitions-worldwide.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "AMZN",
-    "CRM",
-    "GOOGL",
-    "MSFT",
-    "SNOW"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "af48d1d46b78ee24",
-   "title": "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards",
-   "summary": "Constellation Research answers the question: \"What were the top tech moments of 2026\" with security leader, Palo Alto Networks, taking top spot 2026 Enterprise Software Vendor of the year Ali Ghodsi, CEO of Databricks, named CEO of the Year, recognizing a year of growth driven by...",
-   "link": "https://www.prnewswire.com/news-releases/anthropic-palo-alto-networks-adobe-servicenow-and-databricks-lead-top-honors-in-constellation-researchs-2026-enterprise-awards-302968891.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "ADBE",
-    "NOW",
-    "PANW"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "949955fda3d877d5",
-   "title": "GameSir Brings \"The Age of Ultra\" to CES 2027",
-   "summary": "LAS VEGAS, Dec. 16, 2026 /PRNewswire/ -- GameSir will showcase its next generation of gaming hardware at CES 2027, taking place January 6–9 at the Las Vegas Convention Center. Under the theme \"Here Begins, the Age of Ultra,\" GameSir will offer an exclusive first look at its 2027 product...",
-   "link": "https://www.prnewswire.com/news-releases/gamesir-brings-the-age-of-ultra-to-ces-2027-302967252.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "41626b98a57ad0ed",
-   "title": "GameSir Brings \"The Age of Ultra\" to CES 2027",
-   "summary": "LAS VEGAS, Dec. 16, 2026 /PRNewswire/ -- GameSir will showcase its next generation of gaming hardware at CES 2027, taking place January 6–9 at the Las Vegas Convention Center. Under the theme \"Here Begins, the Age of Ultra,\" GameSir will offer an exclusive first look at its 2027 product...",
-   "link": "https://www.prnewswire.com/news-releases/gamesir-brings-the-age-of-ultra-to-ces-2027-302967466.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "1c5c02fad331d48d",
-   "title": "Wealthbox Brings Client Intelligence Into ChatGPT",
-   "summary": "PROVIDENCE, R.I., Dec. 16, 2026 /PRNewswire/ -- Wealthbox, the highest-rated CRM software for financial advisors, today announced a new ChatGPT plugin that gives financial advisors, enterprise RIA firms, and broker-dealers access to rich client context and advisor-specific skills directly...",
-   "link": "https://www.prnewswire.com/news-releases/wealthbox-brings-client-intelligence-into-chatgpt-302969524.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "CRM"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "4a6f82f8bb8cd1a9",
-   "title": "Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents",
-   "summary": "New offering combines Cognizant's industry expertise and proprietary AI model training technology with Google Cloud's Gemini for customer experience and is designed to improve agent accuracy and help enterprises scale customer self-service TEANECK, N.J., Dec. 16, 2026 /PRNewswire/ --...",
-   "link": "https://www.prnewswire.com/news-releases/cognizant-collaborates-with-google-cloud-to-bring-industry-specific-intelligence-to-customer-experience-ai-agents-302969101.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "d9c417768673f941",
-   "title": "Freightos Concludes 2026 Annual General Meeting with Shareholder Support for Board and Strategic Direction",
-   "summary": "BARCELONA, Spain, Dec. 16, 2026 /PRNewswire/ -- Freightos Limited (NASDAQ: CRGO),the leading vendor-neutral global freight pricing, booking, and procurement platform, today announced the voting results from its 2026 Annual General Meeting of Shareholders (AGM) held earlier today. All...",
-   "link": "https://www.prnewswire.com/news-releases/freightos-concludes-2026-annual-general-meeting-with-shareholder-support-for-board-and-strategic-direction-302969553.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "CRGO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "ef9dbfd91cd74ccc",
-   "title": "COURT GRANTS FINAL APPROVAL TO $359.9 MILLION REALPAGE RENTAL SOFTWARE ANTITRUST SETTLEMENTS",
-   "summary": "RENTERS HAVE UNTIL JANUARY 29, 2027 TO CHECK THEIR ELIGIBILITY AND SUBMIT A CLAIM PHILADELPHIA, Dec. 16, 2026 /PRNewswire/ -- The United States District Court for the Middle District of Tennessee has granted final approval to Settlements totaling $359,925,000 in In re: RealPage, Inc.,...",
-   "link": "https://www.prnewswire.com/news-releases/court-grants-final-approval-to-359-9-million-realpage-rental-software-antitrust-settlements-302968300.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "09ba6534b5cf7704",
-   "title": "Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents | CTSH Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/CTSH/cognizant-collaborates-with-google-cloud-to-bring-industry-specific-yqqw2fcadvzs.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "baa0548f20974f85",
-   "title": "Jack in the Box and Sprite® Are Bringing the Chill With an Exclusive New Smashberry Flavor | JACK Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/JACK/jack-in-the-box-and-sprite-are-bringing-the-chill-with-an-exclusive-8q6ucwug3yve.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a762dd21d7b32da9",
-   "title": "Jack in the Box and Sprite® Are Bringing the Chill With an Exclusive New Smashberry Flavor",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLWZ0T2pYc0tMY1huNUgwSGdXU3NrUndtWmFEM2RSZTlCWFZrTVpROWtHNE5mZ0NKcC1KYzNOSWJOOW5WYUk5QmNwQjI5RkhvMHdWSlFzcllVOHNNTnBXNzdPTWpWN1FsTWFGTGw4RGRVQnFfeXhsVVhneHJhQzkyT3IzOTJwbG5tR1hKV21yUDYxamFtS1pXZElSYWpXQzlBb1ZGVUtoUUJ3dTM5LVBGS2VSbjVuNVV5enN0T0xRZUtqblFrdEo4aWxBZWFvY29uaU5oZjdfTzF2NzQyekRz?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "a4c25a3f55cbc752",
-   "title": "Cognizant collaborates with Google Cloud to bring industry-specific intelligence to customer experience AI agents",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWZHOGRBQnpvMjNncXFsMHV2ck82SmZQSDJubmY2eUNsS2hyV1hrRWRaQTR0TktmNEhRWmhJX1k4RTEwcDVOcjVzRnYzc1ZEZHkxemtXQlgtTmN5OEJqaFkyUFd6WkRQM2syS2RIbGc0aGlKbDNUUFhjYjhrZVI1MmRyYy1tVnpxbU1yNWJraldFM3VGanktMw?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "81cfdd1d960719b3",
-   "title": "Jack in the Box and Sprite® Are Bringing the Chill With an Exclusive New Smashberry Flavor",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGR2NTE2X0VyMXFHY3NIMFpWQ2p3SnFZU295blFrZXF1cVA4ZGZzX01ieHNnSVNZbXNqeXc5MDl0T2FrZm5vZk5yd3ZtUUlBRElHRkZZdVFTWWltTXVoenRHNFhBUjZBQ2pKWDNGczVNNHpIRW5Ob25YcVR3QlpmMi1fUml6WEFSUDRjMzRYR0F5NGcweHIxSkNxelFmQm1qUXFmTDZn?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "66c39f8554a09df6",
-   "title": "Anthropic、 Palo Alto Networks 、Adobe、ServiceNow和Databricks在Constellation Research 2026年度企业奖中斩获最高荣誉",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007572624?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T17:00:00Z",
-   "tickers": [
-    "ADBE",
-    "NOW",
-    "PANW"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "96f07e021b090ea0",
-   "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-   "summary": "Cox Automotive forecasts 16.2 million U.S. new vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
-   "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-16T16:59:29Z",
-   "tickers": [
-    "F",
-    "GM"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2d930424ed76a095",
-   "title": "The DOJ is investigating a possible breach - Forbes",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897233/The-DOJ-is-investigating-a-possible-breach---Forbes.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:59:27Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f0adae51f9e9c22f",
-   "title": "The DOJ is investigating a possible breach - Forbes",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897233/The-DOJ-is-investigating-a-possible-breach---Forbes.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:59:27Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "56ea5da9eb568fca",
-   "title": "NFL Week 15 fantasy football rankings: Intel for your playoff start-sit decisions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORTIwOU4yQ3lTYURfaFAtNG5TLWJjZWhfX1NJbHZ4MVJ5ck1IcVA5aWM1UlNpNU5xT3hUY1pEc2xnNkstbVN1QzdKS3JDNE4tSVpLSXUwNE8yRlJqLVdDMzY1TjBDQ1U3N3NBTGplOEdGdTM3WXdqajNWZW45VThLSmJYaE9ScDFkT2ctdmdqcHZFOUtXRUpNSlFPYmpyNWVwcjRYd2xScG9OUEZlRkFQeWZlWTIxS1BlVExJMUNmY3R5QzdKbkk5VkxsRjNvSEZj?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-16T16:59:03Z",
-   "tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "d1b7fb6fd87b5e9a",
-   "title": "HAFNIA LIMITED: Ex Dividend on The Oslo Stock Exchange Tomorrow",
-   "summary": "SINGAPORE--(BUSINESS WIRE)--Reference is made to the release by Hafnia Limited (“Hafnia” or the “Company”, OSE ticker code: “HAFNI”, NYSE ticker code: “HAFN”) on 9 December 2026, providing key information regarding the Company’s special interim dividend (the “Special Dividend”).The Company's shares will be traded ex-dividend of the distribution of 20,356,061 Class A shares in TORM plc (“TORM”) on the Oslo Stock Exchange from tomorrow, 17 December 2026, and on the New York Stock Exchange from 18",
-   "link": "http://www.businesswire.com/news/home/20261216581201/en/HAFNIA-LIMITED-Ex-Dividend-on-The-Oslo-Stock-Exchange-Tomorrow/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T16:59:00Z",
-   "tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "f52863fc73097085",
-   "title": "JUSTICE DEPT HIT BY AI-POWERED CYBERATTACK EXPLOITING MICROSOFT IIS FLAW: FORBES",
-   "summary": "*JUSTICE DEPT HIT BY AI-POWERED CYBERATTACK EXPLOITING MICROSOFT IIS FLAW: FORBES *DOJ EMERGENCY ALERT SYSTEM BREACHED, FEDERAL PERSONNEL DATA EXPOSED: FORBES $MSFT @trad_fin",
-   "link": "https://t.me/trad_fin/5064",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-16T16:58:33Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [
-    "reg",
-    "incident"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f2960703b160b52c",
-   "title": "The DOJ hit in AI-powered cyberattack wave - Forbes",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897232/The-DOJ-hit-in-AI-powered-cyberattack-wave---Forbes.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:58:12Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "incident"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "abcc19b17cfe2a4d",
-   "title": "The DOJ hit in AI-powered cyberattack wave - Forbes",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897232/The-DOJ-hit-in-AI-powered-cyberattack-wave---Forbes.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:58:12Z",
-   "tickers": [],
-   "cats": [
-    "reg",
-    "incident"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "e76c861ac01d192e",
-   "title": "In HelloNation, Financial Advisor Professional Brad Ford Outlines Retirement Planning by Age",
-   "summary": "Retirement Planning Looks Different at Every Life Stage, and Knowing What to Focus on Over Time Makes a Meaningful Difference. EVANSVILLE, Ind., Dec. 16, 2026 /PRNewswire/ -- When is the right time to start planning for retirement, and does the approach really change depending on where...",
-   "link": "https://www.prnewswire.com/news-releases/in-hellonation-financial-advisor-professional-brad-ford-outlines-retirement-planning-by-age-302969577.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T16:58:00Z",
-   "tickers": [
-    "F"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "05e5832b05f5a656",
-   "title": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment",
-   "summary": "The Supreme Court will hear the Justice Department's appeal in President Trump's bid to overturn the $83.3 million defamation judgment he was ordered to pay to writer E. Jean Carroll. Why it matters: The decision could let Trump avoid paying out one of his most expensive legal defeats and will again raise questions about the limits of presidential immunity and what counts as an official statement made in office. Driving the news: The court granted the Justice Department's petition in an order list released Wednesday. The DOJ is asking to replace Trump as the defendant under the Westfall Act of 1988, which shields federal employees from certain lawsuits over official acts committed within the scope of their duties. Carroll's attorneys and the White House did not immediately respond to Axios",
-   "link": "https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-16T16:57:20Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "75c249ffe274fb03",
-   "title": "Italy in exclusive talks with Arvedi over ex-Ilva steelworks, minister says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS19UcVZPSkYxeVE0TTk1bGx1SURkaHpXcjVkUndTd0JTdXVURWxFWV9yMTljeWtLbHBEQnNmbU5Uamhnd25fZTdXZnpZdFZaNjBET1lsSHZvZzcxTm9VNk5YVWk0N0VfOHF2S0J1TzBDWWl6VjA5Ukg3LXJoU1RFODFxanVuaWtPNUxyNU15dzRydzlJSEJwZzFadHdjcjczZFFxWkR5TXRhV1c4NlhuS0VTUC1jZU5TWXk4Z0lSd1hBbEN2eWVUaUV3d2ZHZHRGWGpB?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-16T16:56:54Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "7fbc600fb180d228",
-   "title": "JPMorgan and BofA's portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses - Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897231/JPMorgan-and-BofAs-portion-of-the-funding-will-be-guaranteed-by-Nippon-Export-and-Investment-Insurance-to-minimize-risk-of-losses---Nikkei-BAC-JPM.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:56:09Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "59676d1445773769",
-   "title": "JPMorgan and BofA's portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses - Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897231/JPMorgan-and-BofAs-portion-of-the-funding-will-be-guaranteed-by-Nippon-Export-and-Investment-Insurance-to-minimize-risk-of-losses---Nikkei-BAC-JPM.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:56:09Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7dd781f2f2335282",
-   "title": "日本贸易保险（NEXI）将为 摩根大通 和美国银行在该融资中的份",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007574389?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:56:05Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2433917df74b9bba",
-   "title": "From Big Tech to Bikini Entrepreneur: Former Microsoft and Amazon Software Engineer Makes Waves in Sustainable Swimwear",
-   "summary": "Austin founder Claire Dubiel started Ritual Textiles after struggling to find natural fiber swimwear she actually wanted to wear. The wellness swimwear brand makes women's sauna swimsuits with 100% merino wool for the sauna, beach, lake, pool, and hot tub, and went from $1.5K in sales in...",
-   "link": "https://www.prnewswire.com/news-releases/from-big-tech-to-bikini-entrepreneur-former-microsoft-and-amazon-software-engineer-makes-waves-in-sustainable-swimwear-302969575.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T16:56:00Z",
-   "tickers": [
-    "AMZN",
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "10c07e3803a41b0c",
-   "title": "Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation - Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897230/Financing-is-expected-to-be-split-evenly-among-the-American-lenders-and-the-state-backed-Japan-bank-for-international-cooperation---Nikkei-BAC-JPM.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:55:53Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "49fee54ba0c70e39",
-   "title": "Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation - Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897230/Financing-is-expected-to-be-split-evenly-among-the-American-lenders-and-the-state-backed-Japan-bank-for-international-cooperation---Nikkei-BAC-JPM.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:55:53Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "fddb1531cbbf30cc",
-   "title": "Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897229/Both-companies-to-part-in-lending-for-2-semiconductor-plants-in-New-York-State-under-550-bln-in-US-investments-that-Japan-pledged-under-tariff-deal--Nikkei-BAC-JPM.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:55:36Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "67cd6d66c61f2e1f",
-   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUDZDa3BuMmIyQ2Z3UkpTZTVJZGZHenZVNHhaalhTWjh0V0dpam9oMEtWRHZYY2F6XzRlUEJfTE1aTWQzMGZGaVVlNWRIUGo0dVYyQW9ITW5fZFJ4d2dpeWNsOFh4aUZ0UVU3b2tmVnlsOWJRS1otTzhVd0kzZ9IBgwFBVV95cUxObklBV1VRZVhvdEhGc2NFeEYxWnpiODVSUHJjcmVWeXNTRkJIamlqX25hVkhxT3dRYXdrVmVrQjRIQ0Mxb0wzelRtN3E2TzZHWVpUS21Sdkw1RDhnbWVweTRjZjJNUFNRVW02clFQWmNiYTcxck5XaWRsaU13MlhSQ1l2OA?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-16T16:55:36Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "56aed77a23b93bd1",
-   "title": "Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897229/Both-companies-to-part-in-lending-for-2-semiconductor-plants-in-New-York-State-under-550-bln-in-US-investments-that-Japan-pledged-under-tariff-deal--Nikkei-BAC-JPM.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:55:36Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a3d880e89fd1b680",
-   "title": "JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897228/JPMorgan-and-BofA-to-finance-21bn-Japan-backed-chip-fabs-in-New-York---Nikkei-BAC-JPM.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:55:06Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "96e6bd4ff0167613",
-   "title": "JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei $BAC $JPM",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897228/JPMorgan-and-BofA-to-finance-21bn-Japan-backed-chip-fabs-in-New-York---Nikkei-BAC-JPM.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:55:06Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "7c99faede0ed24ef",
-   "title": "AM Best Upgrades Credit Ratings of Palomar Casualty and Surety Company",
-   "summary": "OLDWICK, N.J.--(BUSINESS WIRE)-- #insurance--AM Best has upgraded the Financial Strength Rating to A (Excellent) from A- (Excellent) and the Long-Term Issuer Credit Rating to “a” (Excellent) from “a-” (Excellent) of Palomar Casualty and Surety Company (PCSC) (Mandeville, LA). The outlooks of these Credit Ratings (ratings) have been revised to stable from positive.The ratings reflect PCSC’s inclusion as a member of Palomar Holdings, Inc. (Palomar), which on a consolidated basis has a balance sheet strength th",
-   "link": "http://www.businesswire.com/news/home/20261216868561/en/AM-Best-Upgrades-Credit-Ratings-of-Palomar-Casualty-and-Surety-Company/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T16:54:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "97d6d4207ecf3faa",
-   "title": "$GFS $21B chip fab deal JPMORGAN AND BANK OF AMERICA TO FINANCE $21 BILLION JAPAN-BACKED GLOBALFOUNDRIES CHIP FAB PROJECTS IN NEW YORK; INITIAL FUNDING ANNOUNCEMENT IMMINENT — NIKKEI",
-   "summary": "$GFS $21B chip fab deal JPMORGAN AND BANK OF AMERICA TO FINANCE $21 BILLION JAPAN-BACKED GLOBALFOUNDRIES CHIP FAB PROJECTS IN NEW YORK; INITIAL FUNDING ANNOUNCEMENT IMMINENT — NIKKEI",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2133244187713868134#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-16T16:53:42Z",
-   "tickers": [
-    "BAC",
-    "JPM"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a9a9ab832a2f4767",
-   "title": "Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul",
-   "summary": "Raizen SA is offering as much as 10 billion reais ($1.7 billion) in local bonds as the Brazilian sugar and fuels giant moves ahead with its out-of-court debt restructuring.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/raizen-launches-1-7-billion-local-bond-sale-in-debt-overhaul",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-16T16:53:38Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "efc22a41f5cd0b99",
-   "title": "Oil Bosses Worried Over Democratic Midterm Wins, Survey Says",
-   "summary": "US shale patch executives are worried about changes to the energy landscape after midterm election results saw Democrats take office in Texas and throughout the rest of the country.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/oil-bosses-worried-over-democratic-midterm-wins-survey-says",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-16T16:53:21Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b0beef341764e230",
-   "title": "CrowdStrike settles US trademark lawsuit against rival AiStrike",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0JaWm9wcnQ5VnRObkhqSU50eS1YbWVEa1Fucy0yQTJaSWtZcXlGX19QVk9CUTFBQml5QW05eldrZUZaYURzZTdmZzc5OXNPSXgyajJTRFM4RV83a2JMaWxaS2l3MDRaODc3M3ZONnVCamRJdlhHeUtELWZFYWRoOURuUWpfcGMwY2ZvRUV1TWVVdFYyMFVTaUVob0RtM19NZkdtZUg4cl9saUQzaV84VDFLck9UNnJaM1dF?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-16T16:51:43Z",
-   "tickers": [
-    "CRWD"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T00:01:34.897691Z",
-   "id": "77bc307a3a5d61ad",
-   "title": "Alcoa Corporation Announces Pricing Terms of Offers to Purchase for Cash Certain Outstanding Securities Listed Below | AA Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.899097Z",
-   "id": "a3ea9e99c2d8c489",
-   "title": "Jefferies to Release its Fourth-Quarter and Annual 2026 Financial Results on January 6, 2027 | JEF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.899130Z",
-   "id": "e992ab1954379964",
-   "title": "Johnson & Johnson to Host Investor Conference Call on Fourth-Quarter Results | JNJ Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.900269Z",
-   "id": "59138f3f402c256b",
-   "title": "Civeo Corporation Files Shelf Registration Statement | CVEO Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.901533Z",
-   "id": "a04e690ac8d153a5",
-   "title": "Apogee Enterprises Announces Date for Fiscal 2027 Third Quarter Results | APOG Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.902793Z",
-   "id": "8174e08781a1dc21",
-   "title": "Phillips 66 to announce fourth-quarter and full-year financial results | PSX Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.904190Z",
-   "id": "1084f776b950a589",
-   "title": "Team, Inc. Announces Multi-Year Valve Inspection Agreement With Bilfinger for UK Nuclear Project | TISI Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.905694Z",
-   "id": "811104bb5e7b5360",
-   "title": "CVB Financial Corp. Announces Retirement of Chief Credit Officer David Farnsworth and Appointment of Successor | CVBF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.906928Z",
-   "id": "34d91f19a073072f",
-   "title": "Americold Realty Trust, Inc. Declares Fourth Quarter 2026 Dividend | COLD Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.909394Z",
-   "id": "2751b9df79f01c20",
-   "title": "Cenovus announces retirement of Chief Operating Officer | CVE Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.910425Z",
-   "id": "1b948d85547fd7dd",
-   "title": "Toll Brothers Announces Cash Dividend | TOL Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.913054Z",
-   "id": "215358c9cffca4eb",
-   "title": "Winnebago Industries Board of Directors Approves Quarterly Cash Dividend | WGO Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.914357Z",
-   "id": "f8ed8bb625c2573b",
-   "title": "McRAE INDUSTRIES, INC. REPORTS EARNINGS FOR THE FIRST QUARTER OF FISCAL 2027 | MCRAA Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.917502Z",
-   "id": "4f0f696c26e36100",
-   "title": "Homes.com Report: Home Prices Edge Lower as Sales Remain Weak Despite Expanding Inventory | CSGP Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.997183Z",
-   "id": "c5cb91130c409e79",
-   "title": "AppLovin to Buy Criteo",
-   "source": "The Information",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.999316Z",
-   "id": "5592b8c8e5750392",
-   "title": "Burnham’s Go-Slow Double Act With Healey Is Running Out of Road",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.002574Z",
-   "id": "7970d718328254dd",
-   "title": "CarMax Privately Sells Non-Prime Auto Loans in Debut Transaction",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.012205Z",
-   "id": "6eb2d5296f8688c1",
-   "title": "Ukraine Looks to Replace Likely Next Acting Central Bank Chief",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.021129Z",
-   "id": "7b1375e85b91185e",
-   "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.026664Z",
-   "id": "39c239556e7cea53",
-   "title": "Democrats Prepare to Target Trump’s Personal Lawyer, Boris Epshteyn",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.028916Z",
-   "id": "d7e635c53c587b94",
-   "title": "I Tried the Pricey Gear Promising a Good Night’s Sleep",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.032488Z",
-   "id": "1fbced2b429bc4ec",
-   "title": "English Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.033774Z",
-   "id": "a18fae1e9f19a16c",
-   "title": "Tapestry, Inc., Releases FY2026 Corporate Responsibility Report Tracking Progress Against 2030 Goals",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.034801Z",
-   "id": "a2da15253ae66304",
-   "title": "Professional Services Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.038387Z",
-   "id": "4774bc7f7557cede",
-   "title": "Veradigm revenue falls to $578 million in 2025 as net loss widens to $340 million",
-   "source": "scanx.trade",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:35.039545Z",
-   "id": "f8d0e287d93deb54",
-   "title": "Rogers Refinances With $350 Million Revolving Credit Facility Maturing in 2031",
-   "source": "TradingView",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T00:01:35.039564Z",
    "id": "18a774774c144709",
@@ -21089,6 +20065,266 @@
    "tickers": [
     "GS"
    ]
+  },
+  {
+   "utc": "2026-12-17T05:01:23.963303Z",
+   "id": "1b3b306344e0835f",
+   "title": "Trump vetoes bill calling for release of more Epstein files",
+   "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:24.622384Z",
+   "id": "ce428c8450571002",
+   "title": "关键交易信号出现后， 赛富时 股价上涨2%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:24.622425Z",
+   "id": "0e60e640dab6decc",
+   "title": "期权大单追踪：一笔价值63万美元的 DASH 看涨期权多头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:24.622456Z",
+   "id": "6e2934fca28df8b1",
+   "title": "期权大单追踪：一笔价值64万美元的 DELL 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:24.624300Z",
+   "id": "22c487e5be1dc46a",
+   "title": "期权大单追踪：一笔价值23万美元的 ELV 看跌期权多头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:24.627025Z",
+   "id": "c8e1bb9309bfc9ca",
+   "title": "Tourists Chasing Santa and Northern Lights Push One City to Its Limit",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.073024Z",
+   "id": "fc0c757c0cf6db41",
+   "title": "CGI files 2026 Annual Disclosure Documents | GIB Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.074546Z",
+   "id": "ec51e643351aaca4",
+   "title": "Modern Mobility Aids (MDRM) Partners with Transcend Eyes Hospital to Bring Telehealth Primary Care to Rural Kenya | MDRM Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.076143Z",
+   "id": "45867dc1f0e57555",
+   "title": "Gran Tierra Energy Inc. Completes Sale of Colombian and Ecuadorian Businesses and Announces Fully Funded, Debt-Free 2027 Program | GTE Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.077690Z",
+   "id": "cac7bbdcb9dd71eb",
+   "title": "Correction: Natural Grocers® Opens Its Doors in McAllen, Texas, With a Grand Opening Celebration on December 16, 2026 | NGVC Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.078915Z",
+   "id": "f0bf9a4846d4ca97",
+   "title": "Liberty Defense Grants Restricted Share Units to Directors of the Company | DETX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.079981Z",
+   "id": "deb4a70fb6413367",
+   "title": "AutoZone Authorizes Additional Stock Repurchase | AZO Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.087686Z",
+   "id": "1962fde44ec31379",
+   "title": "AN2 Therapeutics, Inc. Reports Inducement Grant under Listing Rule 5635(c)(4) | ANTX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.088769Z",
+   "id": "2c05ea2ab38b41bd",
+   "title": "Miata Metals Announces Grant of Stock Options | MMETF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.090145Z",
+   "id": "bfc551db76e1d7d3",
+   "title": "J-Star Holding Co., Ltd. Regains Compliance with Nasdaq Minimum Publicly Held Shares Requirement | YMAT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.097831Z",
+   "id": "3b90e80146ab097b",
+   "title": "FULTON FINANCIAL CORPORATION APPOINTS EXECUTIVES TO CHIEF OPERATING OFFICER, CHIEF RISK OFFICER ROLES | FULT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.098927Z",
+   "id": "2e534fa358ead5e1",
+   "title": "Lennar Reports Fourth Quarter and Fiscal 2026 Results | LEN Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.101335Z",
+   "id": "e51c1bf1e6239663",
+   "title": "Steel Dynamics Provides Fourth Quarter 2026 Earnings Guidance | STLD Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.102464Z",
+   "id": "aca22041adc75cea",
+   "title": "Ralph A. LaRossa appointed to Truist Board of Directors | TFC Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.219616Z",
+   "id": "f461bf019616cd78",
+   "title": "SpaceX eases Musk lock-up restrictions so he can fund child Trump Accounts",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.229898Z",
+   "id": "9caaeaf98f83f639",
+   "title": "Utah survives Portland rally after building 21-point lead",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.235987Z",
+   "id": "21cf78c0df5b9bad",
+   "title": "Minnesota snaps 4-game skid, beats Texas Southern",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.248779Z",
+   "id": "82bfb690ebd706b8",
+   "title": "Rockets extend Bucks’ losing streak to five games",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.260051Z",
+   "id": "ecc9b5325d23af39",
+   "title": "The 11 best games of 2026",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.272134Z",
+   "id": "1dfe37a074ce8a4f",
+   "title": "Kalley Huang",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T05:01:25.273030Z",
+   "id": "a60cb9913ae5161c",
+   "title": "Trump Vetoes Epstein Files Bill",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
