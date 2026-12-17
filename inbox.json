@@ -1,18 +1,119 @@
 {
- "updated_utc": "2026-12-17T23:31:32.423614Z",
+ "updated_utc": "2026-12-17T23:37:18.751883Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "counts": {
-  "fetched": 1655,
+  "fetched": 1277,
   "new": 6,
-  "candidates": 143,
-  "judged": 3,
+  "candidates": 133,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "575fc698da8df848",
+   "title": "美光科技：公司2027年高带宽内存产能全部售罄，价格与供货规模均已敲定",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007716620?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T23:34:01Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cc7eb972ef125039",
+   "title": "美光科技：DRAM库存非常紧张，低于115天",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007716339?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T23:31:14Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9a52ea8a9413e06a",
+   "title": "After Asansol Coal Mine Blast, India’s Worst in Years, Families Hope for Miracle",
+   "summary": "The explosion is known to have killed 36 people, but dozens more may remain trapped deep underground.",
+   "link": "https://www.bloomberg.com/news/features/2026-12-17/after-asansol-coal-mine-blast-india-s-worst-in-years-families-hope-for-miracle",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-17T23:30:18Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4b44b2bd0151f42f",
+   "title": "Nvidia Scandal Consumes Washington in Lutnick Hearing, Signaling Rocky AI 2027",
+   "summary": "The Commerce Secretary went on the defensive against senators of both parties, signaling more battles to come over how China acquired top Nvidia chips.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-scandal-consumes-washington-in-lutnick-hearing-signaling-rocky-ai-2027",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-17T23:28:51Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "mna",
+    "macro"
+   ],
+   "score": 9,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b86e13a325ab834b",
+   "title": "美光科技盘后跌幅扩大至逾7%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007715880?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T23:23:14Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "c182d34f8247a9c0",
    "title": "ViaWest and Clarion Partners to Transform Salt Lake City Office Site into 120,480 SF Industrial Development, Cushman & Wakefield Facilitates Acquisition | CWK Stock News",
@@ -61,6 +162,23 @@
    ],
    "score": 6,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "364dc0d8b131f533",
+   "title": "美光( MU .US)盘后跌破800美元关口：Q1财报超预期却不够惊艳 存储周期阴影仍未散去",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007716124?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T23:22:53Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -305,23 +423,6 @@
     "financing"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "亚马逊 新规：7天不回传标签，系统直接放款给买家",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026121807124395036026&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T23:00:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -8358,7 +8459,7 @@
   },
   {
    "id": "0566b932c70cac82",
-   "title": "美国司法部周三发布的报告发现，摩根大通、Capital One、 美国银行 、富国银行和TD因政治和宗教信仰拒绝提供服务",
+   "title": "美国司法部周三发布的报告发现， 摩根大通 、Capital One、美国银行、富国银行和TD因政治和宗教信仰拒绝提供服务",
    "summary": "",
    "link": "https://news.futunn.com/post/1007696217?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10274,6 +10375,24 @@
    ],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "台积电 英特尔 长电同一天亮牌，先进封装三条路已经分岔",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026121800453397680d56&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T16:26:00Z",
+   "tickers": [
+    "INTC",
+    "TSM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -13802,459 +13921,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "dee4c4415e2f6195",
-   "title": "US Commerce Secretary Lutnick: Unlikely chips went directly from Nvidia to Megaspeed",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899034/US-Commerce-Secretary-Lutnick-Unlikely-chips-went-directly-from-Nvidia-to-Megaspeed.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:43:53Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8f723e32aae088a7",
-   "title": "US Commerce Secretary Lutnick: Unlikely chips went directly from Nvidia to Megaspeed",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899034/US-Commerce-Secretary-Lutnick-Unlikely-chips-went-directly-from-Nvidia-to-Megaspeed.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:43:53Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e62a62986ffff225",
-   "title": "US Commerce Secretary Lutnick: Believe billions in Nvidia advanced chips got smuggled into China $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899033/US-Commerce-Secretary-Lutnick-Believe-billions-in-Nvidia-advanced-chips-got-smuggled-into-China-NVDA.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:43:39Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d09291d2d0698e89",
-   "title": "US Commerce Secretary Lutnick: Believe billions in Nvidia advanced chips got smuggled into China $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899033/US-Commerce-Secretary-Lutnick-Believe-billions-in-Nvidia-advanced-chips-got-smuggled-into-China-NVDA.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:43:39Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fd005700dd803285",
-   "title": "US Commerce Secretary Lutnick: Some, not all, of Megaspeed's chips were diverted to China.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899032/US-Commerce-Secretary-Lutnick-Some-not-all-of-Megaspeeds-chips-were-diverted-to-China.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:43:17Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8eacb1cdaa513eab",
-   "title": "US Commerce Secretary Lutnick: Some, not all, of Megaspeed's chips were diverted to China.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899032/US-Commerce-Secretary-Lutnick-Some-not-all-of-Megaspeeds-chips-were-diverted-to-China.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T14:43:17Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T21:36:25.862545Z",
-   "id": "372c8cbd2ff03293",
-   "title": "路易斯安那州监管机构批准Entergy为 Meta 数据中心供电的$150亿计划",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.863269Z",
-   "id": "3749f8ccaa08e53f",
-   "title": "花旗维持 默沙东 ( MRK .US)持有评级，维持目标价145美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.863308Z",
-   "id": "643a02d6973d7a9a",
-   "title": "周四值得关注的五只股票：MU、MRNA、 MRK 、AMZN和NKE",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.865732Z",
-   "id": "e7a2c60543de84ba",
-   "title": "迈威尔科技 期权聚焦：12月17日成交18.8万张，未平仓合约196.61万张",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.868039Z",
-   "id": "53cb6b4f2bdf97ae",
-   "title": "迈威尔科技 股价周四发生了什么？",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.870033Z",
-   "id": "582465cf85b8e2f0",
-   "title": "吉鑫科技(601218.SH)：聘任缪嫦为公司证券事务代表",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.870693Z",
-   "id": "4c99171286d19feb",
-   "title": "吉鑫科技(601218.SH)：聘任朱陶芸为公司经理",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.871383Z",
-   "id": "48bfc7d2fec3a5b1",
-   "title": "吉鑫科技(601218.SH)：选举朱陶芸为公司第七届董事会董事长",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.875802Z",
-   "id": "fc7d765646ebbf54",
-   "title": "Strategy 期权聚焦：12月17日成交55.33万张，未平仓合约318.22万张",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.988539Z",
-   "id": "4212960d617adf17",
-   "title": "Play Connections: DealBook Edition",
-   "source": "New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:25.989597Z",
-   "id": "230288b5edf8d3b7",
-   "title": "Sign up for DealBook",
-   "source": "New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.093503Z",
-   "id": "b85cb4684ad8ac71",
-   "title": "Sono Bello Introduces ArmEX, Expanding Its Body Contouring Portfolio",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.109358Z",
-   "id": "c43490a84f871d44",
-   "title": "ATLAS OCEAN VOYAGES UNVEILS STEEL BLUE AS THE SIGNATURE HULL COLOR OF ATLAS ADVENTURER™",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.165670Z",
-   "id": "9096187a4036d8a2",
-   "title": "Direxion's ANTO and ANTD Rank #1 in Leveraged & Inverse Anthropic ETF Assets",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.167952Z",
-   "id": "439eb5bc844d4162",
-   "title": "InfiniteWatch Launches an Insurance AI Agent That Serves Customers' Personal AI Agents",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.170231Z",
-   "id": "d4df625433190578",
-   "title": "Global Innovation Leaders Highlight the Critical Role of IP in Advancing Innovation",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.207285Z",
-   "id": "b6e0b8f207b404bb",
-   "title": "Remora Launches Industry's First Browser-Based WebMCP for Car Dealer Websites, Partners with nekuda on Agentic Analytics",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.262297Z",
-   "id": "7506dea277fcdb74",
-   "title": "NEDHSA Introduces Senior Brigade as Part of Operation Golden Years Initiative",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.262312Z",
-   "id": "bcaa83f0f9f3c96e",
-   "title": "Kura Oncology to Present at the 45th Annual J.P. Morgan Healthcare Conference | KURA Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.264844Z",
-   "id": "111ddb7a4e25c9e7",
-   "title": "Kingsmen Completes Drone Airborne Magnetic and LiDAR Surveys Las Coloradas Project, Chihuahua, Mexico | KNGRF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.266123Z",
-   "id": "c7ebc8ca11459011",
-   "title": "FibroBiologics Announces Recent $1.9 Million Raise as Company Continues Momentum and Advancements Ahead of Interim Clinical Data Readout | FBLG Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.389395Z",
-   "id": "b3806c85bd15382e",
-   "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.400435Z",
-   "id": "c116e8686174eaa4",
-   "title": "The New York Times Company Declares Regular Quarterly Dividend",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.401325Z",
-   "id": "02ace55a0a0c2d8b",
-   "title": "Chimera Declares $0.30 Per Share Fourth Quarter 2026 Common Stock Dividend",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.402334Z",
-   "id": "170c464f496845d4",
-   "title": "Granite Subsidiary Warren Paving Lands Runway Expansion Project at Gulfport-Biloxi International Airport",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.406968Z",
-   "id": "34ae0e34bc8e5350",
-   "title": "MetLife Announces New Leadership Roles to Advance New Frontier Strategy",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.413885Z",
-   "id": "b78974da2336fdee",
-   "title": "The Toro Company Names Michael C. Midby Chief Supply Chain Officer",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.419276Z",
-   "id": "65196697d5472f15",
-   "title": "Utilities Industry Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.429965Z",
-   "id": "418d0903cb7229c9",
-   "title": "FibroBiologics Announces Recent $1.9 Million Raise as Company Continues Momentum and Advancements Ahead of Interim Clinical Data Readout",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.460916Z",
-   "id": "0fc151b7e60ac7c6",
-   "title": "Ban on Chinese cars makes US auto market envy of the world",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.472278Z",
-   "id": "9119faaedadeddf8",
-   "title": "Lutnick says chip-tracking requirement in the works",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.477978Z",
-   "id": "9962ca417f405aee",
-   "title": "Transcript - Reuters",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.479640Z",
-   "id": "5a309128f9f44e12",
-   "title": "FERC OKs gas pipeline for major New Mexico data center without emissions review",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T21:36:26.483771Z",
-   "id": "d321dc44d6c488ea",
-   "title": "Musk's X cannot obtain info on Media Matters' donors, US appeals court rules",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T21:36:26.484633Z",
    "id": "78f8c1df0d0dcea5",
@@ -21977,6 +21646,346 @@
    "id": "3a3b66cec29f2c2f",
    "title": "Celtics look to keep streak alive vs. slumping Jazz",
    "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:18.797469Z",
+   "id": "7115e908e325ce36",
+   "title": "Japan core CPI climbs at fastest rate since November 2025",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:18.837468Z",
+   "id": "dfab1a62030a6e12",
+   "title": "WSJ Dollar Index Falls 0.39% to 100.47",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:18.912963Z",
+   "id": "c2d5c55057be5aa5",
+   "title": "‘The Madness of Markets’ Review: The Psychology of Investors",
+   "source": "WSJ",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:18.957729Z",
+   "id": "e2539bfd57b1701b",
+   "title": "LaGuardia Controllers Suspended, Not Fired, for Leaving Work Before Deadly Crash",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.024290Z",
+   "id": "a955e8b5e70fd18b",
+   "title": "Moolenaar writes to Scale AI, Surge AI, Mercor and AfterQuery",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.028723Z",
+   "id": "0f23dc2e60f46ac7",
+   "title": "Musk: SpaceX shares to be distributed a few days before Christmas. $SPCX",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.029613Z",
+   "id": "d105211db6780993",
+   "title": "Israeli PM Eisenkot meets with CENTCOM Commander Cooper.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.031020Z",
+   "id": "acc2df1d4ac1d969",
+   "title": "Podcasting’s Pivot-to-Video Claims Terry Gross",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.090723Z",
+   "id": "2bf3fb9c1018f013",
+   "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.103973Z",
+   "id": "9fab68054ec41f1e",
+   "title": "Mistral 发布两款开放权重 AI 模型",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.113953Z",
+   "id": "33a64a8740b58df5",
+   "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.169638Z",
+   "id": "5251348186609bc5",
+   "title": "Grok’s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.171921Z",
+   "id": "b96b2e5974824928",
+   "title": "UK's PM Burnham: Have developed good personal relations with Trump.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.173007Z",
+   "id": "6eea298da8326194",
+   "title": "US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.226033Z",
+   "id": "83d8bcee09523de9",
+   "title": "El Niño takes its toll on global agriculture",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.227821Z",
+   "id": "5768806aae58df95",
+   "title": "Transat (TRZ CN) Hires Advisers as It Warns on Its Ability to Survive",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.229481Z",
+   "id": "62109032910afaa2",
+   "title": "Accenture Revenue Rises on Continued AI, Cybersecurity Demand",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.248419Z",
+   "id": "1da1fc24e3d5fa0b",
+   "title": "\"Disgust\": Republicans rage over Trump's Epstein act veto",
+   "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.271056Z",
+   "id": "828948e59264077b",
+   "title": "Underlying Technology Demand Remains Strong",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.280600Z",
+   "id": "ed4c45cf5f9cb4f8",
+   "title": "Audi Plans Rugged SUV at South Carolina Plant in Major US Push",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.351178Z",
+   "id": "249d18b83eabe5f8",
+   "title": "Global central banks turn hawkish as inflation rises",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.352934Z",
+   "id": "cd242c2e56a19f7c",
+   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.407951Z",
+   "id": "a1d840969da3c457",
+   "title": "Why Alphabet Stock Is Rallying Off a 52-Week Low -- Barrons.com",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.409098Z",
+   "id": "4bc3465813a50c1a",
+   "title": "法国巴黎银行将 霍尼韦尔 国际的目标价从$240调整至$230",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.422419Z",
+   "id": "f5313159a7c30573",
+   "title": "海纳国际维持 科磊 ( KLAC .US)持有评级，下调目标价至162美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.424074Z",
+   "id": "5fc6c1b6140d5715",
+   "title": "吉鑫科技(601218.SH)：聘任李东亮为公司财务总监",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.426355Z",
+   "id": "8fbbd64aa5e6fe04",
+   "title": "利特米(01936.HK)公众持股量约22.06%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.427979Z",
+   "id": "77a88df162d2b947",
+   "title": "BMO资本市场维持 礼来 ( LLY .US)买入评级，维持目标价1,650美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.430628Z",
+   "id": "08976704c80c1fd7",
+   "title": "海纳国际维持 泛林集团 ( LRCX .US)买入评级，下调目标价至435美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.430661Z",
+   "id": "0aa4e1132edb4cde",
+   "title": "Susquehanna将 泛林集团 的目标价从$475调整至$435",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.431588Z",
+   "id": "b1e885c7b2210985",
+   "title": "派杰投资下调麦当劳( MCD .US)至持有评级，下调目标价至300美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.655183Z",
+   "id": "796bd97ad4b9e8e6",
+   "title": "Rosen Law Firm Encourages Freedom Holding Corp. Investors to Inquire About Securities Class Action Investigation - FRHC",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.842923Z",
+   "id": "e3d96f506b2a2d54",
+   "title": "Gran Tierra Energy Inc. Announces Intention to Commence $80 Million Modified Dutch Auction Tender Offer | GTE Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T23:37:19.844055Z",
+   "id": "33a8b01c4a044d8e",
+   "title": "Altigen Technologies Reports Full Year and Fourth Quarter Fiscal 2026 Results | ATGN Stock News",
+   "source": "StockTitan",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
