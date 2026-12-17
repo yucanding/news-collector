@@ -1,18 +1,35 @@
 {
- "updated_utc": "2026-12-17T04:11:21.728063Z",
+ "updated_utc": "2026-12-17T04:21:20.783779Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
   "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
  },
  "counts": {
-  "fetched": 1605,
-  "new": 3,
-  "candidates": 61,
-  "judged": 0,
+  "fetched": 1595,
+  "new": 4,
+  "candidates": 57,
+  "judged": 4,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "646aef39d8c2dd65",
+   "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+   "summary": "The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
+   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-17T04:18:39Z",
+   "tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "84bde9f0db1161be",
    "title": "美加州警方追回价值逾2亿美元被盗 英伟达 芯片，已逮捕两名嫌疑人",
@@ -50,19 +67,37 @@
    "updated_article": false
   },
   {
-   "id": "646aef39d8c2dd65",
-   "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
-   "summary": "The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
-   "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-   "source": "NYT",
+   "id": "1bbcd4d145715bbe",
+   "title": "Warburg Pincus, Founding Family Seek to Take OrbusNeich Private",
+   "summary": "Warburg Pincus and the founding family of OrbusNeich Medical Group Holdings Ltd. made a bid to take the Hong Kong-listed medical device maker private in a deal valuing the company at HK$5.8 billion ($740 million).",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/warburg-pincus-founding-family-seek-to-take-orbusneich-private-mxr1ar6b",
+   "source": "BBG",
    "tier": 1,
-   "published_utc": "2026-12-17T03:58:43Z",
+   "published_utc": "2026-12-17T04:03:14Z",
    "tickers": [],
    "cats": [
-    "incident"
+    "deal"
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "aa9664f0ae4df077",
+   "title": "Horizon Fixture Group to acquire Hontech Group for NT$14.6 billion, expanding AI data center power business",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZEhuc1EtQWkwa1ZqUXR6NkVOTmRiYTRqQmFJYUEwZWtHY0pMQ0taMHU0ZHFjakZETVduS3Yyb2d0aXUxNzVoSTJQM0NqaVQ0MFRNZmFLY3JyU0sxenRHQWtQMHJqMU9SRmNVbFZGWmRqWThFUnJvVzhDVDV6VXkzSElVTGJ5b2JEUHdxbkNXakh3ZVNPRXE3aGc1VXhRaW44ZUtGQXhFR3N1dw?oc=5",
+   "source": "digitimes",
+   "tier": 2,
+   "published_utc": "2026-12-17T03:59:31Z",
+   "tickers": [],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -80,6 +115,23 @@
    ],
    "score": -1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4974a0bd4e223940",
+   "title": "Indian shares open lower as rising crude prices weigh",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-17T03:55:19Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -327,7 +379,7 @@
   },
   {
    "id": "d7d396d25508e0d8",
-   "title": "Japan Said to Expect Around 40 Trillion Yen of New Bonds in FY27",
+   "title": "Japan Said to Expect Around ¥40 Trillion of New Bonds in FY27",
    "summary": "Japanese officials expect to issue around ¥40 trillion ($247 billion) of new bonds in the upcoming fiscal year after judging that tax revenues will come in at a record of more than ¥90 trillion, according to a person with knowledge of the matter.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-said-to-expect-around-40-trillion-yen-of-new-bonds-in-fy27",
    "source": "BBG",
@@ -460,6 +512,23 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4c787d70819c8ed9",
+   "title": "Samsung raises Texas chip investment to US$133 billion",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLVNLcjY1N1pOakhPZm1oY1JnWEE5bHVUMU5XeTNUWmozMUtoR2VwWWp1YjlfU1ZLVVp4Y1dCSG1wUUxaa21mYm54RHhHTFBGNFVuR2pHcEFOMWJzQ2l0c2h3RGZJVXhJWVA4djNySDFnWGpLWFFJWXFLTlVMSjdqOWxNMS0wNjdWbDVwZllSTQ?oc=5",
+   "source": "digitimes",
+   "tier": 2,
+   "published_utc": "2026-12-17T03:07:48Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -732,7 +801,7 @@
   },
   {
    "id": "6f557e1d3a5893fc",
-   "title": "Cathie Wood继续减持 英伟达 ，Ark同时削减Meta、Palantir和亚马逊持仓",
+   "title": "Cathie Wood继续减持英伟达，Ark同时削减 Meta 、Palantir和亚马逊持仓",
    "summary": "",
    "link": "https://news.futunn.com/post/1007611222?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -780,23 +849,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 汽车科技申请音频信号处理方法、电子设备及存储介质专利，有效提高了音频播放效果",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026121710461695021105&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T02:32:57Z",
-   "tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1007,6 +1059,24 @@
    ],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车新总裁人选敲定，前特斯拉高管将上任",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217103252976708b1&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T02:18:41Z",
+   "tickers": [
+    "GM",
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2400,7 +2470,7 @@
   {
    "id": "13387c5ef9dca076",
    "title": "BCE reports results of Series AK and AL preferred share conversions",
-   "summary": "MONTREAL, Dec. 16, 2026 /CNW/ -- BCE Inc. (TSX: BCE) (NYSE: BCE) today announced that all of its floating-rate Cumulative Redeemable First Preferred Shares, Series AL (\"Series AL Preferred Shares\") will be converted on December 31, 2026, on a one-for-one basis, into fixed-rate Cumulative...",
+   "summary": "MONTREAL, Dec. 16, 2026 /PRNewswire/ -- BCE Inc. (TSX: BCE) (NYSE: BCE) today announced that all of its floating-rate Cumulative Redeemable First Preferred Shares, Series AL (\"Series AL Preferred Shares\") will be converted on December 31, 2026, on a one-for-one basis, into fixed-rate...",
    "link": "https://www.prnewswire.com/news-releases/bce-reports-results-of-series-ak-and-al-preferred-share-conversions-302969980.html",
    "source": "PR Newswire",
    "tier": 0,
@@ -9214,7 +9284,7 @@
    "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
-   "source": "Bloomberg",
+   "source": "Bloomberg.com",
    "tier": 1,
    "published_utc": "2026-12-16T19:33:49Z",
    "tickers": [
@@ -13486,174 +13556,9 @@
    "score": 4,
    "link_is_redirect": true,
    "sec_filing": false
-  },
-  {
-   "id": "b27fae4222c9a589",
-   "title": "Robin hood 寻求美国全国信托银行牌照以提供加密托管",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1007570843?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:24:00Z",
-   "tickers": [
-    "HOOD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "72e52ff823662de6",
-   "title": "Survey: CHRO Confidence Stabilizes After Two Quarters of Decline",
-   "summary": "Nearly Half Are Redesigning or Plan to Redesign HR Operating Models, with AI as the Top Driver NEW YORK, Dec. 16, 2026 /PRNewswire/ -- CHRO confidence held steady in Q4 after two consecutive quarters of decline, ending the year in positive territory. That's according to the latest survey...",
-   "link": "https://www.prnewswire.com/news-releases/survey-chro-confidence-stabilizes-after-two-quarters-of-decline-302969539.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T16:24:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b69f14b974e832fc",
-   "title": "UK secures Kazakh, Uzbek company listings in London worth up to $83 billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWFp5Q2ZoOHVEMXUwd29OZnB0NmNJTkRHZU9LSUFRT3F3MXNJUUE3SlROVXhCc3VxcFljNnY3SDgyTmhQS1NFY2l3a1BHRUJNSndXTUhUTmRCem00eEdqZmJ3ZXB0eVNvdFhkZVVWMXVEZ2JGaUJCcmV6V1ZPMUhoVmE1SmNyLTlfa2R1WXhxcy1LNDhhVnlNSHJUZlVXajk5aFZCR1Qyb1RRZ1RiZFZORF9uNUZFX1FxS3lPTA?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-16T16:23:24Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "e92bddff3a200970",
-   "title": "Google to let parents limit AI in search via Family Link $GOOGL",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897180/Google-to-let-parents-limit-AI-in-search-via-Family-Link-GOOGL.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T16:21:40Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T00:01:34.345858Z",
-   "id": "c2558d941e7fe725",
-   "title": "比尔·阿克曼表示，沃伦·巴菲特在伯克希尔·哈撒韦公司承担了“不利因素”，却凭借“持久性”获得了价值。",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.345885Z",
-   "id": "d718c686a814553d",
-   "title": "期权大单追踪：一笔价值41万美元的 CAT 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.345943Z",
-   "id": "596caecc15578732",
-   "title": "SA分析师称，指数上涨是“死猫反弹”，而非更广泛复苏的一部分",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.348349Z",
-   "id": "31c0bffb9fe76ac1",
-   "title": "期权大单追踪：一笔价值61万美元的 CNC 卖出看跌期权对角价差组合建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.349278Z",
-   "id": "442ff2532abae3f4",
-   "title": "大族数控(03200.HK)与大族激光订立三年期租赁框架协议",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.350193Z",
-   "id": "b647fb3c9e465871",
-   "title": "大族数控（03200.HK）临时股东会通过A股激励计划等六项议案",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.350240Z",
-   "id": "937a70feeecee1e0",
-   "title": "花旗：启动配对交易，超配大族激光、低配大族数控A股以对冲AI PCB设备风险，目标价均大幅下调",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.351172Z",
-   "id": "37b28a357c3cf353",
-   "title": "大族数控（03200.HK）首次授予978.40万股A股限制性股票",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.358363Z",
-   "id": "13ae80a3892a94cb",
-   "title": "Westpac Bear Sees Cyber Threats Limiting Cost Performance -- Market Talk",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T00:01:34.358434Z",
-   "id": "d1e5800f0821d146",
-   "title": "期权大单追踪：一笔价值44万美元的 COST 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T00:01:34.360600Z",
    "id": "9a282afd8d3a5148",
@@ -21606,6 +21511,106 @@
    "id": "137039e2a986d621",
    "title": "Pro Rata Premium: 🛣️ Infusion's exit ramp",
    "source": "Axios",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:20.821150Z",
+   "id": "92b8aa5539b0cdf1",
+   "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:20.822182Z",
+   "id": "5acd562841041d2f",
+   "title": "2027 Forecasts: Enthusiasm Is Curbed, But So Is Fear",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.348373Z",
+   "id": "5c29f81d47fe557c",
+   "title": "伊力特12月16日被融资净卖出26万元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.364324Z",
+   "id": "fe542a8c75122e83",
+   "title": "水利部：全国耕地灌溉面积已超11亿亩",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.535145Z",
+   "id": "42a17462a4d8f5c2",
+   "title": "WuXi Biologics Ireland Wins Partnership Alliance of the Year at the 2026 Pharma Industry Awards",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.535168Z",
+   "id": "b50d89e07d43c04d",
+   "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.850751Z",
+   "id": "d2a05e91f68df63d",
+   "title": "Australia's ANZ escapes third 'strike' over executive pay",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.870748Z",
+   "id": "f9535f0291176841",
+   "title": "US House backs short-term extension of surveillance program",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.897583Z",
+   "id": "3cd29205def8fd9b",
+   "title": "Pegatron chairman says countries that fail to adopt AI widely in the next decade will become second-tier nations",
+   "source": "digitimes",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T04:21:21.898478Z",
+   "id": "526e32bda6306ce6",
+   "title": "D-Link targets private AI demand with 'enterprise sovereign AI' strategy",
+   "source": "digitimes",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
