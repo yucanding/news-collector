@@ -769,6 +769,13 @@ matched_tickers 是代码侧匹配结果，为空只代表未匹配上，
 候选带 market_cap_b（十亿美元）时以它为准判断规模；不带时用常识，不确定按不确定处理。
 候选已由代码限定在 120 分钟内，age_minutes 是预计算年龄。
 标题/摘要暗示首发更早的（“此前宣布”“上周报道”且无新进展），按更早算，一律否。
+首发核查（2026-12-17 用户明确）：推送前必须判断本条是否为全网首发/最早报道。
+以下情形不是首发，importance 不得超过 3：转述其他媒体已报道的事实（标题/摘要
+出现 according to / reported by / citing + 其他媒体名，且本源不是该事实的披露方）；
+总结/回顾性质（标题带股价涨跌幅、较历史高点、盘点、what to know、explainer）；
+把数小时前已公开的事实换标题重发。拿不准是否首发的，按非首发处理降到 3。
+【进展】必须在 event 里写清新增的具体事实（谁新做了什么、金额/范围/状态如何
+变化）；只说“调查扩大/关注升温/事态发展”而无具体新增事实的，不是进展，不推。
 
 判定顺序（任一步失败即 push=false，且 importance 上限为 3）：
 A. 新事实：刚发生/刚确认/刚独家披露。观点、解读、回顾、盘点、预告、行情描述、
@@ -851,6 +858,8 @@ duplicate_of 填原编号，可推。换一家媒体报道同一事实、标题�
 级别 2/3/null 且未写明消息来自谁的爆料，importance 不得超过 3。
 
 低质量模式（过去两周实测，以下情形 importance 不得超过 3）：
+- 同一主体同一主题 24 小时内已推 2 条以上的，第 3 条起除非是起诉/处罚/辞职/
+  官方确认否认等实质新进展，否则 importance 不得超过 3（防同一风波刷屏）。
 - 同一 saga 的侧面报道：股东诉讼、官员表态“未被调查”、信用评级“可能受影响”、
   延迟财报归档/补交 10-Q 或 10-K、高管留任奖金/薪酬安排/降薪表态、
   高管出席听证/离场、薪酬调整、内部业务重组——除非是被起诉/被处罚/辞职等实质进展。
@@ -864,7 +873,7 @@ duplicate_of 填原编号，可推。换一家媒体报道同一事实、标题�
 - CEO/公司回应旧闻、表态、澄清：无新事实不推。
 - 内容版权、体育转播权、常规合作/贷款/政府补贴公告：不推。
 - 主体与美股代码只是“支持/参与/沾边”关系（如某平台由某上市公司支持）：不推。
-- age_minutes 超过 60 的条目：价格大概率已反应，除非 importance=5 否则不推。
+- age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。
 
 判定示例（只学分界，不要套用内容）：
 - “Samsung to acquire Modexus for $14.5B”（Reuters，matched_tickers 为空）
@@ -1105,7 +1114,7 @@ def gate(dec, item, pushed):
     if len(ev) < 6 or ev not in squash(item["title"] + " " + item["summary"]):
         return "原文证据对不上（疑似幻觉）"
     tickers = clean_tickers(dec, item)
-    if not tickers and dec.get("event_type") not in ("regulatory", "macro"):
+    if not tickers and dec.get("event_type") != "macro":
         return "无有效代码"
     refs = {p["ref"] for p in pushed}
     if dec.get("duplicate_of") in refs and dec.get("is_update") is not True:
