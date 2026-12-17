@@ -1,18 +1,82 @@
 {
- "updated_utc": "2026-12-17T07:51:26.650229Z",
+ "updated_utc": "2026-12-17T08:02:08.695023Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "counts": {
-  "fetched": 1649,
-  "new": 4,
-  "candidates": 57,
-  "judged": 1,
+  "fetched": 1239,
+  "new": 3,
+  "candidates": 53,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "4200fc53709bebd7",
+   "title": "ATRenew Opens Dubai Office and Operation Center at DAFZ, Expanding Its Global Distribution Network",
+   "summary": "Dubai becomes ATRenew's second overseas trading hub after Hong Kong The new hub will support the company's expansion across the Middle East and North Africa DUBAI, UAE, Dec. 17, 2026 /PRNewswire/ -- ATRenew Inc. (\"ATRenew\" or the \"Company\") (NYSE: RERE), a pioneer in technology-driven...",
+   "link": "https://www.prnewswire.com/news-releases/atrenew-opens-dubai-office-and-operation-center-at-dafz-expanding-its-global-distribution-network-302970462.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-17T08:00:00Z",
+   "tickers": [
+    "RERE"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ae7f25ed2337d44f",
+   "title": "Another Star Collaborates With Google Cloud to Elevate the citizenM Guest Experience With Agentic AI",
+   "summary": "AI agents automate thousands of repetitive and routine tasks so teams can focus on customer interaction AMSTERDAM and SUNNYVALE, Calif., Dec. 17, 2026 /PRNewswire/ -- Another Star, owner and operator of the citizenM hotel portfolio across Europe and the United States, and Google Cloud...",
+   "link": "https://www.prnewswire.com/news-releases/another-star-collaborates-with-google-cloud-to-elevate-the-citizenm-guest-experience-with-agentic-ai-302970168.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-17T08:00:00Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "674df1d120e2697b",
+   "title": "SK 海力士已完成 20 万亿韩元的股票回购",
+   "summary": "深潮 TechFlow 消息，12 月 17 日，据韩联社报道，SK 海力士已完成 20 万亿韩元的股票回购。",
+   "link": "https://www.techflowpost.com/newsletter/150143/sk-hynix-completes-20-trillion-won-stock-buyback",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-17T07:54:34Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "724afe0fd64f461d",
    "title": "京东工业(07618)落地德国，以AI创新推动国际供应链服务",
@@ -1631,7 +1695,7 @@
   },
   {
    "id": "757db9327e119bf6",
-   "title": "白宫《超级智能协议》拟扩容，特朗普称亚马逊、 微软 获准签署",
+   "title": "白宫《超级智能协议》拟扩容，特朗普称 亚马逊 、微软获准签署",
    "summary": "",
    "link": "https://news.futunn.com/post/1007615363?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2118,7 +2182,7 @@
   },
   {
    "id": "546328de0dff393a",
-   "title": "KeyBanc企业软件评级分化：赛富时遭降、Adobe获升，两者估值差距“过大”",
+   "title": "KeyBanc企业软件评级分化：赛富时遭降、 Adobe 获升，两者估值差距“过大”",
    "summary": "",
    "link": "https://news.futunn.com/post/1007617502?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2490,6 +2554,24 @@
    "published_utc": "2026-12-17T03:03:25Z",
    "tickers": [
     "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "英特尔反击 AMD X3D的大招！Nova Lake裸片首次曝光：28核心、144MB大缓存",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217110126a43f7393&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T02:59:35Z",
+   "tickers": [
+    "AMD",
+    "INTC"
    ],
    "cats": [],
    "score": 1,
@@ -2937,24 +3019,6 @@
    ],
    "score": 3,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车新总裁人选敲定，前特斯拉高管将上任",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261217103252976708b1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T02:18:41Z",
-   "tickers": [
-    "GM",
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4090,7 +4154,7 @@
   },
   {
    "id": "656525cb64366b1d",
-   "title": "Anthropic携手Arm推进物理AI标准，AWS、 甲骨文 等参与",
+   "title": "Anthropic携手 Arm 推进物理AI标准，AWS、甲骨文等参与",
    "summary": "",
    "link": "https://news.futunn.com/post/1007596975?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5890,7 +5954,7 @@
   },
   {
    "id": "0e2ccb223c146db1",
-   "title": "成交额 TOP20｜美光大涨近8%，签苹果85亿美元内存大单，将于周四盘后放榜；SpaceX联手博通自研AI芯片、 台积电 代工；谷歌发布最强网络安全AI模型",
+   "title": "成交额 TOP20｜美光大涨近8%，签 苹果 85亿美元内存大单，将于周四盘后放榜；SpaceX联手博通自研AI芯片、台积电代工；谷歌发布最强网络安全AI模型",
    "summary": "",
    "link": "https://news.futunn.com/post/1007589539?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10380,450 +10444,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "30ba5e44ece9dd08",
-   "title": "Google: Announcing Gemini Live 1 and Gemini Live Duplex 1. $GOOGL",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897476/Google-Announcing-Gemini-Live-1-and-Gemini-Live-Duplex-1-GOOGL.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T20:02:03Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d8725c68f20060ca",
-   "title": "Google: Announcing Gemini Live 1 and Gemini Live Duplex 1. $GOOGL",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9897476/Google-Announcing-Gemini-Live-1-and-Gemini-Live-Duplex-1-GOOGL.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-16T20:02:03Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "51f7f6e4667c8e7d",
-   "title": "Trump is 'Advocating for Putin,' Says Former NATO Commander",
-   "summary": "Retired General Wesley Clark, former NATO Supreme Allied Commander for Europe, said that he sees President Trump's comments about Russia and the war in Ukraine as 'advocating for Putin' at the G20 summit. Clark said that he thinks Trump administration officials will regret being pictured with Russian foreign minister Sergey Lavrov, describing it as not in line with American values or interests. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/trump-is-advocating-for-putin-says-former-nato-commander-video",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:00:16Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "c96f669606fab2ed",
-   "title": "There's less money left over for application companies like Salesforce, says KeyBanc's Jackson Ader",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeG1uNTMybjgzV3BjbjRrV1VqalJOM0tDY1dKdC1QME41TDRNSFJsdWdERjdrWHFQZ3VyM29WcnZ4akVRdVlLekUybWdYQVdoTGRhaEZ0bFBPZ09ZclFLcDQyaTFSV2ktNi03bWg2eXpkYldUdndRWWI4T0RHRlAyWDlMYUZnbUdicDRZZHRCV0xpVlpMXzZXdUZ0UG4wZjNmVGVsdEZ1bVdma1ZnelJBRzdFWVo1ZVEzQURzemFSZm5UdHlkM1pFeHdCLUZCeU5CQWtwTEZB?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-16T20:00:14Z",
-   "tickers": [
-    "CRM"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "fc7bc2f0a8c48965",
-   "title": "Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says",
-   "summary": "The top Democrat on the Senate intelligence committee said he would investigate possible chip smuggling to China by other business units tied to the parent company of Megaspeed International Pte, the cloud computing firm at the heart of Nvidia Corp. scandal.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:00:11Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e59cf9c395726649",
-   "title": "Valley Children's Healthcare Announces CEO Transition",
-   "summary": "Todd Suntrapak to Retire After 30 Years of Leadership, Board to Launch Search for Next CEO MADERA, Calif., Dec. 16, 2026 /PRNewswire/ -- Valley Children's Healthcare announced today that President and Chief Executive Officer Todd Suntrapak will retire at the end of 2026, after more than...",
-   "link": "https://www.prnewswire.com/news-releases/valley-childrens-healthcare-announces-ceo-transition-302969779.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:00:00Z",
-   "tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "26bfd59a055180d5",
-   "title": "AST SpaceMobile and FirstNet®, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice and Data Handoff Integration",
-   "summary": "MIDLAND, Texas--(BUSINESS WIRE)---- $ASTS #AST--AST SpaceMobile, Inc. (“AST SpaceMobile”) (NASDAQ: ASTS), the company building the first and only space-based cellular broadband network accessible directly by everyday smartphones, designed for both commercial and government applications, and AT&T (NYSE: T) today announced a major milestone in public safety communications: handoffs of live voice calls and data between the terrestrial FirstNet®, Built with AT&T network and BlueBird satellite on unmodifie",
-   "link": "http://www.businesswire.com/news/home/20261216444151/en/AST-SpaceMobile-and-FirstNet%C2%AE-Built-with-ATT-Advance-Public-Safety-Service-Readiness-with-Seamless-Voice-and-Data-Handoff-Integration/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T20:00:00Z",
-   "tickers": [
-    "ASTS",
-    "T"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "a55b53f8485e2013",
-   "title": "Exclusive: An Ex-Republican Strategist’s Plan to Bring Back EV Tax Credits",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0EyQk9UT0Fwc0M1eURSblpSN1pOd1h4MW90cFlqby1id3dQTTdxVURfNkxEU2l1YVJvbjM3blBEQkoycHowZm1TOG5ZVVctMXNCOTNwYldLbXdyck04blJlcHloS3RBWkk0VHFXWndWdVJHTzhBNS1EMkVMeWwxUE5hOG9xbUNveUdFUWdQUnM3d3J3Nnprek1qQU9WcFBobVc1MjJfeld1cWh1dU94cjFzcmZkeFNwc1RpbnJuTQ?oc=5",
-   "source": "The Information",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "8ff855a46bf7687d",
-   "title": "Australia Becomes Cautionary Tale of Hackers Roiling a Country",
-   "summary": "In just over a week, hackers gained access to over 14 million peoples’ data and wiped $4 billion off the value of Australia’s largest retailer. Then they set off alarms across fertility clinics, power providers, insurers and hardware stores, which reported troves of personal information stolen.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/australia-becomes-cautionary-tale-of-hackers-roiling-a-country",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-16T20:00:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "baf30f8f4fe256c2",
-   "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWp3NTdWWHo3N0YzY0RZcEJEZE5kZWRLcUh2OG5EcGFzSUhHY2l0LXRQV3RsVFFLdlJzLTdtSGRNU1JveU0xdEM1TTA5bzFoTWIzTGVKWHlyM1hQT0NBV3dFRFhUTDQtQldsdFk5alJVYmcwRlBzS1FBVnJldktfV2JUVF9HTUVOQjBNSFhrQ2xqLTIyejcyaXJlaTJ6WDk3VUZGUnZMSVo5OF9QeS1LcTlpRG81NzA0b0thX3hPOA?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-16T19:57:28Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false
-  },
-  {
-   "id": "453deb876228b0ce",
-   "title": "AM Best Withdraws Credit Ratings of Liberty Mutual Holding Company Inc.'s Certain Reinsured Subsidiaries",
-   "summary": "OLDWICK, N.J.--(BUSINESS WIRE)-- #insurance--AM Best has withdrawn the Financial Strength Rating (FSR) of A (Excellent) and the Long-Term Issuer Credit Rating (Long-Term ICR) of “a” (Excellent) of Liberty Mutual Holding Company Inc.'s (Liberty Mutual) certain reinsured subsidiaries. At the time of the withdrawal, the outlook of the FSR was stable, while the Long-Term ICR outlook was positive. The entities listed below are no longer actively writing business. As a result, Liberty Mutual has requested to no lo",
-   "link": "http://www.businesswire.com/news/home/20261216205552/en/AM-Best-Withdraws-Credit-Ratings-of-Liberty-Mutual-Holding-Company-Inc.s-Certain-Reinsured-Subsidiaries/?feedref=JjAwJuNHiystnCoBq_hl-bNgknBQakQ2FGsSkk8fjL_qqxld4PsaQmWyeqs626X7rCOi9QzgjCezTS3Nw_X6kJUrpSBm-Hav1w-UkdSlG3n46p_M3nSl_djQWeS2hVlELkaZDLiczsahzEklD3R10Q==",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-16T19:56:00Z",
-   "tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false
-  },
-  {
-   "id": "b1fbb6a565d87c18",
-   "title": "苹果承诺斥资约 85 亿美元采购美光美国工厂生产的内存",
-   "summary": "深潮 TechFlow 消息，12 月 17 日，据 The Information 报道，苹果与美光宣布达成协议，苹果承诺斥资约 85 亿美元，采购美光位于美国弗吉尼亚州马纳萨斯工厂生产的内存。",
-   "link": "https://www.techflowpost.com/newsletter/150084/85-0cf5b8aded4ea3db4642",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-16T19:54:09Z",
-   "tickers": [
-    "AAPL",
-    "MU"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "95b18fb8dc1ab0c4",
-   "title": "Anthropic 拟融资约 170 亿美元购买英伟达芯片",
-   "summary": "深潮 TechFlow 消息，12 月 17 日，据彭博社援引知情人士报道，Anthropic 正与贷款方商谈融资约 170 亿美元，用于购买英伟达芯片。高盛、Apollo Global Management 和黑石正商谈安排这笔交易。 据报道，融资尚处早期阶段，规模和结构等细节可能发生变化。这可能是英伟达今年宣布的逾 5000 亿美元 AI 基础设施融资计划下的首笔同类交易。",
-   "link": "https://www.techflowpost.com/newsletter/150082/anthropic-170-0046f3e1c8d12bb1d770",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-16T19:53:30Z",
-   "tickers": [
-    "GS",
-    "NVDA"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T03:01:25.983186Z",
-   "id": "0e774781a117d257",
-   "title": "Jordan Ellerbee scores 21 points off the bench, Butler routs South Carolina Upstate",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:01:25.984327Z",
-   "id": "b51e78bb51fec232",
-   "title": "Thailand approves 50% export duty on some scrap metal",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:01:25.987906Z",
-   "id": "3bbaab931cafb0f1",
-   "title": "Trey Beamer, Jerald Colonel help FIU surprise UFC",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:01:25.990411Z",
-   "id": "51edd16b1e22d953",
-   "title": "Alabama scores 102 points, snaps South Florida's home win streak",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:01:25.993887Z",
-   "id": "8015a10183ad0783",
-   "title": "No. 22 West Virginia heats up after halftime to down Northern Arizona",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:01:25.995051Z",
-   "id": "73a2854af1275b1b",
-   "title": "Sebastian Rancik, Florida State roll to victory over Jacksonville",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:01:26.116368Z",
-   "id": "7482c167b65efd43",
-   "title": "TRUMP STRONGLY CONSIDERING VETOING EPSTEIN BILL: CNN",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "BILL"
-   ]
-  },
-  {
-   "utc": "2026-12-17T03:06:21.409589Z",
-   "id": "1c0006cfb577f57d",
-   "title": "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:06:22.741124Z",
-   "id": "9ea5ae5dee243a0b",
-   "title": "Porter Airlines Reaches Tentative Contract Agreement With Pilots",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:11:32.961638Z",
-   "id": "fd69d562e8c843bc",
-   "title": "Australian Pension Funds on Track for Weakest Returns Since 2022",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:11:33.374740Z",
-   "id": "bb27933281c85406",
-   "title": "摩根大通：维持Netflix“增持”评级，目标价81美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:11:33.380027Z",
-   "id": "eacbe83255b4e641",
-   "title": "港股异动 | 国民技术(02701)涨超6% AWS称九成服务已支持后量子密码 公司多款芯片原生支持PQC",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:26.040109Z",
-   "id": "ec7f9eac80d7545c",
-   "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:26.732595Z",
-   "id": "e7bdffc88a98510d",
-   "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.323375Z",
-   "id": "2d29e346d68f7fde",
-   "title": "Texas Pipeline Raises $300 Million in Private Debt for Expansion",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.347142Z",
-   "id": "44a95af7f9c4552e",
-   "title": "Travel Industry Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.375155Z",
-   "id": "3ee6354b6dfded40",
-   "title": "Traton SE (8TRA.DE) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.387619Z",
-   "id": "c32ebb9bacbae597",
-   "title": "No. 19 Miami blows out Alcorn State by 63 points",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.388809Z",
-   "id": "0b7250e3ab3f0615",
-   "title": "India coal mine rescue hampered by toxic gas; 18 dead, dozens still missing",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.389947Z",
-   "id": "c29dca9297eaa907",
-   "title": "Reports: Las Vegas to receive NBA expansion franchise, Seattle close",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.396767Z",
-   "id": "67407730ca26687d",
-   "title": "Devin Booker pours in 40, Suns hand Pistons third straight loss",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T03:21:27.399048Z",
-   "id": "63baef6aeec6ca91",
-   "title": "Brandon Miller helps Hornets end 17-game head-to-head skid vs. Clippers",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T03:21:27.402295Z",
    "id": "e83427b535dcbe89",
@@ -18619,6 +18242,228 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:08.780489Z",
+   "id": "8dd49bdf17f55777",
+   "title": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.048646Z",
+   "id": "26149fb1d0d3039a",
+   "title": "加皇资本市场维持 艾伯维公司 ( ABBV .US)买入评级，维持目标价330美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.056480Z",
+   "id": "825b4267b70170b3",
+   "title": "港股异动 | 广和通(00638)大涨超20% Skydive点燃双臂机器人 公司实现VLA端侧推理2.6倍加速",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.064961Z",
+   "id": "3feff26e2bce3a46",
+   "title": "加皇资本市场维持 美国银行 ( BAC .US)买入评级，维持目标价60美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.067498Z",
+   "id": "3dd872e3e7bfa3b1",
+   "title": "融资客看好2股 买入占成交比例超三成",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.067981Z",
+   "id": "4e6ed406d37f9159",
+   "title": "外资持股比例超24%的股票名单",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.068463Z",
+   "id": "54a1eec3537cc165",
+   "title": "融资客控盘比例超一成个股（附名单）",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.068952Z",
+   "id": "a68e615a78fe9e2a",
+   "title": "275只港股获南向资金大比例持有",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.069479Z",
+   "id": "13830b29b58c79a9",
+   "title": "美参议院通过法案拟禁中国汽车输美直至2042年 中方回应",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.072381Z",
+   "id": "9608b66543a10b13",
+   "title": "黑猫集团在西澳大利亚的行动中截获更多高等级黄金",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.077219Z",
+   "id": "af0efcb10ea5b201",
+   "title": "港股异动 | 航空股今早走弱 地缘风险溢价修复油价大涨 航油成本压力再起",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.109825Z",
+   "id": "952b1bf444a4e64e",
+   "title": "Horizons Middle East & Africa 12/17/2026 (Video)",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.196002Z",
+   "id": "4e76df08333b7bae",
+   "title": "EIOTCLUB Highlights No-Contract 4G LTE Hotspots for U.S. Travel and Home",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.212023Z",
+   "id": "d7d524bb8e5d04d8",
+   "title": "HONOR ANNOUNCES 9 BREAKTHROUGHS OF THE UPCOMING HONOR MAGIC9 PRO MAX",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.290748Z",
+   "id": "020c6cf1a1d72107",
+   "title": "Fast, Stress-Free W-2 and 1099 NEC Filing Starts with New ezW2",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.357227Z",
+   "id": "3e8945f9aaee0a93",
+   "title": "ATRenew Opens Dubai Office and Operation Center at DAFZ, Expanding Its Global Distribution Network | RERE Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.357939Z",
+   "id": "8691aa83470f9c0f",
+   "title": "ExxonMobil Reaches Final Investment Decision on Papua LNG | XOM Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.433661Z",
+   "id": "df7eabdd2968c26e",
+   "title": "Lineage, Inc. Declares Dividend for Fourth-Quarter 2026 | LINE Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.434426Z",
+   "id": "44b7bb405a787abc",
+   "title": "Cintas Earns Place on Forbes 2027 America’s Best Companies List | CTAS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.434440Z",
+   "id": "649076b29df772b0",
+   "title": "Beta Bionics to Present at the 45th Annual J.P. Morgan Healthcare Conference | BBNX Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.435283Z",
+   "id": "cb398b2ac412278e",
+   "title": "Maris-Tech Announces 1-for-15 Reverse Split of Ordinary Shares and Tradable Warrants | MTEK Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-17T08:02:09.463537Z",
+   "id": "4200fc53709bebd7",
+   "title": "ATRenew Opens Dubai Office and Operation Center at DAFZ, Expanding Its Global Distribution Network",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "RERE"
+   ]
   }
  ]
 }
