@@ -467,10 +467,19 @@ def parse_feed(xml_text, default_source):
             else:
                 f.setdefault(tag, "".join(ch.itertext()))
         if f.get("title"):
+            _orig = to_dt(f.get("published") or f.get("pubDate") or f.get("date"))
+            _upd = to_dt(f.get("updated"))
+            _extra = {}
+            # 原稿发布已久、只是被更新过的文章（如 Reuters Published 20h ago /
+            # Updated 5h ago）：feed 时间看着新鲜，实为旧稿更新，标记供判定降权
+            if _orig and _upd and (_upd - _orig).total_seconds() > 2 * 3600:
+                _extra["updated_article"] = True
+                _extra["orig_published_utc"] = iso(_orig)
             out.append(make_item(
                 f["title"], f.get("description") or f.get("summary") or "", link,
                 f.get("source") or default_source,
-                f.get("pubDate") or f.get("published") or f.get("updated") or f.get("date")))
+                f.get("pubDate") or f.get("published") or f.get("updated") or f.get("date"),
+                **_extra))
     return out
 
 
@@ -697,6 +706,7 @@ def enrich(it, watchlist):
         "tickers": tickers, "cats": cats, "score": score,
         "link_is_redirect": bool(it.get("link_is_redirect")),
         "sec_filing": bool(it.get("sec_filing")),
+        "updated_article": bool(it.get("updated_article")),
     }
 
 
@@ -774,6 +784,11 @@ matched_tickers 是代码侧匹配结果，为空只代表未匹配上，
 出现 according to / reported by / citing + 其他媒体名，且本源不是该事实的披露方）；
 总结/回顾性质（标题带股价涨跌幅、较历史高点、盘点、what to know、explainer）；
 把数小时前已公开的事实换标题重发。拿不准是否首发的，按非首发处理降到 3。
+候选带 updated_article=true 的，是原稿发布已久（2 小时以上）后被更新的文章，
+feed 时间是更新时间不是首发时间：默认按旧闻处理 importance 不得超过 3；只有
+摘要能明确指出本次更新新增了实质事实（新指控、新金额、官方新表态）时才可
+按新进展判，且 event 必须写清新增的是什么。标题/摘要出现 Published/Updated
+双时间、"updated"、"adds details"、"recasts" 等更新痕迹的，同样按此处理。
 【进展】必须在 event 里写清新增的具体事实（谁新做了什么、金额/范围/状态如何
 变化）；只说“调查扩大/关注升温/事态发展”而无具体新增事实的，不是进展，不推。
 
@@ -1019,7 +1034,8 @@ def build_prompt(batch, recent, now):
               "summary": it["summary"][:1500 if it.get("sec_filing") else 600],
               "source": it["source"], "tier": it["tier"], "published_utc": it["published_utc"],
               "matched_tickers": it["tickers"], "tags": it["cats"],
-              "other_sources": it.get("also", [])} for it in batch]
+              "other_sources": it.get("also", []),
+              "updated_article": bool(it.get("updated_article"))} for it in batch]
     lines = "\n".join(f"{p['ref']}: {','.join(p['tickers'])} | {p['event']}" for p in recent)
     # 候选放在最后替换，避免新闻文本里的占位符被二次展开
     data = json.dumps(cands, ensure_ascii=False, indent=1).replace("<", "＜")
