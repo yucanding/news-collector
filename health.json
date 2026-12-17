@@ -59,8 +59,8 @@
   "error": null
  },
  "gn-supply": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gemini": {
   "fails": 0,
@@ -95,7 +95,7 @@
   "error": null
  },
  "bw-wire": {
-  "fails": 96,
+  "fails": 97,
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  "gnw-wire": {
