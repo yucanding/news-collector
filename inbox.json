@@ -1,18 +1,101 @@
 {
- "updated_utc": "2026-12-18T03:51:27.052252Z",
+ "updated_utc": "2026-12-18T04:02:27.590037Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "counts": {
-  "fetched": 1579,
-  "new": 2,
+  "fetched": 1236,
+  "new": 6,
   "candidates": 57,
-  "judged": 0,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "bbaa888a72cc5844",
+   "title": "哔哩哔哩 (09626.HK)网页内容发布平台Toy用户体验量突破2亿次",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007741609?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T03:57:29Z",
+   "tickers": [
+    "BILI"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4ff3a33525932e9a",
+   "title": "Prelude Therapeutics Announces Pricing of $35.0 Million Public Offering",
+   "summary": "WILMINGTON, Del., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Prelude Therapeutics Incorporated (Nasdaq: PRLD) (“Prelude” or the “Company”), a clinical-stage precision oncology company, today announced the pricing of a public offering of 6,250,000 shares of its voting common stock (the “Common Stock”) at a price of $4.00 per share, and, in lieu of Common Stock to investors who so chose, pre-funded warrants to purchase up to 2,500,000 shares of its Common Stock at a price of $3.9999 per pre-funded warrant, which represents the per share offering price for the Common Stock less the $0.0001 per share exercise price for each such pre-funded warrant. Before deducting the underwriting discounts and commissions and estimated offering expenses, the total gross proceeds to Prelude are approximately $35.0 mil",
+   "link": "https://www.globenewswire.com/news-release/2026/12/18/3424165/0/en/prelude-therapeutics-announces-pricing-of-35-0-million-public-offering.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-18T03:51:00Z",
+   "tickers": [
+    "PRLD"
+   ],
+   "cats": [
+    "financing"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "11f72b5649383296",
+   "title": "Prelude Therapeutics Announces Pricing of $35.0 Million Public Offering | PRLD Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/PRLD/prelude-therapeutics-announces-pricing-of-35-0-million-public-4vbygl0n4529.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-18T03:51:00Z",
+   "tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e43ce93db2e4acf9",
+   "title": "金融壹账通携手 亚马逊 云科技加速海外金融机构加速数字化转型与AI创新",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007740923?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T03:47:38Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "a1999e63ab68228f",
    "title": "Singapore’s Senoko Plans Power Plant Expansion as Demand Grows",
@@ -225,6 +308,23 @@
    "updated_article": false
   },
   {
+   "id": "ab4a4ee310dc57f7",
+   "title": "资管 2,459 亿美元： Coin base ( COIN .US) 转型 AI 金融平台",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007740040?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T03:15:25Z",
+   "tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5e6d9ba3207952f5",
    "title": "苹果 收紧Apple账户限制：中国大陆需绑定+86手机号 新增90天换区等待期",
    "summary": "",
@@ -242,26 +342,8 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "微软成为首家宣布将 英特尔 代工的EMIB先进封装技术用于Azure自研芯片的公司",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261218110835a72ee91f&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T03:07:34Z",
-   "tickers": [
-    "INTC",
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5d15f3b56c0f37f0",
-   "title": "谷歌加速端侧AI布局：携手 英特尔 、英伟达和苹果，提升Gemma模型本地运行效率",
+   "title": "谷歌加速端侧AI布局：携手英特尔、英伟达和 苹果 ，提升Gemma模型本地运行效率",
    "summary": "",
    "link": "https://news.futunn.com/post/1007738428?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -518,6 +600,24 @@
    ],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "02a261407558f896",
+   "title": "SpaceX联手 博通 研发AI芯片，拟于2028年开始生产；黄仁勋绯闻女主“休假”后，英伟达提拔新副总接手丨智能制造日报",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007741072?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T02:44:53Z",
+   "tickers": [
+    "AVGO",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2015,6 +2115,26 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "英伟达和 AMD ，为什么增加了111亿美元库存？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261218075659a72eabd7&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-17T23:50:00Z",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -10884,7 +11004,7 @@
   },
   {
    "id": "fa85fa83b94921fe",
-   "title": "在CNBC直播中，Jim Lebenthal宣布已卖出Adobe；增持 甲骨文",
+   "title": "在CNBC直播中，Jim Lebenthal宣布已卖出 Adobe ；增持甲骨文",
    "summary": "",
    "link": "https://news.futunn.com/post/1007696632?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -13524,441 +13644,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "4e0241682964d1f2",
-   "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmF3TG1mcDUwN1h5YW5lRU5Eejc2bnNZT0MwM25Ga09rYl94NEM3eElZUWpTcGZUS2JpVWc2UmY5X3VpLVJCd0U5d1dYeFhwWlVBSm1HRkFidl8wNUZCd3drUXlTMzEySWRRMTV6Zm0tWmtmeURSZUlDUDl0ZXc5VG45Szd5MG5kek1TNk1rTFY?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-17T16:02:21Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d4e955aa48def47d",
-   "title": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
-   "summary": "All five of Galaxy's Batch Zero projects now confirmed, consistent with September classifications NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Galaxy Digital Inc. (Nasdaq: GLXY) (\"Galaxy\" or the \"Company\") today announced that, following its press release earlier this morning, it received...",
-   "link": "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-17T16:02:00Z",
-   "tickers": [
-    "GLXY"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c697618324a41302",
-   "title": "Darwinium Taps AI Entrepreneur Rana Gujral as CEO to Secure Digital Commerce from AI-Powered Fraud",
-   "summary": "Darwinium appoints AI entrepreneur Rana Gujral as President and CEO.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/17/3423801/0/en/darwinium-taps-ai-entrepreneur-rana-gujral-as-ceo-to-secure-digital-commerce-from-ai-powered-fraud.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fe8d50a3a38c2687",
-   "title": "TROOPS, Inc. Announces Strategic Alliance with Blockbox LLC to Integrate Wield Money Digital Wallet Access for Eligible EFFORCE Platform Users and Secures Equity Call Option",
-   "summary": "Strategic partnership creates immediate fintech synergy across TROOPS' green-energy and digital ecosystems, unlocking seamless cross-border payments, multi-currency card spending, and revenue-sharing upside HONG KONG, Dec. 17, 2026 /PRNewswire/ -- TROOPS, Inc. (Nasdaq: TROO) (\"TROOPS\" or...",
-   "link": "https://www.prnewswire.com/news-releases/troops-inc-announces-strategic-alliance-with-blockbox-llc-to-integrate-wield-money-digital-wallet-access-for-eligible-efforce-platform-users-and-secures-equity-call-option-302970907.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [
-    "TROO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e1d894e1cfff0f54",
-   "title": "BAE Systems awarded quantum sensing research contract from Air Force Research Laboratory",
-   "summary": "FAST Labs™ organization to advance quantum technology as part of Distributed RYdberg Network Experimental Testbed (DRYNET) program NASHUA, N.H., Dec. 17, 2026 /PRNewswire/ -- BAE Systems' (LON: BA) FAST Labs™ research, development and production organization has been awarded a $1.8...",
-   "link": "https://www.prnewswire.com/news-releases/bae-systems-awarded-quantum-sensing-research-contract-from-air-force-research-laboratory-302970894.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [
-    "BA"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3b8d48b2764d87c9",
-   "title": "Kroger builds stronger communities across the U.S.",
-   "summary": "Grocer announced plans to invest nearly $2 billion in new and existing stores and create 6,800 new jobs in 2026, while lowering prices, rewarding associates and fighting hunger CINCINNATI, Dec. 17, 2026 /PRNewswire/ -- The Kroger Co. (NYSE: KR) highlighted its 2026 job creation and...",
-   "link": "https://www.prnewswire.com/news-releases/kroger-builds-stronger-communities-across-the-us-302970919.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [
-    "KR"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4279d4292edaab2b",
-   "title": "More Native Californians Can Navigate Medi-Cal and Find Care Thanks to $400,000 Investment from Health Net | CNC Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/CNC/more-native-californians-can-navigate-medi-cal-and-find-care-thanks-xuug4qarqx16.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [
-    "CNC"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9700266657c3c891",
-   "title": "Execution wins enterprise AI: ServiceNow leadership predictions for 2027 | NOW Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/NOW/execution-wins-enterprise-ai-service-now-leadership-predictions-for-q0a0elkidwy0.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [
-    "NOW"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b176a11dc9a0e20f",
-   "title": "LiveOne (Nasdaq:LVO) Pre-Announces Preliminary Q3 Fiscal 2027 Results: Nine-Month Revenue of Approximately $55 Million and Audio Adjusted EBITDA* of $9.34 Million | LVO Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/LVO/live-one-nasdaq-lvo-pre-announces-preliminary-q3-fiscal-2027-results-64azog0f9cf7.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [
-    "LVO"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8df03cc90230f200",
-   "title": "Haig Partners Serves as the Exclusive Sell-Side Advisor to New Country Motor Car Group on the Sale of Audi Bethesda to Ourisman",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQX1ZZOFpMQWl3X054NnR5QnY3ZHpZcy1jNnVxTUs3NkQwVl9HNHNFTTRrWmVWYVdONENkWGpDcFhYQXBqdmdNd1huaGdFZmt2M3dlVkZ0NzlRLVgwOG9ndk5YZmZnWjQtbktGbkxEN0NNTHA3MS1tdFRBYWNmcV9reDlMQmRORTJXTDR3eUMySUhUUzVlV01WUHBoaGk3UGo3MU9kRXlEamo4cFRkazNBNEdpVTNaS0dVRzhBaUR1RTZGSFpkSDdmMGxMTG4zcUhfckFYb3cweVNkVzNKQlhjVE5ILTY2Z2xiYnpPUV93MDFXdlQtY2szZHhKbjhhbGFrMHpYTVpiOC1PTVVGalRFSWt3?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1d2f862e2009e226",
-   "title": "Execution wins enterprise AI: ServiceNow leadership predictions for 2027 – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYXcyVGhNX05PcjF4N01ockxjcXQ0WXc5NVo3eXBfNTV6eDMwbmNnLXZIc0pnYWV2TDJjSmp4TXBHakJHU1Qyc05XenkwZHQ2RnRGSXo2OWZsemxVeVJHV2Q0eFVoQXR0UWF1YkR6cEkzb0I2OUw5YXpTM1BKT1ppS3dOTFc4M3FPa2REUTAwSnRZbVFxS2FZRDVhYnJMRUUtbXUySXBR?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [
-    "NOW"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c6175cfb8f41e892",
-   "title": "Exclusive | New York Investor Emerges as the New King of San Francisco Hotels",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEx5MzZjX28zcnlHTjZXeW00Wm1FaUxFX2l6TnJoaE82Ui1tX0FsNmgyTXU3ZnE5c2ZrM0d1SWdjamYzbjBCZkM2bmtMVGlndndOZWRsa3Zqd2g5N1FtVlVlSmlhdkZpOERwd2hVZFFBS1ZQRzFEU3NQTUZvdWNLSllSX0oxY20tVGc0NUxGZHBqQ3BPNTYzZmdGdHRHZ2oyNHJvako5N0lDaS12ZlgtNnJtZERGbmdi?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-17T16:00:00Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "79348268e73ba842",
-   "title": "Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval",
-   "summary": "A natural gas pipeline needed to power a massive data center that Oracle Corp. plans to build for OpenAI in New Mexico won US approval on Thursday.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-17T15:58:12Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0e30e616e76e8627",
-   "title": "US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899209/US-Commerce-Secretary-Lutnick-denies-son-sold-Nvidia-stock-after-smuggling-briefing-NVDA.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:57:23Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2197d3488c52e2d8",
-   "title": "US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899209/US-Commerce-Secretary-Lutnick-denies-son-sold-Nvidia-stock-after-smuggling-briefing-NVDA.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:57:23Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4f753cc7525999ce",
-   "title": "FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899208/FERC-approves-pipe-for-Oracle-OpenAI-data-center-in-New-Mexico-ORCL.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:56:51Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eb91fbcad5aa39c9",
-   "title": "FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899208/FERC-approves-pipe-for-Oracle-OpenAI-data-center-in-New-Mexico-ORCL.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:56:51Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d92717b93dc8c7cd",
-   "title": "U.S. Allowed Nvidia to Sell 127,000 Chips to China -- WSJ",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007690062?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:56:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ee7e15631a156d76",
-   "title": "独家：别再关注 特斯拉 Optimus了——这位CEO认为，短期内更大的机遇在于机器人手臂",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007689997?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:54:22Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e378a31e270c3af7",
-   "title": "US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899204/US-Commerce-Secretary-Lutnick-Dont-think-Jensen-Huang-should-be-indicted-NVDA.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:52:29Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eacd6491a218311e",
-   "title": "US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899204/US-Commerce-Secretary-Lutnick-Dont-think-Jensen-Huang-should-be-indicted-NVDA.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:52:29Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "64d073b5fcc42481",
-   "title": "卢特尼克表示，他认为 英伟达 的Huang并不知晓Megaspeed从事走私活动",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007689936?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:52:08Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T23:21:26.393223Z",
-   "id": "383dc5952b1abe7a",
-   "title": "Weapons Metal Shakeup to Mint ‘Vast Fortunes,’ Mining CEO Says",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:21:26.404849Z",
-   "id": "a5b3ad4b86bdc16d",
-   "title": "US Commerce Secretary Lutnick: Never asked staff to delay, narrow, or discontinue probe or enforcement action involving Megaspeed",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:21:26.406680Z",
-   "id": "b1befa618c290e6d",
-   "title": "UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:21:26.408098Z",
-   "id": "ad8e70349972a91f",
-   "title": "US passes bill to ban Chinese cars",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:21:26.409474Z",
-   "id": "e6e8f917a0b0dd3f",
-   "title": "US 4-Week Bill Auction",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T23:21:26.410570Z",
    "id": "a1b93a57e16d6aa2",
@@ -21922,6 +21610,56 @@
    "id": "b5d70513e72afdca",
    "title": "Tyrese Maxey comes up clutch late to help 76ers snap skid vs. Mavericks",
    "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T04:02:27.954114Z",
+   "id": "cb33f04219d63b71",
+   "title": "El Niño preparedness in focus as disasters hit",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T04:02:27.956015Z",
+   "id": "084a81fccafcc14b",
+   "title": "US solar isn't out of the woods yet",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T04:02:27.957026Z",
+   "id": "37cdcc97a7aac7b3",
+   "title": "Africa health chief blames ‘smear campaign’ on rivals eyeing his job",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T04:02:28.009460Z",
+   "id": "960f26f5d5349af3",
+   "title": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T04:02:28.148236Z",
+   "id": "1bb06815749a3b5b",
+   "title": "HK inno.N a Menarini Group podpísali licenčnú zmluvu na komercializáciu nového lieku proti gastroezofageálnemu refluxu tegoprazan v 47 krajinách Európy, Turecku a vybraných krajinách SNŠ",
+   "source": "PR Newswire",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
