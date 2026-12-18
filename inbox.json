@@ -1,19 +1,35 @@
 {
- "updated_utc": "2026-12-18T23:01:28.574572Z",
+ "updated_utc": "2026-12-18T23:06:29.969307Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
-  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
  },
  "counts": {
-  "fetched": 1653,
-  "new": 4,
-  "candidates": 132,
-  "judged": 2,
+  "fetched": 1606,
+  "new": 2,
+  "candidates": 127,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "bfcda7906a98c00f",
+   "title": "U.S. SEC: rescinds regulation nms rules 611 and 610(e)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9901434/US-SEC-rescinds-regulation-nms-rules-611-and-610e.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-18T23:03:20Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "e619272016d5e989",
    "title": "IHT FISCAL FIRST THREE QUARTER REVENUES AND PRE-DEPRECIATION INCOME JUMP",
@@ -79,23 +95,6 @@
     "macro"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "新兴勒索团伙 n0n 声称窃取 亚马逊 超 1.02 亿条数据，要求公司一周内支付赎金",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261219064330a44224a6&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T22:42:41Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -375,7 +374,7 @@
   },
   {
    "id": "8ccc913012b216ab",
-   "title": "Trump Brings Bessent, Lutnick In for ‘Unity’ Meeting Amid Feud",
+   "title": "Trump Brings Bessent, Lutnick in for ‘Unity’ Meeting Amid Feud",
    "summary": "President Donald Trump said he met Friday with Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick to smooth out a brewing fight over the controversy about Nvidia Corp. chips evading restrictions and reaching China.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-18/trump-brings-bessent-lutnick-in-for-unity-meeting-amid-feud",
    "source": "BBG",
@@ -722,6 +721,23 @@
    "updated_article": false
   },
   {
+   "id": "d2537097aedc581e",
+   "title": "Stocks close higher for third day but Micron weighs on chip rally",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-18T21:44:11Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e8d219b6fd831c16",
    "title": "成交额 TOP20｜Anthropic大涨13%，总市值突破2万亿美元，本周累升逾27%； 微软 年内两度提前“后量子加密”部署；美光绩后重挫6%，闪迪跟跌4%",
    "summary": "",
@@ -742,7 +758,7 @@
   },
   {
    "id": "59bf1581ed4c9c1f",
-   "title": "Anthropic在纳入纳斯达克100指数前超越Meta、台积电和 博通",
+   "title": "Anthropic在纳入纳斯达克100指数前超越 Meta 、台积电和博通",
    "summary": "",
    "link": "https://news.futunn.com/post/1007830592?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2143,6 +2159,23 @@
    "updated_article": false
   },
   {
+   "id": "090964edb20920cf",
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "source": "SEC",
+   "tier": 0,
+   "published_utc": "2026-12-18T21:12:39Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "312911d2cfaacf00",
    "title": "BellRing Brands Announces the Passing of Chairman Robert V. Vitale",
    "summary": "ST. LOUIS, Dec. 18, 2026 (GLOBE NEWSWIRE) -- BellRing Brands, Inc. (NYSE:BRBR) (“BellRing”) today announced with profound sadness that Robert V. “Rob” Vitale, Chairman of BellRing’s Board of Directors, passed away on December 18, 2026, at the age of 60.",
@@ -2241,23 +2274,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d2537097aedc581e",
-   "title": "Stocks rise for third day but Micron stalls chip rally",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-18T21:03:32Z",
-   "tickers": [
-    "MU"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4527,25 +4543,6 @@
    "updated_article": false
   },
   {
-   "id": "ef398a9c57f2c599",
-   "title": "Exclusive: Amazon taps Zipline for its first drone delivery partnership",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxKQXpjMEQ2bU1iWEF5YWd6eXN1YVZLVnQtUC1SMEdtdVVlLWtmWFpVNTlGV3RUSkoyWWJQU0FWRktsa2pKaFc3bldGUUN2Wk9OYUFxSlNKN013aG9HcnFsZWlxc2RnS0JPWDFqYmY0cTcyRmNrVVd3eTRKNDFNVDJiOXlkT1l1eTY2RUFneHd2Sno2?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-18T17:30:43Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "7c73ac788532d706",
    "title": "Google Wins Chile Nod to Complete Humboldt Cable to Australia",
    "summary": "Alphabet Inc.’s Google secured final approvals in Chile to complete installation of its Humboldt cable project running from the Valparaiso region to Australia, the first direct connection between South America and the Asia-Pacific region.",
@@ -4736,7 +4733,7 @@
   },
   {
    "id": "d6d7f4b5ff32c759",
-   "title": "微软、亚马逊、 苹果 、谷歌、Meta、甲骨文、Cloudflare、OpenAI、Anthropic支持联合声明，倡导加速采用后量子密码技术",
+   "title": "微软、亚马逊、苹果、谷歌、 Meta 、甲骨文、Cloudflare、OpenAI、Anthropic支持联合声明，倡导加速采用后量子密码技术",
    "summary": "",
    "link": "https://news.futunn.com/post/1007817928?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4893,6 +4890,25 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ef398a9c57f2c599",
+   "title": "Exclusive: Amazon taps Zipline for its first drone delivery partnership",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxKQXpjMEQ2bU1iWEF5YWd6eXN1YVZLVnQtUC1SMEdtdVVlLWtmWFpVNTlGV3RUSkoyWWJQU0FWRktsa2pKaFc3bldGUUN2Wk9OYUFxSlNKN013aG9HcnFsZWlxc2RnS0JPWDFqYmY0cTcyRmNrVVd3eTRKNDFNVDJiOXlkT1l1eTY2RUFneHd2Sno2?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-18T17:04:24Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [
+    "scoop"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -6279,6 +6295,23 @@
    ],
    "cats": [],
    "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "“下雪点外卖有负罪感”引热议，淘宝、京东、美团回应",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261219001455a441ddb7&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T16:06:55Z",
+   "tickers": [
+    "JD"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -13873,303 +13906,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "c301138bbac8904a",
-   "title": "Former German chancellor Schroeder leaves Russian company board after EU sanctions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-18T11:16:51Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a162f0f794efa61e",
-   "title": "Citigroup cuts Microsoft target price to $650 from $680.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9900590/Citigroup-cuts-Microsoft-target-price-to-650-from-680.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-18T11:15:48Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-18T19:51:42.006638Z",
-   "id": "a43502e35ad5ddae",
-   "title": "Stockpickers: Watches of Switzerland, Frasers Group, Currys",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:42.711153Z",
-   "id": "a9ab792b5c3b153a",
-   "title": "Power On: What to Expect from OpenAI’s Voice-Controlled System",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:42.821388Z",
-   "id": "6a62221aed91d1a3",
-   "title": "The American Kennel Club Lauds Passage of Bipartisan Farm Bill",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:42.858747Z",
-   "id": "bf2adff6fe28b48e",
-   "title": "What Does The Boeing Company's 10.7% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:42.861657Z",
-   "id": "d4fa020d447eceb3",
-   "title": "What Does Magnitude International Limited's xx Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:42.934890Z",
-   "id": "d040de2a9e0ab0cd",
-   "title": "Qtonic Quantum Corp Releases The Quantum Almanac 2027-2028 With 10 Findings on Post-Quantum Cybersecurity",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.115287Z",
-   "id": "323dc46aae47cb6f",
-   "title": "Westbridge Confirms C$15.255 Million Received on Closing of Red Willow Sale | WEGYF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.147743Z",
-   "id": "cdd79e7c071097a3",
-   "title": "CSPi Reports Fiscal 2026 Fourth Quarter and Full-Year Results; Enters Fiscal 2027 with Record Backlog and Continued Growth in AZT PROTECT | CSPI Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.149306Z",
-   "id": "6e41e548c3c7fc95",
-   "title": "MAIA Biotechnology Announces Continued Insider Investment with Additional Open Market Stock Purchases by Independent Director | MAIA Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.277538Z",
-   "id": "6b1e3a959e675bb8",
-   "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.285057Z",
-   "id": "4fd684e06ce8fa8c",
-   "title": "7191.ODX - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.312048Z",
-   "id": "f8923c6410ca274e",
-   "title": "Ravens OLB Trey Hendrickson (elbow) out for season",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.375075Z",
-   "id": "92abfbb21954ae7a",
-   "title": "Arsenal vs Paris Saint-Germain Box Score - February 09, 2027 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T19:51:43.377742Z",
-   "id": "ccaf603f425fc629",
-   "title": "Brighton’s Tony Bloom explains financial stakes in multiple clubs: ‘I’m really enjoying it’",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:30.903198Z",
-   "id": "f3e80a8bc15e6cc9",
-   "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:30.913832Z",
-   "id": "c2d6727ee9f4b56d",
-   "title": "Romania Says Three Cargo Ships Struck by Drones in Black Sea",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:30.917281Z",
-   "id": "9ea864196e359656",
-   "title": "$ASTS FCC restrictions on foreign sat operators FCC WEIGHS RECIPROCAL RESTRICTIONS ON FOREIGN SATELLITE OPERATORS, CITING AST SPACEMOBILE'S CONCERNS OVER EUROPEAN MARKET ACCESS BARRIERS",
-   "source": "X",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:31.511213Z",
-   "id": "24b4bbe4b3e2d7af",
-   "title": "富国集团维持 Adobe ( ADBE .US)卖出评级，下调目标价至180美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:31.512181Z",
-   "id": "9af24c02f26a194f",
-   "title": "奥本海默表示， 安进 广泛的产品管线及MariTide的潜力将支撑其增长前景。",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:31.516695Z",
-   "id": "986c1b363ed8eb21",
-   "title": "TD Cowen维持 Arista Networks ( ANET .US)买入评级，维持目标价225美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:31.517627Z",
-   "id": "5c29f81d47fe557c",
-   "title": "Anthropic联合 Arm 开发模型硬件标准，让AI智能体操控物理设备",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:31.538684Z",
-   "id": "e33999871fcf457e",
-   "title": "Bespoke筛选出的AI降本候选股",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:31.542441Z",
-   "id": "13e80a6a3094d58d",
-   "title": "富国集团维持 赛富时 ( CRM .US)持有评级，下调目标价至170美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:32.004007Z",
-   "id": "417858302b4e3bb2",
-   "title": "Omega Announces Fourth Quarter Earnings Release Date and Conference Call | OHI Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:32.005310Z",
-   "id": "9f26bbf236eee5d6",
-   "title": "Eaton Vance Declares Early Monthly Distribution for Eaton Vance Floating-Rate Income Trust | EFT Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:01:32.006255Z",
-   "id": "cceb996cd3eca1b7",
-   "title": "FLANIGAN'S REPORTS EARNINGS | BDL Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-18T20:01:32.146577Z",
    "id": "2f26f356ddd8b9cd",
@@ -21945,6 +21684,266 @@
    "tickers": [
     "IHT"
    ]
+  },
+  {
+   "utc": "2026-12-18T23:06:30.043907Z",
+   "id": "b22853e9518d04b4",
+   "title": "Antolin Reaches Debt Deal With Bondholders Entailing 24% Haircut",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.192884Z",
+   "id": "04716c05c0b49280",
+   "title": "South Korea's President Lee: BoK rate policy independence to be guaranteed; independence not basis for relocation exception",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.193934Z",
+   "id": "1bd3c0ad86c975fc",
+   "title": "Brent crude futures settle at $90.02/bbl, up 36 cents, 0.4%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.250627Z",
+   "id": "fdea1fd7c987ca86",
+   "title": "Even the smallest data centers are girding for a fight",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.259263Z",
+   "id": "3fca382e48ee94ca",
+   "title": "South East Water put up for sale after fundraising fails",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.291296Z",
+   "id": "df26f7a5da0606c4",
+   "title": "Kodiak AI launches first driverless truck with Ikea",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.399799Z",
+   "id": "ee3fa4e7602b5e75",
+   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.410033Z",
+   "id": "4a797d514144c0e8",
+   "title": "Nigeria turns on natural gas pipeline",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.411835Z",
+   "id": "85d17efc777271de",
+   "title": "South Africa's ambassador in Washington blindsided Pretoria",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.521506Z",
+   "id": "668cbfbfef2a5c05",
+   "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.523597Z",
+   "id": "55f08e556a4d23f4",
+   "title": "Publishing boss Joanna Prior: books are ‘ridiculously resilient’",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.532752Z",
+   "id": "2ea01b32f2e84308",
+   "title": "Aluminium market squeeze hits manufacturers despite global surplus",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.565428Z",
+   "id": "888e2f3e8f8cb00f",
+   "title": "When it comes to stocks, ‘growth’ and ‘value’ are just labels",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.599137Z",
+   "id": "fa7ff6540e692b84",
+   "title": "期权大单追踪：一笔价值137万美元的 HUM 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.605968Z",
+   "id": "8797a69d19824d77",
+   "title": "Nanobiotix股价因与 强生 合作的癌症研究延期而大跌",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.608164Z",
+   "id": "c53ca9b84cd0ac40",
+   "title": "期权大单追踪：一笔价值21万美元的 KLAC 看涨期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.613906Z",
+   "id": "755065db3e44374c",
+   "title": "富国集团维持 礼来 ( LLY .US)买入评级，维持目标价1,700美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.614876Z",
+   "id": "6ba8d686bdadaa69",
+   "title": "期权大单追踪：一笔价值36万美元的 LRCX 熊市看涨期权价差建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.614905Z",
+   "id": "285195cfb67604e2",
+   "title": "期权大单追踪：一笔价值39万美元的 MARA 熊市看涨期权价差建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.621909Z",
+   "id": "0a995fc7a8f29327",
+   "title": "期权大单追踪：一笔价值145万美元的 MRK 看跌期权多头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.622948Z",
+   "id": "ea4dce1cdadad7dd",
+   "title": "期权大单追踪：一笔价值312万美元的 MS 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.742115Z",
+   "id": "19288b7058231217",
+   "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
+   "source": "New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:30.883669Z",
+   "id": "daf8acddf0aad12b",
+   "title": "A2GOLD GRANTS COMPENSATION SECURITIES",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:31.256703Z",
+   "id": "639611a1908047e2",
+   "title": "Internet Technology Breaking News and Press Releases",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:31.300843Z",
+   "id": "3c541602c085d3ac",
+   "title": "Nord Gas Solutions ASA (NGS.OL) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T23:06:31.383776Z",
+   "id": "7e0ae7757bfa49e2",
+   "title": "Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
