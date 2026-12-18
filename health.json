@@ -47,8 +47,8 @@
   "error": null
  },
  "gn-t1-mna": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-wires": {
   "fails": 0,
@@ -95,7 +95,7 @@
   "error": null
  },
  "bw-wire": {
-  "fails": 288,
+  "fails": 289,
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  "gnw-wire": {
