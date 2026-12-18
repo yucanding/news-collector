@@ -1,14 +1,14 @@
 {
- "updated_utc": "2026-12-18T02:31:31.436063Z",
+ "updated_utc": "2026-12-18T02:36:25.896013Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
   "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
  },
  "counts": {
-  "fetched": 1595,
+  "fetched": 1583,
   "new": 1,
-  "candidates": 50,
+  "candidates": 48,
   "judged": 0,
   "pushed": 0
  },
@@ -26,6 +26,42 @@
     "financing"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a7034ec9d8ce68c1",
+   "title": "抄底窗口已至？“华尔街之狼”：股票便宜得离谱，看好 微软 和奈飞",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007732156?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T02:26:55Z",
+   "tickers": [
+    "MSFT",
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "但斌透露最新持仓动向：硬件仅留英伟达和 英特尔 ，已重点转向重仓AI应用",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026121810243697689b11&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T02:23:59Z",
+   "tickers": [
+    "INTC",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1125,26 +1161,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "英伟达和 AMD ，为什么增加了111亿美元库存？",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261218075659a72eabd7&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T23:50:00Z",
-   "tickers": [
-    "AMD",
-    "NVDA"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -13896,136 +13912,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "170a9d7d63163f35",
-   "title": "US Commerce Secretary Lutnick: Did not know Trump was trading Nvidia stock $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899141/US-Commerce-Secretary-Lutnick-Did-not-know-Trump-was-trading-Nvidia-stock-NVDA.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:30:15Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T23:01:23.344038Z",
-   "id": "8e044e5663f12cef",
-   "title": "Court orders home release for teen girl charged in New York subway killing",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.346893Z",
-   "id": "767e42efa74130c0",
-   "title": "Victory Capital Announces Dual Listing on Nasdaq Texas and Celebrates with Closing Bell Ceremony at Its San Antonio Headquarters – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.348724Z",
-   "id": "305ccbf0d7af9a96",
-   "title": "Flyte Aviation Announces $16 Million Financing and Capital Restructuring",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.350260Z",
-   "id": "8dad973c618c8ffa",
-   "title": "TD SYNNEX to Announce Fiscal 2026 Full Year and Fourth Quarter Results on January 7, 2027",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.351484Z",
-   "id": "f93e624611b682bc",
-   "title": "KNOT Offshore Partners LP Strongly Disagrees with ISS and Urges Unitholders to Vote “FOR” its Highly Qualified Director Nominees – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.358236Z",
-   "id": "92056d5c55d02043",
-   "title": "Axos Financial, Inc. Announces $100 Million Increase to Stock Repurchase Program",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.360866Z",
-   "id": "c6e29ef6107824b0",
-   "title": "Good Times Restaurants Reports Results for the Fiscal 2026 Fourth Quarter and Fiscal Year Ended September 29, 2026 – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.370526Z",
-   "id": "2d15785803c258a0",
-   "title": "Westbridge Completes Sale of Red Willow Solar and Battery Storage Project – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.375427Z",
-   "id": "e5f314679a81d023",
-   "title": "Hess Midstream LP to Become Rockcrest Infrastructure and Trade on NYSE Under RKST Ticker",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.378120Z",
-   "id": "acc87824dc2d7558",
-   "title": "Mobilewalla Forms Telecommunications Industry Advisory Board; Former Comcast and Optimum Executive David Williams Named Founding Chair – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T23:01:23.381460Z",
-   "id": "459e910b6974a3e1",
-   "title": "The Hanover Insurance Group, Inc. to Issue Fourth Quarter Financial Results on February 2 – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T23:01:23.381478Z",
    "id": "6d11ec2674a0b456",
@@ -21947,6 +21836,116 @@
    "id": "7f7bd854c561cc60",
    "title": "Become a sponsor | Legal Capital Summit",
    "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:25.932635Z",
+   "id": "1d596d43152289d4",
+   "title": "Asian Stocks Rise on Renewed Tech Optimism",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.438474Z",
+   "id": "7c3e151b81ced790",
+   "title": "加皇资本市场维持FMC公司(FMC.US)持有评级，维持目标价7美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.474831Z",
+   "id": "4c354285eba56882",
+   "title": "Sara Duterte Ousted as Philippines’ VP",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.631175Z",
+   "id": "458f18531b16af43",
+   "title": "Cardinal Infrastructure Investor News: If You Have Suffered Losses in Cardinal Infrastructure Group Inc. (NASDAQ: CDNL), You Are Encouraged to Contact The Rosen Law Firm About Your Rights",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.644946Z",
+   "id": "5a5a1d2e7fcd09e6",
+   "title": "Kasowitz On Behalf of Elizabeth Holmes Asks Court to Vacate Conviction, Alleging Government Suppressed Critical Evidence",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.647277Z",
+   "id": "a9486bcede689fe7",
+   "title": "TIER IV to showcase scalable autonomous driving solutions across chips and vehicles at CES 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.839458Z",
+   "id": "ebd7dc5a53829f79",
+   "title": "PMET Files NI 43-101 Technical Report on the Enhanced CV5 Lithium-Tantalum Feasibility Study on its Shaakichiuwaanaan Project | PMETF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.934457Z",
+   "id": "002dfc0f00c85702",
+   "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.943823Z",
+   "id": "dc325413bd52aee0",
+   "title": "CORRECTING and REPLACING Capital Square Housing Trust Now Available on iCapital Marketplace",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.957089Z",
+   "id": "e6551df781c78b23",
+   "title": "RELV.PK",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:36:26.960593Z",
+   "id": "454c7993d09d0054",
+   "title": "6039.CJS - | Stock Price & Latest News",
+   "source": "Reuters",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
