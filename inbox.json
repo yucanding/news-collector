@@ -1,18 +1,82 @@
 {
- "updated_utc": "2026-12-18T02:01:26.548092Z",
+ "updated_utc": "2026-12-18T02:07:37.889272Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "counts": {
-  "fetched": 1603,
+  "fetched": 1266,
   "new": 3,
-  "candidates": 50,
+  "candidates": 53,
   "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "78a289e2a051113f",
+   "title": "INOD Investors Have Opportunity to Lead Innodata Inc. Securities Fraud Lawsuit",
+   "summary": "NEW YORK, Dec. 17, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Innodata Inc. (NASDAQ: INOD) between February 26, 2026 and November 5, 2026, inclusive (the \"Class Period\"), of the important February 1, 2027 lead plaintiff...",
+   "link": "https://www.prnewswire.com/news-releases/inod-investors-have-opportunity-to-lead-innodata-inc-securities-fraud-lawsuit-302971308.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-18T02:04:00Z",
+   "tickers": [
+    "INOD"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9ce05b7175ebc75c",
+   "title": "美光科技：物理AI是存储行业最值得期待的长期赛道",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007728533?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T02:00:34Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "845416956d64283b",
+   "title": "美光科技：2027财年第一财季数据中心SSD营收环比增长约30% 占公司NAND总营收七成以上",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007727990?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T01:54:45Z",
+   "tickers": [
+    "MU"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "3cfc9efeb009516f",
    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
@@ -503,6 +567,23 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "英特尔 遭追加证券集体诉讼，集体诉讼期扩大",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261218085712b622e187&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T00:55:46Z",
+   "tickers": [
+    "INTC"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e630cee7936a0b4e",
    "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
    "summary": "Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
@@ -955,26 +1036,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "英伟达和 AMD ，为什么增加了111亿美元库存？",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261218075659a72eabd7&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T23:50:00Z",
-   "tickers": [
-    "AMD",
-    "NVDA"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -13863,130 +13924,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "05dacff5a42f9bbe",
-   "title": "US Commerce Secretary Lutnick: Nobody asked me not to put Megaspeed on Commerce Entity List.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899139/US-Commerce-Secretary-Lutnick-Nobody-asked-me-not-to-put-Megaspeed-on-Commerce-Entity-List.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:29:35Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "86fc819ec57a4732",
-   "title": "US Commerce Secretary Lutnick: Nobody asked me not to put Megaspeed on Commerce Entity List.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9899139/US-Commerce-Secretary-Lutnick-Nobody-asked-me-not-to-put-Megaspeed-on-Commerce-Entity-List.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:29:35Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a3630c3499012423",
-   "title": "美股异动｜谷歌A涨超4%，发布最强网络安全AI模型",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007687527?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-17T15:29:13Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-17T22:41:23.320905Z",
-   "id": "cec85fbec7367c5d",
-   "title": "Novo gets US approval for next-gen obesity drug in race with Lilly",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T22:41:23.388967Z",
-   "id": "71b80544b386620f",
-   "title": "Reitmans (Canada) Limited Reports Third Quarter Adjusted EBITDA Increase of 48% – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T22:41:23.392935Z",
-   "id": "8463310d4a3d7097",
-   "title": "TD Bank to Redeem 3.06% Medium Term Notes due January 26, 2032 (Non-Viability Contingent Capital (NVCC)) (Subordinated Indebtedness) – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T22:52:33.238749Z",
-   "id": "d9ab4e541f97e248",
-   "title": "International force claims progress in fight against Haiti's gangs",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T22:52:33.756909Z",
-   "id": "2425a5cb6f69248e",
-   "title": "Revolve’s Fashion Dir. On Brands Best Positioned Amid AI",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T22:52:33.864714Z",
-   "id": "2fe8ed7bbc08f2ce",
-   "title": "Global Retail Industry Market Size to Reach USD 41.36 Billion by 2033, Expanding at a 7.69% CAGR as Digital Technologies and Omnichannel Strategies Reshape the Retail Industry - Verified Market Resear",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-17T22:52:33.864742Z",
-   "id": "c59fda41d7742e6e",
-   "title": "Robbins LLP Reminds OI Investors of the Pending Class Action Lawsuit; Harmed Investors Should Contact the Firm for Information About Leading the Class Action Against O-I Glass, Inc. Before the Decembe",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-17T22:52:33.888012Z",
    "id": "9e4013296f22916e",
@@ -21953,6 +21893,78 @@
    "cats": [],
    "tickers": [
     "ORCL"
+   ]
+  },
+  {
+   "utc": "2026-12-18T02:07:37.922992Z",
+   "id": "5af71ba12421e1b8",
+   "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:07:37.924318Z",
+   "id": "d18153e27dcedc5b",
+   "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:07:37.929582Z",
+   "id": "417b7fb53399441e",
+   "title": "For Tata, a Year to Forget. Ambani and Adani Emerge as Winners",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:07:38.537139Z",
+   "id": "6eca14c5cf5c0eb3",
+   "title": "Speyside Equity Fund I LP Announces the Sale of AccessSMT to ADENTRA",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:07:38.583009Z",
+   "id": "140021b214cc8913",
+   "title": "/C O R R E C T I O N - Emerson/",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:07:38.649496Z",
+   "id": "34bc70c18194b9a5",
+   "title": "Navigator Gas Announces Signing of $137.76 Million Senior Secured Term Loan | NVGS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-18T02:07:38.728345Z",
+   "id": "78a289e2a051113f",
+   "title": "INOD Investors Have Opportunity to Lead Innodata Inc. Securities Fraud Lawsuit",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "INOD"
    ]
   }
  ]
