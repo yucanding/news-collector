@@ -110,7 +110,7 @@ RSS_FEEDS = [
     ("nyt-business", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", "New York Times"),
     ("nyt-dealbook", "https://rss.nytimes.com/services/xml/rss/nyt/DealBook.xml", "New York Times"),
     ("cnbc-top", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "CNBC"),
-    ("bw-wire", "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJcFVJYWQ==", "Business Wire"),
+    # bw-wire 已下线（2026-12-19 用户批准）：403 连续三天，BW 稿靠 gn-wires 兜底
     ("gnw-wire", "https://rss.globenewswire.com/RssFeed/country/United%20States/feedTitle/GlobeNewswire%20-%20News%20from%20United%20States", "GlobeNewswire"),
     ("prn-wire", "https://www.prnewswire.com/rss/news-releases-list.rss", "PR Newswire"),
     ("sec-press", "https://www.sec.gov/news/pressreleases.rss", "SEC"),
@@ -637,7 +637,7 @@ TICKER_ALIASES = {
     "Modexus": "MOD", "Skydance": "SKYD", "Principal Financial": "PFG",
     "Manchester United": "MANU", "Freedom Holding": "FRHC",
     "Cogent Biosciences": "COGT", "Viking Therapeutics": "VKTX",
-    "MBX Biosciences": "MBX", "GameStop": "GME",
+    "MBX Biosciences": "MBX", "GameStop": "GME", "Anthropic": "ANT",
 }
 
 
@@ -756,7 +756,7 @@ def cluster(items):
 
 
 # ================================================================ Gemini
-EVENT_TYPES = ["mna", "short_report", "regulatory", "management", "contract_financing",
+EVENT_TYPES = ["mna", "short_report", "regulatory", "clinical", "capex", "management", "contract_financing",
                "recall_incident", "supply_chain", "kuo", "reversal", "sales_record",
                "scoop_other", "macro", "guidance", "earnings", "rating", "commentary", "other"]
 
@@ -850,6 +850,9 @@ importance 不得超过 3、direction 不得默认利好（除非对目标方股
 金额小或来源为社交媒体的传闻不推。早期阶段写明“早期、可能不成”。
 - 做空报告：写明做空方自述持仓，指控用“指控/称”，不得当事实。
 - 郭明錤/Jukan 等供应链爆料：写明“据其调查/据报道，尚未官宣”。
+- 临床试验数据（topline/一二三期读数/FDA 批准拒绝）event_type 必须填
+clinical，资本开支/产能投资计划填 capex，禁止落 other/commentary；
+other 只允许 importance 不超过 3 的条目。
 - 临床数据类标题常只有药名/代号（如 Keyzelody (KSI-101) Meets Primary
 Endpoint）、不写公司名：这不代表主体不明或不重要，按核心临床数据公布
 本身判断重要性，根据药名/代号推断所属上市公司填 tickers，不确知留空；
@@ -888,6 +891,10 @@ duplicate_of 填原编号，可推。换一家媒体报道同一事实、标题�
 - CEO/公司回应旧闻、表态、澄清：无新事实不推。
 - 内容版权、体育转播权、常规合作/贷款/政府补贴公告：不推。
 - 主体与美股代码只是“支持/参与/沾边”关系（如某平台由某上市公司支持）：不推。
+- 已知交易的交割/完成公告（completes acquisition、closes merger 等此前已
+官宣交易的收尾）：importance 不得超过 3，条款变更/价格调整除外。
+- 主体为非美股主上市/OTC ADR（如 SAABY 类粉单代码）的合同/订单：
+importance 不得超过 3。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。
 
 判定示例（只学分界，不要套用内容）：
@@ -1102,7 +1109,7 @@ def squash(s):
     return re.sub(r"[\W_]+", "", (s or "").lower())
 
 
-def gate(dec, item, pushed):
+def gate(dec, item, pushed, judged=None):
     """模型说推之后的确定性复核。返回拒绝原因；None 表示放行。"""
     if dec.get("push") is not True:  # 防止字符串 "false" 被当成真
         return "模型判定不推"
@@ -1120,8 +1127,25 @@ def gate(dec, item, pushed):
         return "时效不足（发布已超 75 分钟且重要度不足 5）"
     if dec.get("event_type") == "rating" and importance < 5:
         return "评级类重要度不足 5"
-    if dec.get("event_type") in ("earnings", "commentary", "other"):
+    if dec.get("event_type") in ("earnings", "commentary"):
         return f"排除类型 {dec.get('event_type')}"
+    if dec.get("event_type") == "other" and importance > 3:
+        return "other 类型重要度超过 3（临床/capex 须强制归类）"
+    # 事件级首发硬校验：同事件 2 小时前已被判定过（无论推没推），
+    # 本条不是首发，非实质进展不推（黑名单晚推约 6 小时教训）。
+    if judged and dec.get("is_update") is not True:
+        for j in judged.values():
+            if not isinstance(j, dict) or not j.get("title"):
+                continue
+            try:
+                judged_at = datetime.fromisoformat(str(j.get("utc", "")).replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if (now_utc() - judged_at).total_seconds() < 2 * 3600:
+                continue
+            shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
+            if shared and similarity(item["title"], j["title"]) >= 0.45:
+                return "事件级首发校验未过（同事件 2 小时前已判定）"
     if dec.get("large_cap") is not True and dec.get("gov_exception") is not True:
         return "市值门槛"
     if not str(dec.get("event") or "").strip():
@@ -1392,7 +1416,7 @@ def process(candidates, older, now, deadline, status):
     sent_this_run = 0
     for it in decisions_sorted:
         iid, dec = it["id"], decisions[it["id"]]
-        refusal = gate(dec, it, recent)
+        refusal = gate(dec, it, recent, judged)
         if not refusal and sent_this_run >= MAX_PUSH_PER_RUN:
             print(f"[推送] 达到单轮上限，{iid} 留到下轮")
             continue
@@ -1404,7 +1428,8 @@ def process(candidates, older, now, deadline, status):
                     "tickers": clean_tickers(dec, it),
                     "matched_tickers": it.get("tickers")})
         for member in it["members"]:
-            judged[member] = {"utc": iso(now), "rank": tier_rank(it)}
+            judged[member] = {"utc": iso(now), "rank": tier_rank(it),
+                              "title": it["title"], "tickers": clean_tickers(dec, it)}
         if refusal:
             print(f"[不推] {it['title'][:60]} <- {refusal}")
             continue
