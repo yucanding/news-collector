@@ -130,7 +130,8 @@ GOOGLE_NEWS_QUERIES = [
     ("gn-t1-mna", f'{_T1_SITES} ("in talks to" OR "weighing a bid" OR takeover OR "to acquire")', "en"),
     ("gn-wires", '(site:businesswire.com) (acquire OR merger OR FDA OR contract OR "Chief Executive")', "en"),
     ("gn-short", '"short report" (Hindenburg OR Hunterbrook OR "Muddy Waters" OR Citron OR Kerrisdale)', "en"),
-    ("gn-clinical", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("topline" OR "Phase 1" OR "Phase 2" OR "Phase 3") (results OR data)', "en"),
+    ("gn-clinical", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("topline" OR "Phase 1" OR "Phase 2" OR "Phase 3" OR "primary endpoint" OR "ASH" OR "presented at") (results OR data OR endpoint)', "en"),
+    ("gn-fda", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("complete response letter" OR "FDA approves" OR "FDA approval" OR "clinical hold" OR "PDUFA")', "en"),
     ("gn-atm", '("at-the-market" OR "ATM offering" OR "secondary offering" OR "public offering of" OR "shares of common stock") (million OR billion)', "en"),
     ("gn-reuters", 'site:reuters.com (business OR markets OR technology)', "en"),
     ("gn-ft", 'site:ft.com (companies OR markets)', "en"),
@@ -290,6 +291,31 @@ def to_dt(v):
 
 def iso(dt):
     return dt.astimezone(timezone.utc).isoformat().replace("+00:00", "Z") if dt else None
+
+
+def effective_age_minutes(pub, now):
+    """周末休市期间发布的新闻，周一盘前按周一 04:00 ET 起算年龄。
+
+    ASH 等会议通稿常在周六发布，价格要到周一开盘才反应；按真实年龄算
+    会被 60/75 分钟时效门一律拦掉（2026-12-14 $INCY/$RLAY 漏推教训）。
+    只对周五 20:00 ET 后至周一 09:30 ET 前发布的条目生效。
+    """
+    if not pub:
+        return None
+    age = (now - pub).total_seconds() / 60
+    try:
+        from zoneinfo import ZoneInfo
+        et = ZoneInfo("America/New_York")
+        pub_et, now_et = pub.astimezone(et), now.astimezone(et)
+        # now 是周一盘前，pub 在上周五晚间或周末
+        if now_et.weekday() == 0 and (now_et.hour, now_et.minute) < (9, 30):
+            fri_close = (now_et - timedelta(days=3)).replace(hour=20, minute=0, second=0, microsecond=0)
+            mon_open = now_et.replace(hour=4, minute=0, second=0, microsecond=0)
+            if fri_close <= pub_et < mon_open:
+                return max(0.0, (now_et - mon_open).total_seconds() / 60)
+    except Exception:
+        pass
+    return age
 
 
 def et_str(utc_iso):
@@ -493,10 +519,21 @@ def fetch_rss(url, source):
     return items
 
 
-def fetch_google_news(query, lang):
+def fetch_google_news(query, lang, name=""):
     hl, gl, ceid = (("en-US", "US", "US:en") if lang == "en"
                     else ("zh-CN", "CN", "CN:zh-Hans"))
-    qs = urllib.parse.urlencode({"q": f"{query} when:2h", "hl": hl, "gl": gl, "ceid": ceid})
+    window = "2h"
+    # 周一盘前：通稿/临床/FDA 查询放宽到 3 天，捞周末会议与 FDA 通稿；
+    # 时效由 effective_age_minutes 按周一 04:00 ET 起算，不会把旧闻当新闻。
+    if name in ("gn-wires", "gn-clinical", "gn-fda"):
+        try:
+            from zoneinfo import ZoneInfo
+            now_et = now_utc().astimezone(ZoneInfo("America/New_York"))
+            if now_et.weekday() == 0 and (now_et.hour, now_et.minute) < (9, 30):
+                window = "3d"
+        except Exception:
+            pass
+    qs = urllib.parse.urlencode({"q": f"{query} when:{window}", "hl": hl, "gl": gl, "ceid": ceid})
     items = parse_feed(http(f"https://news.google.com/rss/search?{qs}"), "google-news")
     for it in items:
         if " - " in it["title"]:  # 去掉标题尾部的 “ - 媒体名”
@@ -612,7 +649,7 @@ def collect(watchlist):
             continue
         sources[name] = lambda u=url, s=src: fetch_rss(u, s)
     for name, q, lang in GOOGLE_NEWS_QUERIES:
-        sources[name] = lambda q=q, lang=lang: fetch_google_news(q, lang)
+        sources[name] = lambda q=q, lang=lang, n=name: fetch_google_news(q, lang, n)
     if SEC_CONTACT_EMAIL:
         sources["sec-8k"] = lambda: fetch_sec_8k(watchlist)
 
@@ -641,8 +678,75 @@ TICKER_ALIASES = {
 }
 
 
-def match_tickers(text, watchlist):
-    found = set(EXCHANGE_TAG_RE.findall(text))
+_COMPANY_SUFFIX_RE = re.compile(
+    r"[,.]?\s+(inc|corp|corporation|co|company|ltd|limited|llc|lp|plc|n\.?v\.?|s\.?a\.?|ag|"
+    r"holdings?|group|technologies|technology|therapeutics|pharmaceuticals|"
+    r"biosciences|biotech|energy|financial|systems|solutions|international)\.?$",
+    re.I)
+_COMPANY_STOP = {"the", "american", "united", "national", "general", "first",
+                 "global", "new", "one", "energy", "financial", "capital",
+                 "health", "medical", "systems", "group", "holdings"}
+
+
+def load_company_names():
+    """SEC 全量上市公司名 -> 代码（watchlist 只有约 100 只，$STLA/$LEN/
+    $KMX/$FRVO 这类公司名不在表里会被预筛 no_ticker_no_bucket 丢弃）。
+    返回 {首词小写: [(名称小写, 代码), ...]}，失败返回空表不影响主流程。"""
+    try:
+        headers = {"User-Agent": f"news-alert {SEC_CONTACT_EMAIL or 'contact@example.com'}"}
+        data = json.loads(http("https://www.sec.gov/files/company_tickers.json",
+                               headers=headers, timeout=20))
+    except Exception as e:  # noqa: BLE001
+        print(f"[company_names] SEC 名单拉取失败: {e}")
+        return {}
+    index = {}
+    for v in data.values():
+        ticker = str(v.get("ticker") or "").upper()
+        title = str(v.get("title") or "").strip()
+        if not ticker or not title:
+            continue
+        title = re.sub(r"\s*/[^/]*/\s*$", "", title).strip()  # LENNAR CORP /NEW/
+        names = {title}
+        cleaned = _COMPANY_SUFFIX_RE.sub("", title).strip(" ,.")
+        # 连剥两层后缀：如 FERVO ENERGY CO -> FERVO ENERGY -> FERVO
+        cleaned2 = _COMPANY_SUFFIX_RE.sub("", cleaned).strip(" ,.")
+        for cand in (cleaned, cleaned2):
+            if len(cand) >= 4:
+                names.add(cand)
+        for name in names:
+            low = name.lower()
+            first = re.split(r"[^a-z0-9]+", low)[0]
+            if not first or first in _COMPANY_STOP and " " not in low:
+                continue
+            if " " not in low and (len(low) < 5 or low in _COMPANY_STOP):
+                continue
+            index.setdefault(first, []).append((low, ticker))
+    # 同名多代码（如 Target -> TGT/CBDY）只保留最短代码，双类股保留主类
+    for first, lst in index.items():
+        by_name = {}
+        for name, ticker in lst:
+            if name not in by_name or len(ticker) < len(by_name[name]):
+                by_name[name] = ticker
+        index[first] = sorted(by_name.items(), key=lambda x: -len(x[0]))
+    print(f"[company_names] SEC 公司名索引 {sum(len(v) for v in index.values())} 条")
+    return index
+
+
+def match_company_names(text, index):
+    if not index:
+        return set()
+    low = text.lower()
+    tokens = set(re.split(r"[^a-z0-9]+", low))
+    found = set()
+    for first in tokens:
+        for name, ticker in index.get(first, []):
+            if re.search(rf"(?<![a-z0-9]){re.escape(name)}(?![a-z0-9])", low):
+                found.add(ticker)
+    return found
+
+
+def match_tickers(text, watchlist, company_names=None):
+    found = set(EXCHANGE_TAG_RE.findall(text)) | match_company_names(text, company_names)
     for alias_name, alias_ticker in TICKER_ALIASES.items():
         if re.search(rf"(?<![A-Za-z0-9]){re.escape(alias_name)}(?![A-Za-z0-9])", text, re.I):
             found.add(alias_ticker)
@@ -673,7 +777,7 @@ def match_buckets(text):
             or (zh and re.search(zh, text))]
 
 
-def enrich(it, watchlist):
+def enrich(it, watchlist, company_names=None):
     """打标签和打分；返回 None 表示硬过滤掉。"""
     if not it["title"] or HARD_NOISE_RE.search(it["title"]):
         _prescreen(it, "hard_noise")
@@ -683,7 +787,7 @@ def enrich(it, watchlist):
         _prescreen(it, "tier9_blocked_source")
         return None
     text = f"{it['title']} {it['summary']}"
-    tickers = sorted(set(match_tickers(text, watchlist)) | set(it.get("tickers_hint") or []))
+    tickers = sorted(set(match_tickers(text, watchlist, company_names)) | set(it.get("tickers_hint") or []))
     cats = match_buckets(text)
     if not tickers and not cats and not it.get("sec_filing"):
         _prescreen(it, "no_ticker_no_bucket")
@@ -718,7 +822,7 @@ def is_fresh(it, now):
     pub = to_dt(it.get("published_utc"))
     if not pub:  # 没有时间戳的一律不推（旧版会当成“刚发布”）
         return False
-    age = (now - pub).total_seconds() / 60
+    age = effective_age_minutes(pub, now)
     return -FUTURE_TOLERANCE_MIN <= age <= PUSH_WINDOW_MINUTES
 
 
@@ -853,6 +957,15 @@ importance 不得超过 3、direction 不得默认利好（除非对目标方股
 - 临床试验数据（topline/一二三期读数/FDA 批准拒绝）event_type 必须填
 clinical，资本开支/产能投资计划填 capex，禁止落 other/commentary；
 other 只允许 importance 不超过 3 的条目。
+- 中小盘临床数据不得压分（2026-12-19 五天对照教训：$ORKA/$SLS/$ABSI
+二期数据判 imp2-3，当天实际涨跌 14%-38%）：二期/三期 topline 达或未达
+主要终点、阳性或阴性结果，importance 至少 4；关键三期、FDA 批准/拒绝/
+完整回复函（CRL）、临床暂停，importance 5。不得以市值小、早期、中期
+扩展数据为由压到 3——对单资产生物科技公司，这类数据就是全部估值。
+- 政府贷款/融资承诺：单项约 10 亿美元以上的政府或军方贷款承诺、合同、
+融资，gov_exception=true（$FRVO 获能源部最高 48 亿美元贷款承诺被误判
+为非上市公司私企而漏推）。主体是否上市以 matched_tickers 与标题的
+交易所代码为准，不得凭印象断言某公司未上市。
 - 临床数据类标题常只有药名/代号（如 Keyzelody (KSI-101) Meets Primary
 Endpoint）、不写公司名：这不代表主体不明或不重要，按核心临床数据公布
 本身判断重要性，根据药名/代号推断所属上市公司填 tickers，不确知留空；
@@ -1042,7 +1155,7 @@ def _session_label(now):
 def build_prompt(batch, recent, now):
     def _age(it):
         pub = to_dt(it.get("published_utc"))
-        return round((now - pub).total_seconds() / 60) if pub else None
+        return round(effective_age_minutes(pub, now)) if pub else None
     cands = [{"id": it["id"], "title": it["title"], "age_minutes": _age(it),
               "summary": it["summary"][:1500 if it.get("sec_filing") else 600],
               "source": it["source"], "tier": it["tier"], "published_utc": it["published_utc"],
@@ -1129,7 +1242,7 @@ def gate(dec, item, pushed, judged=None):
     if dec.get("direction") not in ("利好", "利空"):
         return "影响有限"
     pub = to_dt(item.get("published_utc"))
-    if pub and importance < 5 and (now_utc() - pub).total_seconds() > 75 * 60:
+    if pub and importance < 5 and effective_age_minutes(pub, now_utc()) > 75:
         return "时效不足（发布已超 75 分钟且重要度不足 5）"
     if dec.get("event_type") == "rating" and importance < 5:
         return "评级类重要度不足 5"
@@ -1155,6 +1268,14 @@ def gate(dec, item, pushed, judged=None):
     # imp5 并购/私有化与 FDA/临床豁免市值门槛（2026-12-19 用户批准，
     # $BMBL 私有化、$BYND CEO 被免被拦教训；高管变动不豁免防小票噪音）
     _imp5_exempt = importance >= 5 and dec.get("event_type") in ("mna", "regulatory", "clinical")
+    # imp4 临床数据与 FDA 完整回复函同样豁免市值门槛（$VNDA imp4 CRL 被拦教训）：
+    # 中小盘生物科技的临床/FDA 事件正是价格弹性最大的一类。
+    _clinical_exempt = importance >= 4 and (
+        dec.get("event_type") == "clinical"
+        or (dec.get("event_type") == "regulatory"
+            and re.search(r"complete response letter|\bCRL\b|完整回复函|临床暂停|clinical hold",
+                          item["title"] + " " + str(dec.get("event") or ""), re.I)))
+    _imp5_exempt = _imp5_exempt or _clinical_exempt
     if dec.get("large_cap") is not True and dec.get("gov_exception") is not True and not _imp5_exempt:
         return "市值门槛"
     if not str(dec.get("event") or "").strip():
@@ -1210,7 +1331,10 @@ def gate(dec, item, pushed, judged=None):
             shared = set(tickers) & set(p.get("tickers") or [])
             if similarity(item["title"], p.get("title", "")) >= 0.8:
                 return f"标题去重命中 {p['ref']}"
-            if same_key or (shared and (
+            # macro 的 tickers 是产业链龙头而非事件主体：同龙头+标题粗相似
+            # 不算同事件（贝森特 H200 上限 imp4 被 NVDA 同主题推送误拦教训），
+            # macro 只靠 same_key 与标题高度相似（>=0.8，上一条已查）去重。
+            if same_key or (dec.get("event_type") != "macro" and shared and (
                     similarity(item["title"], p.get("title", "")) >= 0.45 or
                     similarity(str(dec.get("event")), p.get("event", "")) >= 0.5)):
                 return f"代码去重命中 {p['ref']}"
@@ -1480,15 +1604,17 @@ def main():
     if not watchlist:
         print("[watchlist] 为空或读取失败")
     raw, status = collect(watchlist)
+    company_names = load_company_names()
     now = now_utc()
 
     items = {}
     unknown = set()
     for r in raw:
         pub = r.get("published")
-        if not pub or pub < now - timedelta(hours=WINDOW_HOURS):
+        if not pub or (pub < now - timedelta(hours=WINDOW_HOURS)
+                       and effective_age_minutes(pub, now) > PUSH_WINDOW_MINUTES):
             continue
-        it = enrich(r, watchlist)
+        it = enrich(r, watchlist, company_names)
         if it:
             items.setdefault(it["id"], it)
             if it["tier"] is None:
