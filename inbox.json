@@ -1,18 +1,37 @@
 {
- "updated_utc": "2026-12-18T23:51:24.265239Z",
+ "updated_utc": "2026-12-19T00:01:26.358746Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "bw-wire": "HTTPError: HTTP Error 403: Forbidden"
+  "bw-wire": "HTTPError: HTTP Error 403: Forbidden",
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "counts": {
-  "fetched": 1582,
-  "new": 5,
-  "candidates": 61,
+  "fetched": 1488,
+  "new": 4,
+  "candidates": 55,
   "judged": 4,
-  "pushed": 1
+  "pushed": 0
  },
  "items": [
+  {
+   "id": "48306bdf88101217",
+   "title": "US FDA declines to approve Camurus' hormone disorder drug again",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFlFWVVSU0RITmo2VnZ0S1JUZmdnYUgyVVBLMnFXb3JRU0szeTlJczczM0hyOHFXT1FrS2U2X3VpNzVteTVRWkFacTZMeDdDUFN4a1ZKQnVsX2hhejdpWGxTNklrMzlvWjZNcUNBRU5WS05NeVhMMmpwbm1LVFRNUkN0dzQtZ1RsN2tFUlBYVnRSNHBfX1gwTUlyUXI3QktadFF3R3lGQl9NY0c3c3g3ZmZ3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-18T23:54:15Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "27a764f043e7c7b0",
    "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
@@ -28,6 +47,40 @@
     "macro"
    ],
    "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6a806193aaee382f",
+   "title": "Donald Trump holds meeting with feuding cabinet members Howard Lutnick and Scott Bessent",
+   "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal Donald Trump",
+   "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-18T23:46:30Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bb614b069a167abf",
+   "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+   "summary": "Jensen Huang wasn’t the only Nvidia Corp. executive to make a dramatic appearance at the GTC conference in Washington in early December.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-18T23:46:10Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -63,6 +116,23 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "68c2c6c3bb7c26af",
+   "title": "Trump’s Foreign Student Ban Sent Back to Judge for Fresh Review",
+   "summary": "A US appeals court left in place, for now, a Boston judge’s ruling blocking President Donald Trump from trying to ban international students from Harvard University, finding that there was nothing the court could do at this stage because the executive order in the legal fight had expired.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-18T23:35:34Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -414,6 +484,23 @@
    "updated_article": false
   },
   {
+   "id": "e257951434b77258",
+   "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdGZkRDMUgwakxGSTAyYWRNSzFlZjI4YmxqVVRmUHpVdklhQUJHdjA1a0hxeUZ4alk2dUtsb21FVzNjTUdHNEFVUlh5UFU3bGh3ZWE5b1NhSkZLNWJKVDN6OXU4czZoYTYwa29YTGlPYndJVHJnbG41Y2FsSGhwRjAydzJCX3ZQNzBRcEFYZ3RSOEd3VmVPYlAyNU8wbExmLWN5YzFLa2tXMWFvc20yVDEzS3RuTFR1Q1NLOG9zMXBJTmYyNGItYll3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-18T22:49:08Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "9afddb0d91a4ccbf",
    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
@@ -427,6 +514,23 @@
     "macro"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "新兴勒索团伙 n0n 声称窃取 亚马逊 超 1.02 亿条数据，要求公司一周内支付赎金",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261219064330a44224a6&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-18T22:42:41Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1124,7 +1228,7 @@
   },
   {
    "id": "59bf1581ed4c9c1f",
-   "title": "Anthropic在纳入纳斯达克100指数前超越 Meta 、台积电和博通",
+   "title": "Anthropic在纳入纳斯达克100指数前超越Meta、台积电和 博通",
    "summary": "",
    "link": "https://news.futunn.com/post/1007830592?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5063,7 +5167,7 @@
   },
   {
    "id": "d6d7f4b5ff32c759",
-   "title": "微软、亚马逊、苹果、谷歌、 Meta 、甲骨文、Cloudflare、OpenAI、Anthropic支持联合声明，倡导加速采用后量子密码技术",
+   "title": "微软、亚马逊、 苹果 、谷歌、Meta、甲骨文、Cloudflare、OpenAI、Anthropic支持联合声明，倡导加速采用后量子密码技术",
    "summary": "",
    "link": "https://news.futunn.com/post/1007817928?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5307,25 +5411,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "56bcedb554c9fbed",
-   "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-18T17:02:36Z",
-   "tickers": [
-    "GM"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -5832,6 +5917,25 @@
    "updated_article": false
   },
   {
+   "id": "56bcedb554c9fbed",
+   "title": "Exclusive | GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0NRMG5XMExRVWM2SVpQaHZSZEFTNkhVWVZrZUt5anlwVU9mR3NBeHIxOS1OWmU5SG9uZ0JhYTZMWUFtZkZsWGlQS196Z2t0QXdieTJKVWswWDlvT0NNb2xnM04tc053YzZDODBqRkZlaHcxbW1sQ0xhWnVfM2xfeXhXYXVXdmtfckxWMDBzOGl4dEFnaDZRVnVaRUJGXzdHdTBNOXRIR3Q?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-18T16:39:00Z",
+   "tickers": [
+    "GM"
+   ],
+   "cats": [
+    "scoop"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "37ce0036bf8e20c5",
    "title": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
    "summary": "The automaker has been growing its defense business as the Trump administration calls for arms replenishment.",
@@ -6001,23 +6105,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e257951434b77258",
-   "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdGZkRDMUgwakxGSTAyYWRNSzFlZjI4YmxqVVRmUHpVdklhQUJHdjA1a0hxeUZ4alk2dUtsb21FVzNjTUdHNEFVUlh5UFU3bGh3ZWE5b1NhSkZLNWJKVDN6OXU4czZoYTYwa29YTGlPYndJVHJnbG41Y2FsSGhwRjAydzJCX3ZQNzBRcEFYZ3RSOEd3VmVPYlAyNU8wbExmLWN5YzFLa2tXMWFvc20yVDEzS3RuTFR1Q1NLOG9zMXBJTmYyNGItYll3?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-18T16:34:27Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -6606,23 +6693,6 @@
    ],
    "cats": [],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "“下雪点外卖有负罪感”引热议，淘宝、京东、美团回应",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261219001455a441ddb7&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T16:06:55Z",
-   "tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -9498,23 +9568,6 @@
    "updated_article": false
   },
   {
-   "id": "7f04c6ac1392ddcb",
-   "title": "Exclusive: Sterling raises $30M to bring AI to portfolio management",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjA4RXF6d0FjTFpqd09QbUJBU3FBUXFodGRKclgyUEUtcEhTVVVST3BCZnJHM2E1TXVqajBfTFdTSDVNYzRkb2phci01OGF6MU5zQk9zS0ptcWFtUWl4TjdSMGZJcHMtTXNJbmZyaWRUS1UxNUhDZzFQYzVFTlVwcnV3?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-18T13:59:59Z",
-   "tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "509adf8000af8beb",
    "title": "美国国债回报持续落后于现金，创逾40年来最差表现",
    "summary": "深潮 TechFlow 消息，12 月 18 日，今年以来，美国国债为投资者带来的回报再次低于现金，创下逾40年来最严重的多年期相对回报落后纪录。根据美国银行汇编的数据，期限超过12个月的美国中长期国债2026年回报率基本持平，而作为现金替代指标的三个月期美国国库券回报率超过3%。这意味着美国中长期国债即将在六年内第五次跑输现金，为1981年有记录以来首次出现这种情况。这一低迷表现表明，新冠疫情及其引发的通胀飙升仍在持续冲击华尔街。彼时的通胀飙升及随后出现的多轮通胀冲击，促使美联储多次加息，给债券持有者造成资本损失。美国政府大规模发行债务进一步压低了债券价格，随后AI热潮又推动科技企业掀起创纪录的发债浪潮，削弱了市场对美国国债的需求，进一步加剧了债券市场的困境。",
@@ -9618,6 +9671,23 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7f04c6ac1392ddcb",
+   "title": "Exclusive: Sterling raises $30M to bring AI to portfolio management",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjA4RXF6d0FjTFpqd09QbUJBU3FBUXFodGRKclgyUEUtcEhTVVVST3BCZnJHM2E1TXVqajBfTFdTSDVNYzRkb2phci01OGF6MU5zQk9zS0ptcWFtUWl4TjdSMGZJcHMtTXNJbmZyaWRUS1UxNUhDZzFQYzVFTlVwcnV3?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-18T13:56:56Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -12819,819 +12889,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "25c00fd9abf4fd36",
-   "title": "迪士尼中国及上海迪士尼与蚂蚁集团达成数年战略联盟",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007795286?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T12:01:04Z",
-   "tickers": [
-    "DIS"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fb475b40d1ddf147",
-   "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling -- Barrons.com",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007793187?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T12:01:00Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2bf995bf1af30a05",
-   "title": "Talk of the Devils: The Athletic FC's Manchester United show",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVUw5Z3BXRF93TEx6UmFMQ2U1aGFZSGNiRm10c1hCUU9mWm1aSkR4SUVzSHl3Q2VmS1pLT1JvOWZqYjh5WWktQzlDZTdRdk9yeWF0aHVsQjlvQ3lrSjRZRDVfUWJiYzhRVTdKOGY4NTdoMHNnX0ZpSlpkSm9CSlBRUnZR?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-18T12:00:47Z",
-   "tickers": [
-    "MANU"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a08986d90f97241a",
-   "title": "Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally",
-   "summary": "Hong Kong’s luxury home rents rose 9 per cent in the third quarter from a year earlier, the second-fastest increase among 15 major global cities, as an influx of professionals and a shortage of larger homes supported demand. Sydney led the ranking, with rents up 10.1 per cent annually, while Hong Kong recorded the strongest six-month increase, at 5.8 per cent, according to Knight Frank’s Prime Global Rental Index published on Friday. The index defined “prime property” as the top 5 per cent of...",
-   "link": "https://www.scmp.com/business/markets/article/3378652/hong-kong-luxury-home-rents-rise-9-third-quarter-second-fastest-globally",
-   "source": "SCMP",
-   "tier": null,
-   "published_utc": "2026-12-18T12:00:28Z",
-   "tickers": [],
-   "cats": [
-    "supply"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "96e3a1c3c3115739",
-   "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2VRSElIdnFnTEhZdmlPOFhBUXlyUjlxYXhmbk1TMGp5RXU0NDB4UmhudlhranZqN2podHE1UnNzR21YRkVVZmtvb2wzUndaUEpSMnRocnFvRDJOTWxIWHBTb283bXhvMDhhWEZ5ZjM2VG9wUDUtWGhmYllWQkVlLUdfdzNSZ19CWTdITTg0YTBEdllGZEQwRG4yZkRhanBD?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-18T12:00:24Z",
-   "tickers": [
-    "NFLX"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d84ecdc2ebc09612",
-   "title": "高盛上调对2027年原油价差预期，运输成本仍是关键推手",
-   "summary": "深潮 TechFlow 消息，12 月 18 日，高盛预计，布伦特原油与WTI原油的价差将持续处于高位，2027年平均价差或达到每桶7美元，高于期货市场目前定价的约5美元。目前，布伦特与WTI原油价差接近每桶8美元，是2025年平均水平的两倍以上。高油轮运输成本是价差维持高位的重要因素，油轮短缺、船对船转运以及霍尔木兹海峡持续受阻均推高了运费。高盛预计，2027年运输成本将有所回落，但仍高于历史正常水平，尤其是上半年。若计入美国至欧洲的海运成本，高盛对价差的预估将升至每桶9美元。",
-   "link": "https://www.techflowpost.com/newsletter/150377/goldman-sachs-raises-2027-crude-oil-spread-forecast-transport-costs-key-driver",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-18T12:00:16Z",
-   "tickers": [
-    "GS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d66bf85004f49c29",
-   "title": "AI-Powered Cyberattacks Cause Chaos in Australia",
-   "summary": "The incidents in Australia have exposed the vulnerability in food supply chains.",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-18/ai-powered-cyberattacks-cause-chaos-in-australia",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-18T12:00:01Z",
-   "tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "00ff8f3e13ac234e",
-   "title": "Turn Therapeutics Appoints Hidradenitis Suppurativa Expert Martina Porter, M.D., as Clinical Advisor",
-   "summary": "WESTLAKE VILLAGE, Calif., Dec. 18, 2026 (GLOBE NEWSWIRE) -- Turn Therapeutics Inc. (Nasdaq: TTRX), a clinical-stage biotechnology company developing targeted, non-systemic therapies for inflammatory and infectious skin diseases, today announced the appointment of Martina Porter, M.D., as Clinical Advisor to the Company's hidradenitis suppurativa (HS) program. Dr. Porter brings extensive expertise in inflammatory skin diseases, clinical drug development and the validation of clinical outcome measures in HS. The Company also announced that its planned Phase 2a clinical trial of GX-03 in HS remains on track to initiate patient enrollment by March 2027.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/18/3424275/0/en/turn-therapeutics-appoints-hidradenitis-suppurativa-expert-martina-porter-m-d-as-clinical-advisor.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [
-    "TTRX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "69e945ec2d67221f",
-   "title": "Brink’s Agrees to Sell NoteMachine/TestLink UK to Hyosung",
-   "summary": "CMA has accepted in principle the sale as a remedy for Brink’s agreement to acquire NCR Atleos",
-   "link": "https://www.globenewswire.com/news-release/2026/12/18/3424282/35146/en/brink-s-agrees-to-sell-notemachine-testlink-uk-to-hyosung.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1682c06de7b41db4",
-   "title": "Streamex Corp. Announces November 2026 Yield Dividend Distribution for GLDY",
-   "summary": "Streamex (NASDAQ: STEX) announces ninth GLDY yield distribution: 10.285931 GLDY for November 2026, a 3.29% annualized yield, or 0.002704 oz per token.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/18/3424285/22558/en/streamex-corp-announces-november-2026-yield-dividend-distribution-for-gldy.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [
-    "STEX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "be10794d69f12b93",
-   "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield",
-   "summary": "Successfully deploys 8K B300 GPU cluster in Australia NEW YORK, Dec. 18, 2026 /PRNewswire/ -- SharonAI Holdings Inc. (NASDAQ: SHAZ) and its subsidiaries (\"Sharon AI\" or \"the Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure, today...",
-   "link": "https://www.prnewswire.com/news-releases/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield-302971644.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [
-    "SHAZ"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "44cfa06c4ba2f7a9",
-   "title": "Ceva-Waves UWB Wins OFweek 2026 AIoT Core Technology Breakthrough Award",
-   "summary": "Industry-first IEEE 802.15.4ab UWB IP recognized for breakthrough advances in ranging, sensing and high-speed wireless connectivity SHENZHEN, China, Dec. 18, 2026 /PRNewswire/ -- Ceva, Inc. (NASDAQ: CEVA), the leading licensor of silicon and software IP for the Smart Edge, today announced...",
-   "link": "https://www.prnewswire.com/news-releases/ceva-waves-uwb-wins-ofweek-2026-aiot-core-technology-breakthrough-award-302971336.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [
-    "CEVA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8d1b9b91fed4845f",
-   "title": "Amylyx Pharmaceuticals Announces Submission of New Drug Application to the U.S. FDA for Avexitide for Adults with Post-Bariatric Hypoglycemia | AMLX Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/AMLX/amylyx-pharmaceuticals-announces-submission-of-new-drug-application-48qib1t39zga.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3a7e576737727a22",
-   "title": "Amylyx Pharmaceuticals Announces Submission of New Drug Application to the U.S. FDA for Avexitide for Adults with Post-Bariatric Hypoglycemia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNeE5WWkhZeWMtbHdQamJBNHF3S1FhTW81LWx2ZmhXeTdqUWZ3M2ZDU3JnQ1EwQkY2SjhhNlBwdF9YMk1kSlBra3l4VVlmbU1EWUllZFRGRUIwNlM1QVlSdDBnak5SNGhVc0xPWlp3bFhjMWFOS3BoeU1uMW1iVFZqRVpyUVg3ZHhuYWlkZHdMU2t0V2xWZzlZdi1RaDRIaWlJenB2N0FVU3NsNVJmTjhtN0RPc2JJREs0Wi1fVXZEWWFpbWhGVWN2WlhfU2h4S0plYU9qNU5hbnhGSnFtRGs0ZW56VkJXbGgteE0yUlo5WGozVGNoeTVvMlp6OGtKcFNXam9nLVB6dHNsRzIxOVFQdHMzS0dLZ2ZOcDJwRXo3NUdSQjZf?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3452cb5ec69908d0",
-   "title": "Dow Jones Top Company Headlines at 7 AM ET: Novo Gains on U.S. Approval of Next-Generation Weight-Loss Drug | Nvidia's ...",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007792695?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "32b1382f15c23a58",
-   "title": "Amylyx Pharmaceuticals Announces Submission of New Drug Application to the U.S. FDA for Avexitide for Adults with Post-Bariatric Hypoglycemia – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1pkQ2laR195V2FiYUFxSS0xbDh1TWRkQk93SUZ4bEJNVnk3eE5ORm5EVk0yd2ZiQ0NRWVBqeFpqNDUzaHZNY1dIdk1INnoxX216TUM5QWhkODFPTlhYTWFnQlBTYVM3SG5YdmV0SXpYem92eTJ5N01MeE15eEdlMXFBd2RnQlB4ZTVkTTNMeHBLMlR1anpHTVRMS1VSRC1VaTlfWFV3?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d864ab03ef295a71",
-   "title": "Bezos, Rockefeller Back Startup Seeking to Capture CO2 From Air",
-   "summary": "A carbon capture startup co-founded by former US Energy Secretary and Nobel laureate Steven Chu raised $68 million in seed and Series A funding from investors including General Catalyst, Bezos Expeditions and the Rockefeller Foundation.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/bezos-rockefeller-back-startup-seeking-to-capture-co2-from-air",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e7edc9f7a62ac8a9",
-   "title": "GM to Make Tomahawk Cruise Missile Parts to Help RTX Lift Output",
-   "summary": "General Motors Co. will manufacture components for RTX Corp.’s Tomahawk cruise missile in a deal to leverage the carmaker’s expertise in mass manufacturing to accelerate weapons output.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/gm-to-make-tomahawk-cruise-missile-parts-to-help-rtx-lift-output",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-18T12:00:00Z",
-   "tickers": [
-    "GM",
-    "RTX"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7ee274fa86cde5fd",
-   "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUNCQU9JbHhxYmlnOVFFYkNxb1doUWlIWnJXV1BDa0RGeWNyRTRfUVhlWXlOZWtPbHJIRFUtak1OZG9sTG95bTc1c3lsR1V1bWhPOFF5TUpmZkloNFNrWHU0LVgwTHZla3cwWlBmY1N0T29zdzQ2VzFEa0NxQUpSZVJKRkFaS01YaGd4NWg0bUZuSGFIODk3Y1lUMjdpTWZf?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-18T11:59:55Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "496d1d00b72e5eca",
-   "title": "Satellite Payload Market worth $16.88 billion by 2031 - Exclusive Report by MarketsandMarkets™",
-   "summary": "DELRAY BEACH, Fla., Dec. 18, 2026 /PRNewswire/ -- According to MarketsandMarkets™, the Satellite Payload Market is expected to register USD 9.77 billion in 2026 and is projected to reach USD 16.88 billion by 2031, at a CAGR of 11.5% during the forecast period. Browse 360 market data...",
-   "link": "https://www.prnewswire.com/news-releases/satellite-payload-market-worth-16-88-billion-by-2031---exclusive-report-by-marketsandmarkets-302971552.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-18T11:59:00Z",
-   "tickers": [],
-   "cats": [
-    "deal",
-    "scoop"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "622039eb966371f3",
-   "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
-   "summary": "The subsidiary of Volkswagen-owned Traton, said the agreement was part of the company’s strategy which includes increased use of AI, expansion of its portfolio and services, and cost cutting.",
-   "link": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-18T11:58:00Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a7c277c7e351479e",
-   "title": "Truist称， 耐克 的支出削减可能对其长期扭转局面的潜力产生负面影响",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007792312?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T11:54:40Z",
-   "tickers": [
-    "NKE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "711700b68fee5b12",
-   "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-   "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-   "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-   "source": "New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-18T11:54:02Z",
-   "tickers": [
-    "MSFT",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "61b0b5277f22fb8e",
-   "title": "新秀丽(01910.HK)12月18日耗资211万港元回购14.73万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007792203?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T11:53:25Z",
-   "tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ba25cd8c6b0d5b01",
-   "title": "新秀丽(01910)12月18日斥资约211万港元回购14.73万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007792205?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T11:52:46Z",
-   "tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ddcd8866fc92f617",
-   "title": "路透社独家报道：“美国司法部试图讯问卢特尼克中尉在 英伟达 芯片走私调查中的角色”",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007792127?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-18T11:51:56Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "reg",
-    "scoop"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-18T20:41:41.142796Z",
-   "id": "32c19ea296fcbffe",
-   "title": "Maryland Opts Out, Connecticut Joins Trump School Choice Program",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.146775Z",
-   "id": "3487c4ad2121712b",
-   "title": "France Gets a Budget as Lecornu Clears No-Confidence Votes",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.231443Z",
-   "id": "537b78969e54a407",
-   "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.409870Z",
-   "id": "77264d61d16aeb13",
-   "title": "Secured Overnight Financing Rate 4.17% December 17 vs 4.18% December 16.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.420550Z",
-   "id": "8efa5926934f40a3",
-   "title": "How managers can coach their teams as AI changes the job",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.491980Z",
-   "id": "0054740d0a7a0d93",
-   "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.506896Z",
-   "id": "2e2bdc2086a7b3e2",
-   "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.513362Z",
-   "id": "4ceae4837d3196f1",
-   "title": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.514672Z",
-   "id": "254d1eabda490a91",
-   "title": "Michael Jordan Started a TV Arms Race. The Stockpiles Are Shrinking.",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.516688Z",
-   "id": "dd5d909d4143e0a9",
-   "title": "Why Trump’s GAO pick was left behind",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.518934Z",
-   "id": "dd5d8c25e462fc6d",
-   "title": "Trump stands by Lutnick as colleagues privately pan his appearance",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.518945Z",
-   "id": "1b250d88b76ef99d",
-   "title": "Stock Market Today: Major Indexes Extend Gains",
-   "source": "WSJ",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.534978Z",
-   "id": "66e556b8c939e175",
-   "title": "TD Cowen维持Cloudflare( NET .US)买入评级，维持目标价375美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.536120Z",
-   "id": "b530c9e1cd5e0469",
-   "title": "南向资金追踪｜本周净买入超114亿港元 加仓腾讯及建行流出百济神州",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.570803Z",
-   "id": "f8d37d45e00809e5",
-   "title": "‘Cash Maxxers’ Chase Yields As Rates Rise",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.720723Z",
-   "id": "aa78d7a285cb4593",
-   "title": "What Does Lennar Corporation's 6.73% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.973332Z",
-   "id": "af12b3a139b2e78e",
-   "title": "Liberty Capital Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Liberty Capital (GLIBK)",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.980790Z",
-   "id": "283e03ad2b5b5251",
-   "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:41.982083Z",
-   "id": "311f1ba1d4f09eea",
-   "title": "Three Black Sea ships struck by drones, Romania says",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:42.009178Z",
-   "id": "597cffde33e4a59b",
-   "title": "Canadian Investment Regulatory Organization Single Stock Circuit Breaker Halt - GTII – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:41:42.028474Z",
-   "id": "c53e53790dfba90d",
-   "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.232002Z",
-   "id": "8e1ba7032994112c",
-   "title": "Schumer plans 100 days of temptation for Senate Republicans",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.638285Z",
-   "id": "31616884021cc612",
-   "title": "BOJ Faces Tough Road Ahead Navigating Hawkish Fed, Weak Yen",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.814475Z",
-   "id": "db61c7d812d729a5",
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.834291Z",
-   "id": "a7690c26c9bc142c",
-   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.883770Z",
-   "id": "8a61de434c72cbee",
-   "title": "Frost & Sullivan and DTECH Announce Partnership to Advance Global Grid Transformation",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.885768Z",
-   "id": "978ca283044c4274",
-   "title": "THE RESIDENCES AT THE NASHVILLE EDITION PARTNERS WITH THE TENNESSEE TITANS",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.888097Z",
-   "id": "293bacf79217e13d",
-   "title": "American Trailer Manufacturers Coalition: Strong Department of Commerce Duty Rates Strengthen the Domestic Trailer Manufacturing for Years to Come",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.890307Z",
-   "id": "3b09045307b8e8b8",
-   "title": "Brayton Purcell LLP Applauds Cal/OSHA Standards Board's Courageous, Unanimous Vote to Ban Deadly Artificial Stone",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:26.940154Z",
-   "id": "b85f833a10b0cb3b",
-   "title": "Feedzai Named a Leader in 2026 Gartner® Magic Quadrant™ for Fraud Detection in Banking Payments",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:27.012223Z",
-   "id": "e224fcff0f836c94",
-   "title": "Miami Is Betting Big on Longevity. Princeton Longevity Center Is Bringing the Medical Expertise Behind It",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:27.072241Z",
-   "id": "78604ef18de0f63d",
-   "title": "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity | SOFI Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:27.073011Z",
-   "id": "75fa0c7a4d8c4744",
-   "title": "Mining Americas Announces the Adoption of New Bylaws | MAIFF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:27.073972Z",
-   "id": "796a98b80d90a1b1",
-   "title": "Hop-on's Digitalage Targets Recurring Licensing Revenue With Global Music Charts Across Six Continents | HPNN Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:27.075006Z",
-   "id": "60b02c308f380756",
-   "title": "Hoteles Estelar and Marriott International Announce Landmark Agreement to Debut Marriott Hotels in Cartagena, Colombia | MAR Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-18T20:51:27.075917Z",
-   "id": "403198f5c0029d09",
-   "title": "Show Up, Not Show Off: What Holiday Guests Really Want, According to New Research | DEO Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-18T20:51:27.154171Z",
    "id": "d8b4f2850f6d5278",
@@ -21301,6 +20561,366 @@
   {
    "utc": "2026-12-18T23:51:24.998124Z",
    "id": "96511791cbb91916",
+   "title": "Donald Trump holds meeting with feuding cabinet members Howard Lutnick and Scott Bessent",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.583259Z",
+   "id": "cc5f5123149ad537",
+   "title": "Weed Stocks Slump After Judge Rejects Easing Cannabis Regulation",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.819206Z",
+   "id": "43ce243db825d08c",
+   "title": "Africa's infrastructure future can't rely on private capital",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.827141Z",
+   "id": "3994a8950d6db1ae",
+   "title": "US Leading Index Change MoM Actual -0.5% (Forecast -0.1%, Previous -0.3%, Revised -0.2%)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.980986Z",
+   "id": "01a72bd38d1db6d4",
+   "title": "期权大单追踪：一笔价值411万美元的 AMD 看涨期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.983017Z",
+   "id": "9af24c02f26a194f",
+   "title": "奥本海默表示， 安进 广泛的产品管线及MariTide的潜力将支撑其增长前景。",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.987459Z",
+   "id": "986c1b363ed8eb21",
+   "title": "TD Cowen维持 Arista Networks ( ANET .US)买入评级，维持目标价225美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.987501Z",
+   "id": "b028c7e589d304c3",
+   "title": "期权大单追踪：一笔价值57万美元的 ASML 看涨期权多头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.995216Z",
+   "id": "f78d0cdef8ee17f7",
+   "title": "期权大单追踪：一笔价值33万美元的 BABA 卖出宽跨式期权组合建仓，预期股价波动放缓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:26.998191Z",
+   "id": "5c29f81d47fe557c",
+   "title": "沃尔沃14.28亿卖成都工厂，3.43亿欧元转让比利时工厂大部分股权，五年前还想全资持有",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.006789Z",
+   "id": "38ee6e18f930aae9",
+   "title": "期权大单追踪：一笔价值118万美元的 CAT 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.008655Z",
+   "id": "96d273512a0e1511",
+   "title": "期权大单追踪：一笔价值92万美元的 CNC 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.013777Z",
+   "id": "e33999871fcf457e",
+   "title": "Bespoke筛选出的AI降本候选股",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.017651Z",
+   "id": "0c9c8c9cd4945b1a",
+   "title": "期权大单追踪：一笔价值47万美元的 CRWD 看跌期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.022019Z",
+   "id": "6a3c3e94da20ff0d",
+   "title": "期权大单追踪：一笔价值33万美元的 DELL 看涨期权空头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.022048Z",
+   "id": "84f0cfef358e2ec4",
+   "title": "期权大单追踪：一笔价值49万美元的 DIS 看涨期权多头建仓",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.026987Z",
+   "id": "eddcd4b07e546911",
+   "title": "热门板块速睇：美股盘中网络安全概念走强， 飞塔信息 领涨",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.276628Z",
+   "id": "a4418286dc8ee737",
+   "title": "AdvisorShares Calls DEA Judge's Cannabis Rescheduling Recommendation a Delay in Bringing Responsible Regulation to an Important American Industry",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.389912Z",
+   "id": "11686807ad7a7214",
+   "title": "Xmax AI Launches X2.2 Real-Time AI Video Model That Edits Reality Instead of Generating It",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.507802Z",
+   "id": "1ff3fbbc43509c36",
+   "title": "Phenom Extends Marketing Services Agreements with The Market Link and Kalkine Media | PHNMF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.509352Z",
+   "id": "b1343d23385b5851",
+   "title": "NextSource Materials NextSource Materials Announces Results of 2026 Annual General and Special Meeting of Shareholders | NSRCF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.598673Z",
+   "id": "d9e36b48251e9a66",
+   "title": "Noble Announces Non-Brokered Private Placement | NLPXF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.665937Z",
+   "id": "66338ba2dab511b5",
+   "title": "Devon Announces Mandatory Conversion of 8 1/8% Series A Cumulative Perpetual Convertible Preferred Stock",
+   "source": "Investing News Network",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.667428Z",
+   "id": "78573162ff5b4aa5",
+   "title": "General American Investors Announces Issue Price for the 2026 Year-End Dividend and Distribution Payable on December 30, 2026",
+   "source": "FinancialContent",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.683723Z",
+   "id": "ec4eb04a3881a88f",
+   "title": "BSPBPSRP.MMV%5EL24 - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.685908Z",
+   "id": "20107334c1590b8d",
+   "title": "GTCl.TRU - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.687713Z",
+   "id": "249493c0d1a51e09",
+   "title": "WDGRF.PK",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.688927Z",
+   "id": "c20d9899f5171865",
+   "title": "WisdomTree Unconstrained Defined Outcome Fund (DRTU.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.689858Z",
+   "id": "d0889b3aa86e7d4b",
+   "title": "GVA.N - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.690803Z",
+   "id": "875be0bef2f4e633",
+   "title": "297A.J3 - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.693206Z",
+   "id": "b81bcd565c0e94e8",
+   "title": "WisdomTree US Core Defined Outcome Fund (DRTW.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.699525Z",
+   "id": "e0e9dbf4e669d513",
+   "title": "Opportunity Bancorp, Inc. (OBMT.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.703729Z",
+   "id": "424ba2d6e44b74f5",
+   "title": "NOTA Inc. (673A.T) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.707844Z",
+   "id": "3399608ccf68b395",
+   "title": "Diagonal Therapeutics, Inc.",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.715061Z",
+   "id": "acb3ab481674324a",
+   "title": "49ers coach: Mike Evans' new Achilles ailment not as bad as earlier one",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.724368Z",
+   "id": "197d171c56143843",
+   "title": "PODCAST: Luigi Mangione sentenced, Chef 'Jacky' funeral, 'Dunesday' (Updated)",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-19T00:01:27.739601Z",
+   "id": "a0e10ff63c77161e",
    "title": "Donald Trump holds meeting with feuding cabinet members Howard Lutnick and Scott Bessent",
    "source": "Financial Times",
    "reason": "no_ticker_no_bucket",
