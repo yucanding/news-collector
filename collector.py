@@ -1152,7 +1152,10 @@ def gate(dec, item, pushed, judged=None):
             shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
             if shared and similarity(item["title"], j["title"]) >= 0.45:
                 return "事件级首发校验未过（同事件 2 小时前已判定）"
-    if dec.get("large_cap") is not True and dec.get("gov_exception") is not True:
+    # imp5 并购/私有化与 FDA/临床豁免市值门槛（2026-12-19 用户批准，
+    # $BMBL 私有化、$BYND CEO 被免被拦教训；高管变动不豁免防小票噪音）
+    _imp5_exempt = importance >= 5 and dec.get("event_type") in ("mna", "regulatory", "clinical")
+    if dec.get("large_cap") is not True and dec.get("gov_exception") is not True and not _imp5_exempt:
         return "市值门槛"
     if not str(dec.get("event") or "").strip():
         return "缺少事件描述"
