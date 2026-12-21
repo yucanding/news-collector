@@ -1,16 +1,88 @@
 {
- "updated_utc": "2026-12-21T21:51:26.235681Z",
+ "updated_utc": "2026-12-21T22:01:28.999411Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-reuters": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1663,
-  "new": 11,
-  "candidates": 281,
-  "judged": 8,
+  "fetched": 1515,
+  "new": 19,
+  "candidates": 280,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "2337ff737ecc36ce",
+   "title": "Stoneridge Announces Board Leadership Transition and Executive Compensation Changes Reinforcing Accountability and Long-Term Shareholder Value",
+   "summary": "NOVI, Mich., Dec. 21, 2026 /PRNewswire/ -- Stoneridge, Inc. (NYSE: SRI) today announced that Carsten Reinhardt, an independent director, has been appointed Vice Chairman of the Board of Directors and is expected to succeed William M. Lasky as Chairman following the Company's 2027 Annual...",
+   "link": "https://www.prnewswire.com/news-releases/stoneridge-announces-board-leadership-transition-and-executive-compensation-changes-reinforcing-accountability-and-long-term-shareholder-value-302973054.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T22:00:00Z",
+   "tickers": [
+    "SRI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a05e908e65b9eff5",
+   "title": "Elon Musk and SpaceX donation to Trump Accounts could top $20bn",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOU8xS3NNOGhsS19uVFJGM196bHlIUGtfd0t6b0laWFNMYUFoYU14UFBmZDZGMDhIYWN0UUxPNElfOERtRGJ2dUp2MHcxbGx4Qk9Wc0hmcXRIVWNxeUV6Yk9yNHE1X2RuV3JMcFNRLXJiVEVGbFZHU0U4RlZBWTlkM0pwREo?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:59:01Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "18f3faaa53c2cc07",
+   "title": "Give the Gift of Dining Out with the New OpenTable Visa Gift Card",
+   "summary": "The gift card gives diners the freedom to use across all restaurants and bars in the U.S., turning any occasion into a memorable dining experience SAN FRANCISCO, Dec. 21, 2026 /PRNewswire/ -- OpenTable, a global leader in restaurant tech, today announced the launch of the OpenTable Visa®...",
+   "link": "https://www.prnewswire.com/news-releases/give-the-gift-of-dining-out-with-the-new-opentable-visa-gift-card-302973156.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T21:56:00Z",
+   "tickers": [
+    "FRHC"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d7a34eeb7baba3aa",
+   "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007961716?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:53:00Z",
+   "tickers": [
+    "BAC",
+    "JPM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "32a1c944425a5a53",
    "title": "European Commission: EU regrets the adoption by the US Congress of the MATCH Act.",
@@ -25,6 +97,74 @@
    "cats": [],
    "score": 0,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bcdb40172bb5ef2a",
+   "title": "Terex Names David Young President of Environmental Solutions, Effective May 2027",
+   "summary": "NORWALK, Conn., Dec. 21, 2026 /PRNewswire/ -- Terex Corporation (NYSE: TEX) (\"Terex\") today announced that David Young has been selected to succeed Pat Carroll as President of its Environmental Solutions segment, effective May 15, 2027, following Carroll's previously announced retirement....",
+   "link": "https://www.prnewswire.com/news-releases/terex-names-david-young-president-of-environmental-solutions-effective-may-2027-302973154.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T21:50:00Z",
+   "tickers": [
+    "TEX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "80955d55276a7b23",
+   "title": "Terex Names David Young President of Environmental Solutions, Effective May 2027 | TEX Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/TEX/terex-names-david-young-president-of-environmental-solutions-eltuxnlh16xu.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-21T21:50:00Z",
+   "tickers": [
+    "TEX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f967ea7a72dc1d62",
+   "title": "Terex Names David Young President of Environmental Solutions, Effective May 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQkVvN21uQTlfYzdpREJLT3R2M0xLdEVidjBObXFpbmg1YWVnS2U1WDhoMG5HbUN4QXlnd3BuYTZMQzFwR2hUNlVxWEVZUWc0MTlzaUhjbTdhWExHenB1QV9yM1dGR24wbXY0RHNvaEMzOTRFeFdVZWZseXE4MjgzU25MU0t4YVBaYXpxZGhVb0h3Y3B1Zmc2VUkxRFBBVTBMNlZHYzZ0OUdnVG1kWWhtajNqaFl3Q2JoZGlBTTlBV3Nrck1lQ00zb0N6Zkt4dVd2?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T21:50:00Z",
+   "tickers": [
+    "TEX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "789a9c29fb9a81bf",
+   "title": "Terex Names David Young President of Environmental Solutions, Effective May 2027 – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmxLQU9FWUtYWVQzNmVOcTl6ZjE3WUpHWE1TNzQxRnpjTDlvdEo1R0dPQnYyME1kNExSSkdWaFp0UW5yMDZIYzQxbmlZS00yWDRla1V3VzhFMWhZUU42X3dvWVVlODN0UjJ4eGYzRzdTUU9weXUwOENQa1Q4LW5PdUxJR1FoNURpR25LbEFDOEtNX2tUUDRDUg?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:50:00Z",
+   "tickers": [
+    "TEX"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -61,6 +201,23 @@
    ],
    "score": 7,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4a205c3dd02ff202",
+   "title": "RBC Global Asset Management Inc. announces estimated December 2026 cash distributions for RBC ETFs and ETF Series of RBC Funds – Company Announcement - FT.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQXIySG00aXUxcTlUdy1uSjVjYzZhV01wRG9CeEdCaTVLbDJmTGNPUlowS3Z5T1BDaHdMTC1tVU01S2t0RzZ1d3E5Ym5ZeFRVWmNKRFpGTmg2RUhWSTVySDNnSVdCVHBvNF9GcDRVRzZRNDlmWWdQQ0prZUxjb0JVYlgzdjJ5bk85Z3EwemdMbXN5dDlZd1E?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:45:00Z",
+   "tickers": [
+    "GAMG"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -172,6 +329,23 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9e2f3a655603905e",
+   "title": "美国众议院通过芯片出口管制法案",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1007960700?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:38:40Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -318,25 +492,6 @@
    ],
    "score": 0,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bdab6fc34168a916",
-   "title": "Incyte Reports Topline Results from Phase 3 TRuE-HS Program Evaluating Ruxolitinib Cream (Opzelura",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQLTFOTHJ3ai03QjhtcWlHNmhUWTRKV3N1YUVrQjJDU3VaOFNmcnRvVUp0TlctTjI3S21kdTJCdkt2ci1GdmtjQUlzU3RSRDFhd3dYaUpCQjllQjl4dVJvcHIyd3VRNG9lbUZJNFlwVGxBMzB3QkZuWlJ0LTB1djdyeWdpWjA0N09kaW93eXFMNDMwbFBtSGhxRTNxbFpHVkNvQV9XSHFMOXV0eXV3bWQxaXhoVkJyeXRmZkhmM3lEbUJsZllCcWtDS0ZQcG93Q3J6MWdrVjhyeFF2QktaWG5TdGpzZk1hbDk0VVlBYW8tS21QWFNDdnRXOElUSnVaaVV5djZLdUowUnkxSFdUd0hxNE8tYmJqTmlCdTBPb0J5Mml4QQ?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-21T21:30:54Z",
-   "tickers": [
-    "INCY"
-   ],
-   "cats": [
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -820,6 +975,161 @@
    "updated_article": false
   },
   {
+   "id": "09ca1c7059df7333",
+   "title": "苹果 期权聚焦：12月21日成交119.52万张，未平仓合约597.87万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960366?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "486a8db491212700",
+   "title": "美国超微公司 期权聚焦：12月21日成交54.12万张，未平仓合约381.31万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960373?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "SMCI"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1912a3cd4243d0e1",
+   "title": "亚马逊 期权聚焦：12月21日成交59.38万张，未平仓合约496.65万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960371?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b682eb3885843d6c",
+   "title": "博通 期权聚焦：12月21日成交34.37万张，未平仓合约274.16万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960396?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a99439500c14bb5d",
+   "title": "波音期权聚焦：12月21日成交9.08万张，未平仓合约118.38万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960457?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "BA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2d3b5835a2ab28f0",
+   "title": "美国银行 期权聚焦：12月21日成交11.1万张，未平仓合约272.73万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960444?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "BAC"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "df3ea6bb3542afca",
+   "title": "Coin base期权聚焦：12月21日成交8.32万张，未平仓合约130.11万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960460?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1c533f621405c3ac",
+   "title": "福特汽车 期权聚焦：12月21日成交12.58万张，未平仓合约182.2万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007960434?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T21:30:01Z",
+   "tickers": [
+    "F"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bdab6fc34168a916",
+   "title": "Incyte Reports Topline Results from Phase 3 TRuE-HS Program Evaluating Ruxolitinib Cream (Opzelura",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQLTFOTHJ3ai03QjhtcWlHNmhUWTRKV3N1YUVrQjJDU3VaOFNmcnRvVUp0TlctTjI3S21kdTJCdkt2ci1GdmtjQUlzU3RSRDFhd3dYaUpCQjllQjl4dVJvcHIyd3VRNG9lbUZJNFlwVGxBMzB3QkZuWlJ0LTB1djdyeWdpWjA0N09kaW93eXFMNDMwbFBtSGhxRTNxbFpHVkNvQV9XSHFMOXV0eXV3bWQxaXhoVkJyeXRmZkhmM3lEbUJsZllCcWtDS0ZQcG93Q3J6MWdrVjhyeFF2QktaWG5TdGpzZk1hbDk0VVlBYW8tS21QWFNDdnRXOElUSnVaaVV5djZLdUowUnkxSFdUd0hxNE8tYmJqTmlCdTBPb0J5Mml4QQ?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-21T21:30:00Z",
+   "tickers": [
+    "INCY"
+   ],
+   "cats": [
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c266664d117cda11",
    "title": "AIB Data Centers Appoints Danion Fielding as Chief Financial Officer",
    "summary": "Former Getty Realty CFO brings more than 20 years of public company finance and capital markets experience Former Getty Realty CFO brings more than 20 years of public company finance and capital markets experience",
@@ -1168,6 +1478,24 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "91e3e364d040c8cb",
+   "title": "FirstFT: US lawmakers pass sweeping controls on AI chip exports to China",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGVUQmQ5bW5CX2l4X19TaU9NallmMk1zRUVnNWNNM3plMDdXQWVLNGh4N2E1bmg4VTFGVmpsQmVLYm5mVk5JRC15aGZsWmY2QW5tekNvNnJ3MW0tY0Fxb3BqVF9Qem50QXRGblM5ekhOYVEwcWxZUkM4OEozZ3hWMV8zOGw?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:27:54Z",
+   "tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -7415,7 +7743,7 @@
   },
   {
    "id": "fbcc4cf7a1b29107",
-   "title": "波音称，随着 GE 航天航空致力于 GE 9X发动机的重新设计，777-9的飞行测试仍在继续",
+   "title": "波音称，随着GE航天航空致力于GE9X发动机的重新设计，777-9的飞行测试仍在继续",
    "summary": "",
    "link": "https://news.futunn.com/post/1007950882?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10082,7 +10410,7 @@
   },
   {
    "id": "5f5252036c0dcb2b",
-   "title": "泛林集团 与应用材料和KLA的对比",
+   "title": "泛林集团与 应用材料 和KLA的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1007947441?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12459,6 +12787,24 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "苏妈出手！ AMD 拿下波兰仿真黑马，追赶英伟达机器人生态",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261221232541976d5363&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T15:12:10Z",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5a3a281b8d77043f",
    "title": "GE Vernova与波兰签署协议 将在该国电网部署无SF₆技术",
    "summary": "",
@@ -13712,541 +14058,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "f0f0f81c43e0f099",
-   "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
-   "summary": "Lori Calvasina, RBC Capital Markets head of US equity strategy, says the path for markets is higher in 2027, but the volatility will continue. She also talks about the outlook for AI, dealmaking and Federal Reserve monetary policy on \"Bloomberg Markets.\" (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:48:17Z",
-   "tickers": [
-    "MSTR",
-    "OTLK"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "595964f407a7a38f",
-   "title": "Anthropic 纳入纳斯达克 100 首日跌幅扩大至近 9%，市值蒸发超 1500 亿美元",
-   "summary": "深潮 TechFlow 消息，12 月 21 日，据行情数据显示，Anthropic（NASDAQ: ANT）在正式纳入纳斯达克 100 指数的首个交易日开盘后大幅下挫，跌幅迅速扩大至近 9%（盘中报 141.47 美元，较前一交易日收盘价 155.07 美元跌 8.77%），单日市值蒸发已超过 1500 亿美元。",
-   "link": "https://www.techflowpost.com/newsletter/150724/anthropic-ant-drops-nearly-9pct-first-day-nasdaq-100-loses-150b",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-21T14:48:08Z",
-   "tickers": [
-    "ANT",
-    "NDAQ"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ec38072523d562d1",
-   "title": "迈克尔·伯里表示，若OpenAI发展受挫， 甲骨文 “也可能失败”",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007941280?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T14:47:50Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0eff1b0bd9b39ff1",
-   "title": "National Air Cargo Expands Global Footprint with New Office in Penang, Malaysia",
-   "summary": "A new strategic gateway strengthens the Group's freight forwarding, airline operations, and business development capabilities across Southeast Asia. ORLANDO, Fla., Dec. 21, 2026 /PRNewswire/ -- National Air Cargo, the Florida-based global airline and integrated logistics enterprise,...",
-   "link": "https://www.prnewswire.com/news-releases/national-air-cargo-expands-global-footprint-with-new-office-in-penang-malaysia-302972833.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:47:00Z",
-   "tickers": [
-    "FRGT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0559d5e4c50e577b",
-   "title": "亚马逊与 AI 助手 Instinct 达成购物合作，用户可获 Alexa 推荐但需回到亚马逊结账",
-   "summary": "深潮 TechFlow 消息，12 月 21 日，据彭博社报道，亚马逊将允许 AI 初创公司 Instinct 的助手帮助用户在其在线商店购物。在此之前的数月里，亚马逊一直在屏蔽和拒绝其他服务商的机器人，此次合作是一个重大转变。 彭博社称，对总部位于旧金山的 Instinct 而言，与亚马逊的合作是其快速扩张中的一次重大突破。Instinct 最初是一款在苹果 iMessage 内运行的 AI 服务，本月推出了独立移动应用。双方未披露合作的财务条款。Instinct 用户在使用该 AI 助手购物时会看到广告。 亚马逊将自家的 Alexa for Shopping 助手与 Instinct 的服务结合，Instinct 的工具可代表用户与 Alexa 的购物功能对接。要完成购买，Instinct 用户需要直接前往亚马逊，在那里同样会看到广告。 Instinct 目前仅限受邀用户使用，与其合作让亚马逊能够以比开放给 OpenAI 的 ChatGPT 或 Meta 的 Muse 更小的用户群体，测试外部 AI 工具。Instinct 的产品可以执行多种任务，例如打电话给餐厅订位或预订酒店，用户还可以让 Instinct 访问自己的电子邮件和日历，以获得个性化推荐。此次合作将检验 Instinct 对每位用户的个性化了解，在与 Alexa for Shopping 对接时的表现。 亚马逊在官方公告中表示，这项新体验即日起面向所有美国 Instinct 用户，可通过 iMessage 和 RCS 使用，用户无需进行任何设置或关联亚马逊账户，双方智能体之间的对话由亚马逊的 Shopping MCP（Model Context Protocol）实现。",
-   "link": "https://www.techflowpost.com/newsletter/150723/amazon-instinct-ai-assistant-shopping-partnership",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-21T14:46:33Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "CNTX",
-    "META"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "571e3419a8ebae58",
-   "title": "Josh Gottheimer再次增持 微软 头寸，买入金额高达$100,000",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007941094?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T14:45:16Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1e7065a3e3d50e61",
-   "title": "YMCA Celebrates 175 Years of Strengthening Communities Across America",
-   "summary": "From the invention of basketball to bringing generations of Americans together, the Y marks a historic milestone on December 29.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/21/3425282/0/en/ymca-celebrates-175-years-of-strengthening-communities-across-america.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:45:00Z",
-   "tickers": [
-    "MIST"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ea5e41d262762b0f",
-   "title": "Insight Enterprises Names Casey Wells President of North America | NSIT Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/NSIT/insight-enterprises-names-casey-wells-president-of-north-ml7o4z24m521.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-21T14:45:00Z",
-   "tickers": [
-    "NSIT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ec126959791b7dda",
-   "title": "Insight Enterprises Names Casey Wells President of North America – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjh4S0NDbDJCX1VRVkVxVERrbTluWWZzLWh3WkZiRXdqaFVvcmZFZWh6OWxqLTFncnV6LVg5eERWSVZNNUhNYW96V0RRbzB3UTFITGZQeUV2eGFaRHdKZkp6Rk84WC1TT2RxNU1LSnRHMG5kQU9wcUtZUGQ5OHJOSWFCczYtODBxb0ZHcUJCRVpORjhxTmg1bzVqXzdfQ2MtYWlLU0VB?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:45:00Z",
-   "tickers": [
-    "NSIT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b3e749ea2ab41456",
-   "title": "Cumberland Farms raises over $325,000 for Disabled American Veterans through annual November campaign",
-   "summary": "Erlanger, KY, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Cumberland Farms raised over $325,000 for DAV (Disabled American Veterans) through its annual November fundraising campaign, marking the seventh consecutive year the convenience store retailer has supported the organization and its mission to serve veterans, their families, caregivers and survivors.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/21/3425278/0/en/cumberland-farms-raises-over-325-000-for-disabled-american-veterans-through-annual-november-campaign.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:43:00Z",
-   "tickers": [
-    "CPIX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "05833dd177ec9ae9",
-   "title": "Bitcoin’s Wall Street Honeymoon Ends With $7 Billion ETF Exodus",
-   "summary": "Wall Street made Bitcoin easier to buy. But that hasn’t made it any less painful to own.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:42:23Z",
-   "tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b546d32a42ae8655",
-   "title": "MSFT.N",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uaEEwS01yM056c1BNY19KeGQ1Z2VVVVRaeGtUWGttNlJRb0d2ekhCLXBUczRKTkE3UXZNMzlSQlkyREE0Tk9IX3Y5dTQycE9ZX2FGU2ZOWHJUVXFmMFlYc0lSUURsYjRH?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:42:10Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "056d2ab02735144b",
-   "title": "礼邦医药-B（09637.HK）回购22,500股 耗资41.96万港元",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007941683?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T14:41:53Z",
-   "tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8c705a0644b62a34",
-   "title": "The Korea Fund, Inc. – Further Change to Ex-Dividend Date | KF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/KF/the-korea-fund-inc-further-change-to-ex-dividend-rweid43gbe7w.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-21T14:41:00Z",
-   "tickers": [
-    "KF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "29c1f01e97e46eb8",
-   "title": "The Korea Fund, Inc. – Further Change to Ex-Dividend Date – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVFlIajYxdmdWUG9odHZ4V19DLWNWMnE3bVVIbWFtYUFGOTdLTEtKUW1KRjVsV1FfNUN3SkYtLWZlVTFDVjhldXFhOHNBTzk4WWlzV2V4cWlROXhzbkdxRGpVMTdHRjdjVjlrZWpGWUlWdERyNktRQWpSb29LdzdUclV2RTA5bkZ2bm5jY2xvVHdLTzN4WmFadnBMVUgxY0hWT1MyRjFR?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:41:00Z",
-   "tickers": [
-    "KF"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3ded666fe8d45ec8",
-   "title": "20年前投资于Alphabet的$1,000如今价值几何",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007940759?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T14:40:22Z",
-   "tickers": [
-    "GOOG",
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c2356e4952858a4d",
-   "title": "Anthropic(ANT.O) 跌幅扩大至 5.3%，创两周多来最大跌幅",
-   "summary": "深潮 TechFlow 消息，12 月 21 日，据 Bitget 行情，Anthropic(ANT.O) 跌幅扩大至 5.3%，创两周多来最大跌幅。",
-   "link": "https://www.techflowpost.com/newsletter/150720/anthropic-ant-o-drops-5-3-largest-drop-in-over-two-weeks",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-21T14:40:07Z",
-   "tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3ba82bb3eec6857d",
-   "title": "Form 8.3-Prologis, Inc. – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObll5N2tpZTNkOWRlcEJiVDVRWW1HRzBXd3hUTG5TUVI5Y1hMYkFWWHpqMWJoUlVTcUtObTdtTkgzZTZvY0VFb2JxM0M3TTdhRS1zMkZGcDVFQVo2aEVSSXN4WEZ2QTUtbUFWemJTSVB6QkNIOVVNNS11dE92VkpiZEd2N2tOUTl1MDZPMU9RU0lVUU1D?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:39:25Z",
-   "tickers": [
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f4f8d1f703277d7e",
-   "title": "Log in - The New York Times",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZzNFUXhSLS1nS09hYUNfTWFsLVFVVThUeGFkUk02cUFvT0RCRWJIeXRENlFlVHRYc0J6WXJTMW5malRydUoxSFNGVG5uVV9GR0treUk4dVVaQXNQbTF0UUtJX0V1ZDU5NDFyQUJQRXQ3RmtnWGJ1TnpOQThnUUxWSC1xOExkNERNT2JsaXM0N0c1NU5aaTQzMkVKblpGY0ZsRjhHajFFdU1ha0dWX0ZPR3hGRUFaeXh6VTFoYUhJeDNOMjZyZkpxRndXVFNlZF8wR3dlYVEzX0FLMGg2NE5uc3lRalE5cG9EOG5felZoMG9qdVZKdHJXS0RvaEM?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:39:25Z",
-   "tickers": [
-    "NYT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "cbfb787bdd0de84a",
-   "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
-   "summary": "USA Rare Earth Inc., a small company that the Trump administration picked for a big role in its drive to boost US production of critical minerals, has warned that it’s at risk of defaulting on the terms of $1.6 billion in government funding.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:39:22Z",
-   "tickers": [
-    "MTX",
-    "USAR"
-   ],
-   "cats": [
-    "deal",
-    "macro"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-21T18:41:30.225927Z",
-   "id": "6f71b80ea5fcbcc9",
-   "title": "Strategy Boosts Weekly Bitcoin Purchases, Accumulating 1,500 BTC for $68,300,000",
-   "source": "The Daily Hodl",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "MSTR"
-   ]
-  },
-  {
-   "utc": "2026-12-21T18:51:24.767304Z",
-   "id": "681f4afbab66c1d1",
-   "title": "Comex Gold Settles 1.14% Lower at $3617.30",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:24.774603Z",
-   "id": "9109fb55f6f43662",
-   "title": "SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:24.781792Z",
-   "id": "a1c867eab9ae34f5",
-   "title": "Trump Plan Expands Childcare Subsidies for Stay-at-Home Parents",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:24.939582Z",
-   "id": "c2265f82ecf3c665",
-   "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.098684Z",
-   "id": "b15b87e08645eb90",
-   "title": "OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.221950Z",
-   "id": "21a2af8cba04e96c",
-   "title": "ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.222975Z",
-   "id": "87394b456a3546a2",
-   "title": "UKMTO gets report of incident 8NM North of Sohar, Oman.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.524836Z",
-   "id": "d028d05ed08f37f0",
-   "title": "China vows all-out support for stocks amid calls to refine ‘national team’ interventions",
-   "source": "SCMP",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.538942Z",
-   "id": "76c1f43965f0c122",
-   "title": "瑞穗证券将Robin hood Markets的目标价从$130调整至$110",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.549627Z",
-   "id": "5563bd5e1d668eb8",
-   "title": "柳工(000528.SZ)：黎睦汉、肖小磊分别提出辞去公司副总裁职务",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.561326Z",
-   "id": "7d30f1906d6fe0a5",
-   "title": "斯迪富维持 Meta Platforms( META .US)买入评级，维持目标价765美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.571998Z",
-   "id": "543df1dfca267317",
-   "title": "Micron Technology Is Maintained at Buy by Argus Research",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.572021Z",
-   "id": "12696a3cdcafea18",
-   "title": "阿格斯首予美光科技( MU .US)买入评级，目标价1,200美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.794335Z",
-   "id": "d09f6196394c91c9",
-   "title": "LULU DEADLINE: ROSEN, TOP-RANKED INVESTOR COUNSEL, Encourages lululemon athletica inc. Investors to Secure Counsel Before Important January 4 Deadline in Securities Class Action - LULU",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.796073Z",
-   "id": "35244b5cf729bea7",
-   "title": "Austin Roofing Contractor Altair Rebrands as Austin Roofing Company",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.888381Z",
-   "id": "1d63216f9cc01cf5",
-   "title": "InventHelp Inventor Develops New Traffic Light Control System (TRO-1695)",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:25.890913Z",
-   "id": "1376c0d567273404",
-   "title": "The Inner Circle acknowledges Beth Ann Lively as a 2026 Legacy Feature",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-21T18:51:26.597860Z",
    "id": "ff8d015209ff6fa5",
@@ -22195,6 +22009,190 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:29.034176Z",
+   "id": "d970133e646892ce",
+   "title": "Australia’s Gas Exporters Are Ending 2026 on a High",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:29.034250Z",
+   "id": "34cb1c520bfed059",
+   "title": "U.S. Stocks Up as AI Rebound Resumes",
+   "source": "WSJ",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:29.882062Z",
+   "id": "cfe501055af3fd31",
+   "title": "众议院通过人工智能芯片出口限制法案，将法案送交特朗普签署——NBC",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:29.885120Z",
+   "id": "f2ca76fbdf947bd9",
+   "title": "特朗普在Truth Social上表示，伊朗“急于投降或达成协议”，并指责民主党人阻挠年度国防授权法案",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:29.891763Z",
+   "id": "8ad46bdea911954e",
+   "title": "分析师称，尽管成本压力加剧且进展停滞，通用磨坊的盈利仍好于预期",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:29.893933Z",
+   "id": "86de88563898afb9",
+   "title": "Imperial Brands: Current Proposal Means Shareholders Would Bear Cost of Any Delay",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:29.896865Z",
+   "id": "1e286e03781e987b",
+   "title": "储亿银行维持Door Dash ( DASH .US)买入评级，目标价267美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.122966Z",
+   "id": "7730e82e11802b8f",
+   "title": "Bragar Eagel & Squire, P.C. Reminds Montauk Renewables, Inc. Investors to Contact the Firm Regarding Their Rights Before the Pending Class Action Lead Plaintiff Deadline of January 25th",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.122982Z",
+   "id": "e5f500c77ef5a7d7",
+   "title": "Deadline Alert: Build-A-Bear Workshop, Inc. Investors Have Until January 19, 2027 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.161957Z",
+   "id": "5d65c0356c591977",
+   "title": "Praxis Precision Medicines Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into Praxis Precision Medicines (PRAX)",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.504713Z",
+   "id": "a87149d6e746280c",
+   "title": "Give the Gift of Dining Out with the New OpenTable Visa Gift Card | BKNG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.505967Z",
+   "id": "bcec7b97034d7256",
+   "title": "Vesta Announces Change in the Payment Date of its Fourth Quarter 2026 Dividend Installment | VTMX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.709557Z",
+   "id": "0ffd04fdf63e7b6c",
+   "title": "Glitz, Glamour and Giving Take Center Stage at ZT Corporate's Star-Studded 29th Annual Chairman's Gala",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.732506Z",
+   "id": "4b3369391d2b5369",
+   "title": "Give the Gift of Dining Out with the New OpenTable Visa Gift Card",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.804694Z",
+   "id": "dfd71ed77994717f",
+   "title": "Northern Trust Corporation to Webcast Fourth Quarter 2026 Earnings Conference Call – Company Announcement",
+   "source": "Financial Times",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:30.900553Z",
+   "id": "41fa48d8edb506d5",
+   "title": "How Fashion Became Obsessed With the Niche",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:01:31.001901Z",
+   "id": "18f3faaa53c2cc07",
+   "title": "Give the Gift of Dining Out with the New OpenTable Visa Gift Card",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "FRHC"
+   ]
+  },
+  {
+   "utc": "2026-12-21T22:01:31.003091Z",
+   "id": "2337ff737ecc36ce",
+   "title": "Stoneridge Announces Board Leadership Transition and Executive Compensation Changes Reinforcing Accountability and Long-Term Shareholder Value",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "SRI"
+   ]
   }
  ]
 }
