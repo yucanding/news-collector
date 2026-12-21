@@ -1,18 +1,173 @@
 {
- "updated_utc": "2026-12-21T20:01:39.310915Z",
+ "updated_utc": "2026-12-21T20:06:35.578467Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests"
+  "gemini": "gemini-3.8-flash HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.g"
  },
  "counts": {
-  "fetched": 1549,
-  "new": 15,
-  "candidates": 129,
-  "judged": 9,
+  "fetched": 1599,
+  "new": 17,
+  "candidates": 139,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "7513c99cd814807c",
+   "title": "DeepSeek 模型可在不到 5 分钟内入侵部分网页应用",
+   "summary": "深潮 TechFlow 消息，12 月 22 日，据 The Information 独家报道，DeepSeek V4.1 Flash 等开放权重模型能够发现并利用安全漏洞，在不到 5 分钟内入侵部分网页应用并窃取数据。",
+   "link": "https://www.techflowpost.com/newsletter/150742/deepseek-v4-1-flash-exploits-web-app-vulnerabilities-in-under-five-minutes",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-21T20:04:44Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "152d6029a0e382d8",
+   "title": "BIRK Investors Have Opportunity to Join Birkenstock Holding plc Fraud Investigation with SBS Law",
+   "summary": "BIRK Investors Have Opportunity to Join Birkenstock Holding plc Fraud Investigation with SBS Law",
+   "link": "https://www.globenewswire.com/news-release/2026/12/21/3425595/0/en/birk-investors-have-opportunity-to-join-birkenstock-holding-plc-fraud-investigation-with-sbs-law.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T20:04:00Z",
+   "tickers": [
+    "BIRK"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e68a55f03c90f1e9",
+   "title": "Nation's First Community Pharmacy Error Reporting Program Reveals Top Medication Error Risks",
+   "summary": "FORT WASHINGTON, Pa., Dec. 21, 2026 /PRNewswire/ -- For the first time, a state-mandated medication error reporting program focused specifically on community pharmacies is providing insights into ways to improve safety in that unique practice setting. The California State Board of...",
+   "link": "https://www.prnewswire.com/news-releases/nations-first-community-pharmacy-error-reporting-program-reveals-top-medication-error-risks-302973105.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T20:04:00Z",
+   "tickers": [
+    "FCCO"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f221867d2b41bd82",
+   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-21T20:03:45Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1ca7b2d32d513bbb",
+   "title": "CU Anschutz Receives $20 Million in Research Funding from Octapharma to Test New Treatment for Sepsis and Severe Burns",
+   "summary": "Two national clinical trials will explore whether Octaplas®, a plasma-based treatment, can protect blood vessels and help reduce or prevent organ injury in patients with sepsis and severe burns AURORA, Colo., Dec. 21, 2026 /PRNewswire/ -- The University of Colorado Anschutz has received...",
+   "link": "https://www.prnewswire.com/news-releases/cu-anschutz-receives-20-million-in-research-funding-from-octapharma-to-test-new-treatment-for-sepsis-and-severe-burns-302973102.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T20:03:00Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "78204c45c446ce29",
+   "title": "Truth Initiative Contributes Award-Winning Behavior Change Expertise to Ohio Cannabis Education Campaign for Young People",
+   "summary": "WASHINGTON, Dec. 21, 2026 /PRNewswire/ -- Truth Initiative is supporting the Ohio-based nonprofit OneOhio Recovery Foundation as it launches Stay Grounded Ohio, a statewide campaign to educate young Ohioans ages 13 to 24 about the risks of cannabis use and its impacts on mental health....",
+   "link": "https://www.prnewswire.com/news-releases/truth-initiative-contributes-award-winning-behavior-change-expertise-to-ohio-cannabis-education-campaign-for-young-people-302973103.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T20:03:00Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "43b15077c0b66b48",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-21T20:02:08Z",
+   "tickers": [
+    "EMRH"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9ac21082c31be2ea",
+   "title": "Exclusive | LaGuardia Controllers Suspended, Not Fired, for Leaving Work Before Deadly Crash",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbktrbGpFMWlBbG9Fb0lEZWp6cmRSVGtvWlpHUm5mV3VxeGxxbUZEMENNNjFnWkRBTzZ1czdhOHotVVFfU1hpR09KSE52QzMzRkotMThFNGlDWS1lODdldzczOEwydmwzOVMzcHlUdDFRYUNZWmdRYWlVLVdKLWJzU1lOYTd2MXhRdER2cUNPVUtudjM5LVZoZzBZWFRPSmt0WGQ0bVU4Nm9tazc0VXUtQjNvdGtYbkNMWEVwVHg4MUZtRTQ?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-21T20:01:37Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "18702a8cda23eb9b",
+   "title": "Exclusive: DeepSeek Model Can Break Into Some Web Apps In Less Than Five Minutes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFdmMFVHNWlFVFF3eG5PdnU4RDd5WHpkWlNOMjRYTmZWb1NGTlc0aU9pa3RfSkxXMGQzNWgzWGNxWF9vektxZzJreUphak54b2hzR3ZhbHF3WEp6eTJoNDZlOW4yZ0Ytd0NuV3dNSW9mN29FS2NrejNZV3dpZzRiRlk4RU9NYmJfV2IydkFGV3puMndIeGZoTHBXSGpyc3FFcEF2cA?oc=5",
+   "source": "The Information",
+   "tier": 1,
+   "published_utc": "2026-12-21T20:01:00Z",
+   "tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "e04043cace481fcd",
    "title": "CU SoCal Brings Holiday Cheer to Norwalk Elementary Students Through Santa’s School Surprise",
@@ -61,6 +216,109 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1f80cf0c963b1003",
+   "title": "Cabinet Manufacturers: \"Industry is on the Brink of Collapse\" Without Promised 50% Section 232 Tariff on Imported Cabinets",
+   "summary": "WASHINGTON, Dec. 21, 2026 /PRNewswire/ -- The American Kitchen Cabinet Alliance (AKCA) today released a letter urging President Donald J. Trump to implement the full 50% Section 232 tariff on imported kitchen cabinets first announced in his Sept. 29, 2025, proclamation. The letter, which...",
+   "link": "https://www.prnewswire.com/news-releases/cabinet-manufacturers-industry-is-on-the-brink-of-collapse-without-promised-50-section-232-tariff-on-imported-cabinets-302973100.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T20:00:00Z",
+   "tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "48c58e19bcb81005",
+   "title": "Cabinet Manufacturers: \"Industry is on the Brink of Collapse\" Without Promised 50% Section 232 Tariff on Imported Cabinets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSjZxd1BFOVUyR3BYQldlTHdfWEExY3d6ZHV6ZXd1UC16ci04S182RmU3ejZ6eEIxd3NKZHBRTU1ncHRBNU12TnIySEtaZk9JN0RUd2Y5UGZCRWdxNkZWWmE3NzQ2TE1mdjNtYTZsRXdSTWdTaGNUaVR5WEdQbHhib1lKd2txSXA5M0ltVzBubjloMEpiUERwMjgxbW1xN2c4VUlnLXJnWmlkZFF3REpsY2FHTDQ0WXBhZ2FKbnc0RUhaN1I4cVc3LTJkMlRvSVBOQjVCYTJvU0tTTGY1dFlaeGlWUE9ueU1HNkdtRmVaUl9mcnpsNDBoZjNISFlVazhZSXd5OA?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T20:00:00Z",
+   "tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1032ce52e6d844da",
+   "title": "Dodge and Under Armour Are Back in the Driver's Seat With New \"All-America\" Collection",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRjhiYVZpeG54UDVjNEwxMUFReVNUX3pyempBOHNBdF9Jb3Z3SnNPeVFISFBOTnduN1JVUVVETkNCQjJ5a2NRT2FyRURYQkplVk5DZFBoYkhwVENYYy1nY0JxeFhOR1BMbG1QZk1SRHltZmlJZkpZanpOQXRWSmJrVGp3OEZLNWU0Z0tQWFVCU0g0Z1NpdVVPOU9oNUZRQWtnVG9KSlVCNGNMVHJubXJnZlFRcUM5cXJzV1NvSHBYTFRPVFpfNHQyVGppYWxJYkIxS0l0WDFn?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T20:00:00Z",
+   "tickers": [
+    "UA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7bd1e791f549a458",
+   "title": "Dodge and Under Armour Are Back in the Driver's Seat With New \"All-America\" Collection – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS1NaZ3BEWHhZWE1MMldJVnozTFRUbFc4WDJ2Ml9uQmR6ejlLd29UdUJETDhWakl4NGw1N0xWWEFwVlA0d08tNThmbFNqYzJkUmxqeFUyak1CVEZUcnlvaDEzQ3paNGF1aVFTZmctUnZCNElmVkJWTmNNcDRGZzZqcXphcS01QmZwYzdFRkE5ZmlIMThaSUVHcQ?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T20:00:00Z",
+   "tickers": [
+    "UA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2445e91d2e3f1c1c",
+   "title": "MARA 股价在康托·菲茨杰拉德下调评级后下跌",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007955910?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T19:59:38Z",
+   "tickers": [
+    "MARA"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d1cbae49904ecad7",
+   "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkNjT2xDU1QyTTdlWk13Qmw3T3B2cGZQYTNPaWowdWsySDY1OW9VRkp4djdad0ZRMTNacWU4STdESXM4bkFtRzVYMXBIdWdjaTMwWHdSRkVoVkZyb1FfajJqNkdiTGlZemJ1TG9RSDZ2Y1p4TGY0SGl4bXNzeTJQRDAzV0Z5WFRqQzVDOUlQZXRJZWcwNHcyTkEwQV8xT3pRZmZKbUVneHV1VzYtVm05QnNBNndMNFhoTThpQlFZc1ViQm5LQW1xa0xXYw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-21T19:57:00Z",
+   "tickers": [
+    "DKNG"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -231,6 +489,24 @@
    "updated_article": false
   },
   {
+   "id": "188df8a99719ffe5",
+   "title": "No more need for $NFLX? ANTHROPIC'S ALEX ALBERT SAYS ANYONE COULD CREATE A HOLLYWOOD-QUALITY MOVIE WITH AI BY END OF 2027; CLAUDE OPUS 5.6 OFFERS FIRST GLIMPSE OF THAT FUTURE - X",
+   "summary": "No more need for $NFLX ? ANTHROPIC'S ALEX ALBERT SAYS ANYONE COULD CREATE A HOLLYWOOD-QUALITY MOVIE WITH AI BY END OF 2027; CLAUDE OPUS 5.6 OFFERS FIRST GLIMPSE OF THAT FUTURE - X",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2135099904821518434#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-21T19:47:40Z",
+   "tickers": [
+    "ANT",
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "7915093a56324237",
    "title": "UPDATE: New Online Course Helps People on GLP-1 Medications Eat Well, Maintain Muscle, and Build Lasting Habits",
    "summary": "The Physicians Committee is offering a four-week online course for people taking GLP-1 medications, such as semaglutide and tirzepatide, who want to get th",
@@ -365,6 +641,24 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cea7f1d51a4cf6cf",
+   "title": "$PTC $ADSK competition from $ANT ANTHROPIC ENTERS 3D DESIGN AND ENGINEERING WITH CLAUDE 3D BUILDS, ENABLING AI-GENERATED CAD MODELS, PHYSICS SIMULATIONS AND 3D PRINTING",
+   "summary": "$PTC $ADSK competition from $ANT ANTHROPIC ENTERS 3D DESIGN AND ENGINEERING WITH CLAUDE 3D BUILDS, ENABLING AI-GENERATED CAD MODELS, PHYSICS SIMULATIONS AND 3D PRINTING",
+   "link": "http://nitter.mizuki.st/OracleNYSE/status/2135097426197582238#m",
+   "source": "X",
+   "tier": null,
+   "published_utc": "2026-12-21T19:37:49Z",
+   "tickers": [
+    "ANT",
+    "DSGN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1122,6 +1416,23 @@
    "updated_article": false
   },
   {
+   "id": "60b7e8dbf22058d6",
+   "title": "LSU’s MiLaysia Fulwiley target of disruptive passengers on flight for eating chicken wings",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc3UtX0JIRE5LcktFcmhLR3VVc1hlNnVpLUt2VzFEM08zRE5YNDRLZE9ZOEdtYkJMUm03SVFpM2VtRWQyLWZUYnh3VW0wbERqOHMwY0J2d1BfN2NHOEhhSmJLTS1VLVMyeFRFMW5HMUkyWWhfbHJkeDRtYkJDb2FCU3pkTjZlMjEyZ0NzWGhTRTBXWXlqYmctSU5VQQ?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T18:57:38Z",
+   "tickers": [
+    "TGT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "9b33c2218149c75d",
    "title": "TechMediaBreaks – Rezolve Ai (NASDAQ: RZLV) Outlines 2027 Strategic Priorities Focused on Profitability and Capital Discipline",
    "summary": "",
@@ -1183,23 +1494,6 @@
    "published_utc": "2026-12-21T18:56:00Z",
    "tickers": [
     "KGC"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "43b15077c0b66b48",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-21T18:50:52Z",
-   "tickers": [
-    "EMRH"
    ],
    "cats": [],
    "score": 2,
@@ -1332,6 +1626,24 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b67dce9270489c16",
+   "title": "FT Vest META & Target Income ETF (XVMT.N) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxRjBtdGtSUlRUZEdibk1mRy1kd25DeE52M0R0Nm1reUtzTnZVdEkzbkVQWjBFN3cxVzgtQVoteVozNkc0dVBmcEhPek5HYnFBWmRtem9hRWZ1dDNWeUJ0YWM0dw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-21T18:39:23Z",
+   "tickers": [
+    "META",
+    "TGT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2417,7 +2729,7 @@
   },
   {
    "id": "fbcc4cf7a1b29107",
-   "title": "波音称，随着GE航天航空致力于GE9X发动机的重新设计，777-9的飞行测试仍在继续",
+   "title": "波音称，随着 GE 航天航空致力于 GE 9X发动机的重新设计，777-9的飞行测试仍在继续",
    "summary": "",
    "link": "https://news.futunn.com/post/1007950882?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5123,7 +5435,7 @@
   },
   {
    "id": "5f5252036c0dcb2b",
-   "title": "泛林集团与 应用材料 和KLA的对比",
+   "title": "泛林集团 与应用材料和KLA的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1007947441?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6529,7 +6841,7 @@
   },
   {
    "id": "eb83241b7d1926bb",
-   "title": "美股大型云厂商集体走强 谷歌涨近5% Meta 、微软涨近3%",
+   "title": "美股大型云厂商集体走强 谷歌涨近5% Meta、 微软 涨近3%",
    "summary": "",
    "link": "https://news.futunn.com/post/1007945069?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7512,24 +7824,6 @@
    ],
    "cats": [],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "苏妈出手！ AMD 拿下波兰仿真黑马，追赶英伟达机器人生态",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261221232541976d5363&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T15:12:10Z",
-   "tickers": [
-    "AMD",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -13814,546 +14108,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "b2144ac411425321",
-   "title": "AbbVie in Exclusive Licensing Pact With Raynovent for Potential Obesity Drug",
-   "summary": "AbbVie has entered an exclusive licensing agreement with Guangdong Raynovent Biotech for its investigational peptide GLP-1 dual receptor agonists, including one that is currently in development as a potential obesity drug.",
-   "link": "https://www.wsj.com/health/pharma/abbvie-in-exclusive-licensing-pact-with-raynovent-for-potential-obesity-drug-044222ff?mod=rss_Technology",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-21T13:48:00Z",
-   "tickers": [
-    "ABBV"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0a1129158031d5b2",
-   "title": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903221/OpenAI-Anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-AI---Axios.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:47:17Z",
-   "tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0ab1f3afd77375f7",
-   "title": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903221/OpenAI-Anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-AI---Axios.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:47:17Z",
-   "tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "65a1d731f324c30b",
-   "title": "OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI - Axios.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903221/OpenAI-Anthropic-float-multi-million-dollar-deals-for-unreleased-frontier-AI---Axios.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:47:17Z",
-   "tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "20a5ec38a80e3f30",
-   "title": "OpenAI to offer select customers access to unreleased AI models; unreleased GPT-Ada model better at chip design, offers early access to Shopify, Mazda, Epic Games.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903220/OpenAI-to-offer-select-customers-access-to-unreleased-AI-models-unreleased-GPT-Ada-model-better-at-chip-design-offers-early-access-to-Shopify-Mazda-Epic-Games.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [
-    "DSGN",
-    "SHOP"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "30041b9faa22322b",
-   "title": "AI Reshapes How Consumers Search, Shop and Decide, Comscore Finds",
-   "summary": "Comscore’s Q3 AI Intelligence Report shows AI assistants reaching more people as consumers use AI alongside traditional search to discover brands, compare options and make purchase decisions Comscore’s Q3 AI Intelligence Report shows AI assistants reaching more people as consumers use AI alongside traditional search to discover brands, compare options and make purchase decisions",
-   "link": "https://www.globenewswire.com/news-release/2026/12/21/3425161/0/en/ai-reshapes-how-consumers-search-shop-and-decide-comscore-finds.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [
-    "CMS-PB",
-    "PPLI",
-    "SCOR"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9006f6c94f8700e3",
-   "title": "Resite Closes 25th Year Strong with Sleeker CMS and Agentic Page Builder, Kicking Off Ongoing Client Innovations",
-   "summary": "VIRGINIA BEACH, Va., Dec. 21, 2026 /PRNewswire/ -- Resite, a boutique digital marketing agency serving the multifamily sector nationwide, today announced the newest release of its proprietary Content Management System (CMS), building on the 25th-anniversary platform evolution unveiled in...",
-   "link": "https://www.prnewswire.com/news-releases/resite-closes-25th-year-strong-with-sleeker-cms-and-agentic-page-builder-kicking-off-ongoing-client-innovations-302972118.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "23c9dfb08b29ac8e",
-   "title": "AI Reshapes How Consumers Search, Shop and Decide, Comscore Finds | SCOR Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/SCOR/ai-reshapes-how-consumers-search-shop-and-decide-comscore-3wwcc0ri138g.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [
-    "CMS-PB",
-    "SCOR"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1d3023274d1f3b00",
-   "title": "Comscore发现：AI重塑消费者的搜索、购物和决策方式",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007937220?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [
-    "SCOR"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "93dd324e1b8d648d",
-   "title": "OpenAI to offer select customers access to unreleased AI models; unreleased GPT-Ada model better at chip design, offers early access to Shopify, Mazda, Epic Games.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903220/OpenAI-to-offer-select-customers-access-to-unreleased-AI-models-unreleased-GPT-Ada-model-better-at-chip-design-offers-early-access-to-Shopify-Mazda-Epic-Games.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [
-    "DSGN",
-    "SHOP"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b987a36ad4defda9",
-   "title": "Resite Closes 25th Year Strong with Sleeker CMS and Agentic Page Builder, Kicking Off Ongoing Client Innovations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPS1Nudzhwc3RodWpsWXl2VUF0blczUUJQaEFJcy0yRHlkSmVlQnRaMjV3ODVEejJpNzFUc1BjUloyei1RdmVzYVhLS1FWRTBlZmJyTGRXSW9JYkt4Z3ZwbjdpcHhLbmhsT2Jld2tEZmJWVHBnTjhMamE5UlRVd2NtQ2FsTTUxZDFXdGdUZmZJcE5wTHBIeWpCYWNQdDZNVndkWEFBMjFQbVFhSFlLY2tfd0F2Mm5fWEo1b1U1VUhhTktuMXBRNVhVWmRGa2lHY25FYWdWUlF1SDJxSXBwQlpGeWU1Sl9hWDd1Qkh2LUxmMDROMHlsUlNXWGwwNA?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b81a256e4c66c283",
-   "title": "OpenAI to offer select customers access to unreleased AI models; unreleased GPT-Ada model better at chip design, offers early access to Shopify, Mazda, Epic Games.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903220/OpenAI-to-offer-select-customers-access-to-unreleased-AI-models-unreleased-GPT-Ada-model-better-at-chip-design-offers-early-access-to-Shopify-Mazda-Epic-Games.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:47:00Z",
-   "tickers": [
-    "DSGN",
-    "SHOP"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c9d0936d9f103fb8",
-   "title": "OpenAI: Unreleased GPT-Ada model better at chip design.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903219/OpenAI-Unreleased-GPT-Ada-model-better-at-chip-design.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:45:59Z",
-   "tickers": [
-    "DSGN"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0252792b5f903c63",
-   "title": "OpenAI: Unreleased GPT-Ada model better at chip design.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903219/OpenAI-Unreleased-GPT-Ada-model-better-at-chip-design.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:45:59Z",
-   "tickers": [
-    "DSGN"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "becff36037bd12f8",
-   "title": "OpenAI: Unreleased GPT-Ada model better at chip design.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9903219/OpenAI-Unreleased-GPT-Ada-model-better-at-chip-design.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-21T13:45:59Z",
-   "tickers": [
-    "DSGN"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "df48c5d7742facff",
-   "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
-   "summary": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners, proposals that some businesses see as coercive, sources told Axios. Some potential partnerships involved discussions of nine-figure deals, though deal structures are bespoke and vary based on the partner and usage, the sources said. Driving the news: OpenAI is rolling out a new program called Voyager , which includes access to a new model, GPT-Ada, that the company has not released to the public or subscribers. Why it matters: This release, coupled with Anthropic's restrictions on using Claude for outside AI research, represent a major shift in how America's leading AI companies are handling access to their technology. Some potential customers said they f",
-   "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-21T13:45:22Z",
-   "tickers": [
-    "ANT",
-    "RSSS",
-    "VYGR"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "565154bb25905d97",
-   "title": "OpenAI to Offer Select Customers Access to Powerful Unreleased AI Models",
-   "summary": "OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models as part of a new program designed to deliver its most capable technology to certain customers as quickly as possible.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-21T13:45:12Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-21T17:21:35.377514Z",
-   "id": "d910daef18083297",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.381876Z",
-   "id": "b8fced5f93d394d4",
-   "title": "Neuberger Berman Group LLC - Form 8.3 - Melrose Industries plc – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.382818Z",
-   "id": "9fc05cad57d3b65a",
-   "title": "Bodycote Plc - Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.391193Z",
-   "id": "54d813bf3219b626",
-   "title": "BlincVision raises approximately SEK 58.1 million in the rights issue – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.393382Z",
-   "id": "cb4f815d2af45b00",
-   "title": "Extraordinary General Meeting in Realfiction Holding AB – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.394387Z",
-   "id": "916bb53ba1cf2f71",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.398676Z",
-   "id": "33461a11070208f3",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.402530Z",
-   "id": "4c7264fcb070e05d",
-   "title": "Cabbacis Granted U.S. Patent for Vaporizer Pods Containing Tobacco and Hemp – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.403910Z",
-   "id": "b2836ef11bc062a4",
-   "title": "Form8.5(EPT/NON-RI) MELROSE INDUSTRIES PLC Replace – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.433235Z",
-   "id": "3a0039b4084f5158",
-   "title": "EQS-News: Sino Biological Receives Scientist.com's 2026 Supplier Recognition Award for the Second Consecutive Year – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.439555Z",
-   "id": "340be4e96ff6233d",
-   "title": "Amaron genomför en riktad nyemission om 116 367 475 SEK – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.439602Z",
-   "id": "69bc64ae27741dd1",
-   "title": "First Internet Bancorp to Participate in the 2027 ICR Conference – Company Announcement",
-   "source": "Financial Times",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.447451Z",
-   "id": "96debcf01a99b61e",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.448470Z",
-   "id": "245f8b4b68e2d1f9",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.452740Z",
-   "id": "763852767c583204",
-   "title": "Amaron carries out a directed share issue of SEK 116,367,475 – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.463617Z",
-   "id": "3e6c4a7d3dbbc39d",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.471251Z",
-   "id": "37f43f70d902181c",
-   "title": "Canadian Investment Regulatory Organization Trade Resumption - METL – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.497199Z",
-   "id": "3d9527adf2deebbf",
-   "title": "Red Sox mailbag: Trevor Story’s future with Franklin Arias on the doorstep",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.503511Z",
-   "id": "70de34d2352691b8",
-   "title": "Love - Page 8",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.504349Z",
-   "id": "c812ff6d51af7b6e",
-   "title": "Love - Page 8",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T17:21:35.620774Z",
-   "id": "a84ae4cb45f963ac",
-   "title": "Northeast Delta Receives $4 Million Federal Grant to Transform Behavioral Health Care in Northeast Louisiana",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "RSSS"
-   ]
-  },
-  {
-   "utc": "2026-12-21T17:21:35.627606Z",
-   "id": "77b86e03cd17299f",
-   "title": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "utc": "2026-12-21T17:21:35.629026Z",
-   "id": "5eb5b2b0bd1420bb",
-   "title": "Prominent Trial Lawyer Benjamin Razi Joins Latham & Watkins in Washington, D.C.",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "SWIM"
-   ]
-  },
   {
    "utc": "2026-12-21T17:31:29.659221Z",
    "id": "7abd6f0c45fc4075",
@@ -22236,6 +21993,250 @@
    "tickers": [
     "CHR"
    ]
+  },
+  {
+   "utc": "2026-12-21T20:06:35.619657Z",
+   "id": "f90a7544cffb7c17",
+   "title": "DeepSeek model can break into some web apps in less than five minutes - The Information, citing evaluation from Thoughtful.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.577305Z",
+   "id": "047710bb0f1600d0",
+   "title": "What Should Nuscale Power Corporation Investors Know After 15.67% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.600500Z",
+   "id": "c221bdcef96875eb",
+   "title": "News from DALPHA",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.601391Z",
+   "id": "01ab10fac4550c98",
+   "title": "News from Dr. Andrew Miller",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.639642Z",
+   "id": "9beb9b5fc344977d",
+   "title": "ASPE.O",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.643233Z",
+   "id": "0667caadaf52e853",
+   "title": "tkgsy.pk",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.651061Z",
+   "id": "4d173c5a951b8a24",
+   "title": "iShares Automation & Robotics UCITS ETF USD A (2B76.DE) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.652387Z",
+   "id": "53d8648bf8e4222a",
+   "title": "KICK Space Data Center & Infrastructure Index ETF (SDC.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.656627Z",
+   "id": "fc73b779474a27ea",
+   "title": "Reuters Misinformation Monitor",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.658200Z",
+   "id": "9c4eeb88e681b639",
+   "title": "SEI QiM U.S. Large Cap Value Active ETF (SEIV.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.660539Z",
+   "id": "86b15c4cdcd34511",
+   "title": "Siteminder Ltd (SDRMF.PK) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.661097Z",
+   "id": "1f06299b91983813",
+   "title": "KGXd.CHI",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.670105Z",
+   "id": "e2318acab4b34aa9",
+   "title": "APA Group (APAJF.PK) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.680194Z",
+   "id": "499b540dcf3fc5a1",
+   "title": "UN official says Lebanon needs international support as UNIFIL mandate set to end",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.692705Z",
+   "id": "4f3f4d8d758d5e32",
+   "title": "Sign In",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.718855Z",
+   "id": "5eb46ba8e2667e40",
+   "title": "Watch CNBC's full interview with Steve Sosnick and Francis Gannon",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.728376Z",
+   "id": "dc335ce904d241a3",
+   "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T20:06:37.820435Z",
+   "id": "1ca7b2d32d513bbb",
+   "title": "CU Anschutz Receives $20 Million in Research Funding from Octapharma to Test New Treatment for Sepsis and Severe Burns",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-21T20:06:37.823387Z",
+   "id": "152d6029a0e382d8",
+   "title": "BIRK Investors Have Opportunity to Join Birkenstock Holding plc Fraud Investigation with SBS Law",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "BIRK"
+   ]
+  },
+  {
+   "utc": "2026-12-21T20:06:37.824692Z",
+   "id": "e68a55f03c90f1e9",
+   "title": "Nation's First Community Pharmacy Error Reporting Program Reveals Top Medication Error Risks",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "FCCO"
+   ]
+  },
+  {
+   "utc": "2026-12-21T20:06:37.864650Z",
+   "id": "cea7f1d51a4cf6cf",
+   "title": "$PTC $ADSK competition from $ANT ANTHROPIC ENTERS 3D DESIGN AND ENGINEERING WITH CLAUDE 3D BUILDS, ENABLING AI-GENERATED CAD MODELS, PHYSICS SIMULATIONS AND 3D PRINTING",
+   "source": "X",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "DSGN"
+   ]
+  },
+  {
+   "utc": "2026-12-21T20:06:37.866735Z",
+   "id": "188df8a99719ffe5",
+   "title": "No more need for $NFLX? ANTHROPIC'S ALEX ALBERT SAYS ANYONE COULD CREATE A HOLLYWOOD-QUALITY MOVIE WITH AI BY END OF 2027; CLAUDE OPUS 5.6 OFFERS FIRST GLIMPSE OF THAT FUTURE - X",
+   "source": "X",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "NFLX"
+   ]
+  },
+  {
+   "utc": "2026-12-21T20:06:37.873999Z",
+   "id": "7513c99cd814807c",
+   "title": "DeepSeek 模型可在不到 5 分钟内入侵部分网页应用",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [
+    "scoop"
+   ],
+   "tickers": []
   }
  ]
 }
