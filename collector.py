@@ -294,28 +294,16 @@ def iso(dt):
 
 
 def effective_age_minutes(pub, now):
-    """周末休市期间发布的新闻，周一盘前按周一 04:00 ET 起算年龄。
+    """新闻年龄一律按真实发布时间算，不做周末折算。
 
-    ASH 等会议通稿常在周六发布，价格要到周一开盘才反应；按真实年龄算
-    会被 60/75 分钟时效门一律拦掉（2026-12-14 $INCY/$RLAY 漏推教训）。
-    只对周五 20:00 ET 后至周一 09:30 ET 前发布的条目生效。
+    2026-12-21 用户明确：延迟数小时的新闻不要推，哪怕是周末后第一次
+    运行搜到的。此前周一盘前把周末新闻按周一 04:00 ET 起算，周一
+    00:09 ET 那轮把周日 16:30/17:28 ET 的芯片管制新闻算成 0 分钟，
+    以 401/459 分钟延迟推出。周末通稿同理不再豁免，时效门只认真实年龄。
     """
     if not pub:
         return None
-    age = (now - pub).total_seconds() / 60
-    try:
-        from zoneinfo import ZoneInfo
-        et = ZoneInfo("America/New_York")
-        pub_et, now_et = pub.astimezone(et), now.astimezone(et)
-        # now 是周一盘前，pub 在上周五晚间或周末
-        if now_et.weekday() == 0 and (now_et.hour, now_et.minute) < (9, 30):
-            fri_close = (now_et - timedelta(days=3)).replace(hour=20, minute=0, second=0, microsecond=0)
-            mon_open = now_et.replace(hour=4, minute=0, second=0, microsecond=0)
-            if fri_close <= pub_et < mon_open:
-                return max(0.0, (now_et - mon_open).total_seconds() / 60)
-    except Exception:
-        pass
-    return age
+    return (now - pub).total_seconds() / 60
 
 
 def et_str(utc_iso):
@@ -523,8 +511,9 @@ def fetch_google_news(query, lang, name=""):
     hl, gl, ceid = (("en-US", "US", "US:en") if lang == "en"
                     else ("zh-CN", "CN", "CN:zh-Hans"))
     window = "2h"
-    # 周一盘前：通稿/临床/FDA 查询放宽到 3 天，捞周末会议与 FDA 通稿；
-    # 时效由 effective_age_minutes 按周一 04:00 ET 起算，不会把旧闻当新闻。
+    # 周一盘前：通稿/临床/FDA 查询放宽到 3 天，只为 inbox 留痕与去重对照；
+    # 推送时效按真实年龄算（effective_age_minutes 不做周末折算），
+    # 周末旧闻不会被当新闻推出。
     if name in ("gn-wires", "gn-clinical", "gn-fda"):
         try:
             from zoneinfo import ZoneInfo
