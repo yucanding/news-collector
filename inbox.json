@@ -1,16 +1,75 @@
 {
- "updated_utc": "2026-12-21T07:36:27.259992Z",
+ "updated_utc": "2026-12-21T07:41:26.083029Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1654,
-  "new": 6,
-  "candidates": 92,
-  "judged": 4,
-  "pushed": 0
+  "fetched": 1565,
+  "new": 8,
+  "candidates": 99,
+  "judged": 5,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "a9603aee7500a175",
+   "title": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
+   "summary": "The startup’s highest priority investment area is security alongside software engineering, Co-Founder Russell Kaplan said.",
+   "link": "https://www.wsj.com/tech/cognition-to-triple-asia-pacific-head-count-as-it-bets-on-ai-coding-demand-8b45763a?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-21T07:40:00Z",
+   "tickers": [
+    "CGTX",
+    "FGL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e879be729631357d",
+   "title": "年度盘点 | 2026美股十大回购王出炉！苹果、 英伟达 领跑，银行与能源巨头加码，AI资本开支重塑格局",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007907799?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T07:38:51Z",
+   "tickers": [
+    "AAPL",
+    "NVDA"
+   ],
+   "cats": [
+    "financing"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c3f17b601cf9895a",
+   "title": "Altria 与日本烟草将帝国品牌收购报价提高至约 370 亿美元",
+   "summary": "深潮 TechFlow 消息，12 月 21 日，据《华尔街日报》报道，Altria 与日本烟草将对帝国品牌的收购报价提高至约 370 亿美元。两家公司提出的现金报价为每股 49.18 美元。",
+   "link": "https://www.techflowpost.com/newsletter/150660/altria-and-japan-tobacco-raise-imperial-brands-acquisition-offer",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-21T07:37:28Z",
+   "tickers": [
+    "MO"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "aaaad3340806a188",
    "title": "FTSE 100 Shrinks as UK Takeover Bids Continue",
@@ -44,6 +103,57 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e1b27fee1707ef12",
+   "title": "Russian 2026 LNG output expected to match last year's figure, paper says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEpMUkJqMzNoWWVjaDR6Q2dzbzZBRHVnOHM2OVdhWWNhbUV3TWJJUGo0bWNKUFRSN1NvbGdPLUpweC02VE8tSEFZbEI1ZGd6SnBwbHVYQmFtLVJsZVB6cWtfVzlEdHdYQ1BuMWRoejdaek1vVlZId3NLQ1VTZFlqT1JuRk9tUVR2QTJsc0hkYzV6d3k0emNPYnFaWm9CVXY3Xy1SWWlhcmdoYnR5RVBYdl8yeHAycXVVSmdn?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-21T07:32:09Z",
+   "tickers": [
+    "MTCH"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "51ee7acab4e81e79",
+   "title": "WPTG appoints new Group CFO – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakV6X2tjSWNWNWd3ZGZ0MnpZSmFYeDRQb3hvWG90LUVtWkpya2U3UGY2aUc1WENQa2dnMGdDb1MwN2JzcndJOWpWYWg5UFpid3FWQXk3OEZsS0pZWVR5NWZ0RnRVS3RWdXBJd3NWM0xjUEk4dFVhU2NVOFJYY0FudFJkcnUxMEJ4T2Z3aHhIR0NrcWRsZUVLQUM3UGJVM1VKN3dJUkt0VEdEUGcyZ0ZpX01KenBoZGlCWHVz?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T07:30:00Z",
+   "tickers": [],
+   "cats": [
+    "mgmt"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ed20b547d89e6fa0",
+   "title": "Railcare awarded standby locomotive contract in northern Sweden – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb1VoWkt5TlFfbXJTY0hmR1dVX1E5NlZGR2Q1UjE2cEdLOVIxWEpLMy1XdmVLb0VLY1l6Zkd0Y3ltbnBxc1ZrWXdCQVQwR09BRFFKcGFZTU5XUW91Rk1fNm1Sc2MtUy1RMjJfYTVEbzRBcDF3QnVWSllmZk5BYzd1aDIyM3JyUTBiZXM0MlphVWptNlhDRzZEendndzJXT2lYWXZiTFdTLTBCLVJXSWpnbnpnWk5HdTV0aDln?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-21T07:30:00Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -96,6 +206,25 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "efde47df926ad6ec",
+   "title": "早前报道：《参议院在 英伟达 丑闻背景下批准人工智能芯片出口管制法案，并送交众议院》——CNBC",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007907531?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T07:27:11Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -239,6 +368,23 @@
    "updated_article": false
   },
   {
+   "id": "c22b5c3ce6dacc90",
+   "title": "特斯拉 Cybertruck在二手市场意外火爆 分析师预计销量还将继续增长",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1007906741?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T07:14:11Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c3bfed9dbd2b5902",
    "title": "Novartis drug ianalumab misses main goal in late-stage study",
    "summary": "",
@@ -292,8 +438,8 @@
   },
   {
    "id": "141178254df2afa3",
-   "title": "Altria, Japan Tobacco Sweeten Bid for Imperial to £38.50 a Share",
-   "summary": "Altria Group Inc. and Japan Tobacco Inc. sweetened their bid to buy British tobacco company Imperial Brands Plc for a fourth time.",
+   "title": "Altria, Japan Tobacco Lift Imperial Bid to About £29 Billion",
+   "summary": "Altria Group Inc. and Japan Tobacco Inc. sweetened their bid to buy British tobacco company Imperial Brands Plc for a fourth time, raising their offer to nearly £29 billion ($37 billion).",
    "link": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
    "source": "BBG",
    "tier": 1,
@@ -301,8 +447,10 @@
    "tickers": [
     "MO"
    ],
-   "cats": [],
-   "score": 3,
+   "cats": [
+    "deal"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -735,6 +883,23 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 推出首款单电机车型，李斌回应“打脸”",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261221151327a69a1f32&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-21T06:56:58Z",
+   "tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "45c9d5891af60612",
    "title": "中集车辆(301039.SZ)：11月美国全行业半挂车净订单量2.9万台，保持同比正增长",
    "summary": "",
@@ -897,7 +1062,7 @@
   },
   {
    "id": "936c5065f602522c",
-   "title": "伯恩斯坦：三十篇热门研报回望AI与半导体主线，维持 AMD ( AMD .O)、英伟达(NVDA.O)超配评级",
+   "title": "伯恩斯坦：三十篇热门研报回望AI与半导体主线，维持AMD(AMD.O)、 英伟达 ( NVDA .O)超配评级",
    "summary": "",
    "link": "https://news.futunn.com/post/1007905500?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2178,24 +2343,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "跨国药企在中国 | 美敦力、太阳制药、阿斯利康、强生、贝朗医疗、碧迪医疗、丹纳赫、登士柏西诺德、拜耳、百时美施贵宝、 GE 医疗等新动态",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261221124503a44493c7&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T04:45:00Z",
-   "tickers": [
-    "GE",
-    "JNJ"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "ecd9a52d9a930a74",
    "title": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income data:",
    "summary": "Mainstream media ignores positive Trump economic indicators in jobs, spending and income data: https:// justthenews.com/nation/economy /top-positive-us-economic-indicators-mainstream-media-not-reporting",
@@ -3146,7 +3293,7 @@
   },
   {
    "id": "3e4c7ca98cbde770",
-   "title": "英特尔 将扩大台积电代工订单 Nova Lake将采用N2P制程",
+   "title": "英特尔将扩大 台积电 代工订单 Nova Lake将采用N2P制程",
    "summary": "",
    "link": "https://news.futunn.com/post/1007888206?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4143,66 +4290,6 @@
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-19T04:41:27.224070Z",
-   "id": "7af15432c5db6bc5",
-   "title": "期权大单追踪：一笔价值111万美元的 PANW 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-19T04:41:27.224703Z",
-   "id": "389cb7b6de7f1b7d",
-   "title": "期权大单追踪：一笔价值189万美元的 PFE 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-19T04:41:27.225282Z",
-   "id": "a2e4b9c292d09cde",
-   "title": "期权大单追踪：一笔价值11万美元的 RTX 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-19T04:41:27.225869Z",
-   "id": "a745749a13fb1cb4",
-   "title": "期权大单追踪：一笔价值140万美元的 SHOP 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-19T04:41:27.225885Z",
-   "id": "4eb6df580089c55c",
-   "title": "期权大单追踪：一笔价值39万美元的 SMCI 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-19T04:41:27.229279Z",
-   "id": "b4a26329a5867f73",
-   "title": "期权大单追踪：一笔价值736万美元的 TSLA 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-19T04:41:27.232069Z",
    "id": "989683868f196e9d",
@@ -12301,6 +12388,66 @@
    "id": "0187e5b248705868",
    "title": "Top 25 roundup: No. 10 Virginia stays hot, cools off No. 16 UConn",
    "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T07:41:26.141965Z",
+   "id": "2b68ad45fdf68e91",
+   "title": "Ipsen Licenses Cancer Drug Candidate From Corellia for Up to $880 Million",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T07:41:26.153920Z",
+   "id": "e6251fc403011db0",
+   "title": "SpaceX (SPCX) Deal Turns a German Firm Into ‘Elon’s Solar Tool Shop’",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T07:41:28.005844Z",
+   "id": "438c730db587bf0a",
+   "title": "Attendo employees name their 2026 Care Heroes – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T07:41:28.009775Z",
+   "id": "f6ccf4450dda4f9b",
+   "title": "WPTG utser ny koncernfinanschef – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T07:41:28.088179Z",
+   "id": "61e448e5265cc41e",
+   "title": "Norion Bank enters into a SEK 3.5 billion credit facility agreement with J.P. Morgan – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T07:41:28.093135Z",
+   "id": "2d9a76385bb561d3",
+   "title": "Fidelity Europe Quality Income £ Acc Hed FEQP - Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
