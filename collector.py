@@ -977,7 +977,10 @@ event_type 不得填 commentary，按主题龙头的异动可能性判 importanc
 填 duplicate_of=其编号并 push=false；只有实质性新进展（金额/价格/范围变化、
 官方确认或否认此前传闻、交易终止、监管批复落地）时 is_update=true 且
 duplicate_of 填原编号，可推。换一家媒体报道同一事实、标题措辞不同、
-“正式确认”已报道过的事实，都不是新进展，一律 duplicate。
+“正式确认”已报道过的事实，都不是新进展，一律 duplicate。同一金额换
+货币或口径表述（每股英镑价换算成美元价、每股价换算成交易总价）也不是
+新事实：先换算核对，金额等价就是 duplicate（2026-12-21 $MO 帝国品牌
+每股 38.50 英镑与每股 49.18 美元是同一报价，被两家媒体各推一遍）。
 同一批候选内讲同一事件的，只推信源最好的一条。
 
 信源级别：0=官方/公司原文，1=顶级媒体，2=专业媒体，3=聚合转述，null=未知。
@@ -1309,6 +1312,18 @@ def gate(dec, item, pushed, judged=None):
                 continue
             old_nums = _nums(old_event)
             same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
+            # 6 小时内同 event_key 的 is_update 一律按换媒体重报拦下，不看
+            # 数字是否相同：同一报价换货币/口径表述数字必然不同，旧逻辑
+            # 只拦数字子集，被 $MO 38.50 英镑 vs 49.18 美元绕过
+            # （2026-12-21 用户明确：不同消息源同一新闻只发一遍）。
+            # 真进展靠上方状态词（确认/终止/批准等）放行。
+            age_h = (now_utc() - pushed_at).total_seconds() / 3600
+            if age_h < 6 and same_key:
+                return f"进展硬闸命中 {p['ref']}（6小时内同 event_key 换源重报）"
+            # event_key 写得不一致时兜底：双代码全同 + 同类型 + 事件描述
+            # 相似，2 小时内同样按同一事件拦（$MO 两条相似度 0.39）。
+            if age_h < 2 and len(shared) >= 2 and similarity(new_event, old_event) >= 0.35:
+                return f"进展硬闸命中 {p['ref']}（双代码同事件换源重报）"
             if new_nums and old_nums:
                 if new_nums & old_nums and not (new_nums - old_nums):
                     return f"进展硬闸命中 {p['ref']}（核心数字无变化）"
