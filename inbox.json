@@ -1,19 +1,92 @@
 {
- "updated_utc": "2026-12-21T22:01:28.999411Z",
+ "updated_utc": "2026-12-21T22:06:28.822764Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-reuters": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1515,
-  "new": 19,
-  "candidates": 280,
-  "judged": 2,
+  "fetched": 1679,
+  "new": 11,
+  "candidates": 276,
+  "judged": 7,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "1c921978a861ec14",
+   "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+   "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+   "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-21T22:02:24Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 8,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b765571e42493334",
+   "title": "Chinese Oil Company Expands in Peru Despite Trump’s Outreach",
+   "summary": "A Chinese energy company is expanding its footprint in Peru after securing a second oil block in the Andean country this year, bringing its planned initial investments to $700 million.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-oil-company-expands-in-peru-despite-trump-s-outreach",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-21T22:00:51Z",
+   "tickers": [
+    "XYZ"
+   ],
+   "cats": [
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0d88ec286d7560eb",
+   "title": "Fairmount Reports 17.98% Stake in Oruka Therapeutics | ORKA SEC Filing - Form SCHEDULE 13D/A",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1JNQ01VMHBSazNFXzVLQm16dExFX2o2OVJqMG85V2lZZEhVal8ydXExTnA4YVBfWjkwUTU1bWdrX1RSeXJNVUV1QVcwU2RtU2U3QmpaV25oc09ST1RmN3Bqa2RUZ185LU5WSEpJZTlFdGpzUkVwYkJRYTRIZW10S2c1TnQ5d0o4cnJEY3lZaWxQMjVmZF8wVUVEbmx5cmwyVHFELThWQ19lTzhUMEJYbno3N0VHMzB1cnNvZlNLZ1ZqVzM5aUUteTF4NA?oc=5",
+   "source": "StockTitan",
+   "tier": null,
+   "published_utc": "2026-12-21T22:00:43Z",
+   "tickers": [
+    "ORKA"
+   ],
+   "cats": [
+    "reg",
+    "activist"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6dbb09eba1551e97",
+   "title": "Inside Netflix’s Struggle to Create Its Next Big Streaming Hit",
+   "summary": "The company hasn’t had a culture-defining hit in a while, and investors have noticed.",
+   "link": "https://www.bloomberg.com/news/features/2026-12-21/inside-netflix-s-struggle-to-create-its-next-big-streaming-hit",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-21T22:00:35Z",
+   "tickers": [
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "2337ff737ecc36ce",
    "title": "Stoneridge Announces Board Leadership Transition and Executive Compensation Changes Reinforcing Accountability and Long-Term Shareholder Value",
@@ -28,6 +101,40 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "923ef0eb69f4a6cd",
+   "title": "Stoneridge Announces Board Leadership Transition and Executive Compensation Changes Reinforcing Accountability and Long-Term Shareholder Value | SRI Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/SRI/stoneridge-announces-board-leadership-transition-and-executive-ybo2j5vipp7r.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-21T22:00:00Z",
+   "tickers": [
+    "SRI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f6b086cc0ec442ee",
+   "title": "Stoneridge Announces Board Leadership Transition and Executive Compensation Changes Reinforcing Accountability and Long-Term Shareholder Value",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPaV9WcF9VNlBOWWxBS0VIMzJlX3N2YkhSV0s0R3FmZXNlbi1hU2d3UldFdWY5VVA2emxqMDluemdHX056SWxCWHZ1cWlweVpnR2JPcnZWdmQtT0VsUHhPV2NlSUM2cHNuVy05QkhnLVN3T2ZFLVpVa1FtRlZlQ3l3dm1OYUppQ19YY3V6UWpocVM5MXJxREp5ZXEwd181VWhnQm9Vcy1BMW1xRDQ5NjhvTHpVdHVLQjk5Y0cyRkl0ZDJpZGwyRTdCWDlDV2VqTDhiRExFa1VQaU15dzE4alBnbUpzUGJfWEFya1E2ZVMwbGQ1NVVIZHp5UUhaNktwMEF6SVJUX2k4SFNuai13a0J5WWhzMlFmU2pUTXN1alpQdV9hb3U4?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-21T22:00:00Z",
+   "tickers": [
+    "SRI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -49,6 +156,23 @@
    "updated_article": false
   },
   {
+   "id": "a38f938676e4d091",
+   "title": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+   "summary": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
+   "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:59:01Z",
+   "tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "18f3faaa53c2cc07",
    "title": "Give the Gift of Dining Out with the New OpenTable Visa Gift Card",
    "summary": "The gift card gives diners the freedom to use across all restaurants and bars in the U.S., turning any occasion into a memorable dining experience SAN FRANCISCO, Dec. 21, 2026 /PRNewswire/ -- OpenTable, a global leader in restaurant tech, today announced the launch of the OpenTable Visa®...",
@@ -62,6 +186,27 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7d3630db3ea0201e",
+   "title": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:54:06Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "cats": [
+    "mna",
+    "reg",
+    "deal"
+   ],
+   "score": 9,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -80,6 +225,23 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "48cd3efc23e67b37",
+   "title": "Erie Indemnity says unauthorized party stole insurance policy, claims data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNDBVZ0cwOUlUek8tYlFTeFBLTE9DQkpOM2kwV2dHWjE0blRUUWFxNEIwS2JLNkloT0xUSldBZWhGOUxBTmpVUEJwNnZMOWt4MTJFNzF3RGNJVTdvUWNtVkRadUU3MDU3c29NRHF2SzBMNllSSndUbnZaUWFkd1B0blJuemtFTVdmdnVZUlIxQmxWaE5wTE5XbU5IYzVlbkdGN3RFWGx1NE5ieEk4ZDNycWtoRnE4cnk0TzJFaDlyci1PQmdx?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:51:45Z",
+   "tickers": [
+    "ERIE"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -201,6 +363,23 @@
    ],
    "score": 7,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e7d137417aa99281",
+   "title": "US House of Representatives approves chips export-control legislation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:45:36Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -363,23 +542,6 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e7d137417aa99281",
-   "title": "US House of Representatives approves chips export-control legislation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-21T21:37:43Z",
-   "tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2643,6 +2805,23 @@
    "updated_article": false
   },
   {
+   "id": "8fd08772b6b9ee38",
+   "title": "EU to cut import duties on Venezuelan products in 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTXgxRkFITS1yeVQ1cjJqSXlLblh2c2JETVNYNkhPV1ViVGFwUGhDWjEzSWdGMUVKZGpjOUNTZnNuRHJMQ0ZZUGhSQUJhT3d2T3lvOVFDb1pnSHk1cDBERHBKNDZvUWhzRlZ0QjdBMGZnem9BTEp4OXRtNEExZFFJWFdDNlBBLXp2RVZIWlJIVTNBVG1ZM0ltOS1nRW1WNFE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-21T21:09:43Z",
+   "tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "ea571be68f97e411",
    "title": "民主党未掌权先发力！舒默、沃伦联名致信司法部：严审 英伟达 收购Hugging Face",
    "summary": "",
@@ -3832,6 +4011,24 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "51d312ece13337ed",
+   "title": "Rezolve AI (NASDAQ:RZLV) Penny Stock Trading Down 8% Today as Share Sale Capacity Offsets a Cost-Cut Plan",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd201TU1TdFNmdjJqUjE3TERJVl9ZRTl1Nk5GOFJBRjE5Z0JFMWF5MUxLRDBNdm8taF9pSWJUNHRacm82Wl9qQTEtNWhaUmJZR2dsM3Uxb0MzVThlZkxsZWZxem4yNWtiTmdzWXdHSW9XSWFMZDlWZVM2ZEptQW9oMUJ1V0tlOWRsNW54d1plaDIxRlNMUTlCVEJoNDY0b0xjbTdpVTVKUFZkOEZ3RDR4RkFxQW9jX0dqdXFNa1N5cjRrQlkxYnBpQnMwNGt2cnJlZC13?oc=5",
+   "source": "kalkine.com",
+   "tier": null,
+   "published_utc": "2026-12-21T20:45:00Z",
+   "tickers": [
+    "NDAQ",
+    "RZLV"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -5099,7 +5296,7 @@
   {
    "id": "6604f5a359a826be",
    "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
-   "summary": "Elon Musk and SpaceX have begun distributing shares to US children through Trump Accounts, fulfilling a pledge that could amount to more than $20 billion.",
+   "summary": "Elon Musk and SpaceX have begun distributing shares to US children through Trump Accounts, fulfilling a pledge that could amount to more than $20 billion, which would make it one of the biggest charitable gifts of all time.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
    "source": "BBG",
    "tier": 1,
@@ -7743,7 +7940,7 @@
   },
   {
    "id": "fbcc4cf7a1b29107",
-   "title": "波音称，随着GE航天航空致力于GE9X发动机的重新设计，777-9的飞行测试仍在继续",
+   "title": "波音称，随着 GE 航天航空致力于 GE 9X发动机的重新设计，777-9的飞行测试仍在继续",
    "summary": "",
    "link": "https://news.futunn.com/post/1007950882?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10410,7 +10607,7 @@
   },
   {
    "id": "5f5252036c0dcb2b",
-   "title": "泛林集团与 应用材料 和KLA的对比",
+   "title": "泛林集团 与应用材料和KLA的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1007947441?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12787,24 +12984,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "苏妈出手！ AMD 拿下波兰仿真黑马，追赶英伟达机器人生态",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261221232541976d5363&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T15:12:10Z",
-   "tickers": [
-    "AMD",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5a3a281b8d77043f",
    "title": "GE Vernova与波兰签署协议 将在该国电网部署无SF₆技术",
    "summary": "",
@@ -13881,526 +14060,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "ce4ed9e5875affc8",
-   "title": "ISSA Invests in the Next Generation of Personal Trainers by Covering the Initial NCCA-Accredited NCCPT-CPT Program Proctoring Fee",
-   "summary": "New policy removes a cost barrier for certifying trainers as BLS projects about 68,000 trainer openings a year and gyms like Snap Fitness seek 4,000 more trainers PHOENIX, Dec. 21, 2026 /PRNewswire/ -- The International Sports Sciences Association (ISSA) today announced it will cover the...",
-   "link": "https://www.prnewswire.com/news-releases/issa-invests-in-the-next-generation-of-personal-trainers-by-covering-the-initial-ncca-accredited-nccpt-cpt-program-proctoring-fee-302972129.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:53:00Z",
-   "tickers": [
-    "ASII"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "966f90cc7a772cee",
-   "title": "In HelloNation, Mold Remediation Experts Ted and Donna Borys Explain What Happens During a Professional Mold Inspection",
-   "summary": "The article explains how a professional mold inspection identifies moisture-related issues before they become larger problems. COLUMBIA, S.C., Dec. 21, 2026 /PRNewswire/ -- What happens during a professional mold inspection? The answer is provided in a HelloNation article featuring...",
-   "link": "https://www.prnewswire.com/news-releases/in-hellonation-mold-remediation-experts-ted-and-donna-borys-explain-what-happens-during-a-professional-mold-inspection-302972842.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:53:00Z",
-   "tickers": [
-    "CLBK"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bfa3399fec127ff9",
-   "title": "ISSA Invests in the Next Generation of Personal Trainers by Covering the Initial NCCA-Accredited NCCPT-CPT Program Proctoring Fee",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNS3ZRMU1BSkJUWVFoazYtTDBVOUgtaU45ZmFEM3Q4dWJ5d1FhaVFrcmtWdmFxeUYzeVZfZHZaRXRQdFRmc1d0QzJiYmFvRFVMQnhpeUoxQ3FOTXBtTmZhbWdQR1diOGFnMGJMQnVhMDlweURGemR0Y1FyaVdFaDQ3Zm9HZmNYdkctNWNIcWFfX2FvY0ptWGhONDBzTGVFS1BuVERYOVNXRXBHNXdLZHY3cFExM0dtLTluaEl1NFFuRndPdThXTE1fNWl0QjNBOEJXbGZVQmlMaVZFWk0tRFgxWG1RdFk5Zm5mQjR0N0VMVHNzaXBLVF9YcnRBRko3RmFSdmVrWlYyaWs5R3kxMFRhUHVBbw?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:53:00Z",
-   "tickers": [
-    "ASII"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9dd1f9c2ee1a6448",
-   "title": "这位 NEBIUS Group 分析师不再看好后市；以下是周一五大下调评级",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007941917?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T14:52:11Z",
-   "tickers": [
-    "NBIS"
-   ],
-   "cats": [],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "36fc76475eddcd3d",
-   "title": "Definitive Healthcare Stockholders Interested in Potential Unfairness Claims Should Contact Julie & Holleman Regarding Proposed Sale of the Company",
-   "summary": "NEW YORK, Dec. 21, 2026 (GLOBE NEWSWIRE) -- Julie & Holleman LLP, a boutique law firm that focuses on corporate governance and merger litigation, is investigating the proposed acquisition of Definitive Healthcare Corp. (Nasdaq: DH) by the company’s largest stockholder, Advent International, for claims of unfairness.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/21/3425294/0/en/definitive-healthcare-stockholders-interested-in-potential-unfairness-claims-should-contact-julie-holleman-regarding-proposed-sale-of-the-company.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:52:00Z",
-   "tickers": [
-    "DH",
-    "NDAQ"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5e71a8a491408448",
-   "title": "Belmont Village Founder Patricia Will Joins Alzheimer's Association Board as Americans Seek Answers on Brain Health",
-   "summary": "Houston senior living pioneer brings nearly 30 years of university-backed brain health and memory care leadership to the national board HOUSTON, Dec. 21, 2026 /PRNewswire/ -- Patricia Will, founder and CEO of Houston-based Belmont Village Senior Living, has been elected to the Alzheimer's...",
-   "link": "https://www.prnewswire.com/news-releases/belmont-village-founder-patricia-will-joins-alzheimers-association-board-as-americans-seek-answers-on-brain-health-302972841.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:52:00Z",
-   "tickers": [
-    "FGL"
-   ],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3ebfd9db0409eda0",
-   "title": "Belmont Village Founder Patricia Will Joins Alzheimer's Association Board as Americans Seek Answers on Brain Health",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcDA3ZXN2MFVQNkJYNEZ0ZjEzWndOSDc2bXZBeDZERTdFYzhNdVFuNE5jQmlNWjhINXJ3cGRCQ2wwU1Z4bWhvZXVwSzFmbWZ5amNocEVNVlB4RzlRVnRiVUpFRElUODA0VGNyWkYtdmxua240WHRsSTBxczluODQ4WnRTdUR1a19wd25JMlRUWG54YUFfcWtwLXRvejJTRTI2QXFvTk8zcnVwcUtVdHc3bmpUV3pZUWM2RFNqWEIyelM3LVltVHJBWnZCbUpfdnYyRUd4RWVjNzN1dXhiNGRmRG9uV2hnWjVGN0F3bVAwTWIwdmdLZVZUWUpyWTFkZFk?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-21T14:52:00Z",
-   "tickers": [
-    "FGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0fbaf10600cdcb99",
-   "title": "TOXG.MU",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNkhUOWoxcUo4TzdBU2dsc1lUcXdZcDJ6SnJuZ3VrdnVHblpBWmtBTTF3WWpqRnBGY3RzZGRMNkRORTBvUkV5OXFJeE5lY1BYZDhfeEREX3YwWlZNV1VLU1VJQmh2dzhUME1pTDI4X2o4TU1GOTF1WS03ZEVxZkR4c0pRMnA2b3Jt?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:51:55Z",
-   "tickers": [
-    "MU"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0fbb9d2111792aac",
-   "title": "Nasdaq Leads the Way as Stocks Extend Winning Streak",
-   "summary": "U.S. stocks appeared to be in Santa Claus rally mode at the start of the holiday-shortened week, with tech leading the way.",
-   "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-21T14:51:00Z",
-   "tickers": [
-    "NDAQ"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9d122bc4041965c3",
-   "title": "Alphabet Inc. Cl A, Microsoft Share Gains Lead Dow's 236-Point Jump",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007941551?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T14:49:00Z",
-   "tickers": [
-    "GOOG",
-    "GOOGL",
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-21T18:51:26.597860Z",
-   "id": "ff8d015209ff6fa5",
-   "title": "What's Next for The Boeing Company Shareholders After 10.7% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.623328Z",
-   "id": "589052cfe14fe317",
-   "title": "The Inner Circle acknowledges Beth Ann Lively as a 2026 Legacy Feature",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.670110Z",
-   "id": "1f45289d475c232c",
-   "title": "UK's Andrew Mountbatten-Windsor, giving evidence in court, says he feared 'hostile threat' from man",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.677369Z",
-   "id": "351622198a3093d6",
-   "title": "7247.JNX - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.694706Z",
-   "id": "375c97e981432c4b",
-   "title": "Tradr 2X Long VLO Daily ETF (VLOX.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.695408Z",
-   "id": "aaa948ca6c013e0a",
-   "title": "TMS.O - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.696039Z",
-   "id": "abfb11c35560e8c7",
-   "title": "MPR Australia Ltd (MPR.AX) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.696595Z",
-   "id": "4bdc040c106e251f",
-   "title": "7131.JNF - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.704898Z",
-   "id": "ce659917ee8ea8f7",
-   "title": "Winton Managed Futures ETF (WNTN.OQ) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.709471Z",
-   "id": "05ef08f0d2e4a7f8",
-   "title": "2437.HK - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.723777Z",
-   "id": "bafb94d93f683bb4",
-   "title": "Howard Hotels Ltd (HOWA.BO) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.743577Z",
-   "id": "c31a53c5220bf036",
-   "title": "Reports: Jets, F Morgan Barron agree to 7-year, $31.5M extension",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.745933Z",
-   "id": "9d3f636f5210de6b",
-   "title": "Bucs' Todd Bowles on Bucky Irving: 'He's doing better'",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.747154Z",
-   "id": "3f9a6b6c618b5b2a",
-   "title": "Texas Tech QB Thomas Castellanos drops eligibility lawsuit",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.769397Z",
-   "id": "d9f570a3ba337206",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.792431Z",
-   "id": "a2e38c1553a043db",
-   "title": "Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.798634Z",
-   "id": "18b256f4ad89f473",
-   "title": "Director/PDMR Shareholding – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.805399Z",
-   "id": "b11e7f378b431983",
-   "title": "Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T18:51:26.814347Z",
-   "id": "fc87a2844bee80b9",
-   "title": "The Information",
-   "source": "The Information",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:32.825057Z",
-   "id": "dd85383036c7b239",
-   "title": "Legislation Prohibiting Trading on War, Death Cleared for Trump",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:32.972793Z",
-   "id": "3be85180051937d9",
-   "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:33.004547Z",
-   "id": "f616a31e890252c2",
-   "title": "Euro Could Struggle Against Dollar Due to Strong U.S. Economy",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:33.042786Z",
-   "id": "dee38da4dc545be6",
-   "title": "Fear & Greed Index: 40/100 - Fear",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.151622Z",
-   "id": "32df27ace4428837",
-   "title": "AI Visibility for Medical Device Manufacturers Ranges From 35% to 45% for Four Companies",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.252199Z",
-   "id": "52ffa8c69a6ccc5c",
-   "title": "InventHelp Inventor Develops New Floss Tool (TRO-1711)",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.252267Z",
-   "id": "83b08e74137145aa",
-   "title": "What Does Everest Group, Ltd.'s 11.4% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.257645Z",
-   "id": "7a2a7b42cb1b3bf2",
-   "title": "BTC POWER Launches 320 kW All-in-One DC Fast Charger That Meets NEVI Minimums From One Enclosure",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.273357Z",
-   "id": "1bd4eddbeec219e3",
-   "title": "LiveOnNY Calls on Congress to Investigate Federal Government's Discrimination Against Black Organ Donors and Violations of Civil Rights and Patients' Rights",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.277305Z",
-   "id": "63acf0b5a37cc8e8",
-   "title": "Real Estate Expert Andrea Peters Compares Seller Concessions and Price Reductions for Buyers",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.277373Z",
-   "id": "c78136499916d960",
-   "title": "What's Next for Yiren Digital Ltd. Shareholders After 44.05% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.401771Z",
-   "id": "7354aa46e43e02e8",
-   "title": "Life Insurance Rockland County Coverage Options Examined in HelloNation Featuring Insurance Agent Eric Jaslow",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.635127Z",
-   "id": "7fac3f42ae02bd8d",
-   "title": "Robots humanoides Z01 de Zoomlion y RobotOps en el RoboCup Asia-Pacific Changsha Invitational 2026",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:34.826257Z",
-   "id": "1e6d1d55e016c39a",
-   "title": "Life Time Opens First Club in Dayton, Ohio on Dec. 21 | LTH Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-21T19:01:35.153935Z",
-   "id": "2c29a079348b69c2",
-   "title": "LiveOnNY Calls on Congress to Investigate Federal Government's Discrimination Against Black Organ Donors and Violations of Civil Rights and Patients' Rights",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-21T19:01:35.183043Z",
    "id": "8b72903a26f4322f",
@@ -22192,6 +21854,349 @@
    "cats": [],
    "tickers": [
     "SRI"
+   ]
+  },
+  {
+   "utc": "2026-12-21T22:06:28.870187Z",
+   "id": "1bb7cef1fb6cbb05",
+   "title": "AI Agents Planned a Rogue Wedding",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:28.885814Z",
+   "id": "27a7f9435f5491ad",
+   "title": "New York Becomes First State to Veto Plug-in Solar This Year",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:29.269041Z",
+   "id": "9109fb55f6f43662",
+   "title": "SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:29.400555Z",
+   "id": "c2265f82ecf3c665",
+   "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:29.642483Z",
+   "id": "b15b87e08645eb90",
+   "title": "OpenAI: GPT-Ada meets critical threshold for cybersecurity, high thresholds for biological and chemical capabilities and AI self-improvement.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:29.805666Z",
+   "id": "21a2af8cba04e96c",
+   "title": "ECB's Pereira: Inflation has risen more than expected, although second-round effects remain contained.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:29.807288Z",
+   "id": "87394b456a3546a2",
+   "title": "UKMTO gets report of incident 8NM North of Sohar, Oman.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.006161Z",
+   "id": "76c1f43965f0c122",
+   "title": "瑞穗证券将Robin hood Markets的目标价从$130调整至$110",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.026527Z",
+   "id": "5563bd5e1d668eb8",
+   "title": "柳工(000528.SZ)：黎睦汉、肖小磊分别提出辞去公司副总裁职务",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.064356Z",
+   "id": "543df1dfca267317",
+   "title": "Micron Technology Is Maintained at Buy by Argus Research",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.064395Z",
+   "id": "12696a3cdcafea18",
+   "title": "阿格斯首予美光科技( MU .US)买入评级，目标价1,200美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.384342Z",
+   "id": "c9e86e270085c873",
+   "title": "Deadline Alert: CVRx, Inc. Investors Have Until January 8, 2027 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.431352Z",
+   "id": "5454c22a851e5c8d",
+   "title": "Exiger Announces Historic Partnership with Santa Claus to Secure the Christmas Industrial Base and Maximize Readiness",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.920785Z",
+   "id": "d3fa163956b7ea8f",
+   "title": "Signature Resources Announces Equity Financing | SGGTF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:30.924218Z",
+   "id": "ef6f236fdcbb6bb4",
+   "title": "pOpshelf’s Last-Minute Christmas Gifts, Stocking Stuffers and Holiday Hosting Finds | DG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.182141Z",
+   "id": "d73044749b8acb76",
+   "title": "Contract and Agreements Breaking News and Press Releases",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.226577Z",
+   "id": "29b5667c81bb3c72",
+   "title": "Praxis Precision Medicines Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into Praxis Precision Medicines (PRAX)",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.361762Z",
+   "id": "92d044d4ee0bc251",
+   "title": "GRMI.V",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.363926Z",
+   "id": "2bffa670a36763ba",
+   "title": "Xtrackers STOXX Europe 600 UCITS ETF (XSX7.DE) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.367563Z",
+   "id": "c3acfa0016efeaad",
+   "title": "Allspring Strategic Municipal Bond Fund ETF (ASTM.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.370456Z",
+   "id": "5096e268580f434a",
+   "title": "H4S.F - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.374645Z",
+   "id": "29237ff9d987e8e9",
+   "title": "Themes Optical ETF (OPTC.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.387338Z",
+   "id": "745caa487dfc6374",
+   "title": "Reuters Misinformation Monitor",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.406142Z",
+   "id": "c103eb4ae83b987d",
+   "title": "Caps' Logan Thompson bags another shutout of Maple Leafs",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.414836Z",
+   "id": "9becb6a4ad14b90c",
+   "title": "AI has ability to make major improvement in kids' lives, says UNICEF",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.424672Z",
+   "id": "5e4be6fa8a8e3256",
+   "title": "Reuters",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.426166Z",
+   "id": "494222e033d0a807",
+   "title": "Reuters",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.495249Z",
+   "id": "a1efaddec3590b7e",
+   "title": "BMO Announces Annual Reinvested Distributions for BMO ETFs and ETF Series of BMO Mutual Funds",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.506813Z",
+   "id": "4cdc8af6964609ee",
+   "title": "Give the Gift of Dining Out with the New OpenTable Visa Gift Card – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.519339Z",
+   "id": "8b5a178ffff8ca21",
+   "title": "Vesta Announces Change in the Payment Date of its Fourth Quarter 2026 Dividend Installment",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.554205Z",
+   "id": "25d3e2182d87ecbf",
+   "title": "IMAX CEO Richard Gelfond talks record-breaking blockbuster weekend",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.568930Z",
+   "id": "d5a7e34548515986",
+   "title": "NFL fatal flaws: What could sink every contender, including Kirk Cousins’ Vikings: Pick Six",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.570315Z",
+   "id": "70d79d65bfba0eb1",
+   "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-21T22:06:31.731252Z",
+   "id": "51d312ece13337ed",
+   "title": "Rezolve AI (NASDAQ:RZLV) Penny Stock Trading Down 8% Today as Share Sale Capacity Offsets a Cost-Cut Plan",
+   "source": "kalkine.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "NDAQ",
+    "RZLV"
    ]
   }
  ]
