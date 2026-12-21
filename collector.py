@@ -1320,10 +1320,13 @@ def gate(dec, item, pushed, judged=None):
             age_h = (now_utc() - pushed_at).total_seconds() / 3600
             if age_h < 6 and same_key:
                 return f"进展硬闸命中 {p['ref']}（6小时内同 event_key 换源重报）"
-            # event_key 写得不一致时兜底：双代码全同 + 同类型 + 事件描述
-            # 相似，2 小时内同样按同一事件拦（$MO 两条相似度 0.39）。
-            if age_h < 2 and len(shared) >= 2 and similarity(new_event, old_event) >= 0.35:
-                return f"进展硬闸命中 {p['ref']}（双代码同事件换源重报）"
+            # event_key 写得不一致时兜底：同代码 + 同类型 + 事件描述相似，
+            # 2 小时内同样按同一事件拦（$MO 两条相似度 0.39）。单代码也拦：
+            # 2026-12-21 $ABBV 与 Raynovent 许可协议 PRN 版推后 17 分钟，
+            # Reuters 版换标题带金额被标 is_update 重推，旧兜底要求双代码
+            # 全同，单代码事件直接漏过（两条事件描述相似度 0.41）。
+            if age_h < 2 and similarity(new_event, old_event) >= 0.35:
+                return f"进展硬闸命中 {p['ref']}（同代码同事件换源重报）"
             if new_nums and old_nums:
                 if new_nums & old_nums and not (new_nums - old_nums):
                     return f"进展硬闸命中 {p['ref']}（核心数字无变化）"
