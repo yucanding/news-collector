@@ -796,7 +796,11 @@ def enrich(it, watchlist, company_names=None):
         "id": item_id(it["link"], it["source"], it["title"]),
         "title": it["title"][:250], "summary": it["summary"][:1500], "link": it["link"],
         "source": it["source"], "tier": tier, "published_utc": iso(it["published"]),
-        "tickers": tickers, "cats": cats, "score": score,
+        "tickers": tickers,
+        # 标题点名主体代码（建议2硬校验）：单独匹配标题，供判定与代码补全
+        "title_tickers": sorted(set(match_tickers(it["title"], watchlist, company_names))
+                                | set(it.get("tickers_hint") or [])),
+        "cats": cats, "score": score,
         "link_is_redirect": bool(it.get("link_is_redirect")),
         "sec_filing": bool(it.get("sec_filing")),
         "updated_article": bool(it.get("updated_article")),
@@ -865,7 +869,12 @@ matched_tickers 是代码侧匹配结果，为空只代表未匹配上，
 绝不代表公司未上市或市值不达标——禁止以“非美股上市公司”“未匹配到代码”为由否决。
 标题出现上市公司名时，tickers 必须填该公司代码，不得留空（macro 类型也
 不例外：标题点名的公司放第一位）；只有标题完全不点名任何上市公司、
-纯产业链政策时才按 macro 规则填龙头。
+纯产业链政策时才按 macro 规则填龙头。标题共同主体硬校验（2026-12-22
+用户批准，$XE 教训：三方官宣标题只标了两方、漏掉直接当事方 $XE）：
+标题中点名的全部上市主体（联合官宣/合作/交易的每一方）必须全部进
+tickers，一个不漏（最多 4 个，按标题出现顺序）；title_tickers 是代码侧
+从标题匹配到的代码，须逐一核对、确属标题主体的全部保留，不得只挑
+市值最大的填。
 标题出现公司名时，先按美股上市公司处理；公司品牌名与代码不一致很常见
 （如 Modexus=$MOD、Skydance=$SKYD、Principal Financial=$PFG），
 主体是事件的当事人，不是标题里顺带提及的客户或合作方。
@@ -898,7 +907,11 @@ OPEC 增产减产、关税与出口管制新规），即使不点名单一公司
 2-4 只美股龙头，direction 按 tickers 第一只龙头的方向填，event 写清政策
 动作，reason 写清传导到哪个产业链，event_key 用 产业链英文|macro|关键
 对象（如 oil|macro|china）。纯表态、无具体动作或
-时间表的宏观言论不推。
+时间表的宏观言论不推。macro/regulatory 且 importance≥4 时 tickers
+绝不许留空（2026-12-22 用户批准，银行流动性规则教训：imp4 因 tickers
+为空被无代码闸丢弃）：必须填该政策最直接相关的 2-4 只美股板块龙头
+（如银行流动性/资本规则填 $JPM/$BAC/$C/$GS，芯片出口管制填
+$NVDA/$AMD/$AVGO），direction 按第一只龙头填。
 唯一例外：单项约 10 亿美元以上的政府/军方合同或融资（gov_exception=true）。
 受影响业务须占该公司收入或估值的实质部分；只涉及占比极小的分支，
 即使公司市值大，importance 不得超过 3。判断订单/合同重要性时，
@@ -1011,7 +1024,16 @@ duplicate_of 填原编号，可推。换一家媒体报道同一事实、标题�
 - 内容版权、体育转播权、常规合作/贷款/政府补贴公告：不推。
 - 主体与美股代码只是“支持/参与/沾边”关系（如某平台由某上市公司支持）：不推。
 - 已知交易的交割/完成公告（completes acquisition、closes merger 等此前已
-官宣交易的收尾）：importance 不得超过 3，条款变更/价格调整除外。
+官宣交易的收尾）：importance 不得超过 3，条款变更/价格调整除外
+（2026-12-22 复盘：$BX 已知交易交割完成被判 imp4 推出，属噪音）。
+- 旧事件跟进稿（数周/数月前已公开事件的后续报道、诉讼/和解的程序性
+跟进、把旧金额当新影响重述，无新事实/新金额/新裁决）：importance
+不得超过 3（2026-12-22 复盘：$META 8 月和解跟进稿被判 imp4 推出）。
+- 立法状态变化不是“已知宏观进展”（2026-12-22 用户批准）：法案在
+众议院/参议院通过、总统签署/否决、法院裁决生效等状态跃迁是新事实，
+不得以“已知宏观进展/此前已报道”封顶 importance 3，按其对相关板块的
+实际影响判分（众议院通过芯片出口管制法案被封顶 imp3 漏推教训）；
+仅重复表态、无状态变化的立法新闻仍按旧闻处理。
 - 主体为非美股主上市/OTC ADR（如 SAABY 类粉单代码）的合同/订单：
 importance 不得超过 3。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。
@@ -1159,7 +1181,8 @@ def build_prompt(batch, recent, now):
     cands = [{"id": it["id"], "title": it["title"], "age_minutes": _age(it),
               "summary": it["summary"][:1500 if it.get("sec_filing") else 600],
               "source": it["source"], "tier": it["tier"], "published_utc": it["published_utc"],
-              "matched_tickers": it["tickers"], "tags": it["cats"],
+              "matched_tickers": it["tickers"],
+              "title_tickers": it.get("title_tickers") or [], "tags": it["cats"],
               "other_sources": it.get("also", []),
               "updated_article": bool(it.get("updated_article"))} for it in batch]
     lines = "\n".join(f"{p['ref']}: {','.join(p['tickers'])} | {p['event']}" for p in recent)
@@ -1367,12 +1390,44 @@ def gate(dec, item, pushed, judged=None):
     return None
 
 
+# macro/regulatory imp>=4 且 tickers 为空时的板块龙头兜底映射（建议4，
+# 2026-12-22 用户批准：银行流动性规则 imp4 因无代码被丢弃）。只在模型
+# 没填代码时按标题/事件关键词补龙头，不覆盖模型已填的代码。
+_SECTOR_LEADERS = [
+    (r"\b(bank|banks|banking|liquidity|capital requirement|stress test|basel|"
+     r"deposit insurance|fdic|occ|federal reserve.*bank)\b",
+     ["JPM", "BAC", "C", "GS"]),
+    (r"\b(semiconductor|chip|chips|export control|hbm|gpu)\b",
+     ["NVDA", "AMD", "AVGO"]),
+    (r"\b(oil|crude|opec|natural gas|lng)\b", ["XOM", "CVX"]),
+    (r"\b(drug pricing|medicare|medicaid|pharma|pharmaceutical)\b",
+     ["LLY", "UNH", "PFE"]),
+    (r"\b(tariff|tariffs|trade war|customs)\b", ["SPY", "QQQ"]),
+    (r"\b(airline|airlines|aviation|faa)\b", ["DAL", "UAL", "AAL"]),
+    (r"\b(crypto|bitcoin|stablecoin|sec.*digital asset)\b", ["COIN", "MSTR"]),
+]
+
+
 def clean_tickers(dec, item):
     out = []
-    for t in (dec.get("tickers") or [])[:4]:
+    # 模型填的代码优先，其后补标题点名主体（建议2：$XE 漏标教训），上限 4
+    cand = list(dec.get("tickers") or []) + list(item.get("title_tickers") or [])
+    for t in cand:
         t = str(t).upper().lstrip("$").strip()
         if re.fullmatch(r"[A-Z]{1,5}([.\-][A-Z])?", t) and t not in out:
             out.append(t)
+        if len(out) >= 4:
+            break
+    if not out and dec.get("event_type") in ("macro", "regulatory"):
+        try:
+            imp = int(dec.get("importance"))
+        except (TypeError, ValueError):
+            imp = 0
+        if imp >= 4:
+            text = (item.get("title", "") + " " + str(dec.get("event") or "")).lower()
+            for pat, leaders in _SECTOR_LEADERS:
+                if re.search(pat, text):
+                    return leaders[:4]
     return out
 
 
@@ -1565,10 +1620,29 @@ def process(candidates, older, now, deadline, status):
     for it in decisions_sorted:
         iid, dec = it["id"], decisions[it["id"]]
         refusal = gate(dec, it, recent, judged)
+        # 建议3（2026-12-22 用户批准）：imp>=4 被证据门拦时自动重判一次，
+        # 给模型逐字抄 evidence 的第二次机会（$AMGN Soufflé 合作 imp4 被
+        # 证据门拦、Reuters 版 imp3，事件全漏教训）。只重试一次、仍走全闸门。
+        if refusal and refusal.startswith("原文证据对不上"):
+            try:
+                _imp = int(dec.get("importance"))
+            except (TypeError, ValueError):
+                _imp = 0
+            if _imp >= 4 and time.time() <= deadline:
+                try:
+                    retry_dec, _ = gemini_judge([it], recent, now, deadline)
+                    if iid in retry_dec:
+                        dec = retry_dec[iid]
+                        refusal = gate(dec, it, recent, judged)
+                        print(f"[证据门重判] {it['title'][:60]} -> {refusal or '放行'}")
+                except RuntimeError as e:
+                    print(f"[证据门重判] 失败，保留原判定: {e}")
         if not refusal and sent_this_run >= MAX_PUSH_PER_RUN:
             print(f"[推送] 达到单轮上限，{iid} 留到下轮")
             continue
         log.append({"utc": iso(now), "model": model, "id": iid, "title": it["title"],
+                    # 建议5：记录抓取/判定时刻与发布时间，复盘区分源延迟与判定排队
+                    "fetched_utc": iso(now), "published_utc": it["published_utc"],
                     "source": it["source"], "tier": it["tier"], "score": it["score"],
                     "push": refusal is None, "blocked_by": refusal,
                     "importance": dec.get("importance"), "reason": dec.get("reason"),
