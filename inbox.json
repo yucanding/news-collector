@@ -1,16 +1,110 @@
 {
- "updated_utc": "2026-12-22T20:21:27.097452Z",
+ "updated_utc": "2026-12-22T20:33:02.643589Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1686,
-  "new": 16,
-  "candidates": 147,
-  "judged": 6,
+  "fetched": 1113,
+  "new": 5,
+  "candidates": 113,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "aa1214d4501f6164",
+   "title": "Billboard Expert Dennis Orsinger Details How Billboard Advertising Builds Local Recognition",
+   "summary": "Dennis Orsinger outlines how placement, message clarity, repeated exposure, and measurable goals influence the effectiveness of outdoor advertisements. KEY HIGHLIGHTS The right billboard location connects a business with potential customers rather than simply generating high traffic...",
+   "link": "https://www.prnewswire.com/news-releases/billboard-expert-dennis-orsinger-details-how-billboard-advertising-builds-local-recognition-302973936.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-22T20:28:00Z",
+   "tickers": [
+    "POWW"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9a55519caba6684f",
+   "title": "KGC Deadline: KGC Investors Have Opportunity to Lead Kinross Gold Corporation Securities Fraud Lawsuit",
+   "summary": "NEW YORK, Dec. 22, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Kinross Gold Corporation (NYSE: KGC) between February 18, 2026 and September 23, 2026, inclusive (the \"Class Period\"), of the important January 5, 2027...",
+   "link": "https://www.prnewswire.com/news-releases/kgc-deadline-kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-302973827.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-22T20:26:00Z",
+   "tickers": [
+    "KGC"
+   ],
+   "title_tickers": [
+    "KGC"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e264dec26a0a03ae",
+   "title": "在基夫、布鲁耶特与伍兹下调评级后， Coin base Global股价下跌",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008065557?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-22T20:19:17Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "be7c6c7372c2982d",
+   "title": "SpaceX Recovers Entire Starship Rocket After Launch",
+   "summary": "The SpaceX Starship came back to Earth on Tuesday after being launched into orbit. SpaceX already caught the booster rocket shortly after launch on Monday. \"For the first time in human history, we have fully recovered an orbital landing system,” said Kate Tice, SpaceX’s senior manager for quality systems engineering. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-recovers-entire-starship-rocket-after-launch-video",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-22T20:17:52Z",
+   "tickers": [
+    "ORBT",
+    "RCKT"
+   ],
+   "title_tickers": [
+    "RCKT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "753874b07a3f1d2d",
    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
@@ -332,7 +426,7 @@
   },
   {
    "id": "f688b5ba05e34d17",
-   "title": "杰夫·贝索斯支持的Slate汽车公司正逼近与 特斯拉 和福特的竞争：“生产正在推进”",
+   "title": "杰夫·贝索斯支持的Slate汽车公司正逼近与特斯拉和福特的竞争：“生产正在推进”",
    "summary": "",
    "link": "https://news.futunn.com/post/1008064993?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -835,6 +929,25 @@
    "updated_article": false
   },
   {
+   "id": "93c60b94f07ff04e",
+   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
+   "summary": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-22T19:31:53Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop",
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5d8c7d7fe3266158",
    "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
    "summary": "",
@@ -868,25 +981,6 @@
    ],
    "cats": [],
    "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "93c60b94f07ff04e",
-   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
-   "summary": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T19:30:58Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop",
-    "macro"
-   ],
-   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1488,6 +1582,26 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "194700a0af72e2df",
+   "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+   "summary": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+   "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-22T19:00:15Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3723,7 +3837,7 @@
   },
   {
    "id": "8b16df1839bdda28",
-   "title": "Mexico to Monitor Viva, Volaris on Americas’ Lowest-Fare Rule",
+   "title": "Mexico to Monitor Viva, Volaris on Keeping the Lowest Fares",
    "summary": "Mexico’s antitrust regulator will tap an independent auditor to ensure airlines Volaris and Viva Aerobus comply with merger conditions, including a requirement to maintain the lowest average fare per seat in the continent.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
    "source": "BBG",
@@ -5840,8 +5954,8 @@
   },
   {
    "id": "2a634053c4d00f39",
-   "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
-   "summary": "S&P Global Ratings cut Nvidia Corp’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling.",
+   "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
+   "summary": "S&P Global Ratings cut Nvidia Corp.’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prevent chip smuggling.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
    "source": "BBG",
    "tier": 1,
@@ -12465,26 +12579,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "英特尔 Xe3P原生FP8支持进入Mesa 27.0开发分支",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261222230329b62908ba&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T15:02:08Z",
-   "tickers": [
-    "INTC"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "dfe16ea347b6a733",
    "title": "Unwrap the Wow: Last-Minute Gifts That Still Feel Thoughtful: Meaghan B Murphy’s Ultimate Holiday Gift Guide",
    "summary": "Nationwide media tour conducted featuring Meaghan B Murphy, in conjunction with D S Simon Media and in discussion with YourUpdate.TV, featuring last minute gift ideas from BoxLunch, Giftcards.com, and Logitech Nationwide media tour conducted featuring Meaghan B Murphy, in conjunction with D S Simon Media and in discussion with YourUpdate.TV, featuring last minute gift ideas from BoxLunch, Giftcards.com, and Logitech",
@@ -16077,408 +16171,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "97196b817678ea58",
-   "title": "ELEGOO to Make CES 2027 Debut, Showcasing New 3D Printers and Everyday Creative Applications",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOb1p3clR6MlFCOWVoSmN5Wm1XMk85TkdGaVlMVWtxRTNVQXI5RmcybWRwenlfb19kZXQ1c2p1MC1VOFRFMDZnWVNSdENUWGtlQlU1Szd2M2ZDMkV5M3lHeU1NeF9GM0dlMVpKMDloYlFyTjlGQVhaMnFyclpCYVI1ZWlla1owUXlYeWNXTmFpZ0Y1bk1qRWxCMXhRNkFBemh2U3prZks2V09sTV9ZYjUwVW5JSHNCamkxS0dYSnd6UXlJZGxmNlFiRTZBMG4zT0J2YnN3bk5MYUxOU3RxNk12aQ?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T14:07:00Z",
-   "tickers": [
-    "CREAF"
-   ],
-   "title_tickers": [
-    "CREAF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4cb85496e58ee4ed",
-   "title": "Academy Sports + Outdoors Brings Holiday Cheer to More Than 500 Local Children and Families Gifting More Than $130,000 – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHJ4Z2RRTWJqbUxJTVJvNXZWMHAzUDdZS3Q4c016Wm1sV19GYWVEQ2NiNWZDZXpCV25VU0pHTzBZQ3BGV3hXcVB4X29aOEFCbjl1RWlIM0hDaEtPZjEwZ1U5enVGR3g3Mnd1YmZnWExNaWlMWmhvd3h3bExSNzBPdC1lWGtOTFdrdXpQWFcwdmVaZmhIZGJ5aA?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T14:07:00Z",
-   "tickers": [
-    "CHR"
-   ],
-   "title_tickers": [
-    "CHR"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c397f02e1fe43082",
-   "title": "METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9904740/METR-believe-its-capabilities-insufficient-for-severe-loss-of-control-risks---Website-AMZN.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-22T14:06:51Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "title_tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3c0df8dea195f71f",
-   "title": "METR believe its capabilities insufficient for severe loss of control risks - Website. $AMZN",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9904740/METR-believe-its-capabilities-insufficient-for-severe-loss-of-control-risks---Website-AMZN.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-22T14:06:51Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "title_tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-22T18:11:40.019333Z",
-   "id": "e98464bda19baf99",
-   "title": "Chinese satellite weapon test marks ‘Sputnik moment’ in new space race",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.046090Z",
-   "id": "1ee303bf397cbecc",
-   "title": "Israeli-occupied south Lebanon on edge as UN force exits after decades",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.059347Z",
-   "id": "6f04562a8a0fa15a",
-   "title": "Argentine court convicts six in Maradona homicide trial, doctor gets 10 years",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.066801Z",
-   "id": "22601c108343198e",
-   "title": "FUJA.SG Stock Analysis: Prediction, Earnings, Dividend",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.068282Z",
-   "id": "7e0b49e1c8e72694",
-   "title": "CDW.SG",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.073972Z",
-   "id": "7ea25dc33945d858",
-   "title": "Asti Corp (6899.T) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.074647Z",
-   "id": "5dd3e0071d25fe4d",
-   "title": "TGNMF.PK",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.081841Z",
-   "id": "cbc98ecb51bcd259",
-   "title": "Voltaic Strategic Resources Ltd (VSR.AX) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.085045Z",
-   "id": "aafa625ac11578c2",
-   "title": "iShares 0-5 Year Investment Grade Corporate Bd ETF (SLQD.OQ) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.085910Z",
-   "id": "4a34f46e61f11612",
-   "title": "Megaworld Corp (MGAWY.PK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.087519Z",
-   "id": "c4d57a45f09de56a",
-   "title": "Plato Gold Corp (NIOVF.PK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.088177Z",
-   "id": "91cefe04dc40f556",
-   "title": "3RB1y.F",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.092723Z",
-   "id": "e2edbd2f8440d6c9",
-   "title": "Barton Gold Holdings Ltd (BGD3.TG) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.133290Z",
-   "id": "354311768a2fb156",
-   "title": "Tycoons Worldwide Group Thailand PCL (TYCNz.BK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.134669Z",
-   "id": "5fcd11c8c9cf43c7",
-   "title": "Oriental Payment Group Holdings Ltd (8613.HK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.139924Z",
-   "id": "b4096df1ceb14870",
-   "title": "ActivePort Group Ltd (ATV.AX) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.146088Z",
-   "id": "1b53991362cf0cee",
-   "title": "KeePer Technical Laboratory Co Ltd (KPRTF.PK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.149319Z",
-   "id": "14743d7f29c288cf",
-   "title": "SSPDL Ltd (SSPD.BO) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.152480Z",
-   "id": "98af8ec19c052387",
-   "title": "Boss Energy Ltd (B8Y.D) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.153221Z",
-   "id": "d81c1cf311592677",
-   "title": "IIPR.Z",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.186230Z",
-   "id": "fa7f2488082787bb",
-   "title": "De Zerbi backs Solanke, plays down need for new Spurs striker in January",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.229124Z",
-   "id": "7cc6802e0171cf60",
-   "title": "Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.277071Z",
-   "id": "07055f3b064fdda0",
-   "title": "The good, the bad and the ugly in 2026",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:11:40.452444Z",
-   "id": "d1db130cbd6b9ba4",
-   "title": "AI Agent Business Data Enrichment API for 2027: Sprouts Data Details MCP-Native Enrichment With Structured Records, Free Not-Found Lookups and Free Signup Credits",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "HNST",
-    "RSSS"
-   ]
-  },
-  {
-   "utc": "2026-12-22T18:11:40.454404Z",
-   "id": "be8f1fc993c82b57",
-   "title": "KGC 最終截止日期：深受認可的投資者法律顧問 ROSEN 鼓勵 Kinross Gold Corporation 投資者在對 KGC 提起證券集體訴訟的重要截止日期前聘請律師",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "KGC"
-   ]
-  },
-  {
-   "utc": "2026-12-22T18:11:40.506084Z",
-   "id": "7ede8fde42f054d9",
-   "title": "$ANT launches free $TENB competitor ANTHROPIC UNVEILS OSS SCANNER TOOL WITH 85,077 VULNERABILITY REPORTS AND 21,337 PATCHES - ANTHROPIC ANTHROPIC EXPANDS FREE AI CYBERSECURITY SCANNER AFTER IDENTIFYIN",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "utc": "2026-12-22T18:11:40.507638Z",
-   "id": "6108d56cd17479a7",
-   "title": "$SPCX $AAPL NEW: GROK EXPANDS INTO APPLE’S iMESSAGE, BRINGING AI CHATBOT TO PRIVATE AND GROUP CONVERSATIONS",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "AAPL"
-   ]
-  },
-  {
-   "utc": "2026-12-22T18:21:26.471008Z",
-   "id": "8c55b3aee7ccbd61",
-   "title": "Mexico aims to keep Taiwan chips from inflating its US surplus.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:21:26.492336Z",
-   "id": "a1c1ec7bff658063",
-   "title": "The good, the bad and the ugly in 2026",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:21:26.775992Z",
-   "id": "7df1a7280dd9eb28",
-   "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T18:21:26.897811Z",
-   "id": "62b8ee9d7532f79a",
-   "title": "Fed bids for 52-Week bills total $4.7 bln",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-22T18:21:26.899214Z",
    "id": "296e3544d70d8e86",
@@ -24211,6 +23906,320 @@
    "cats": [],
    "tickers": [
     "MRNA"
+   ]
+  },
+  {
+   "utc": "2026-12-22T20:33:02.677066Z",
+   "id": "faabe0014833d840",
+   "title": "Deck the Halls With Charts and Data",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:02.679648Z",
+   "id": "aec2c20377619928",
+   "title": "Wednesday FX Option Expiries",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:02.684659Z",
+   "id": "ac5d1b4e2a58f67f",
+   "title": "Meloni’s Budget Approved by Lower House as Italy Election Looms",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:02.905319Z",
+   "id": "a0f681d8343d1705",
+   "title": "Nakilat: LNG carrier hit by object in Arabian Gulf on Dec. 22; vessel sustained damage, no injuries.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.386454Z",
+   "id": "b65eaade57550ca8",
+   "title": "More new White House hires expected as Miller settles in",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.452731Z",
+   "id": "a0ba3c3d451b50a7",
+   "title": "US CB Consumer Confidence Actual 92.2 (Forecast 101.8, Previous 103.3)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.472182Z",
+   "id": "d288d6b48a2eb81f",
+   "title": "Eisenkot heads to high-stakes Trump meeting",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.520428Z",
+   "id": "e58c674a41cdbbf0",
+   "title": "Effective Fed funds rate 4.14% Dec. 21 vs 4.14% Dec. 18",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.521823Z",
+   "id": "5f5ac01b0a4a36f9",
+   "title": "China is a partner of Europe, not a rival, supports EU in achieving strategic autonomy - Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.522697Z",
+   "id": "005d0d3e74f706d3",
+   "title": "China's Foreign Minister Wang Yi holds phone talks with EU foreign policy chief - Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.523380Z",
+   "id": "19b7bf9523396e35",
+   "title": "US Redbook YoY Actual 11.6% (Forecast -, Previous 9.8%)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.524505Z",
+   "id": "a03e53c22306968b",
+   "title": "China: Accelerate development of tech innovation in market regulation.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.674511Z",
+   "id": "f85ec9dbd92e9d10",
+   "title": "Sen. Joni Ernst’s final mission: Replace the US defense secretary",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.758507Z",
+   "id": "f6f00b5e4b180af5",
+   "title": "Miller gives MAHA a lifeline",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.774640Z",
+   "id": "a05076cf5a4b8e83",
+   "title": "Reckitt shares slide on China social media advertising warning",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.776987Z",
+   "id": "a6a868984e00a56f",
+   "title": "He Wrote the Ultimate Guide to Stewart’s Shops Ice Cream Flavors",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.833611Z",
+   "id": "73a7b85dba52d786",
+   "title": "CCORF维持 艾伯维公司 ( ABBV .US)买入评级，下调目标价至285.17美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.837454Z",
+   "id": "55380a0f93c966a0",
+   "title": "瑞穗证券维持 美国超微公司 ( AMD .US)买入评级，上调目标价至620美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.852079Z",
+   "id": "199a6fcea6a686e1",
+   "title": "瑞银：DUV浸没式产能扩张重申，维持 ASML 买入评级，目标价1800欧元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.865519Z",
+   "id": "da136df52ce3ce64",
+   "title": "股市必读：厦门港务新发布《厦门港务关于公司控股股东持股比例被动稀释触及1%整数倍及5%整数倍的权益变动公告》",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:03.875276Z",
+   "id": "584acbc06f906f17",
+   "title": "随着数据中心支出担忧加剧，卡特彼勒由人工智能驱动的涨势几乎消散殆尽",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.246964Z",
+   "id": "5a3c0e2a187318da",
+   "title": "DEADLINE ALERT for Fervo Energy Company (FRVO), Build-A-Bear Workshop, Inc. (BBW), Alibaba Group Holding Limited (BABA), and FMC Corporation (FMC): The Law Offices of Howard G. Smith Reminds Investors",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.249229Z",
+   "id": "3f7f0d20ca906741",
+   "title": "Who’s the Best Sports Handicapper? Dr. Bob Akmens & BASports.com Claim #1 Spot in Las Vegas 30-Day Contest Against 200+ Entrants",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.252763Z",
+   "id": "ca2d3de336f8c237",
+   "title": "LongevityFest 2026 Marks a Defining Moment for Longevity Medicine",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.252826Z",
+   "id": "b81542c2df52c269",
+   "title": "Deadline Alert: Portillo's Inc. Investors Have Until January 11, 2027 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.281265Z",
+   "id": "ddf76c8e13be4858",
+   "title": "Flō Networks Issues Statement Regarding Axtel Tender Offers",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.299730Z",
+   "id": "0359199c74529f3f",
+   "title": "Family of Amirah Marshall, 18-Year-Old Killed in Dallas Shooting, to Speak Publicly for First Time Alongside Ramez Shamieh of Shamieh Law",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.723180Z",
+   "id": "fe6d59bb7778e41f",
+   "title": "Allot to Present at the 29th Annual Needham Growth Conference on January 13, 2027 | ALLT Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.743978Z",
+   "id": "976989ae8591afaf",
+   "title": "Peer To Peer Network (OTC:PTOP) Expands Recurring Revenue Model with Launch of AI-Powered MOBICARD(TM) Premium at $9.99 Per Month | PTOP Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T20:33:04.917009Z",
+   "id": "9a55519caba6684f",
+   "title": "KGC Deadline: KGC Investors Have Opportunity to Lead Kinross Gold Corporation Securities Fraud Lawsuit",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "KGC"
+   ]
+  },
+  {
+   "utc": "2026-12-22T20:33:04.918029Z",
+   "id": "aa1214d4501f6164",
+   "title": "Billboard Expert Dennis Orsinger Details How Billboard Advertising Builds Local Recognition",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "POWW"
    ]
   }
  ]
