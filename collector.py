@@ -69,7 +69,9 @@ DEDUP_HOURS = 24
 LOG_KEEP_LINES = 3000
 TERMINAL_STALE_MIN = 20
 
-BATCH_SIZE = 15             # 每轮送 Gemini 的最大条数（一次请求）
+BATCH_SIZE = 15             # 每块送 Gemini 的条数（一次请求）
+JUDGE_MAX_AGE_MINUTES = 60  # AI 判定前硬过滤：超过此年龄不进判定（与 age>60 不推规则一致，省配额）
+MAX_JUDGE_PER_RUN = 120     # 单轮最多判定条数，超出按优先级留到下轮（不标记已判定）
 MIN_SCORE = 3               # 预筛最低分
 MIN_IMPORTANCE = 4          # 模型重要度 1-5，>=4 才推
 MIN_IMPORTANCE_UNKNOWN = 5  # 未分级信源要求更高
@@ -1219,11 +1221,19 @@ def gemini_call(model, prompt, structured=True):
     return result["decisions"]
 
 
+_MODEL_429_DEAD = set()  # 本轮已 429 的模型，后续块直接跳过不再浪费时间/配额
+
+
 def gemini_judge(batch, recent, now, deadline):
-    """返回 ({id: decision}, 模型名)；全部失败抛 RuntimeError。"""
+    """返回 ({id: decision}, 模型名)；全部失败抛 RuntimeError。
+
+    429 降级链：当前模型 429 立即换下一档（flash -> flash-lite 等候选
+    顺序）重试本批，并记入 _MODEL_429_DEAD，本轮后续块不再试它；
+    全部模型失败才抛错。
+    """
     prompt = build_prompt(batch, recent, now)
     errors = []
-    models = _gemini_candidates()
+    models = [m for m in _gemini_candidates() if m not in _MODEL_429_DEAD]
     for model in models:
         for structured in (True, False):
             if time.time() > deadline:
@@ -1236,6 +1246,9 @@ def gemini_judge(batch, recent, now, deadline):
             except urllib.error.HTTPError as e:
                 detail = e.read().decode("utf-8", "replace")[:300] if e.fp else ""
                 errors.append(f"{model} HTTP {e.code} {detail}")
+                if e.code == 429:
+                    _MODEL_429_DEAD.add(model)
+                    print(f"[Gemini] {model} 429 配额超限，降级换下一档模型")
                 if e.code in (401, 403) or "API_KEY_INVALID" in detail:
                     raise RuntimeError(f"Gemini 鉴权失败: {errors[-1]}") from e
                 if e.code == 400 and structured:
@@ -1531,6 +1544,26 @@ def send_telegram(text, plain=False):
     return "fail"
 
 
+def select_judge_batch(groups, now):
+    """AI 判定前筛选：先不用 AI 剔除超时旧闻，再按优先级截断单轮上限。
+
+    groups 已按 (score, published_utc) 降序。age>JUDGE_MAX_AGE_MINUTES
+    直接丢弃不进判定（反正 age>60 不推）；无发布时间的保留（现有逻辑
+    is_fresh 已拦，这里不误杀）。超出 MAX_JUDGE_PER_RUN 的不返回、
+    不标记已判定，下轮候选里还会出现（届时若已超时会被旧闻过滤）。
+    返回 (batch, n_old_dropped, n_deferred)。
+    """
+    fresh, n_old = [], 0
+    for g in groups:
+        pub = to_dt(g.get("published_utc"))
+        age = effective_age_minutes(pub, now) if pub else None
+        if age is not None and age > JUDGE_MAX_AGE_MINUTES:
+            n_old += 1
+            continue
+        fresh.append(g)
+    return fresh[:MAX_JUDGE_PER_RUN], n_old, max(0, len(fresh) - MAX_JUDGE_PER_RUN)
+
+
 def process(candidates, older, now, deadline, status):
     """判断 + 闸门 + 推送。"""
     state = load_json("pushed.json", {}, strict=True)
@@ -1587,7 +1620,13 @@ def process(candidates, older, now, deadline, status):
             _prescreen(rep, "below_min_score", score=rep["score"],
                        cats=rep.get("cats"), tickers=rep.get("tickers"))
     groups.sort(key=lambda x: (x["score"], x["published_utc"]), reverse=True)
-    batch = groups  # 不截断：全部候选分块送判，忙时不丢第 16 名开外
+    # 先不用 AI 筛掉超时旧闻，再截断单轮判定上限（2026-12-22 用户要求：
+    # 一次不要判断那么多。09:06 候选 510 条全送判，Gemini 429 整轮判断 0）
+    batch, n_old, n_deferred = select_judge_batch(groups, now)
+    if n_old or n_deferred:
+        print(f"[预筛] 候选组 {len(groups)}，超时旧闻(>{JUDGE_MAX_AGE_MINUTES}分钟)"
+              f"丢弃 {n_old}，超单轮上限({MAX_JUDGE_PER_RUN})留待下轮 {n_deferred}，"
+              f"本轮送判 {len(batch)}")
     if not batch:
         persist()
         return 0, n_pushed
@@ -1610,8 +1649,11 @@ def process(candidates, older, now, deadline, status):
     except RuntimeError as e:
         status["gemini"] = str(e)[:300]
         print(f"[Gemini] 失败，下轮重试: {e}")
-        persist()
-        return 0, n_pushed
+        if not decisions:
+            persist()
+            return 0, n_pushed
+        # 已判出的部分不丢弃：照常走闸门/推送，未判的下轮重试
+        print(f"[Gemini] 保留已判 {len(decisions)}/{len(batch)} 条继续处理")
 
     decisions_sorted = sorted(
         (it for it in batch if it["id"] in decisions),
