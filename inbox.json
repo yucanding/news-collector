@@ -1,16 +1,67 @@
 {
- "updated_utc": "2026-12-22T08:21:27.777646Z",
+ "updated_utc": "2026-12-22T08:32:27.819059Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1666,
-  "new": 7,
-  "candidates": 120,
-  "judged": 4,
+  "fetched": 1056,
+  "new": 2,
+  "candidates": 107,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "58ffb5607dd2425d",
+   "title": "Diamond Wedding Bands and Solitaire Engagement Rings Named the Heirlooms of the Future",
+   "summary": "76% of American jewelry owners and buyers would choose natural over lab grown diamonds for an heirloom NEW YORK, Dec. 22, 2026 /PRNewswire/ -- Americans are buying jewelry with the next generation in mind, as new research from A Diamond Is Forever finds 84% of fine jewelry owners and...",
+   "link": "https://www.prnewswire.com/news-releases/diamond-wedding-bands-and-solitaire-engagement-rings-named-the-heirlooms-of-the-future-302973014.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-22T08:30:00Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "73686ccd19b185ee",
+   "title": "Neusoft Wins PMI China's 2026 PMO of the Year and Outstanding Project Awards",
+   "summary": "SHENYANG, China, Dec. 22, 2026 /PRNewswire/ -- Recently, at the 2026 PMI China Congress held in Beijing by the Project Management Institute (PMI), Neusoft Corporation (SSE: 600718) was awarded PMI China \"PMO of the Year\" — an honor granted to only one organization in China each year. The...",
+   "link": "https://www.prnewswire.com/news-releases/neusoft-wins-pmi-chinas-2026-pmo-of-the-year-and-outstanding-project-awards-302973396.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-22T08:30:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "d6ef3d48b024fb44",
    "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
@@ -2418,7 +2469,7 @@
   },
   {
    "id": "f9ff13dac3988d36",
-   "title": "丹·艾夫斯认为亚马逊、 Meta 、微软和谷歌将引领2027年的人工智能浪潮，并押注“七巨头”将迎来强势回归。",
+   "title": "丹·艾夫斯认为 亚马逊 、Meta、微软和谷歌将引领2027年的人工智能浪潮，并押注“七巨头”将迎来强势回归。",
    "summary": "",
    "link": "https://news.futunn.com/post/1007999214?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6952,26 +7003,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "GE 医疗新一代麻醉机，获FDA批准！",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261222131608950932e3&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T04:00:00Z",
-   "tickers": [
-    "GE"
-   ],
-   "title_tickers": [
-    "GE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "d676fb8b0c2acf32",
    "title": "Michael Burry迅速平仓Nvidia(NVDA.US)认购期权 重新沽空 Palantir ( PLTR .US)",
    "summary": "",
@@ -7010,6 +7041,28 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "AMD 狂喜，英伟达痛哭！GPT-Ada用Kimi做案例，疯狂挖CUDA墙脚",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261222122914a69b8181&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-22T03:53:53Z",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -8138,7 +8191,7 @@
   },
   {
    "id": "b41ee1812a761123",
-   "title": "Coinbase：平台92%的比特币已具备抗量子能力，计划明年1月完成剩余迁移",
+   "title": "Coin base：平台92%的比特币已具备抗量子能力，计划明年1月完成剩余迁移",
    "summary": "",
    "link": "https://news.futunn.com/post/1007983384?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -11793,7 +11846,7 @@
   },
   {
    "id": "52d37fa8cd1a7f41",
-   "title": "美联储为华尔街送上圣诞大礼! 摩根大通 与美银免增近200亿美元资本缓冲，回购与分红空间扩大",
+   "title": "美联储为华尔街送上圣诞大礼! 摩根大通与美银免增近200亿美元资本缓冲，回购与分红空间扩大",
    "summary": "",
    "link": "https://news.futunn.com/post/1007968691?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15819,119 +15872,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "05563f251b7f6f30",
-   "title": "MARA Holdings期权聚焦：12月21日成交11.79万张，未平仓合约224.79万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007960442?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T21:30:01Z",
-   "tickers": [
-    "MARA"
-   ],
-   "title_tickers": [
-    "MARA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f53838c5ed02e831",
-   "title": "Meta Platforms期权聚焦：12月21日成交53.66万张，未平仓合约289.21万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1007960375?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-21T21:30:01Z",
-   "tickers": [
-    "META"
-   ],
-   "title_tickers": [
-    "META"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-22T05:41:29.805648Z",
-   "id": "b2a2e47c7bc0f62e",
-   "title": "期权大单追踪：一笔价值12万美元的 NKE 看跌期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T05:41:29.809454Z",
-   "id": "d697cfa8febd4767",
-   "title": "BitMine停购ETH：200亿成本陷110亿浮亏，股价折价11%",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T05:41:29.827176Z",
-   "id": "cb606582d1a4ae6b",
-   "title": "期权大单追踪：一笔价值181万美元的 ORCL 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T05:41:29.834333Z",
-   "id": "d55c90c4441ce723",
-   "title": "期权大单追踪：一笔价值386万美元的 PANW 看跌期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T05:41:29.843350Z",
-   "id": "43baec2ca1fd34f1",
-   "title": "期权大单追踪：一笔价值457万美元的 PLTR 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T05:41:29.844999Z",
-   "id": "18920132ec6df219",
-   "title": "期权大单追踪：一笔价值91万美元的 QCOM 看涨期权多头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T05:41:29.848222Z",
-   "id": "b6b8b9c3b7969e8d",
-   "title": "期权大单追踪：一笔价值312万美元的 SMCI 看涨期权空头建仓",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-22T05:41:29.849771Z",
    "id": "1882fe0cc1be84b4",
@@ -23906,6 +23849,78 @@
    "tickers": [
     "DSGN",
     "MSS"
+   ]
+  },
+  {
+   "utc": "2026-12-22T08:32:28.378056Z",
+   "id": "662aba2931905fc0",
+   "title": "SpaceX星舰超重型助推器返回发射塔机械臂，实现回收整枚火箭目标的前半程",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T08:32:28.401100Z",
+   "id": "c06b8f20465dd5d9",
+   "title": "KBW下调 Coin base( COIN .US)至持有评级，下调目标价至104美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T08:32:28.765875Z",
+   "id": "5d65cc5b6f3d5ebf",
+   "title": "Hisense воплощает в жизнь концепцию Social Kitchen, представляя PureSmart Duo на мировой премьере в Дубае.",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T08:32:28.959827Z",
+   "id": "12bf02a96980d765",
+   "title": "Home BancShares, Inc. Announces Fourth Quarter Earnings Release Date and Conference Call | HOMB Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T08:32:28.965686Z",
+   "id": "d3fa163956b7ea8f",
+   "title": "Signature Resources Announces Equity Financing | SGGTF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T08:32:28.968251Z",
+   "id": "ef6f236fdcbb6bb4",
+   "title": "pOpshelf’s Last-Minute Christmas Gifts, Stocking Stuffers and Holiday Hosting Finds | DG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T08:32:29.074340Z",
+   "id": "58ffb5607dd2425d",
+   "title": "Diamond Wedding Bands and Solitaire Engagement Rings Named the Heirlooms of the Future",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "RSSS"
    ]
   }
  ]
