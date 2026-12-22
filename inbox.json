@@ -1,16 +1,87 @@
 {
- "updated_utc": "2026-12-22T17:51:25.541570Z",
+ "updated_utc": "2026-12-22T18:02:38.627168Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1701,
+  "fetched": 1101,
   "new": 7,
-  "candidates": 224,
-  "judged": 4,
+  "candidates": 200,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "c6ebd5d5cb2e66e6",
+   "title": "值得信賴的出庭律師事務所 ROSEN 鼓勵 Guggenheim Strategic Opportunities Fund 投資者在對 GOF 提出證券集體訴訟的重要截止日期前聘請律師",
+   "summary": "紐約, Dec. 23, 2026 (GLOBE NEWSWIRE) -- 事因： 全球投資者權益律師事務所 Rosen Law Firm 提醒 Guggenheim Strategic Opportunities Fund (NYSE: GOF)（簡稱「該基金」）的購買者注意 2027 年 1 月 25 日為首席原告截止日期 ，涉及：(i) 根據及／或可追溯至該基金自 2025 年 11 月 24 日起所進行按市價發行（簡稱「發行」）相關發行文件而買的普通股；及／或 (ii) 該基金於 2025 年 11 月 4 日至 2026 年 8 月 20 日（包括首尾兩日，簡稱「集體訴訟期」）的證券。",
+   "link": "https://www.globenewswire.com/news-release/2026/12/22/3426347/673/zh-hant/%E5%80%BC%E5%BE%97%E4%BF%A1%E8%B3%B4%E7%9A%84%E5%87%BA%E5%BA%AD%E5%BE%8B%E5%B8%AB%E4%BA%8B%E5%8B%99%E6%89%80-rosen-%E9%BC%93%E5%8B%B5-guggenheim-strategic-opportunities-fund-%E6%8A%95%E8%B3%87%E8%80%85%E5%9C%A8%E5%B0%8D-gof-%E6%8F%90%E5%87%BA%E8%AD%89%E5%88%B8%E9%9B%86%E9%AB%94%E8%A8%B4%E8%A8%9F%E7%9A%84%E9%87%8D%E8%A6%81%E6%88%AA%E6%AD%A2%E6%97%A5%E6%9C%9F%E5%89%8D%E8%81%98%E8%AB%8B%E5%BE%8B%E5%B8%AB.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-22T17:59:00Z",
+   "tickers": [
+    "GOF"
+   ],
+   "title_tickers": [
+    "GOF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "944c695a3711ae45",
+   "title": "BIMBO BAKERIES TEAMSTERS IN NEW JERSEY FACE POTENTIAL STRIKE",
+   "summary": "Management Walks Away from Bargaining as Strike Looms NORTH BRUNSWICK TOWNSHIP, N.J., Dec. 22, 2026 /PRNewswire/ -- A group of over 90 workers in East Brunswick, N.J., might be forced into a work stoppage on December 26, if management does not return to the table. Teamsters Local 701...",
+   "link": "https://www.prnewswire.com/news-releases/bimbo-bakeries-teamsters-in-new-jersey-face-potential-strike-302973846.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-22T17:57:00Z",
+   "tickers": [
+    "BC"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "15bd75983e613e3c",
+   "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+   "summary": "President Trump wants to use his first meeting with Gadi Eisenkot at Mar-a-Lago this evening to assess where the Israeli prime minister stands on key regional issues and how stable his new government is, U.S. officials say. Why it matters: Trump has never worked with an Israeli prime minister other than Benjamin Netanyahu and wants to forge a relationship with Eisenkot that yields diplomatic breakthroughs in Gaza, Lebanon, Syria and Saudi Arabia. \"I feel good about the meeting. There is a lot of good spirit,\" Trump told Axios in a brief phone interview Tuesday. Driving the news: Eisenkot arrived in Florida on Tuesday morning, less than two weeks after he assumed office. He's already facing a protest campaign by Netanyahu, who's mobilized his supporters to demonstrate in the streets against",
+   "link": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-22T17:55:52Z",
+   "tickers": [
+    "FIGP"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "bad244df45f7e301",
    "title": "LULU 截止日期：頂尖投資者法律顧問 ROSEN 鼓勵 lululemon athletica inc. 投資者在對 LULU 提出證券集體訴訟的重要截止日期 1 月 4 日之前聘請律師",
@@ -33,9 +104,27 @@
    "updated_article": false
   },
   {
+   "id": "67cb93b2734de309",
+   "title": "Turkey Raises Minimum Wage by 30% for 2027",
+   "summary": "Turkey raised its minimum wage by 30% for 2027, in a closely watched decision that will impact the price-growth outlook after the country’s disinflation program stalled this year.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/turkey-raises-minimum-wage-by-30-for-2027-mxyzxnij",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-22T17:47:13Z",
+   "tickers": [
+    "OTLK"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c1d064ca166b5cdb",
    "title": "S&P Lowers Nvidia’s Credit Rating",
-   "summary": "The company pointed to investigations into internal controls at the AI giant.",
+   "summary": "The company pointed to investigations into internal controls at the chip maker.",
    "link": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=rss_markets_main",
    "source": "WSJ",
    "tier": 1,
@@ -67,6 +156,26 @@
     "macro"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9816ccb48f5641d8",
+   "title": "亚马逊 股价周二小幅走高：发生了什么？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008059319?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-22T17:45:11Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -153,6 +262,26 @@
    ],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4bf06663a9ef00e4",
+   "title": "Applied Optoelectronics Down Over 10%, On Pace for Lowest Close Since December 2025 -- Data Talk",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008059028?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-22T17:39:00Z",
+   "tickers": [
+    "AAOI"
+   ],
+   "title_tickers": [
+    "AAOI"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -267,6 +396,26 @@
    ],
    "title_tickers": [
     "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2aedac09e4aff380",
+   "title": "CNBC直播：Stephanie卖出 美国银行 股票",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008058921?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-22T17:34:12Z",
+   "tickers": [
+    "BAC"
+   ],
+   "title_tickers": [
+    "BAC"
    ],
    "cats": [],
    "score": 1,
@@ -2029,6 +2178,25 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "93c60b94f07ff04e",
+   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
+   "summary": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-22T16:51:12Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop",
+    "macro"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3859,25 +4027,6 @@
    ],
    "score": 5,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "93c60b94f07ff04e",
-   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
-   "summary": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T16:03:20Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop",
-    "macro"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -6470,26 +6619,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "英特尔 Xe3P原生FP8支持进入Mesa 27.0开发分支",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261222230329b62908ba&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T15:02:08Z",
-   "tickers": [
-    "INTC"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16133,427 +16262,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "9b52d50944c86480",
-   "title": "Bitmine Immersion Technologies (BMNR) Announces the Post-Quantum Institutional Alliance with Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks and Kraken (by Payward) to Secure Ethereum's Future – Company Announ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUjZyTFN2U01vRkFPdGdQc0FfbTFaQ3RUS0dqb1l1bjFvMFd1dHJSVXVIXzR5b3oyZkdxWnNaVTd0M0ZtcEhzeEt6YldzZjdrcnFCN1JzSlFCdmQwY1dueThabzBsV3JTM0dXNmE4d3psVm9wZXNQTC0tMlhYODgtRHhXeXFodVlGdDJZaklIOFZSazkyR3c?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T13:30:00Z",
-   "tickers": [
-    "BMNR",
-    "BTGO",
-    "COIN",
-    "IMMR",
-    "QMCO"
-   ],
-   "title_tickers": [
-    "BMNR",
-    "BTGO",
-    "COIN",
-    "IMMR",
-    "QMCO"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "aa0df36b15b620a1",
-   "title": "Neighborhood Intelligence Appoints Kenneth Walker as CFO – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFFsRkFrMmt1NHIyX3NvM1JnbjNXVzZGNWZFZUswck1YT2N1RWJCYk9ZZEszLUdyZnYtSkIzc1Yzc2dIeFZnSFBwT0dZcktYUWhOenIwWi16WHhlODNCdG5BTTBFVEgzU0hYZkRJNFJuVWU5MnFpMTRWQ1pDY1hTWDBjS3N0N3RwQzFaQjVYWG1YbkY4X04tdG5tSlBzeTdSUENkUW53?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T13:30:00Z",
-   "tickers": [
-    "NXH"
-   ],
-   "title_tickers": [
-    "NXH"
-   ],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "020778014fd339a4",
-   "title": "Schrödinger Reports Inducement Grants under Nasdaq Listing Rule 5635(c)(4) – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWFJvZnFiM29NaElzQmllSUtMbV9NRjNUclFqcUEzd09fcWc3T3VUQkZGdWZyYVBWTkt1RFNub2dLS25vUng1SWF6VlB1UmNoUUtqZzJhbGtHclZWa250M2dyRWdjaWtEVWh4MlJhWEtTSndjSmc1NGppS1pPZ0tpV055RkVSV1ZKMUV5SmRja1hWZmtYOW1jRktxdWN1YzktR25ZcXZR?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T13:30:00Z",
-   "tickers": [
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "NDAQ"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eff09d601b164696",
-   "title": "Kairos Pharma's KROS-101 Outperforms Clinical-Stage GITR Antibody in Preclinical Peer-Reviewed Study Published in Science Advances – Company Announcement - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQTRBTEFkamllSFZWWHdSaXhWUlZRdEpQTUlfeVNrcExsMGkxbzV2QXdVYXhCS2R4Umc2X2JfRkVhX0RKMmQwb2tkVC1CM3BGaWFaMDlsTlFtQ29FNmktVE9CM1d2dVFHZmp0RGh3TWZnd0RQRjVweTRvNDctaWtjUkNJOU5McGtVbnJBWjZCdDhXTlI2dGZDQnVCMy0tYXNzaW5qc0N3?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T13:30:00Z",
-   "tickers": [
-    "KAPA"
-   ],
-   "title_tickers": [
-    "KAPA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2ec98c04974aa9ec",
-   "title": "Bitmine Immersion Technologies (BMNR) Announces the Post-Quantum Institutional Alliance with Anchorage Digital, BitGo, BNY, Coinbase, Ethereum Institutional, Ethlabs, Fireblocks and Kraken (by Payward) to Secure Ethereum's Future – Company Announ",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPazU5VU1DNExVOUh6LXRTTE5qZ0JrN2RQSmp4UDdrbFZiR1dQS2xmVFpNQTJnZkR1STlqNXpQX1pjTXY1WWZrYzNhaGM1MzQtcVJwX1hOSFZLeHc4Vm9nS2RsWXB0NFJ3X0IzVGFCb3RHYXc4VF96NXl0WlJPUkNwY21WMW9vaUQ3bTRsQ09PUXduazhyOFVrWQ?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T13:30:00Z",
-   "tickers": [
-    "BMNR",
-    "BTGO",
-    "COIN",
-    "IMMR",
-    "QMCO"
-   ],
-   "title_tickers": [
-    "BMNR",
-    "BTGO",
-    "COIN",
-    "IMMR",
-    "QMCO"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "95bfad6679d7fbb7",
-   "title": "Air Water Ventures Launches Industrial & Commercial Division, Expanding Applications of Its Atmospheric Water Technology – Company Announcement - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMmVqZzhPQzZIWmUwVEd5UUZhdXVBTzdXWkVpX2RjUDZfcHIxdFNhcnhpaF9LdGJILUhseFBnMEs3SVFtMnBzZkNLM2xNc1F5M2VIcDNWdzBsdzZrcjE1eE5SWlR0VzNrUWRJMi13OHlQYWJ1ODFReFhBTnJ2aVRQUDVLUmZFTi1JNmVFS2pFUl9rdU9fV3VUNw?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T13:30:00Z",
-   "tickers": [
-    "WATR"
-   ],
-   "title_tickers": [
-    "WATR"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-22T16:06:30.031478Z",
-   "id": "1110b0e1e3105531",
-   "title": "摩根士丹利研报：博通 Jalapeno 芯片释放积极信号，维持「增持」评级及 470 美元目标价",
-   "source": "TechFlow",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:30.255196Z",
-   "id": "88de52b42fe0f6ba",
-   "title": "Iran's Security Chief Rezaei on X: Iran's enemies have resorted to hasty assassinations, a painful revenge awaits them.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:30.264227Z",
-   "id": "fc487ae52ca057d2",
-   "title": "London’s Oxford Street Gets Christmas Boost After Car Ban",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:30.498712Z",
-   "id": "06fa34bc7e244e4c",
-   "title": "南卫股份：实际控制人李平被检察机关批准逮捕",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.034248Z",
-   "id": "c484564ac30c5048",
-   "title": "After ENT surgery, young patient finds her voice and the confidence to hit the high notes",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.034306Z",
-   "id": "ee1966df1da94ea0",
-   "title": "BA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Boeing (NYSE: BA) Investors of Securities Class Action Lawsuit Deadline on February 2, 2027",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.034369Z",
-   "id": "66d4e8091421deb1",
-   "title": "TENX EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Tenax Therapeutics (NASDAQ: TENX) Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.039775Z",
-   "id": "729cd641d84a5074",
-   "title": "Inteligentní systém Huawei zajišťuje stabilní dodávky elektřiny pro domácnosti v Siang-tchanu",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.249053Z",
-   "id": "21167592b9895086",
-   "title": "Firstrade to Launch No-Fee Recurring Investment on Mobile App in January 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.272386Z",
-   "id": "7b59386e9a9c6894",
-   "title": "The Asian American Foundation Launches the Asian American Safety Fund to Protect New Yorkers",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.281481Z",
-   "id": "b1143e4b0164bfc1",
-   "title": "US Consumer Confidence Retreated in December",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.297891Z",
-   "id": "a31b706dfa13c998",
-   "title": "American Family Named Best Car Insurance Company in California",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.558586Z",
-   "id": "cc0f583c33dd39df",
-   "title": "Antelope Valley Residents to Receive Help Understanding Changes to Their Medi-Cal Coverage",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.884004Z",
-   "id": "7964f8165a126045",
-   "title": "Melkior Resources Closes $600,000 Flow-Through Private Placement | MKRIF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.894586Z",
-   "id": "3742d1eba6f70d6b",
-   "title": "Virtu Financial to Host Conference Call Announcing Fourth Quarter 2026 Results on Thursday, January 28, 2027 | VIRT Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:31.910795Z",
-   "id": "45c7814dc66b11bf",
-   "title": "HUHUTECH Announces New Project Awards and Provides Business Update | HUHU Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.035748Z",
-   "id": "725a98ab772c645c",
-   "title": "Health Industry Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.037737Z",
-   "id": "8a98351063de84de",
-   "title": "Online Retail Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.052677Z",
-   "id": "54a4ed31422ad7bb",
-   "title": "Breaking News and Press Releases with Photo and Multimedia",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.053413Z",
-   "id": "26db78acfd5ebd65",
-   "title": "Newsroom",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.065489Z",
-   "id": "2b629991ac7f45d2",
-   "title": "Fintech Industry Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.086571Z",
-   "id": "8052059c6486432b",
-   "title": "Seoul Business Agency Launches Seoul Pavilion for CES 2027 With 71 Startups and 18 Support Institutions",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.127363Z",
-   "id": "014b8ef5147c5b3a",
-   "title": "When Intelligence Takes Physical Form: KISED Showcases Korea's Robotics and Advanced Manufacturing Innovations at CES 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.153452Z",
-   "id": "3a99887ce275f842",
-   "title": "Powering an Increasingly Connected World: KISED Showcases Korean Energy and Sustainability Innovations at CES 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.169345Z",
-   "id": "bcbdd946a829eb8a",
-   "title": "100 WORKERS AT FIRST STUDENT JOIN TEAMSTERS",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.172165Z",
-   "id": "bd94f413e73ac294",
-   "title": "MediaGo Joins IAB US to Deliver Measurable AI-Driven Ad Performance and Real Business Outcomes",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.188335Z",
-   "id": "004697082f24d2ee",
-   "title": "Beyond Autonomous Mobility: KISED Showcases Technologies for a Smarter, Safer World at CES 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T16:06:32.198539Z",
-   "id": "90b299b63de6ba56",
-   "title": "Three Things You'll Only Find at the DEEPX Booth at CES 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-22T16:06:32.212895Z",
    "id": "9213cc93370f99bd",
@@ -24392,6 +24103,292 @@
    "tickers": [
     "LULU",
     "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-22T18:02:38.660950Z",
+   "id": "5feaef8b7dcfd24e",
+   "title": "It’s Hard to See Where Congress Is Going With AI Policy",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.191215Z",
+   "id": "4f2f8db35cc8d4e9",
+   "title": "us to sell $90 bln 4-week bills on December 24th, to settle on December 29th",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.228042Z",
+   "id": "0489ebc1ec6e1144",
+   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.236849Z",
+   "id": "f382927edd3d8957",
+   "title": "Shoppers Are Returning to Malls This Holiday Season",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.265579Z",
+   "id": "bac8c284ec6bf4b5",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.267143Z",
+   "id": "9d37605b01ff1a43",
+   "title": "UK Grid Operator Faces £500 Million Funding Gap as Costs Soar",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.269042Z",
+   "id": "ad8479d8f48cef02",
+   "title": "Company Leaders Face Pivotal Year for AI",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.273769Z",
+   "id": "de1433983a97b7bb",
+   "title": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.341189Z",
+   "id": "7ea5dcd085dd0959",
+   "title": "Adviser to Iran's Supreme Leader: 'Terrorist' attack on Iranian nationals and interests in Iraq will not go unanswered - State Media",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.476264Z",
+   "id": "3c3317c64a97b320",
+   "title": "UN set elect interim secretary-general as divisions persist",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.480127Z",
+   "id": "4452ad9a3c9ba87d",
+   "title": "OpenAI speeds up advanced model access to select organizations",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.488211Z",
+   "id": "a8effead26f5910f",
+   "title": "US agencies to prioritize AI rules enforcement, modernization.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.789751Z",
+   "id": "73a7b85dba52d786",
+   "title": "CCORF维持 艾伯维公司 ( ABBV .US)买入评级，下调目标价至285.17美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.793640Z",
+   "id": "55380a0f93c966a0",
+   "title": "瑞穗证券维持 美国超微公司 ( AMD .US)买入评级，上调目标价至620美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.807017Z",
+   "id": "199a6fcea6a686e1",
+   "title": "瑞银：DUV浸没式产能扩张重申，维持 ASML 买入评级，目标价1800欧元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.815150Z",
+   "id": "f36f5f1b696dc02f",
+   "title": "波音获得美国空军约$1,860万美元的F-15训练模拟服务合同修改",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.821457Z",
+   "id": "da136df52ce3ce64",
+   "title": "股市必读：厦门港务新发布《厦门港务关于公司控股股东持股比例被动稀释触及1%整数倍及5%整数倍的权益变动公告》",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:39.832261Z",
+   "id": "584acbc06f906f17",
+   "title": "随着数据中心支出担忧加剧，卡特彼勒由人工智能驱动的涨势几乎消散殆尽",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.250240Z",
+   "id": "93e0bbad522299fb",
+   "title": "From a Desk That Reminds You to Stand to Workspaces That Adapt to You: ProtoArc at CES 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.254413Z",
+   "id": "cfb45f45c152c07a",
+   "title": "Therap Services Simplifies Onboarding and Redeterminations with Intake & Eligibility Tools",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.259090Z",
+   "id": "3a9bc0f2e2f74dde",
+   "title": "InventHelp Inventor Develops Smart International Presenter Podium (LJD-573)",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.262977Z",
+   "id": "c064f319ad90fb7c",
+   "title": "Hammes Partners expands Investment Committee with addition of Nic Horsfield",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.267328Z",
+   "id": "a8f6f246c37aa582",
+   "title": "MERGER VOTE ALERT: The M&A Class Action Firm Is Investigating the Merger Vote -- CCC, TRMK, BWIN and RXO",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.267354Z",
+   "id": "94a143713438deec",
+   "title": "MERGER VOTE ALERT: The M&A Class Action Firm Is Investigating the Merger Vote -- ARX, BRZE, ADT and CBNK",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.614036Z",
+   "id": "1ae21a366e9b70d9",
+   "title": "SLB Announces Date for Fourth-Quarter and Full-Year 2026 Results Conference Call | SLB Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-22T18:02:40.935423Z",
+   "id": "944c695a3711ae45",
+   "title": "BIMBO BAKERIES TEAMSTERS IN NEW JERSEY FACE POTENTIAL STRIKE",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "BC"
+   ]
+  },
+  {
+   "utc": "2026-12-22T18:02:40.936658Z",
+   "id": "c6ebd5d5cb2e66e6",
+   "title": "值得信賴的出庭律師事務所 ROSEN 鼓勵 Guggenheim Strategic Opportunities Fund 投資者在對 GOF 提出證券集體訴訟的重要截止日期前聘請律師",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOF"
+   ]
+  },
+  {
+   "utc": "2026-12-22T18:02:40.948662Z",
+   "id": "15bd75983e613e3c",
+   "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+   "source": "Axios",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "FIGP"
    ]
   }
  ]
