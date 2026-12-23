@@ -1,31 +1,188 @@
 {
- "updated_utc": "2026-12-23T21:42:31.491560Z",
+ "updated_utc": "2026-12-23T21:51:26.885588Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1240,
-  "new": 22,
-  "candidates": 208,
-  "judged": 3,
+  "fetched": 1743,
+  "new": 20,
+  "candidates": 224,
+  "judged": 7,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b4c4689f6dafe9ea",
+   "title": "Calidi Biotherapeutics Announces Closing of $20 Million Private Placement",
+   "summary": "Exclusive worldwide license for CLD-001 takes effect at closing Exclusive worldwide license for CLD-001 takes effect at closing",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427147/0/en/calidi-biotherapeutics-announces-closing-of-20-million-private-placement.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T21:50:00Z",
+   "tickers": [
+    "CLDI"
+   ],
+   "title_tickers": [
+    "CLDI"
+   ],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "34ea9f676868cfb8",
+   "title": "Trump: Taking out more oil from the Hormuz Strait than before the war",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906646/Trump-Taking-out-more-oil-from-the-Hormuz-Strait-than-before-the-war.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:48:26Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a545f3b4e468aca4",
+   "title": "Active Interest Media Acquires Annie's Attic Brands and Assets, Establishes Fiber Arts & Crafts Group",
+   "summary": "DES MOINES, Iowa, Dec. 23, 2026 /PRNewswire/ -- Active Interest Media (AIM), a leading enthusiast media and consumer products company, today announced the acquisition of substantially all assets, including the brands, of Annie's Publishing, LLC, a publishing, subscription commerce and...",
+   "link": "https://www.prnewswire.com/news-releases/active-interest-media-acquires-annies-attic-brands-and-assets-establishes-fiber-arts--crafts-group-302974582.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T21:48:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5a04e8f6543b5c62",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+   "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-23T21:47:50Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3e91de07ac367072",
+   "title": "Trump: We'll be exporting chips at a little lower level",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906633/Trump-Well-be-exporting-chips-at-a-little-lower-level.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:45:57Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1066283073d0ad43",
+   "title": "Viridian Metals Closes $1.5 Million Flow-Through Financing to Accelerate Sedna Copper Project | VIRMF Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/VIRMF/viridian-metals-closes-1-5-million-flow-through-financing-to-q2wtqawfdgto.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-23T21:45:00Z",
+   "tickers": [
+    "VIRMF"
+   ],
+   "title_tickers": [
+    "VIRMF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bcb1ffdde64ab319",
+   "title": "US Energy Department proposes rule to restrict foreign equipment on power grid",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYm94OWx4aUkyMmxzbHpWRk84WHd2ZkRaR2FTVWhtaUZqLTYwM0xBNlFYODV5VktUQUdIeGhJT184Q2hjMHNYQWNwUVJMbDdzUmtpUl9JU3NIZVdEc0c0QW5fY3pJUU42dmZYNjJaRGl5ZkxXcWdzRUk2cG9iNTFKOU84Y1ZvMTVWLWluSG9fd3NWengyZ2c3QzRNTi15dG1QVVJ0MnlBclFKLVl0bjROemwzcU5Ic3VOVmd5bjlBUThoZUU?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:43:43Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9d7fb18be7c7c148",
+   "title": "Gabelli's John Belton: ASML not priced for perfection",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRGZZRXpOZTB3ZUFBdFl3ZmVaa191Z2Y0QmNoZzN1aXh2VFQ2QUh2S1VRNDRZckZzRkhOUXlMU2hlb08xTjYyaGNwS3U1SHdGRzFraTBPc0Zldi1kOFRZM2dCTXlQNW5GOTFETzVyVmFYNFktbkdBcFdJeDNmdkkyd2hrMDExNHVyenBrTUdqMDFVU1MwY1ZCVGlR?oc=5",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-23T21:43:39Z",
+   "tickers": [
+    "ASML"
+   ],
+   "title_tickers": [
+    "ASML"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "23005f21e42cf519",
+   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-23T21:43:19Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal",
+    "activist"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "88393563988ee29e",
    "title": "International Battery Company, Inc. and Silver Pegasus Acquisition Corp. Announce $600 Million Business Combination to Accelerate Turnkey Gigafactory Solutions and Advanced Battery Technology",
@@ -204,6 +361,52 @@
    "title_tickers": [],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "98afc52229ddd704",
+   "title": "Organigram Announces Shareholder Approval of its Acquisition of Aurora Cannabis",
+   "summary": "# Organigram Announces Shareholder Approval of its Acquisition of Aurora Cannabis Organigram Global Inc. (NASDAQ: OGI) (TSX: OGI) (“Organigram”) today announced that its shareholders have approved the issuance of Organigram common shares (the “Organigram Share Issuance Resolution”) in connection with the previously announced acquisition of Aurora Cannabis Inc. (NASDAQ: ACB) (TSX: ACB) (“Aurora”), pursuant to a plan of arrangement (the “Arrangement”) and related private placement of... --- Organigram Global Inc. (NASDAQ: OGI) (TSX: OGI) (“Organigram”) today announced that its shareholders have approved the issuance of Organigram common shares (the “Organigram Share Issuance Resolution”) in connection with the previously announced acquisition of Aurora Cannabis Inc. (NASDAQ: ACB) (TSX: ACB) ",
+   "link": "https://nationalpost.com/press-releases/business-wire/organigram-announces-shareholder-approval-of-its-acquisition-of-aurora-cannabis",
+   "source": "nationalpost.com",
+   "tier": null,
+   "published_utc": "2026-12-23T21:31:28Z",
+   "tickers": [
+    "ACB",
+    "NDAQ",
+    "OGI"
+   ],
+   "title_tickers": [
+    "ACB"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1e29202d3a9d6832",
+   "title": "Inside SAP’s $3 Billion Pigment Deal",
+   "summary": "# Inside Pigment’s Reported $3 Billion SAP Exit Two months after raising at a $2.3 billion valuation, the French enterprise software company is in exclusive talks to be acquired by SAP. Corporate filings shed light on Pigment's investors, share structure, and a financing agreement that is more complicated than the headline numbers suggest. On December 22, German software giant SAP announced that it had entered exclusive negotiations to acquire Pigment, the Paris-founded business planning platform [launched in 2019 by Eléonore Crespo and Romain Niccoli](https://www.frenchtechjournal.com/leonore-crespo-ceo-pigment/). The companies did not officially disclose a price. And just to add to the fun, CNBC reported a figure of approximately $3 billion, citing a person familiar with the transaction,",
+   "link": "https://frenchtechjournal.com/sap-pigment-acquisition-3-billion-investors-shareholders",
+   "source": "frenchtechjournal.com",
+   "tier": null,
+   "published_utc": "2026-12-23T21:31:13Z",
+   "tickers": [
+    "GPCR"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "deal",
+    "scoop"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -963,6 +1166,88 @@
    "updated_article": false
   },
   {
+   "id": "e4ff9c927001afb3",
+   "title": "Disc Medicine Announces Resubmission of New Drug",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPUFdkSzkzY3R1Wlg4T3BXeW1GSk9BSVpHcUZySXNqM1dlMXBMMVlmSkJmdldWWDEza1UxaXNqNmJpQ1hHell1NEJ0cXZYTGV5Z2JGMTEzTS0tQUhNR1UzYm1IczBKSklFM3E3R25pM01YYUk1dTBHRTNhTjFQMDRpcHEtbWlueUJvQXctS0RyOUJicGdoaFJTWnBiN2ZMM2pkQ01oN2hac3N4cmlBa0xaVm1KWk9Fc1k4MG1LUm9OWGh4eU5zX2NmbEJWeUhadG93NTljblZWNjJ3Ty1XUVduTXpwMGhUTDE1dHl3MG5yR0FMLWdOcUlqc2RqczdZOGFSZWdVeTMtMkhjRUlJM2hGTTVOOXNvb2FqcC1oVUQ3cmVoWldrLWZSRExDcHZtWF81WFo0X1lfY3gtNGs?oc=5",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "IRON"
+   ],
+   "title_tickers": [
+    "IRON"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "416a05b7286ceefb",
+   "title": "Organigram Announces Shareholder Approval of its Acquisition of Aurora Cannabis",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYms3OEljZmJiY3B5VDJKaUJYcmF2RldaTmhsSmEwdXZIQVdBbnY5dEpIUmdUdGJuM1lMczFpOGJBbVdCaUtnM0lWWEI1VkE5TDdxZ054ek5QR0UyRkd1SFMxY3JRZWIwZnpoNHpnYmgweVd1amtWcHpPc3FDREluWUFjbWFDYXY0dFAtbjlBRnJqQ1ZTNUpMSEYxbzlPYVM0VkY5YVVB?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "ACB"
+   ],
+   "title_tickers": [
+    "ACB"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5726abf604bb68f1",
+   "title": "BankUnited, Inc. Announces Quarterly Dividend",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTMwUHhxeVBRd1JtVTZHd3ZiUVRmUElySGZwYkk1ZWFKT0RQaFNZbUttbUk2VDlydjFvME1lZnRjai1WbjVMNEFOR3dSUzB2eVZoZEg3MkR4bjltM3BjdVFkUzQ2WDZrQW1CRnJZdkFiMy1QRVpsaTZWaFdnTzVWSWRVS2R6RVJxTEY3cmxsU1Q2TnRjZjdTLTJHclZuSnJfVU5jTDdR?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "BKU"
+   ],
+   "title_tickers": [
+    "BKU"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "61cc62d93fe4fd34",
+   "title": "Boqii Announces Fiscal 2027 First Half Unaudited Financial Results",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdW11WHU1WDZWVFRWTGVuY3lzakktZjZndWdUdUQ5d1Q3UFNaTmlOQW5kUEdrbUtSdVFSSjdMblJzYkFsYkQwMHlnYm1idGphNjlHSF9rRExUS0wwUDJraVJlb1B6Y2E0SFVJUkU0UUtGRUI1RUVPQUw4ODZ4QzhhYlk4eTgtYTk1WHo4cTNGNGg1QUJTXzBwUw?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "BQ"
+   ],
+   "title_tickers": [
+    "BQ"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "f466c80586a1037f",
    "title": "Petrobras, EDF Power Solutions to develop $212 million wind farm in Brazil",
    "summary": "",
@@ -1061,21 +1346,50 @@
    "updated_article": false
   },
   {
-   "id": "5a04e8f6543b5c62",
-   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-   "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T21:27:38Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
+   "id": "65579f1e3c10c450",
+   "title": "BRC Group Holdings, Inc. Announces Launch of Exchange Offers for its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ) – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1pmNHNGVzBONGdXTjNjbkJPYV94OWk2cnRfNHhiMFFHSEl5X2oxNG9hSko0Y0s1YjVwOFJVdjl3TmIyVjlpQWE2OTE4RDN5eUZVMnpaR2N2QlYwV0RUVlVJM2RXekJXMDd5Z29CS1QxWkozbzhqcWFiUTlEaU9WckI0UXVyLURMd2VqYTl5RjBnaVRxVzFfRg?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:28:00Z",
+   "tickers": [
+    "NDAQ",
+    "RILY",
+    "RILYT",
+    "RILYZ"
    ],
-   "score": 5,
-   "link_is_redirect": false,
+   "title_tickers": [
+    "NDAQ",
+    "RILY",
+    "RILYT",
+    "RILYZ"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cebd40508255e237",
+   "title": "WhiteFiber Files $500 Million Shelf, Repositions Cloud Services Strategy",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMExqRko5eWxoSHZqVzE2UV82RHJjU2pvdUMtT1FiUXlnalIwam0yakhLRVZIcG9EWWxBVUlEQU9LRlVVYVBaQThSQTZwMmVqMkJwTlJ5WmtPaDNnSGFkTzVTWUgtMVJtRjQtLXN1Sml0d1lXU3RncFhPSlhRUllaTFFydGNocWpUbk5GbnFvbjVsMUNjUW93MVZkS0NmOHBGMjA5a0xLXzYzd1BzTHVXRG0xaUpSWTNZNlhUTjlpTENFak1mNWUxUkRfSTI?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T21:27:22Z",
+   "tickers": [
+    "MSTR",
+    "WYFI"
+   ],
+   "title_tickers": [
+    "MSTR",
+    "WYFI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1219,6 +1533,46 @@
    ],
    "score": 7,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2ad298e79587de6f",
+   "title": "Behind Nike’s Kevin Durant divorce lies a lucrative new reality for youth basketball - The Athletic",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0VHbHJiTi1JLUlXcHhMVmNoSDNnbXRfNjJrUWVMc29TTkZVM1ZQRm1iNUp1S2xVU0ZmRVk5Qzdrc0g3aUc3U01xcFlDWlZvTVF0bnVhQXFXRzNVUVhfS3JKNTZ0UTFZckRwTnpKRnZmRkF0TlFIcGxwSmVIcElrMmpIWE1FRDJwVTcxMWRQOGUzQVpONG5vR25Nd0hSa1pEYWVDRC0tVGYtZHM?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:21:43Z",
+   "tickers": [
+    "NKE"
+   ],
+   "title_tickers": [
+    "NKE"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5e9cd7c1dfb30575",
+   "title": "Resources Connection to Sell Countsy for $74 Million to Venning Advisors Group",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdk05dmRWTzJ6VnJ5VVBPcnBmY2g4OUJZNnpPRDdlWmpVcWcxT2lXZVlfSzlCMEZVaUllNHQ5YkZOZnF0SHptaVNKaWdLS3dkc0NadGlvV2kzcVg2UDh1NkE3Wk1wODNzRjFUTENmemUxX0JMM2xISXJwX0dncmZTVFRPcU9OWFFjc21VN0NPTlliOEUwbHozbzQtcEEzeGtTSzQ2WEpGZEVUWFplc0Q3bHA2S0g2QlB5MWFlQUxTQTVtaWF4NEl2Y0w0QTBoSjNYTjNhaHdR?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T21:21:40Z",
+   "tickers": [
+    "RGP"
+   ],
+   "title_tickers": [
+    "RGP"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1369,6 +1723,26 @@
    "updated_article": false
   },
   {
+   "id": "8689213405aad6de",
+   "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:18:44Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "title_tickers": [
+    "PPLI"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e8052e952dab5dc3",
    "title": "Roblox agrees to pay $75 million in Texas child safety lawsuit",
    "summary": "",
@@ -1405,6 +1779,28 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "39c5cc677aa452fc",
+   "title": "CNS Pharmaceuticals to Acquire FoldLogic Bio Programs for $1 Million, Equity and Milestones",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ1Y1LVdLeVdHQzRXUGRrRnNaNnlNamprbFdEMGlPNW4tSVRTTVkyeGtqVkpRTVlMYm1JYl96d3pib2NPYjlGU2cxNElaaVhTX2Jmd09nV1RkZ05WRVU2QTkxUE5XMmF6cnR4MlExMGcyRjFOSXVXZE81YXFjcUt1SjZSenY4T2wzQzQxVmFvbWctX1VVN04tMmRrbTB0WXY1NjhWMXJZclVZZ210SFljOWxtUm9tOElJM2xZVW5Sbk1OZ1VaRy1pWXVZMk4wMlE3R2gtczhqaHRzU19UNkZCVjNJMTJxUQ?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T21:16:34Z",
+   "tickers": [
+    "CNSP"
+   ],
+   "title_tickers": [
+    "CNSP"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2338,7 +2734,7 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
    "source": "Reuters",
    "tier": 1,
-   "published_utc": "2026-12-23T21:02:36Z",
+   "published_utc": "2026-12-23T21:02:55Z",
    "tickers": [
     "NVDA"
    ],
@@ -3008,25 +3404,6 @@
    "updated_article": false
   },
   {
-   "id": "23005f21e42cf519",
-   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T20:36:29Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal",
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "32c6b366eafda42d",
    "title": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit – Hagens Berman",
    "summary": "Investors who lost money in INTC after its stock plunged due to allegedly misleading financial statements are urged to contact Hagens Berman.",
@@ -3323,6 +3700,50 @@
    "updated_article": false
   },
   {
+   "id": "631ee1c414623db6",
+   "title": "Disc Medicine Announces Resubmission of New Drug Application to FDA for Bitopertin in Erythropoietic Protoporphyria and X-Linked Protoporphyria – Company Announcement - FT.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0JDWUU5Qnl6X1VOTXdOVEpySE1iTUNteXVhOXJVT3N2SmQyOXpHUXZvUktZT0s1eHFMVW9FQVROc0swY1laaVFSRjQwdUZkTG03ZnplNEhHd3FTTi1mTmlmZEhuQVFSc3JUUWVFT3VpRVZ6TmFjdmtwOVF1dlpKeDRXMmFmSFBPR2VybGw3OFBOczM5eG5n?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T20:30:00Z",
+   "tickers": [
+    "IRON"
+   ],
+   "title_tickers": [
+    "IRON"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a2ea2dea4ea2f0b7",
+   "title": "MIRA Pharmaceuticals Announces Reverse Stock Split",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUI4MTZubXRGQ1J4NjZnTGh1NER1OVhjZEx1cGxjcHVCQkdxVjV6ejUtSnJDRERNdk9KQW1JMUExenhrR3dmaGYtcjNlZV8zX0dlRDBlckVVWVdLTFRsemd5VEkySk56YXRiV2RTdWljZnhib1E2UHVmRDhSR05iMGotUmZ5UDk5b3NCUGMzNWtxVkxNVXhF?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T20:30:00Z",
+   "tickers": [
+    "MIRA"
+   ],
+   "title_tickers": [
+    "MIRA"
+   ],
+   "cats": [
+    "financing"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "919e9c07fc1d5e4a",
    "title": "Peru Faces Deadly Landslides, Power Strains as El Niño Worsens",
    "summary": "Peru is bracing for the worst of an unusually strong El Niño weather event, with more than 70 deaths already recorded from two landslides over the past week and a power grid under growing strain from people seeking relief from extreme heat.",
@@ -3400,6 +3821,25 @@
    ],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2400091efd7805d7",
+   "title": "Asian Energy absorbs Oilmax, picks up 55.53% of Anirit Ventures",
+   "summary": "# Asian Energy absorbs Oilmax, picks up 55.53% of Anirit Ventures ![](https://sg-imgs.dealroom.co/ca73f5e80cb2b88219c1433344bb54a4.jpeg?auto=compress&cs=origin) **What's the deal?** Asian Energy Services has acquired a 55.53% stake in Anirit Ventures, making it a subsidiary from December 21, 2026. The stake — 99,95,400 shares previously held by [Oilmax Energy](https://dealroom.co/companies/oilmax-energy/) — vested in Asian Energy when Oilmax merged into it. **Why now?** The acquisition is a structural consequence of Oilmax Energy's merger by absorption into Asian Energy Services, which took effect on December 21, 2026. The scheme was sanctioned by the National Company Law Tribunal on September 29, 2026, and followed a no-objection from the Ministry of Petroleum and Natural Gas on December ",
+   "link": "https://dealroom.co/news/184556-asian-energy-absorbs-oilmax-picks-up-55-53-of-anirit-ventures",
+   "source": "dealroom.co",
+   "tier": null,
+   "published_utc": "2026-12-23T20:23:28Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -4228,6 +4668,24 @@
    "updated_article": false
   },
   {
+   "id": "6b4704f6d59405da",
+   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-23T19:46:55Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1785365af37ae953",
    "title": "India court sets aside order for Franklin Templeton to refund 5 billion rupees to investors",
    "summary": "",
@@ -4496,24 +4954,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6b4704f6d59405da",
-   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:34:48Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -5513,8 +5953,8 @@
   },
   {
    "id": "a053e0ca177b5c55",
-   "title": "SpaceX Offers More Detail on Why It Slowed Starlink in Ukraine",
-   "summary": "SpaceX offered fresh details about its decision in October to throttle the speed of its Starlink communication service in Ukraine, an episode that sparked a backlash among Democratic lawmakers who will soon control powerful congressional committees on Capitol Hill.",
+   "title": "SpaceX Acknowledges Throttling Starlink Over Ukrainian Drone Use",
+   "summary": "SpaceX acknowledged for the first time it throttled the speed of its Starlink communication service in Ukraine earlier this year, an episode that drew criticism that Elon Musk’s company was impeding the country’s ability to fight back against Russian attacks.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
    "source": "BBG",
    "tier": 1,
@@ -6657,26 +7097,6 @@
    "updated_article": false
   },
   {
-   "id": "2ad298e79587de6f",
-   "title": "Behind Nike’s Kevin Durant divorce lies a lucrative new reality for youth basketball - The Athletic",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0VHbHJiTi1JLUlXcHhMVmNoSDNnbXRfNjJrUWVMc29TTkZVM1ZQRm1iNUp1S2xVU0ZmRVk5Qzdrc0g3aUc3U01xcFlDWlZvTVF0bnVhQXFXRzNVUVhfS3JKNTZ0UTFZckRwTnpKRnZmRkF0TlFIcGxwSmVIcElrMmpIWE1FRDJwVTcxMWRQOGUzQVpONG5vR25Nd0hSa1pEYWVDRC0tVGYtZHM?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T18:09:24Z",
-   "tickers": [
-    "NKE"
-   ],
-   "title_tickers": [
-    "NKE"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "66ce24d95eca509c",
    "title": "股市必读：英搏尔新发布《关于回购公司股份比例达到3%的进展公告》",
    "summary": "",
@@ -7475,7 +7895,7 @@
   },
   {
    "id": "e1eeef3f5e0c8972",
-   "title": "英特尔在中国拥有$220亿的市场机会。它能否将 英伟达 的挫折转化为胜利？",
+   "title": "英特尔 在中国拥有$220亿的市场机会。它能否将英伟达的挫折转化为胜利？",
    "summary": "",
    "link": "https://news.futunn.com/post/1008172708?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10584,26 +11004,6 @@
    ],
    "score": 5,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "全新 蔚来 ET5T升级盘点：车身动力底盘均有变化",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612240025269770af81&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T16:21:14Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": -1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16083,635 +16483,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "e7aa1f6a48158aaf",
-   "title": "CFD Platform OEXN to Offer Global Market Perpetuals Through Ostium's Gateway",
-   "summary": "OEXN, which processes approximately US$2 billion in daily trading volume, is working with Ostium to expand access to global market perpetuals OEXN, which processes approximately US$2 billion in daily trading volume, is working with Ostium to expand access to global market perpetuals",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426772/0/en/cfd-platform-oexn-to-offer-global-market-perpetuals-through-ostium-s-gateway.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "EXE"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "62824d45a0da6db3",
-   "title": "Best Buds CBD Store Launches SMAK’D Blue Lotus Gummies in Six Flavors",
-   "summary": "Fort Lauderdale retailer Best Buds CBD Store has launched SMAK'D Blue Lotus Gummies in six flavours for adults 21+, with batch-matched lab reports.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426773/0/en/best-buds-cbd-store-launches-smak-d-blue-lotus-gummies-in-six-flavors.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "LOT"
-   ],
-   "title_tickers": [
-    "LOT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "20c29866f226f120",
-   "title": "Progress Software Recognized as a Challenger in the 2026 Gartner® Magic Quadrant™ for Digital Experience Platforms",
-   "summary": "Company positioned in the Challengers Quadrant as it continues to expand AI-powered digital experience capabilities",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426774/0/en/progress-software-recognized-as-a-challenger-in-the-2026-gartner-magic-quadrant-for-digital-experience-platforms.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "EXE",
-    "IT"
-   ],
-   "title_tickers": [
-    "IT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e4f1bd2c0b18c270",
-   "title": "Fatburger & Buffalo’s Express Brings Iconic Burgers and Wings to Great Wolf Lodge Southern California",
-   "summary": "New Opening Marks the Fifth for Co-Branded Pairing at Leading Indoor Water Park Resort",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426778/0/en/fatburger-buffalo-s-express-brings-iconic-burgers-and-wings-to-great-wolf-lodge-southern-california.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a202bfd3acbd4003",
-   "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-   "summary": "Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed. SANTA CLARA, Calif., Dec. 23, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to...",
-   "link": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "GLAI",
-    "NDAQ",
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9f0f4147ff04fdd9",
-   "title": "Higgsfield Launches Kling 4.5 Preview, Kuaishou's New AI Video Model",
-   "summary": "Kling 4.5 Preview turns one prompt into a multi-shot AI video of up to 45 seconds with native sound, and adds a 480p Draft Mode to test ideas before the 1080p render SAN FRANCISCO, Dec. 23, 2026 /PRNewswire/ -- Higgsfield, the world's leading AI platform for creative and video production,...",
-   "link": "https://www.prnewswire.com/news-releases/higgsfield-launches-kling-4-5-preview-kuaishous-new-ai-video-model-302974059.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "CREAF",
-    "SOGP"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8c9ecc87c020f885",
-   "title": "Plush Toy Manufacturer Yortoob Integrates Product Design, Prototyping and Mass Production for Custom Plush Development",
-   "summary": "The Yangzhou factory says keeping design, sampling and production in one place shortens the road from artwork to finished product for brands, retailers and cross-border sellers. YANGZHOU, China, Dec. 23, 2026 /PRNewswire/ -- Yortoob, the brand of Yangzhou Home Ka Crafts Co., Ltd., said it...",
-   "link": "https://www.prnewswire.com/news-releases/plush-toy-manufacturer-yortoob-integrates-product-design-prototyping-and-mass-production-for-custom-plush-development-302974292.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "DSGN"
-   ],
-   "title_tickers": [
-    "DSGN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "13c4362906b5297b",
-   "title": "CPKC to report fourth-quarter and full-year 2026 earnings results on January 27",
-   "summary": "CALGARY, AB, Dec. 23, 2026 /PRNewswire/ -- Canadian Pacific Kansas City (TSX: CP) (NYSE: CP) (CPKC) said today it will release its fourth-quarter and full-year 2026 financial and operating results after the markets close on Jan. 27, 2027. CPKC will discuss its results with the financial...",
-   "link": "https://www.prnewswire.com/news-releases/cpkc-to-report-fourth-quarter-and-full-year-2026-earnings-results-on-january-27-302973925.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "CP"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c450dcbe6b85799b",
-   "title": "Employment Law Attorneys, at Blumenthal Nordrehaug Bhowmik De Blouw LLP, Filed a Lawsuit Against State Farm Fire and Casualty Company, for Alleged Failure to Provide Required Meal Periods and Rest Periods",
-   "summary": "State Farm Fire and Casualty Company, a property and casualty insurance policy provider, allegedly failed to provide employees with accurate wages due to missed meals and break breaks. This allegedly resulted in violations of various California Labor Codes. **THIS IS AN ATTORNEY...",
-   "link": "https://www.prnewswire.com/news-releases/employment-law-attorneys-at-blumenthal-nordrehaug-bhowmik-de-blouw-llp-filed-a-lawsuit-against-state-farm-fire-and-casualty-company-for-alleged-failure-to-provide-required-meal-periods-and-rest-periods-302970575.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2f508f23e27ea5e0",
-   "title": "DDC Enterprise Limited Approves a Tender Offer at an Approximately 84% Premium to the Market Price and Will Reopen Its Share Repurchase Program After the Tender Offer | DDC Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/DDC/ddc-enterprise-limited-approves-a-tender-offer-at-an-approximately-8mc6g3uuum27.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "DDC"
-   ],
-   "title_tickers": [
-    "DDC"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "020e42dd5bd727b5",
-   "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders | PANW Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/PANW/palo-alto-networks-to-acquire-terra-security-bringing-agentic-i3msbhns617c.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bbc16f83219a7298",
-   "title": "ClearOne and Vivani Medical Announce Issuance of Cortical Stimulator Patent to Vivani Subsidiary Cortigent",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbGdlT3g1X2FQUGJUeHdDNEM4ZnF4VVFhYXhHeDN5elVIUkZnNGpQeWRYbnlWLUd2TldpaEFIOGtOaXBpQ3pCOUs5QVBhZ1lLTkRlSVJUUk1ZQVUzYmdLQWE3M1lzWExlT0N3RmhjTlpXMFhZMHNtMFNISlVLalo1dkN0WTBwYmI1aVVVNHFENHp6MWdqaE1jSERUcmI5bXZ1TmUzc0NXVk4zS2M2WlhuWTRKQi0tRjlzNEFoRnZBWmhXLWFTSEFsanM4NEFWdlVLZjJkeWRsX0c4cVBoUlpOS3RVb1RZTU9TLXc0TGl4QXUtcTJQUXc?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "CLRO",
-    "VANI"
-   ],
-   "title_tickers": [
-    "CLRO",
-    "VANI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d1d9c9ae55e04eb2",
-   "title": "Apiject Announces FDA Approval Advancing its Plan for Broader Use of Blow-Fill-Seal in Drug Packaging and Delivery",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdVQxVng0WkJaNE5jRXZ6UDczbWxqQ05CcVZHVThUWkNSazV6RDhUMEZnUUpyeHlZa244SU1yc1k4NU1feXFaWU5GUTZWcjRqMUd5eVJ5YU0yYkxoQURXT0d3RGc2WGR6Y21vWXZpSmphTGZwck5ieFFxay1xVHdEanB6WnZ6RzlQUDFZTHhERlZKUEpUdGxjbWFoRXpSb19hR0JlTGdPWkQ3anVWVF9QQ25hQUE0T05uMnBqUEFxZ2ZObVF3VnBrYnhURW9NN2pyUlBMM2FJN1hVZC1Kc1ZzaWNiZmxaZHZyNk5CYlRzcjlTeWNaVzNxbkZhUDJBN00?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "109c171f5b37ae1e",
-   "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeUNySzNlOGVudHJvU0hhLU0ybTE2ZUNoZk1mam5CN2ZQRm9sNjNWMGFUWDRMdklheFJ0RldnUnRfVm8tY2wtTDZTcnZHN0hhWEVVU1RSd0lid2ZDY3FPaEVkNmxPS3JIbTdpOGl0Z0s5YVRjdndnazVLZ1BPRjR1OF9GM3c0Zzg4WFhwYTVLWWE2RVJfbDlxZThoTjhRNmdoOXBTNGpkTEtNbGxRRmVwX1RMM1dzYzNDQWNZdEVIaUlWVDJtd2NtcnplUVRqOUJZU1ptM1RsN0J1Q0FrSEltaHlFRQ?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f935d6a08b765a36",
-   "title": "Cloudflare Publishes Sixth Annual Impact Report – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0swLVZ1WW9nazlmcVd2WEVrZ2R5RlN5ZlNfT205dTEzR1JiSU96bnpoUG9pWVQ4UVZMTWJ4dTktTlB6dFpsbklkTE9mLWRCbk9iRENXal8tOXF2TUZmM1UyMHM0M2VhYmVrY1NkbHNPaU1OTDlDM3JvWVE4LW9NblZiTjRPNmdTU3BrZ0VFMmxKQzYwM091TjExLU9teTRUeXVjU2lR?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "NET"
-   ],
-   "title_tickers": [
-    "NET"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "43988881c2405167",
-   "title": "ClearOne and Vivani Medical Announce Issuance of Cortical Stimulator Patent to Vivani Subsidiary Cortigent",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejVzRFRPeVZuOWMzaXlkbzhQc0ZJSjVFcThPVVFoWWpRcVVlTU0xc3hTSGNNMzdlNkhZcDh0MnE4bmdNYy1ES2h0YnJpeVdlTlpPeW5PQWFpNjRiVFBVWmRyLXNJRHh5MjV6ZFkzUXJSdE5UWl9CRmYwRjZQZWdZTU1VUXk3NjZIeTYtaHpnUzU0QlhvLWt2U215LXNzSTJOOV8wQlpB?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "CLRO",
-    "VANI"
-   ],
-   "title_tickers": [
-    "CLRO",
-    "VANI"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b51bb5d50e11441f",
-   "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWlBOTEwaDNxbW5PZ2hUN3d2LW5DLVZNUndhNVJqd2oyQWxOWU9ZWFBwckpOZlJ3WlRNT0JpTmlGQXBGVjItdzQ4bUYyeGFTeTRVVDUxeGl1V0VaUktRb2VqU3pxZWJOeEVyU1loT3BnalZwU2lQYTBNYllnRTkteEd5STEwd1VtNmViOHJINzFtNXllYnpZVw?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 8,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "acd03200cdd48a3e",
-   "title": "Boxlight Symphony 1.6 Helps Districts Reach Every School at Once and Gives Time Back to School Staff",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGt1MjNEdHc0VWJETXZsOEE0N3dKNXk4c09hZ25oVDV6TllueFdkM1VSd2xrek1OVHF6eXk4UzBkOHhKR2hQSGIxYWs4WHY3bDJPcThrVy14RXQwX3ZDa0RFdGVYZ3BCeTF4dGZWSmlOdlZSZFhyMldmeW1UbGlFUEVRbW5VcFR2bkdheXUxT3cxOTRjbUFoeEZDczFsd0RoaWdCRm5n?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "BOXL"
-   ],
-   "title_tickers": [
-    "BOXL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eb4d4dd83f5c9375",
-   "title": "Press Release: Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008157550?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T14:00:00Z",
-   "tickers": [
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d50249850d1445ba",
-   "title": "Print Banners NYC Delivers Exceptional Displays at EPIC Wealth Summit",
-   "summary": "NEW YORK, Dec. 23, 2026 /PRNewswire/ -- Print Banners NYC was chosen as the official printing sponsor for the EPIC Wealth Summit. The event aims to help investors discover and buy small, growing businesses. The partnership was the outcome of the trust the New York-based company has earned...",
-   "link": "https://www.prnewswire.com/news-releases/print-banners-nyc-delivers-exceptional-displays-at-epic-wealth-summit-302973724.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T13:58:00Z",
-   "tickers": [
-    "SMMT"
-   ],
-   "title_tickers": [
-    "SMMT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T17:01:35.006854Z",
-   "id": "e13571848847037a",
-   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:35.016064Z",
-   "id": "3357933f5f717126",
-   "title": "Premier League U.S. viewers up by almost a fifth, growth driven by young adults and females",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:35.213409Z",
-   "id": "b732713acbc0354e",
-   "title": "Fortytwo launches Laser Blue model, reports GPU optimization gains over Google and Anthropic",
-   "source": "digestai.news",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-23T17:06:25.548710Z",
-   "id": "4e28089cef09a60d",
-   "title": "Russia Hits Ukraine With Massive Strike Ahead of Trump-Brokered Truce",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:25.562863Z",
-   "id": "7b26ade9cf55d0bd",
-   "title": "US plans for possible Cuba strikes - NYT.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:25.575543Z",
-   "id": "20e47b1cbc9c9660",
-   "title": "UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:25.578981Z",
-   "id": "6b57d58be9dbd61f",
-   "title": "Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:26.716360Z",
-   "id": "0959f2e83c204dd0",
-   "title": "AI Visibility for Pool Cleaning Companies Reaches Double Digits for Six of 87 Ranked Companies",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:26.716375Z",
-   "id": "e44a1ff64a2538c6",
-   "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Tenax Therapeutics, Inc. (NASDAQ: TENX) — Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:26.945532Z",
-   "id": "69360cb8920fac50",
-   "title": "For the Third Time: Bank Hapoalim Distributes Its Own Shares to Hundreds of Thousands of Customers",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:26.959891Z",
-   "id": "5ea34835e1b21be0",
-   "title": "In HelloNation, Insurance Expert Chris Semans Shares Life Insurance Planning Strategies",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.064340Z",
-   "id": "ab20b0ad72944fbe",
-   "title": "Alps Dx Awarded Virginia Catalyst Grant to Advance Automation in Oral Fluid Testing",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.173597Z",
-   "id": "aaf1fb9cf44199db",
-   "title": "Club Studio® Brings a New Wave of Fitness to South Austin",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.226507Z",
-   "id": "8918e09b42f5eb29",
-   "title": "Impauer Technologies Expands PauerOne With Global Fiat On-Ramp Capabilities, Supporting Access to Digital Assets Across 180+ Countries | IMPTF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.297450Z",
-   "id": "f99d9ebf9bc5267c",
-   "title": "Arch Insurance North America Appoints D. Matthew Olsen Head of Surety | ACGL Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.312197Z",
-   "id": "9ece2e260c0cf398",
-   "title": "NexMetals Closes Upsized C$19 Million Marketed Private Placement | NEXM Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.576010Z",
-   "id": "e0472c6689e4f782",
-   "title": "China expels ex-Chongqing mayor, cites corruption, 'political' books",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.639395Z",
-   "id": "29514e4df5637917",
-   "title": "Pew Welcomes Short-Term Funding to Fix U.S. National Parks and Public Lands, but Says More Is Needed",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.646612Z",
-   "id": "e4174e355319d8e5",
-   "title": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.649304Z",
-   "id": "1ce46cef2c442f4e",
-   "title": "HVAC Expert Jimmy Hunter Shows How to Adjust Winter Indoor Humidity as Temperatures Drop",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:06:27.689093Z",
-   "id": "93fc2fa0f1caa855",
-   "title": "Airo Lam Ltd (AIRO.M3) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T17:06:27.696161Z",
    "id": "be85b4d8028b411f",
@@ -24705,6 +24479,223 @@
     "META",
     "MIST",
     "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-23T21:51:28.680448Z",
+   "id": "2ed2263a13a9bc66",
+   "title": "Deadline Alert: Montauk Renewables, Inc. Investors Have Until January 25, 2027 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.491928Z",
+   "id": "655ab4169cacb44b",
+   "title": "Early Warning News Release for Land Grand International Holding Limited | SGQRF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.663987Z",
+   "id": "00eb63c93787e347",
+   "title": "Yext Appoints Dan Garcia as Chief Information Security Officer | YEXT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.666410Z",
+   "id": "29caac8004f5f7f8",
+   "title": "Vivoryon Therapeutics N.V. Extraordinary General Meeting Being Held on February 4, 2027 | VVY Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.666438Z",
+   "id": "fcb55e22d2ee00fc",
+   "title": "Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027 | BAH Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.782723Z",
+   "id": "506c711b7b283f31",
+   "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.835046Z",
+   "id": "28e39c9aa9d133b0",
+   "title": "Hardware Technology & Innovation Breaking News and Press Releases",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.849317Z",
+   "id": "5596eb047c150850",
+   "title": "SharkNinja, Inc. Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into SharkNinja, Inc. (SN)",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.858832Z",
+   "id": "536154b73100da89",
+   "title": "Direxion Announces Reverse Split of SKHL & CONX",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.920290Z",
+   "id": "306e49da6a3a5a83",
+   "title": "CACI Extends Receivables Financing Through December 2027 and Raises Discretionary Amounts to $200 Million",
+   "source": "TradingView",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:29.967331Z",
+   "id": "4a0ff262cb4b5819",
+   "title": "Reports: Raiders, QB Aidan O'Connell agree to extension",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.014926Z",
+   "id": "f8aae1084a567b5b",
+   "title": "21shares Announces Closure and Liquidation of Six U.S. ETFs",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.033849Z",
+   "id": "c6a12b22e1a1d13c",
+   "title": "Aurora Shareholders Approve Arrangement with Organigram; Election Deadline Set for December 30, 2026",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.034950Z",
+   "id": "6f3d0661d0096e4c",
+   "title": "Simmons First National Corporation Announces Fourth Quarter 2026 Earnings Release Date and Conference Call",
+   "source": "Financial Times",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.036282Z",
+   "id": "dcc33ef21ef1da4a",
+   "title": "Cadiz Inc. Declares Quarterly Dividend for Q4 2026 on Series A Cumulative Perpetual Preferred Stock",
+   "source": "Financial Times",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.072216Z",
+   "id": "956bc976bc1d376f",
+   "title": "AI financing power shifts from borrower to lender",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.092149Z",
+   "id": "a6e0ff7ace7caa04",
+   "title": "What could go wrong as the Eagles rebuild their offensive line? Ask the Texans",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.094047Z",
+   "id": "0591eeb239fdf09a",
+   "title": "SpaceX Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:51:30.276148Z",
+   "id": "1066283073d0ad43",
+   "title": "Viridian Metals Closes $1.5 Million Flow-Through Financing to Accelerate Sedna Copper Project | VIRMF Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "VIRMF"
+   ]
+  },
+  {
+   "utc": "2026-12-23T21:51:30.306306Z",
+   "id": "5e9cd7c1dfb30575",
+   "title": "Resources Connection to Sell Countsy for $74 Million to Venning Advisors Group",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "RGP"
+   ]
+  },
+  {
+   "utc": "2026-12-23T21:51:30.308028Z",
+   "id": "cebd40508255e237",
+   "title": "WhiteFiber Files $500 Million Shelf, Repositions Cloud Services Strategy",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "MSTR",
+    "WYFI"
    ]
   }
  ]
