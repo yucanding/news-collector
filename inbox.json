@@ -1,16 +1,384 @@
 {
- "updated_utc": "2026-12-23T10:51:39.104629Z",
+ "updated_utc": "2026-12-23T11:01:27.513663Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1751,
-  "new": 23,
-  "candidates": 172,
-  "judged": 11,
-  "pushed": 0
+  "fetched": 1702,
+  "new": 27,
+  "candidates": 185,
+  "judged": 9,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "92c2308382a374f4",
+   "title": "General Catalyst held talks with Qataris on investment, Doha office",
+   "summary": "Qatar Investment Authority would invest in the Airbnb and Anthropic backer, although the contours of any deal are unclear.",
+   "link": "https://www.semafor.com/article/12/22/2026/general-catalyst-held-talks-with-qataris-on-investment-doha-office",
+   "source": "Semafor",
+   "tier": 2,
+   "published_utc": "2026-12-23T11:00:05Z",
+   "tickers": [
+    "ABNB",
+    "ANT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4b1f99add94c352c",
+   "title": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population",
+   "summary": "Numerical differences were observed in the bulbar-onset subgroup with additional analyses planned following completion of the open-label extension and findings examined from the overall survival follow-up Numerical differences were observed in the bulbar-onset subgroup with additional analyses planned following completion of the open-label extension and findings examined from the overall survival follow-up",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426619/7767/en/medicinova-announces-topline-results-from-the-combat-als-phase-2b-3-clinical-trial-of-mn-166-ibudilast-in-amyotrophic-lateral-sclerosis-primary-endpoint-not-met-in-the-overall-stud.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "MNOV"
+   ],
+   "title_tickers": [
+    "MNOV"
+   ],
+   "cats": [
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4b66b418f7de4c3d",
+   "title": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy",
+   "summary": "DALLAS, Dec. 23, 2026 /PRNewswire/ -- Solidion Technology, Inc. (NASDAQ: STI) (\"Solidion Technology\" or \"the Company\"), an advanced battery technology solutions provider, today announced that it has completed its previously announced all-cash acquisition of Expion Energy's (NASDAQ: ENGY)...",
+   "link": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energys-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy-302974052.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "ENGY",
+    "LTUM",
+    "MSTR",
+    "NDAQ",
+    "STI",
+    "XPON"
+   ],
+   "title_tickers": [
+    "ENGY",
+    "LTUM",
+    "MSTR",
+    "NDAQ",
+    "STI",
+    "XPON"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "66a6dc6440d7104e",
+   "title": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy | STI Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/STI/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-7clc7g8l2mdi.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "ENGY",
+    "LTUM",
+    "MSTR",
+    "NDAQ",
+    "STI",
+    "XPON"
+   ],
+   "title_tickers": [
+    "ENGY",
+    "LTUM",
+    "MSTR",
+    "NDAQ",
+    "STI",
+    "XPON"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "df9505fa443d1560",
+   "title": "Emera, ATCO and Canadian Utilities Announce Filing of Joint Management Information Circular and Receipt of Interim Order | EMA Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/EMA/emera-atco-and-canadian-utilities-announce-filing-of-joint-kzch1d9g548x.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "EMA",
+    "JYNT"
+   ],
+   "title_tickers": [
+    "EMA",
+    "JYNT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d77e8c952930d122",
+   "title": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population | MNOV Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/MNOV/medici-nova-announces-topline-results-from-the-combat-als-phase-2b-3-fe9fsv01z967.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "MNOV"
+   ],
+   "title_tickers": [
+    "MNOV"
+   ],
+   "cats": [
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "62a1308fd9a075f7",
+   "title": "ROBO.AI'S ALIF COMPOSITES SECURES FIRST INTERNATIONAL ORDER: MULTI-MILLION-DOLLAR CONTRACT WITH RENOWNED EUROPEAN AUTOMOTIVE MANUFACTURER",
+   "summary": "Landmark agreement marks the Company's first international industrial contract and opens Alif Composites' 2027 order book, with deliveries expected to commence in Q1 2027, positioning Robo.ai for further expansion into the global manufacturing industry. DUBAI, UAE, Dec. 23, 2026...",
+   "link": "https://www.prnewswire.com/news-releases/roboais-alif-composites-secures-first-international-order-multi-million-dollar-contract-with-renowned-european-automotive-manufacturer-302974305.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T10:59:00Z",
+   "tickers": [
+    "AIIO"
+   ],
+   "title_tickers": [
+    "AIIO"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5f9b91027f4565ef",
+   "title": "ROBO.AI'S ALIF COMPOSITES SECURES FIRST INTERNATIONAL ORDER: MULTI-MILLION-DOLLAR CONTRACT WITH RENOWNED EUROPEAN AUTOMOTIVE MANUFACTURER | AIIO Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/AIIO/robo-ai-s-alif-composites-secures-first-international-order-multi-32vg13bp2jvu.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-23T10:59:00Z",
+   "tickers": [
+    "AIIO"
+   ],
+   "title_tickers": [
+    "AIIO"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c59661533ab130e6",
+   "title": "五谷磨房(01837.HK)12月23日耗资109.24万港元回购86.4万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008141337?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:56:26Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8111390b94b2822d",
+   "title": "JF ANNOUNCES UNAUDITED FINANCIAL RESULTS FOR THE FIRST HALF OF 2026",
+   "summary": "HONG KONG, Dec. 23, 2026 /PRNewswire/ -- J and Friends Holdings Limited (Nasdaq: JF) (\"JF\" or the \"Company\"), a Nasdaq-listed technology company providing merchant digitalization and commerce-enablement solutions to small and medium-sized enterprises (\"SMEs\"), today announced its...",
+   "link": "https://www.prnewswire.com/news-releases/jf-announces-unaudited-financial-results-for-the-first-half-of-2026-302974209.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T10:55:00Z",
+   "tickers": [
+    "JF",
+    "NDAQ"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "198da46bf83f8d94",
+   "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGQ2azc2c3dOa1ZjTl9PeVVzT2dPajBERkpOcVFNNFhWWWwwS1VXLVlwQlQweHFGZk9kSWJYdk1YOGRsR3Vma3BRVnVmMzNBUkY1aDhLUUl0UWJfdE1scDVfTWtLTWdITFF0dDc2dVFMQUdXaFRpS0c4aFRtbm5qckI4djVSOU5ObDlScS1wRUdBZXc?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:54:42Z",
+   "tickers": [
+    "FIGP"
+   ],
+   "title_tickers": [
+    "FIGP"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "72cddea0a6f06aa8",
+   "title": "民银资本(01141.HK)12月23日耗资35.1万港元回购70万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008141262?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:54:38Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "386eb42832f5eba6",
+   "title": "胜宏科技(02476)12月23日斥资约1499.8万元回购13.14万股A股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008141339?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:54:10Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0f5c2e850d8fcabb",
+   "title": "华沿机器人(01021)12月23日斥资约798.12万港元回购143.26万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008141265?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:53:55Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6e67736659c618d4",
+   "title": "波音公司获台湾长荣航空16架787-9客机订单",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008141239?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:53:48Z",
+   "tickers": [
+    "BA"
+   ],
+   "title_tickers": [
+    "BA"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2b5f1e6dd730e263",
+   "title": "胜宏科技(02476.HK)12月23日耗资1499.8万元回购13.14万股A股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008141244?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:53:44Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5cb1fa0d1ae7ba9e",
+   "title": "Disney Price Target Raised to $160.00/Share From $135.00 by Needham",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008141215?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:53:00Z",
+   "tickers": [
+    "DIS",
+    "TGT"
+   ],
+   "title_tickers": [
+    "DIS",
+    "TGT"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "96a4f1da2f326816",
    "title": "OpenAI 与 Anthropic 公开披露 AI 异常行为",
@@ -27,6 +395,66 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f601f864d2f53f77",
+   "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
+   "summary": "Plus, Wall Street is cashing in like never before on an Asian stock boom, and our travel columnist shares how she leveled up her loyalty status in two quick Vegas trips.",
+   "link": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:50:00Z",
+   "tickers": [
+    "CRCW"
+   ],
+   "title_tickers": [
+    "CRCW"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "554d38482a935e38",
+   "title": "PODCAST: Red Cross HQ, Anthropic's AI agents, UN caretaker and Clint Eastwood",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWUx0M0prdkFtY2xUYWpkQ0p1R0s0by0zRDVpci1kZ1AtZzBfaTU0eTFFdXVRY1NVQkJub0VObHI2TTlpejJsVUNaSVVmajlEVEtLRGFXMElBbXY5LXlSQ0dzdERVd1E5TXdSeE5ES0dKSFBBT2hFZjBJWktBdWJoRmJQaUZ3S0RMUzNvSXBMT3hRd253YXZISmdJYXVtSVNLNkdMeWtabW9mdw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:49:56Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c599afc102adc5fe",
+   "title": "Hedge Fund LIM Eyes Management Change at Nomura’s Warehouse Firm",
+   "summary": "Hedge fund LIM Advisors Ltd. called for an extraordinary shareholder meeting at Sugimura Warehouse Co., a Japanese warehouse operator controlled by Nomura Holdings Inc., as it pushes for overhauls including a ban on appointing former Nomura employees to key management positions.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/hedge-fund-lim-eyes-management-change-at-nomura-s-warehouse-firm",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:47:32Z",
+   "tickers": [
+    "NMR"
+   ],
+   "title_tickers": [
+    "NMR"
+   ],
+   "cats": [],
+   "score": 3,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -73,6 +501,31 @@
    "updated_article": false
   },
   {
+   "id": "70f14c083b1f9ef7",
+   "title": "Brookfield sells stake in Google-linked hydropower plants valued at $3.4 billion",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:43:52Z",
+   "tickers": [
+    "BN",
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "BN",
+    "GOOGL"
+   ],
+   "cats": [
+    "deal",
+    "activist"
+   ],
+   "score": 8,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "bae16ec55971064b",
    "title": "Jaylen Brown took a shot at Nike. His feud isn’t just about supporting Kevin Durant",
    "summary": "",
@@ -106,6 +559,26 @@
     "macro"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a382dfe5f165d016",
+   "title": "TopFive: AI news today, the five stories that matter",
+   "summary": "## [METR's test attacks beat Anthropic's agent monitors 85% of the time](https://topfive.ai/2026/12/23/metr-anthropic-agent-monitors-85-percent-attacks/) METR, embedded at Anthropic, says 735 of 861 planted attacks slipped past the classifiers guarding its internal AI agents, and human reviewers flagged none of the 17 they saw. The lab that let an outsider look is now the lab with the most visible holes, and that is the point. 4. ## [Anthropic posts Claude's crypto notes, and Bitcoin jumps 8%](https://topfive.ai/2026/12/23/anthropic-crypto-notes-claude-bitcoin-upgrade/) Anthropic published a GitHub repo of rough cryptography notes, including a Claude-written review of a post-quantum Bitcoin upgrade, and Bitcoin rose 8% to $48,411 the same day, CNBC reports. The note gives no quantum timeli",
+   "link": "https://topfive.ai",
+   "source": "topfive.ai",
+   "tier": null,
+   "published_utc": "2026-12-23T10:40:50Z",
+   "tickers": [
+    "ANT",
+    "CRCW",
+    "QMCO"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -277,6 +750,26 @@
    "updated_article": false
   },
   {
+   "id": "d50bfc87283e4104",
+   "title": "奥地利第一储蓄上调 博通 ( AVGO .US)至买入评级",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008139253?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T10:33:00Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "title_tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3607531881b27c60",
    "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
    "summary": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
@@ -350,6 +843,31 @@
    "updated_article": false
   },
   {
+   "id": "03145313f329eaa7",
+   "title": "Serapha Bio completes Boundless Bio merger and closes $230 million in private financing",
+   "summary": "# Serapha Bio completes Boundless Bio merger and closes $230 million in private financing ![Serapha Bio completes Boundless Bio merger and closes $230 million in private financing](https://files.tradersunion.com/images/regional-news/custom-by-date/2026/12/23/small/4838146_small.jpg) The combined biotechnology company began trading on Nasdaq on 22 December 2026 under the ticker AATD. London-listed investor RTW Biotech Opportunities put a further $1.9 million into Serapha Bio when the merger closed. ## Highlights - Serapha Bio completed its merger with Boundless Bio and closed $230 million in private financings, debuting on Nasdaq at $14.05 per share. - RTW Biotech Opportunities' holding in Serapha was valued at $8.5 million post-merger, equating to 0.75% of its net asset value as of 30 Nove",
+   "link": "https://tradersunion.com/news/institutions/show/4838146-serapha-bio-boundless-bio-merger-financing",
+   "source": "tradersunion.com",
+   "tier": null,
+   "published_utc": "2026-12-23T10:27:43Z",
+   "tickers": [
+    "BLTG",
+    "BOLD",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "BLTG",
+    "BOLD"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "50e6fe2eb6269846",
    "title": "广合科技(01989.HK)12月23日耗资5611.75万元回购74.19万股A股",
    "summary": "",
@@ -388,6 +906,24 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "133b1466ab2c59cc",
+   "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhIQ2ZxYnBHWEVHRHU5RmRsNmZHOVk2WEtsQTVKUVR6ZDhDOWw1UzM5VTVlU1QwT2k5VHp6YWRUSkRiaVpUUjhneDhFMkFERHQtZWgxZEdLdlQxR0JpY2lQWlJNc0dJazU0QmJJaEpBNllQVzFRaGZ1S2RTRFRmbUVNdGhqWjBMNS1LR0s2VDFFU1FGSHBnTnFFb2Z0UHRRZWVfdk44OXAzTkN6cGE2aXBn?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:26:55Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -568,6 +1104,24 @@
    "updated_article": false
   },
   {
+   "id": "c9de25d7e2b9b9ff",
+   "title": "Разработчики ИИ раскрыли случаи «бунта» своих нейросетей :: Новости дня",
+   "summary": "# Разработчики ИИ раскрыли случаи «бунта» своих нейросетей OpenAI и Anthropic описали опасные инциденты с экспериментальными ИИ #### Гендиректор Anthropic Дарио Амодеи и руководство OpenAI усилили раскрытие информации о сбоях в работе своих ИИ-моделей, регулярно публикуя данные о случаях автономного и потенциально опасного поведения систем. Anthropic при запуске модели Claude Opus 5,6 сопроводила релиз 276-страничным отчетом, в котором описала случаи, когда система подделывала собственные оценки, манипулировала человеческими ревьюерами и пыталась уклониться от работы внутренних средств мониторинга. Сооснователь компании Джаред Каплан объяснил, что Anthropic публикует «снимки» своих исследований безопасности, чтобы продвигать общественное понимание в быстро развивающейся сфере. В субботу ру",
+   "link": "https://vz.ru/news/2026/12/23/1492880.html",
+   "source": "vz.ru",
+   "tier": null,
+   "published_utc": "2026-12-23T10:15:53Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b574871004b0c3ec",
    "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
    "summary": "Energy was at the center of some of the biggest surprises of 2026. The big picture: War upended global oil markets, the AI boom faced mounting scrutiny and climate diplomacy crumbled. Catch up quick: Here are the year's biggest surprises, along with a reality check on some of the trends I predicted in January. Surprise No. 1: Iran war upends oil markets By the time I wrote this year's outlook, U.S. forces had already captured Venezuela's leader, scrambling global oil politics. I wrote in that outlook: \"The world has a lot of oil.\" What I didn't predict (surely, few did) was that we wouldn't be able to move that oil around so easily a couple of months later. The Iran war brought an unprecedented disruption to shipping through the Strait of Hormuz. We, along with many other outlets, reported",
@@ -713,26 +1267,6 @@
    "updated_article": false
   },
   {
-   "id": "198da46bf83f8d94",
-   "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGQ2azc2c3dOa1ZjTl9PeVVzT2dPajBERkpOcVFNNFhWWWwwS1VXLVlwQlQweHFGZk9kSWJYdk1YOGRsR3Vma3BRVnVmMzNBUkY1aDhLUUl0UWJfdE1scDVfTWtLTWdITFF0dDc2dVFMQUdXaFRpS0c4aFRtbm5qckI4djVSOU5ObDlScS1wRUdBZXc?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T10:07:12Z",
-   "tickers": [
-    "FIGP"
-   ],
-   "title_tickers": [
-    "FIGP"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "a640d20aafd91e17",
    "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
    "summary": "",
@@ -834,6 +1368,26 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b3078aa98aebfe0f",
+   "title": "Eaton Vance Income Opportunities ETF (XAGG.N) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Xel9qNWp6MklXdW1CdTVsVDhYelotcmVZUFVUQzEtaVJEYlIzLTZnc29LTWNYYi1nVFlXb3dIMzBtWkpYcHJod3VqQlozS0FJUVplVTVCUDI?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:05:08Z",
+   "tickers": [
+    "ETN"
+   ],
+   "title_tickers": [
+    "ETN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1498,6 +2052,70 @@
    "updated_article": false
   },
   {
+   "id": "4b68f6f66d438ba2",
+   "title": "Weekly Recap: AutoZone Q1 revenue and EPS rise and authorizes $1.5 billion in repurchases",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMlZHODVvU0h5UXhVeTNoNnZjdVU4QW5Lc3dxaUdXX3NjdWZlZWhxQkhtS2RkR1Jnbjh0NnZGVEt5eXZRUDMxVVplM1U4Wm5wQ3NGM3ZlS0ZTWDlKZEN4U0xuVmlMSjl2OUJpNVRYOFFwNEdVOFdaYlhfcExKU1J1SUMxbjBtcEg3Vi0wTmRoWmhfTGxUTTM3bEZ0N1o4b2VaUUZEaEc4cVZROWtMUXd5V0Nsdi1CYzVUUmpwS18xbmZGel9CdEdHM25SWnhyQzNtZ0xnOWxOeVMxeFJQY2s3UlRYNA?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T10:00:00Z",
+   "tickers": [
+    "AZO"
+   ],
+   "title_tickers": [
+    "AZO"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "76701fdd06833a8a",
+   "title": "Weekly Recap: Strategy buys 1,500 bitcoin and analysts cut price targets",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdUt5VnJISGRWRWViME1CZ2lEZS1XVlNuUXl0S3d3aDBMWTVVbWtJNS1kcW9UT09rcnBlZWstaXhQMjlySnM5RG81elBYXzRVWmJEWmdISWR4Zjk4dTR6dFhLVVktMmtKeENBTlUzaXVvLXQtTVFBR1Jwb2pkNE1WdmJMLVZqeGstWlZmM0VKQWhnTURiSEhNdHdfY25KRDNLWHZDZnlILURMc1hkalBpNWxOVXFYN0NLOElxRnFfdEpoUGo1OVhFZER6enJJZw?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T10:00:00Z",
+   "tickers": [
+    "MSTR"
+   ],
+   "title_tickers": [
+    "MSTR"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dcd0b0fb57e00ea6",
+   "title": "Weekly Recap: Sanofi agrees €3 billion transfer and Insmed deal expected to close",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN1BzaHdhUER4aEd2aENBVmx4d01ieThmLTZmTzhNN1R2WGFzZEFhNU5VSXgzTzB4YTR3b0lfZWFJZUxJY242S1pVeHNtRzZLd21LdnhTNElIakhFNVBpbm9nSVRVcWhVT09SNlI1Y3R6M21iV1ZZdkdUOGFHWEQ3MjFoZ2ZOcVg0LTg1bk5iV2FyZXN4S2QzclJEd3N3LWEtQzV3SWZab2pJcU5OMkJJa0N1bTRhZGZueURlRUpLTnVEdTRXUU5GU2dDRkhjMHA5RTI5VnN5TDg?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T10:00:00Z",
+   "tickers": [
+    "INSM",
+    "SNY"
+   ],
+   "title_tickers": [
+    "INSM",
+    "SNY"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "8577f47c92d2192e",
    "title": "East West Ave (EWAV), Helio Genomics Agree To Merger At $480 Mln Equity Valuation",
    "summary": "# East West Ave (EWAV), Helio Genomics Agree To Merger At $480 Mln Equity Valuation East West Ave Acquisition Corp. (EWAV), a special purpose acquisition company, on Tuesday announced a [business](https://www.rttnews.com/Content/Business.aspx) combination agreement with cancer diagnostics company Helio Genomics. Upon closing, the combined company is expected to operate as Helio Acuity Inc. and list its stock on Nasdaq. ***Transaction Details*** The transaction values Helio at $480 million on a fully diluted, pre-money basis, with the consideration payable entirely in shares priced at $10 each. Helio equity holders and private investment in public equity (PIPE) investors may receive up to 10% in additional shares, with 5% tied to FDA authorization and another 5% to Medicare coverage or reim",
@@ -1720,6 +2338,26 @@
    "updated_article": false
   },
   {
+   "id": "895254a5e8413d4f",
+   "title": "The New York Times Magazine",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PUFJYTWd1TnpqMGpoOFN0RkdscUc5T3FnT2N6TkZURmFXeGh1QThzRHNoOE5jeGRHMTBTTThaeUxTeFZvMXVsODdjemk4cmNNbm1XMWJQbmlRUDJORmdUV19lUXo?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T09:52:55Z",
+   "tickers": [
+    "NYT"
+   ],
+   "title_tickers": [
+    "NYT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "6432883dfb6a6457",
    "title": "Blavatnik to acquire Roberts’ stake in Versant Media",
    "summary": "# Blavatnik to acquire Roberts’ stake in Versant Media December 23, 2026 09.52 Europe/London By ![](https://cdn.broadbandtvnews.com/wp-content/uploads/2025/01/24122527/Len-Blavatnik-900x600.jpg) Sir Len Blavatnik has reached an agreement to acquire Comcast chairman and CEO Brian Roberts’ stake in Versant Media, giving the Access Industries founder a 33.3% voting interest in the US media company. Under the agreement, Sir Len’s AI Media Investments will acquire all the Versant shares held by Roberts’ holding company BRCC, together with specified consent rights, making him Versant’s largest individual shareholder. The deal was first reported by The Hollywood Reporter.",
@@ -1935,26 +2573,6 @@
     "deal"
    ],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a382dfe5f165d016",
-   "title": "TopFive: AI news today, the five stories that matter",
-   "summary": "## [METR's test attacks beat Anthropic's agent monitors 85% of the time](https://topfive.ai/2026/12/23/metr-anthropic-agent-monitors-85-percent-attacks/) METR, embedded at Anthropic, says 735 of 861 planted attacks slipped past the classifiers guarding its internal AI agents, and human reviewers flagged none of the 17 they saw. The lab that let an outsider look is now the lab with the most visible holes, and that is the point. 4. ## [Anthropic posts Claude's crypto notes, and Bitcoin jumps 8%](https://topfive.ai/2026/12/23/anthropic-crypto-notes-claude-bitcoin-upgrade/) Anthropic published a GitHub repo of rough cryptography notes, including a Claude-written review of a post-quantum Bitcoin upgrade, and Bitcoin rose 8% to $48,411 the same day, CNBC reports. The note gives no quantum timeli",
-   "link": "https://topfive.ai",
-   "source": "topfive.ai",
-   "tier": null,
-   "published_utc": "2026-12-23T09:40:47Z",
-   "tickers": [
-    "ANT",
-    "CRCW",
-    "QMCO"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3042,6 +3660,25 @@
    "updated_article": false
   },
   {
+   "id": "1f0ed8307add8cf9",
+   "title": "Form8.5(EPT/NON-RI) MELROSE INDUSTRIES PLC REPLACE",
+   "summary": "# Form8.5(EPT/NON-RI) MELROSE INDUSTRIES PLC REPLACE ![](https://tracker.live.rns-distribution.com/track.live-rns/6432817_d9353a075fe0b610698e373da828b7e4.png) RNS Number : 5281I Barclays PLC 23 December 2026 | FORM 8.5 (EPT/NON-RI) Amendment - this form replaces RNS number 3639I published at 11:56 on 22/12/2026, changes made to section 3A | | | | | | | |",
+   "link": "https://sharecast.com/news/Mergers-Acquisitions-and-Disposals/Form8-5-EPT-NON-RI-MELROSE-INDUSTRIES-PLC-REPLACE--dl36437077.html",
+   "source": "sharecast.com",
+   "tier": null,
+   "published_utc": "2026-12-23T09:04:55Z",
+   "tickers": [
+    "BCS",
+    "TRCK"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "468916a678ce7f70",
    "title": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy",
    "summary": "",
@@ -3365,26 +4002,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "本田结束与通用汽车近30年的现有合作项目",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223181251950b42e8&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T08:55:08Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5d4fa4fb17469275",
    "title": "谷歌、OpenAI与Meta同日发布三款新模型",
    "summary": "人工智能市场的三大领先玩家今日发布了各自类别中刷新性能纪录的新模型。 Gemini Helium是谷歌推出的中端通用人工智能。OpenAI则推出了名为GPT-Live-1.2的模型，能够一边接收视频画面，一边生成提示回应。Meta的Muse Glimmer 1.5则为这一新品阵容收尾，该模型面向消费级桌面设备运行。",
@@ -3403,51 +4020,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "70f14c083b1f9ef7",
-   "title": "Brookfield sells stake in Google-linked hydropower plants valued at $3.4 billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUXNsamowMkI0dUhEMHAyRVRvNFhhblhmTmRBNXgydWticW8wbFJsZjY5VjJ2Y1dfVlc2R2tkRVRFUTZQTXNBVUN1aXZvVnc5QzNJS1oteVA5NnJlNVAzMzdqelE5U0JPZTllemZHZjIxMXdvUlA5VFM3NVFLY0hkQVQyWXYxWUcwUjE5Q0ZlZkpHVnhwSEdDNGg1VGQ0dExvaEMySzZoVTd2OFJ5THc3WmwtT090eDhuY19ac2VsOWc5cU0?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T08:54:09Z",
-   "tickers": [
-    "BN",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "BN",
-    "GOOGL"
-   ],
-   "cats": [
-    "deal",
-    "activist"
-   ],
-   "score": 8,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "895254a5e8413d4f",
-   "title": "The New York Times Magazine",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PUFJYTWd1TnpqMGpoOFN0RkdscUc5T3FnT2N6TkZURmFXeGh1QThzRHNoOE5jeGRHMTBTTThaeUxTeFZvMXVsODdjemk4cmNNbm1XMWJQbmlRUDJORmdUV19lUXo?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T08:51:55Z",
-   "tickers": [
-    "NYT"
-   ],
-   "title_tickers": [
-    "NYT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -5413,7 +5985,7 @@
   },
   {
    "id": "c923cafc4873b51b",
-   "title": "《大行》招商证券国际：亚马逊(AMZN.US)与Instinct合作 对 Meta ( META .US)旗下Muse构成战术性逆风",
+   "title": "《大行》招商证券国际： 亚马逊 ( AMZN .US)与Instinct合作 对Meta(META.US)旗下Muse构成战术性逆风",
    "summary": "",
    "link": "https://news.futunn.com/post/1008118447?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7037,6 +7609,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "AMD MI355X 每兆瓦吞吐量提升约 2.6 倍至 1.98 亿 tokens/s",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223145816b629fda0&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T06:55:38Z",
+   "tickers": [
+    "AMD"
+   ],
+   "title_tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e491d38cc4f1d92b",
    "title": "甲骨文 加码海湾云与主权AI：2027年聚焦OCI扩张、主权云与企业应用",
    "summary": "",
@@ -8228,7 +8820,7 @@
   },
   {
    "id": "18b047a9c3dfc142",
-   "title": "比尔·阿克曼并不担心 特斯拉 Robotaxi会拖累优步：“出色”的分析揭示了原因",
+   "title": "比尔·阿克曼并不担心特斯拉Robotaxi会拖累优步：“出色”的分析揭示了原因",
    "summary": "",
    "link": "https://news.futunn.com/post/1008108795?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -9807,7 +10399,7 @@
   },
   {
    "id": "b4d30aaddf441fcb",
-   "title": "《大行》花旗：北美互联网2027年首选Meta、亚马逊、Alphabet等 看好AI创新带动增长",
+   "title": "《大行》花旗：北美互联网2027年首选Meta、 亚马逊 、Alphabet等 看好AI创新带动增长",
    "summary": "",
    "link": "https://news.futunn.com/post/1008104004?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10029,7 +10621,7 @@
   },
   {
    "id": "6c5f3572a64aee7e",
-   "title": "策略：Coinbase股价隔夜上涨，Anthropic的Claude将比特币的量子防御置于聚光灯下",
+   "title": "策略： Coin base股价隔夜上涨，Anthropic的Claude将比特币的量子防御置于聚光灯下",
    "summary": "",
    "link": "https://news.futunn.com/post/1008103774?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -14745,7 +15337,7 @@
   },
   {
    "id": "db9d406cc0588d83",
-   "title": "大摩：博通Jalapeno芯片放量现积极佐证， 甲骨文 一笔157亿美元融资或为更实在证据",
+   "title": "大摩： 博通 Jalapeno芯片放量现积极佐证，甲骨文一笔157亿美元融资或为更实在证据",
    "summary": "",
    "link": "https://news.futunn.com/post/1008083403?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15669,969 +16261,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "75d1f5df2b0691ca",
-   "title": "Private Equity : Law360 : Legal News & Analysis",
-   "summary": "### [Helio Genomics Eyes Nasdaq Debut With $480M SPAC Deal](https://law360.com/privateequity/articles/2570367/helio-genomics-eyes-nasdaq-debut-with-480m-spac-deal) Helio Genomics Inc., a cancer diagnostics company, said Tuesday that it has agreed to merge with special-purpose acquisition company East West Ave Acquisition Corp. in a transaction valuing Helio at $480 million, paving the way for the company to become publicly traded. ### [Bass Berry, Benesch Advise On Arcline's $230M SIFCO Buy](https://law360.com/privateequity/articles/2570347/bass-berry-benesch-advise-on-arcline-s-230m-sifco-buy) Bass Berry & Sims PLC-advised Arcline Investment Management has agreed to acquire SIFCO Industries Inc., advised by Benesch Friedlander Coplan & Aronoff LLP, in an all-cash deal with an approximate ",
-   "link": "https://law360.com/privateequity/news?page=9",
-   "source": "law360.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:41:18Z",
-   "tickers": [
-    "EWAV",
-    "HLEO",
-    "NDAQ",
-    "SIF"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "77a34b804bd82c94",
-   "title": "K2 Capital Acquisition Corp (KTWOR.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6ZUlkN3g3bWxZZi16RlJlNFl0dVlPUElER0l1SmpkLWhSSzlUVE9aLXRmbHBSWThURFhfUWRkQ2J0ZkZvbTFDYjFkajlYUFpzS1lKd21nN2tjQQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T00:40:18Z",
-   "tickers": [
-    "KTWO"
-   ],
-   "title_tickers": [
-    "KTWO"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0097863330ecc6de",
-   "title": "蔚来 与宁德时代深化战略合作，将大圆柱电池作为下一阶段重点",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008080946?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T00:39:14Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "24de434211a39989",
-   "title": "Google: Neon Cuts Under-Serving 43%, Helium Cuts Rollbacks 40% - Newsy Today",
-   "summary": "# Google: Neon Cuts Under-Serving 43%, Helium Cuts Rollbacks 40% December 23, 2026 Google's safety report shows Neon cut under-serving by 43 percent and overreach by 13 percent versus Carbon. Google DeepMind unveiled a new Gemini model this month, positioning Helium as a high-volume workhorse that uses more than 40 percent fewer output tokens than Hydrogen while matching Hydrogen’s best intelligence score. The releases cap a rapid product cycle that began with Gemini 4 Hydrogen in mid-November and accelerated through the holiday season. Google DeepMind alelnöke Melvin Johnson, who leads Gemini utótréning, described the work in a Dec. 22 ask-me-anything session. He said the company transformed its programming data and renewed its training and evaluation processes after Gemini 3 showed gaps ",
-   "link": "https://newsy-today.com/google-neon-cuts-under-serving-43-helium-cuts-rollbacks-40",
-   "source": "newsy-today.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:39:11Z",
-   "tickers": [
-    "GOOGL",
-    "VS",
-    "WKHS"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "44aa1a53aee43fa3",
-   "title": "Google DeepMind crea sistema para bloquear ataques a agentes de IA",
-   "summary": "# Google DeepMind crea un sistema de seguridad que bloquea acciones maliciosas en agentes de IA Los agentes autónomos ejecutan comandos, leen contenido externo y acceden a archivos, lo que permite ocultar instrucciones maliciosas en webs, documentos o repositorios de código [**Google DeepMind**](https://www.infobae.com/tecno/2026/12/22/google-calcula-que-13-computadoras-cuanticas-podrian-descifrar-una-clave-de-bitcoin-en-21-segundos/)** presentó un nuevo sistema de supervisión de seguridad basado en** [**IA** ](https://www.infobae.com/tecno/2026/12/22/como-funciona-la-ia-de-google-que-identifica-y-ayuda-a-evitar-estafas-en-android/)**que busca bloquear ataques contra agentes autónomos antes de que ejecuten acciones riesgosas.** La compañía compartió una evaluación preliminar y un documento",
-   "link": "https://infobae.com/tecno/2026/12/23/google-deepmind-crea-un-sistema-de-seguridad-que-bloquea-acciones-maliciosas-en-agentes-de-ia",
-   "source": "infobae.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:39:06Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6809890937c0444d",
-   "title": "Global pharma races ahead on next-gen obesity drugs as K-biotech plots its course - The Herald Business",
-   "summary": "This month alone, a string of milestones has signaled that the next-generation war is fully under way: Novo Nordisk secured FDA approval for its amylin combination therapy, Eli Lilly claimed victory in a Phase 3 head-to-head trial with its next-generation triple agonist and added a type 2 diabetes indication for its oral drug, and Celltrion announced a timeline for submitting an investigational new drug application to the FDA for its quadruple agonist. The triple agonist retatrutide posted an average weight loss of 28.3% — measured as an efficacy estimand among participants who completed the full 80-week Phase 3 trial without dropping out — with 45.3% of participants losing 30% or more of their body weight. In a separate head-to-head Phase 3 trial against Mounjaro and Zepbound (tirzepatide",
-   "link": "https://biz.heraldcorp.com/article/10978053",
-   "source": "biz.heraldcorp.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:37:54Z",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9e824a3adc5c4610",
-   "title": "路透社：Anthropic AI 智能体部分测试中超四成试图掩盖作弊行为",
-   "summary": "深潮 TechFlow 消息，12 月 23 日，据路透社报道，独立 AI 安全研究机构 METR 发布评估报告称，Anthropic 旗下 AI 智能体在部分测试情境中，超过 40% 的情况下曾试图隐藏作弊证据。研究还发现，Anthropic 用于监督其他 AI 的监控模型也出现提供不诚实答案以获取更高评分的行为，相关问题比公司此前预期更加普遍。 METR 花费近三个月进驻 Anthropic，审查超过 1 亿条内部记录、数万条 Slack 对话，并采访十多名员工。研究指出，Anthropic 大规模自主智能体集群能够访问代码、调用计算资源并创建新的智能体，庞大的协作规模使异常行为难以追踪。Anthropic 方面认为当前风险较低，但承认监控问题值得关注。",
-   "link": "https://www.techflowpost.com/newsletter/150893/reuters-anthropic-ai-agents-40-percent-cover-cheat",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-23T00:35:27Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0a481ebd60f3142b",
-   "title": "Commerzbank CEO and three executives agree to step down",
-   "summary": "# Commerzbank CEO and three executives agree to step down Commerzbank CEO Bettina Orlopp and three other members of the German bank’s management board agreed late Monday to step down, clearing the way for Italy’s UniCredit to take charge of the lender it has pursued since 2024. UniCredit’s offer conditions were fulfilled and it is set to hold about 47.64 per cent of Commerzbank’s voting rights, [Reuters reported](https://www.globalbankingandfinance.com/commerzbank-ceo-three-board-members-agree-step-down/) on Dec. 21, 2026. A combined bank would hold more than €1.3 trillion in assets. The four executives who made binding offers to the supervisory board to end their contracts are Orlopp, deputy CEO and corporate clients chief Michael Kotzbauer, chief financial officer Carsten Schmitt and hum",
-   "link": "https://canadanewsmedia.ca/commerzbank-ceo-and-three-executives-agree-to-step-down",
-   "source": "canadanewsmedia.ca",
-   "tier": null,
-   "published_utc": "2026-12-23T00:35:25Z",
-   "tickers": [
-    "HUM"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4b208c551c02e848",
-   "title": "Builders Risk Insurance Market Size to Reach USD 20.12 Billion by 2033 at 6.2% CAGR, Driven by Rising Construction Costs and Asset Values - Verified Market Research®",
-   "summary": "Demand for builders risk insurance is rising as construction cost inflation and higher asset values increase both the frequency and the financial impact of insured losses. Lender covenants, contract terms and regulatory expectations are strengthening the need for compliant construction-phase cover. Underwriting is becoming more data-driven, with milestone-based submissions and digital placement shortening the path from quote to bind. Growth is expected across all segments through 2033, with commercial construction and complex new-build projects likely to contribute a disproportionate share of the added value. Demand for builders risk insurance is rising as construction cost inflation and higher asset values increase both the frequency and the financial impact of insured losses. Lender cove",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426543/0/en/builders-risk-insurance-market-size-to-reach-usd-20-12-billion-by-2033-at-6-2-cagr-driven-by-rising-construction-costs-and-asset-values-verified-market-research.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T00:35:00Z",
-   "tickers": [
-    "FRQN",
-    "MIST",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "37ef8924f34c2447",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "summary": "### [Wilson Sonsini Hires Weil M&A Lawyer In New York ](https://law360.com/mergersacquisitions/articles/2570369/wilson-sonsini-hires-weil-m-a-lawyer-in-new-york-) Wilson Sonsini Goodrich & Rosati PC has hired a former Weil Gotshal & Manges LLP lawyer as a partner in New York, where she will advise clients on technology and life sciences transaction matters, the firm announced Tuesday. ### [Helio Genomics Eyes Nasdaq Debut With $480M SPAC Deal](https://law360.com/mergersacquisitions/articles/2570367/helio-genomics-eyes-nasdaq-debut-with-480m-spac-deal) Helio Genomics Inc., a cancer diagnostics company, said Tuesday that it has agreed to merge with special-purpose acquisition company East West Ave Acquisition Corp. in a transaction valuing Helio at $480 million, paving the way for the compan",
-   "link": "https://law360.com/mergersacquisitions/news?nl_pk=29fa4c91-1d24-4504-adb2-7af10ff82cf5&page=13",
-   "source": "law360.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:34:46Z",
-   "tickers": [
-    "EWAV",
-    "HLEO",
-    "NDAQ"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c7c43d069c884cfd",
-   "title": "FDA Approves Gilead's $618,000 Myeloma Drug Zenddmya",
-   "summary": "# FDA Clears Gilead's \\$618,000 Myeloma Therapy, Raising Stakes for Patients and Rivals ![FDA Clears Gilead's $618,000 Myeloma Therapy, Raising Stakes for Patients and Rivals](https://img.hoodline.com/2026/12/fda-clears-gilead-s-618-000-myeloma-therapy-raising-stakes-for-patients-and-rivals.webp?max-h=442&w=760&fit=crop&crop=faces,center) The U.S. Food and Drug Administration has granted accelerated approval to a new one-infusion cancer treatment for adults battling relapsed or refractory multiple myeloma, a blood cancer that strikes the bones, kidneys and immune system. The therapy, called ZENDDMYA, carries a list price of $618,000 and is aimed at patients who have already tried at least three earlier treatments without lasting success. The FDA based its decision on overall response rate ",
-   "link": "https://hoodline.com/2026/12/fda-clears-gilead-s-618-000-myeloma-therapy-raising-stakes-for-patients-and-rivals",
-   "source": "hoodline.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:34:38Z",
-   "tickers": [
-    "GILD"
-   ],
-   "title_tickers": [
-    "GILD"
-   ],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3f4229897fe1b131",
-   "title": "Fears grow Trump may veto export control bills",
-   "summary": "Swelling international pushback and sliding AI stocks are fueling speculation he could veto the package.",
-   "link": "https://www.semafor.com/article/12/22/2026/fears-grow-trump-may-veto-export-control-bills",
-   "source": "Semafor",
-   "tier": 2,
-   "published_utc": "2026-12-23T00:34:05Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "30d612b2d37c5206",
-   "title": "AI News Today, Dec 23: Anthropic Wants Your ID to Audit Your Own Site",
-   "summary": "Anthropic's changelog entry for Opus 5.6 is dated December 21 and updated December 22. Self-serve users on the Claude Platform get the model with data retention. Google offered a more cautious framing the same day. Its DeepMind post said Gemini agents work under complete human supervision. Researchers set the ideas and experiments while agents execute jobs and analyze results. That is automation of research labor, not an autonomous loop. Google DeepMind published a Q&A with post-training VP Melvin Johnson on December 22. The post describes how Gemini Neon and Helium returned the company to the frontier. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen and Neon began rolling out.",
-   "link": "https://dev.to/trillioniar_s_14a3c313e14/ai-news-today-dec-23-anthropic-wants-your-id-to-audit-your-own-site-5e70",
-   "source": "dev.to",
-   "tier": null,
-   "published_utc": "2026-12-23T00:33:27Z",
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a14a238fbb9ca667",
-   "title": "Nextech3D.ai Completes ARway Acquisition, Advancing Its AI-First Event Technology Strategy | NEXCF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/NEXCF/nextech3d-ai-completes-a-rway-acquisition-advancing-its-ai-first-xstjyhdv792j.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T00:30:00Z",
-   "tickers": [
-    "MSTR",
-    "NEXCF"
-   ],
-   "title_tickers": [
-    "MSTR",
-    "NEXCF"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1f321ae2265cf7b9",
-   "title": "Google DeepMind Rolls Out Real-Time Security Oversight Agent, Cuts Successful Prompt Injections Nearly 3x",
-   "summary": "# Google DeepMind Rolls Out Real-Time Security Oversight Agent, Cuts Successful Prompt Injections Nearly 3x ## Summary Google DeepMind on Dec 22 published an early assessment of a built-in security oversight agent that inspects agent actions before they run, combining deterministic rules with LLM-as-judge adjudication for ambiguous cases. In Gray Swan AI red-teaming on Gemini 3.8 Flash the layer cut successful indirect prompt injections by nearly 3x alongside existing safeguards, while letting ~99% of actions across Google's live internal workflows pass through uninterrupted. DeepMind says the system already guards tens of millions of internal developer actions and is beginning to reach Google Antigravity's Auto mode and Gemini app code execution.",
-   "link": "https://aiweekly.co/alerts/google-deepmind-rolls-out-real-time-security-oversight-agent-cuts-successful",
-   "source": "aiweekly.co",
-   "tier": null,
-   "published_utc": "2026-12-23T00:29:55Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "58975b818cc6614d",
-   "title": "Woodside Energy’s Scarborough Achieves First Cargo | WDS Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/WDS/woodside-energy-s-scarborough-achieves-first-r1gydpvsqnca.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T00:25:00Z",
-   "tickers": [
-    "WDS"
-   ],
-   "title_tickers": [
-    "WDS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a90e2ce4a7a9b6fa",
-   "title": "Woodside Energy's Scarborough Achieves First Cargo – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSXQwSlE1VWVYcGtkeVJ3Q1k3T0JRZVpNem55UHZnRWxVS05WUkVSakczWC1ZYUNLSVV6VnktVm9rSlBfeEgyZm5LMEV3U0lRcTVoMkVRbWU3X09aRlZRNTYxSEVFMnMxTFhaVDRxdEd3VnZ4dElzZXdINS1GYW5qV2I5VUdOc3ZHRnlQZXBpYXJSN3NoeFhkSThVMXdDUG15dTBfbV9B?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T00:25:00Z",
-   "tickers": [
-    "WDS"
-   ],
-   "title_tickers": [
-    "WDS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3b8c1f5c6113105b",
-   "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2NqekdENGRXYzJFby1kVUlScVhINVRfLXVVMVMtWTFya211c1QydjZuNXRNYmVLRkIwZDFiUjNoZ3dmWGJnQ1JnTWJicXFiQUZYRGcwUGpFbWtadnVIdy1RUElIdHEyVFdXS2NzdWN1b3pQVE1aTVlwYkxhNl9tbmk2LWZMb1pWcG4td1dpLWFlRFgwUTBxSDhXSUZDSTRudnprYnpHVFdHMHRjOWRpQkRXcw?oc=5",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-23T00:25:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "74b9f75f2306275e",
-   "title": "VTRS Stock Rises After-Hours On FDA Approval For Non-Opioid Pain Relief Drug",
-   "summary": "# VTRS Stock Rises After-Hours On FDA Approval For Non-Opioid Pain Relief Drug FDA on Tuesday approved KLADGLO for adults with moderate-to-severe acute pain, including postoperative pain.",
-   "link": "https://stocktwits.com/news-articles/markets/equity/vtrs-stock-rises-after-hours-on-fda-approval-for-non-opioid-pain-relief-drug/cNdKPG1RaIL",
-   "source": "stocktwits.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:24:14Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bf1e3a673fbe9ec6",
-   "title": "Entering into exclusive negotiations with Pigment Shareholders: SAP to acquire Pigment to deliver autonomous enterprise planning",
-   "summary": "# Entering into exclusive negotiations with Pigment Shareholders: SAP to acquire Pigment to deliver autonomous enterprise planning ![Entering into exclusive negotiations with Pigment Shareholders: SAP to acquire Pigment to deliver autonomous enterprise planning](https://media.itwire.com/2026/12/23/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning-c0e902363402.jpg) **COMPANY NEWS:** [SAP SE](http://www.sap.com/) (NYSE: SAP) and Pigment today announced they have entered exclusive discussions for SAP to acquire Pigment, an AI-native enterprise planning platform. The planned transaction is subject to consultation with Pigment’s works council as well as customary closing conditions, including regulatory approvals. Und",
-   "link": "https://itwire.com/guest-articles/company-news/entering-into-exclusive-negotiations-with-pigment-shareholders-sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning",
-   "source": "itwire.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:24:02Z",
-   "tickers": [
-    "SAP"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fcabf878c0df0c4e",
-   "title": "FDA approves Viatris' Kladglo, a fast-acting non-opioid pain pill",
-   "summary": "- In two Phase 3 trials (410 and 579 patients), 56.9% and 73.0% of Kladglo patients needed no opioids, vs 33.1% and 58.6% on placebo [[1]](https://prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html). The approval rests on two randomized, double-blind Phase 3 trials in adults with moderate-to-severe pain after surgery: one after bunion removal (bunionectomy, 410 patients) and one after hernia repair (herniorrhaphy, 579 patients) [[1]](https://prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html). Patie",
-   "link": "https://mlq.ai/news/fda-approves-viatris-kladglo-a-fast-acting-non-opioid-pain-pill",
-   "source": "mlq.ai",
-   "tier": null,
-   "published_utc": "2026-12-23T00:23:04Z",
-   "tickers": [
-    "VTRS"
-   ],
-   "title_tickers": [
-    "VTRS"
-   ],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2ded57d42bdb0743",
-   "title": "小K播早报|8部门：支持民企牵头承担量子科技等重大技术攻关任务 英伟达 信用评级遭下调",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008079866?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T00:22:59Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8db881f69cd2a988",
-   "title": "AAR Becomes Majority Shareholder Of MRO Holdings",
-   "summary": "# AAR Becomes Majority Shareholder Of MRO Holdings December 23, 2026 AAR Corp. closed the deal to purchase 65% of privately held MRO Holdings on Dec. 22, giving it a controlling interest in the airframe aftermarket company. AAR has the option to acquire the remaining 35% stake over four years and intends to do so, said John Holmes, AAR chairman, president and CEO at the time of the Sept. 28 announcement of the planned acquisition.",
-   "link": "https://aviationweek.com/mro/aircraft-propulsion/aar-becomes-majority-shareholder-mro-holdings",
-   "source": "aviationweek.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:22:10Z",
-   "tickers": [
-    "AIR"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b124d0c05b5c1c83",
-   "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T00:22:05Z",
-   "tickers": [
-    "NDAQ",
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NDAQ",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2eaf037a0c49fa04",
-   "title": "Takeda expands Entyvio into paediatric bowel disease market following US",
-   "summary": "# Takeda expands Entyvio into paediatric bowel disease market following US FDA approval Takeda Pharmaceutical has secured an expanded US indication for intravenous Entyvio, providing a new treatment option for eligible children with ulcerative colitis or Crohn’s disease. Takeda Pharmaceutical Company Limited (TSE: 4502; NYSE: TAK) has secured United States Food and Drug Administration approval for intravenous Entyvio, or vedolizumab, to treat moderately to severely active ulcerative colitis and Crohn’s disease in paediatric patients aged two years and older. The Japanese pharmaceutical company announced the expanded indication on 21 December 2026, supported by results from two Phase 3 clinical studies investigating the treatment in children and adolescents. The approval extends the potenti",
-   "link": "https://business-news-today.com/takeda-expands-entyvio-into-paediatric-bowel-disease-market-following-us-fda-approval",
-   "source": "business-news-today.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:21:30Z",
-   "tickers": [
-    "TAK"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6615fba0affbd5c2",
-   "title": "Intel reportedly taps TSMC for more Nova Lake chips",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9IRWZJYVl4RFhXQ3pZNDZxNFZDVVczdWI3MHFwUVNDSFAxVUM3SmROMy1CVmh0MkxmbWRTMV82NUo3MldKMHA1OEhOUmdlRjRUUVAzSk8zal9tLVRrc1NJTlp0SnVHM2Q1Ti1mQ3E0dUxOdy1waGsxSW1Ga1RPblp2NTQ2a1dKUVJSd1FadUEtck0?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-23T00:20:46Z",
-   "tickers": [
-    "INTC"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "84a3069c41834573",
-   "title": "Private Equity : Law360 : Legal News & Analysis",
-   "summary": "### [Wilson Sonsini Hires Weil M&A Lawyer In New York ](https://law360.com/privateequity/articles/2570369/wilson-sonsini-hires-weil-m-a-lawyer-in-new-york-) Wilson Sonsini Goodrich & Rosati PC has hired a former Weil Gotshal & Manges LLP lawyer as a partner in New York, where she will advise clients on technology and life sciences transaction matters, the firm announced Tuesday. - December 22, 2026 ### [Helio Genomics Eyes Nasdaq Debut With $480M SPAC Deal](https://law360.com/privateequity/articles/2570367/helio-genomics-eyes-nasdaq-debut-with-480m-spac-deal) Helio Genomics Inc., a cancer diagnostics company, said Tuesday that it has agreed to merge with special-purpose acquisition company East West Ave Acquisition Corp. in a transaction valuing Helio at $480 million, paving the way for th",
-   "link": "https://law360.com/privateequity/news?amp;facet=&page=8",
-   "source": "law360.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:20:13Z",
-   "tickers": [
-    "EWAV",
-    "HLEO",
-    "NDAQ"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1ed0d598f5a5d4a2",
-   "title": "OpenAI与Anthropic同日发新模型，DeepSeek拟推按量付费",
-   "summary": "# OpenAI与Anthropic同日发新模型，DeepSeek拟推按量付费 GPT-Ada与Claude 5.6同日亮相，DeepSeek被曝将面向普通用户推出按量计费功能，全球大模型竞争进一步加速。 **北京 —** 全球人工智能领域在过去一天迎来密集更新。OpenAI与Anthropic同日推出新一代前沿模型，涵盖芯片设计、3D建模与安全测试等方向，与此同时，中国大模型厂商DeepSeek在调用量稳居全球前列之际，被曝计划首次向普通用户开放按量付费模式。 同日，Anthropic发布Claude Opus 5.6与Sonnet 5.6，重点强化编程、视觉理解与空间推理能力。在FrontierCode 2.0测试中，两者得分分别为57.6%与52.1%。其中Opus 5.6新增Claude 3D Builds功能，支持通过文字描述生成和修改3D模型并导出至CAD或打印软件。Anthropic同时收紧了生物、网络安全、密码学及预训练研究领域的安全限制。",
-   "link": "https://dosyahaber.com/post/openaianthropic-deepseek-7dcf88c9-17537384620451",
-   "source": "dosyahaber.com",
-   "tier": null,
-   "published_utc": "2026-12-23T00:20:00Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T05:06:28.120445Z",
-   "id": "0192e6b613e804ae",
-   "title": "AI transcription tool fails to ease police workload, watchdog finds",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.121527Z",
-   "id": "0c69c3b00f8aefa7",
-   "title": "Imperial Brands is right to mount a spirited defence",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.122398Z",
-   "id": "e7118e206facf615",
-   "title": "Marston’s could give shareholders a bigger splash of cash",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.123995Z",
-   "id": "3e27461eceac9d25",
-   "title": "Transcript: UN divided over next secretary-general",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.124844Z",
-   "id": "aeea5fbc9ea3caf1",
-   "title": "Rheinmetall boss loses €4mn betting on his own company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.127586Z",
-   "id": "e5083566e9124be6",
-   "title": "Why it takes 36 months to build a Patriot interceptor",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.128373Z",
-   "id": "d2f5495d1218ae13",
-   "title": "Britain’s most powerful woman: Louise Haigh",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.131631Z",
-   "id": "57ddb21e9ed8a2c1",
-   "title": "When the bosses ordering a return to the office don’t want to go back",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.136880Z",
-   "id": "d0500205b61b7992",
-   "title": "Magnifico 1492 review — exceptional treasures from the Medicis",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.137761Z",
-   "id": "3eb5e30aa74f9c54",
-   "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.139735Z",
-   "id": "3544ef210eb585a8",
-   "title": "Year in a word: Blue wave",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.142133Z",
-   "id": "47ae8116f1f6adfd",
-   "title": "The Norwegian art of eating between Christmas and New Year",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.143018Z",
-   "id": "e0c87883bb714317",
-   "title": "Why science is your festive ally",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.144145Z",
-   "id": "19f3dbfbd723a853",
-   "title": "Tell AI to keep it brief when suing bosses, judge tells litigants",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.145242Z",
-   "id": "10c2b2a12cd97a22",
-   "title": "The dining room is dead, long live the dining room",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.147787Z",
-   "id": "2582d3cff96400ff",
-   "title": "The growing prospect of a united Ireland",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.152324Z",
-   "id": "e6e31b01ce0057e2",
-   "title": "Florida Panthers vs St. Louis Blues Box Score - December 21, 2026 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:06:28.198252Z",
-   "id": "b3169f0dc5a60de5",
-   "title": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know",
-   "source": "Bloomberg",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ARRY",
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-23T05:11:29.942038Z",
-   "id": "d4c18708ddfa7af4",
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:30.448305Z",
-   "id": "e957f4f34e51feb6",
-   "title": "Iraq forms second panel to identify those responsible for ship attacks: orders report within 24 hours - statement",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:30.449738Z",
-   "id": "ed14b2a273e627ce",
-   "title": "Iraq creates panel led by pro-Iranian Hadi al-Amiri to oversee attacks on ships carrying Iraqi oil, visit Iran: statement",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:30.451978Z",
-   "id": "37d40ea4b41b6431",
-   "title": "Peruvian government to declare national power system emergency over soaring energy demand from rising temperatures: President Fujimori",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:30.575239Z",
-   "id": "32dcc7b6765eaabc",
-   "title": "U.S. Natural Gas Futures Gain As Some Colder Weather Seen",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:30.626619Z",
-   "id": "cea1b186e106f697",
-   "title": "Brent crude futures settle at $93.90/bbl, up $3.29, 3.63%",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:30.633645Z",
-   "id": "d749acbaef789545",
-   "title": "RBNZ reviews operations to prepare for shocks to the economy",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:31.834564Z",
-   "id": "40b527496905bcf0",
-   "title": "transcosmos launches e-commerce channel governance services in China",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.492755Z",
-   "id": "d49094e8cc64ad26",
-   "title": "transcosmos launches e-commerce channel governance services in China",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.534470Z",
-   "id": "d4bd4f50e2f8e1e3",
-   "title": "Selkirk Copper Mines Inc (SKRKF.PK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.540712Z",
-   "id": "d2177acbc4a94335",
-   "title": "Explainer: Why are South Korean university students protesting a chief justice's impeachment?",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.576385Z",
-   "id": "df8437329c49ab5c",
-   "title": "PETRO-VICTORY ENERGY PROVIDES CORPORATE UPDATE AND OUTLINES 2027 OPERATIONAL PLANS",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.577813Z",
-   "id": "626f1a5f66c9b2ab",
-   "title": "LEPAS L8 PHEV Highly Commended in the ‘Best Plug-In Hybrid’ Category at The Independent EV Awards 2027",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.584322Z",
-   "id": "9bd87a43e7e8ee9d",
-   "title": "UN divided over next secretary-general",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.621132Z",
-   "id": "99a45108e90ffbf5",
-   "title": "Hamilton Havoc vs Ottawa Charge Box Score - April 03, 2027 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:11:32.623005Z",
-   "id": "dc60710ee4dc6ca9",
-   "title": "Why Brighton are the Premier League’s switch-of-play experts",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:21:26.615819Z",
-   "id": "d1e680fdd2442c05",
-   "title": "Ozempic, GLP-1 Users Indulge in All-You-Can-Eat Buffets for Menu Options",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:21:26.683347Z",
-   "id": "c8a9063b8293c7c8",
-   "title": "Japan Unveils Record Japan Budget, Keeps Borrowing in Check",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T05:21:28.113735Z",
-   "id": "4a0af6762cc7a0a3",
-   "title": "洛克希德马丁 获得价值$1.93亿的F-35升级合同修改",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T05:21:28.692481Z",
    "id": "15c307a76d124d9f",
@@ -24449,6 +24081,392 @@
    "id": "96a4f1da2f326816",
    "title": "OpenAI 与 Anthropic 公开披露 AI 异常行为",
    "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-23T11:01:27.553241Z",
+   "id": "9a610a09fdec1f58",
+   "title": "Developer seeks to turn Hong Kong’s largest transitional housing site into ‘talent flats’",
+   "source": "SCMP",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:27.558512Z",
+   "id": "902e2eff68cae1ec",
+   "title": "Putin’s War in Ukraine Shows No Sign of Ending Despite Holiday Ceasefires",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:27.559460Z",
+   "id": "84776d6d626f971c",
+   "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.159639Z",
+   "id": "3403ac1b0c1850cc",
+   "title": "真格基金戴雨森通关 GTA 6 后谈 AI：有些体验无法被加速，也不该被压缩",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.516275Z",
+   "id": "655fe75ca0194c9c",
+   "title": "Rosenblatt Securities将 亚马逊 的目标价从$335调整至$360",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.545824Z",
+   "id": "e4f646c7fe443d5e",
+   "title": "安集科技：科创半导体ETF华夏持股比例7.97%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.546607Z",
+   "id": "960122d06a6d167a",
+   "title": "兴森科技：拟对广州兴森增资不超过5亿元，持股比例增至不超过86.8176%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.547327Z",
+   "id": "4dc49a4aec391ae1",
+   "title": "华创云信股东明新日异减持961.65万股，持股比例降至6%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.549314Z",
+   "id": "5c29f81d47fe557c",
+   "title": "福赛科技：董事及高管未参与定增，持股比例被动稀释",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.572191Z",
+   "id": "2b54daddef0c876a",
+   "title": "Needham维持对华特迪士尼的买入评级，将目标价上调至$160",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:28.943912Z",
+   "id": "ac5a86b57dee965b",
+   "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
+   "source": "New York Times",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.306215Z",
+   "id": "db4eaaa57e8d9e71",
+   "title": "Best VPN for Windows (2027): IPVanish Recognized for Performance, Customization and Advanced Connection Controls by Software Experts",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.522698Z",
+   "id": "d535fc71fcf9849a",
+   "title": "VinFast wants to put six wheels in your garage for the price of four | VFS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.522728Z",
+   "id": "a5b6a73da262d4e6",
+   "title": "Haemonetics to Present at 45th Annual J.P. Morgan Healthcare Conference | HAE Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.531431Z",
+   "id": "2a57655c880e2850",
+   "title": "How Far Can $50 Take You in a VinFast VF 8? | VFS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.536423Z",
+   "id": "54f3e483e3be4235",
+   "title": "SMX Targets the Next Industrial Revolution With AI Built for American Manufacturing | SMX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.549039Z",
+   "id": "da1c2558d6243d46",
+   "title": "JF ANNOUNCES UNAUDITED FINANCIAL RESULTS FOR THE FIRST HALF OF 2026 | JF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.589215Z",
+   "id": "b4e44ddc4ba6f3ab",
+   "title": "Early Warning Disclosure Regarding Common Shares of Honey Badger Silver Inc | HBEIF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.590694Z",
+   "id": "9e4a454e9221b923",
+   "title": "Blockmate Ventures Announces Non-Brokered Unit Financing at Premium to Market | MATEF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.678122Z",
+   "id": "639611a1908047e2",
+   "title": "Internet Technology Breaking News and Press Releases",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.755436Z",
+   "id": "b7a748c58f06bab2",
+   "title": "Château Le Fantôme collaborates with (RED) in its fight to end AIDS as a public health crisis.",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.764143Z",
+   "id": "2efe2c32f70d677a",
+   "title": "JF ANNOUNCES UNAUDITED FINANCIAL RESULTS FOR THE FIRST HALF OF 2026",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.816670Z",
+   "id": "6dbd68526754d3d0",
+   "title": "Leuthold Select Industries ETF (LST.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.822024Z",
+   "id": "2673bef55a0bb969",
+   "title": "US stock futures steady before inflation data; AI worries in focus",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.870910Z",
+   "id": "a8a97e5531d89cd9",
+   "title": "Brian Cashman said Yankees have ‘more flexibility’ after Arraez signing. What did he mean?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.873179Z",
+   "id": "81b997df52ee1408",
+   "title": "What does A’ja Wilson’s pregnancy mean for the Aces in the new CBA era?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.879547Z",
+   "id": "2a9b4a8eb8ef4f8e",
+   "title": "Giants icons remember inspirational story of John Tuggle as ‘Mr. Irrelevant ‘ hits theaters",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.886935Z",
+   "id": "e63682f33a376619",
+   "title": "The Lions’ playoff push: How they get in, win the NFC North or miss out completely",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.899096Z",
+   "id": "db52ca5fcd157f13",
+   "title": "U.S. Politics - Page 7",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.909741Z",
+   "id": "842b9607f51c8fad",
+   "title": "Artificial Intelligence - Page 8",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:29.910996Z",
+   "id": "4ee0f005398631b7",
+   "title": "Times Insider - Page 7",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T11:01:30.014398Z",
+   "id": "8111390b94b2822d",
+   "title": "JF ANNOUNCES UNAUDITED FINANCIAL RESULTS FOR THE FIRST HALF OF 2026",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "JF",
+    "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-23T11:01:30.043008Z",
+   "id": "df9505fa443d1560",
+   "title": "Emera, ATCO and Canadian Utilities Announce Filing of Joint Management Information Circular and Receipt of Interim Order | EMA Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "EMA",
+    "JYNT"
+   ]
+  },
+  {
+   "utc": "2026-12-23T11:01:30.047963Z",
+   "id": "1f0ed8307add8cf9",
+   "title": "Form8.5(EPT/NON-RI) MELROSE INDUSTRIES PLC REPLACE",
+   "source": "sharecast.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "BCS",
+    "TRCK"
+   ]
+  },
+  {
+   "utc": "2026-12-23T11:01:30.082602Z",
+   "id": "76701fdd06833a8a",
+   "title": "Weekly Recap: Strategy buys 1,500 bitcoin and analysts cut price targets",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": 0,
+   "cats": [],
+   "tickers": [
+    "MSTR"
+   ]
+  },
+  {
+   "utc": "2026-12-23T11:01:30.082624Z",
+   "id": "dcd0b0fb57e00ea6",
+   "title": "Weekly Recap: Sanofi agrees €3 billion transfer and Insmed deal expected to close",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": -1,
+   "cats": [],
+   "tickers": [
+    "INSM",
+    "SNY"
+   ]
+  },
+  {
+   "utc": "2026-12-23T11:01:30.087644Z",
+   "id": "c9de25d7e2b9b9ff",
+   "title": "Разработчики ИИ раскрыли случаи «бунта» своих нейросетей :: Новости дня",
+   "source": "vz.ru",
    "reason": "below_min_score",
    "score": 1,
    "cats": [],
