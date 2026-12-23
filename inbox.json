@@ -1,16 +1,38 @@
 {
- "updated_utc": "2026-12-23T00:36:24.866136Z",
+ "updated_utc": "2026-12-23T00:41:25.148891Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1628,
-  "new": 2,
-  "candidates": 114,
+  "fetched": 1519,
+  "new": 6,
+  "candidates": 111,
   "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "0097863330ecc6de",
+   "title": "蔚来 与宁德时代深化战略合作，将大圆柱电池作为下一阶段重点",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008080946?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T00:39:14Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "9e824a3adc5c4610",
    "title": "路透社：Anthropic AI 智能体部分测试中超四成试图掩盖作弊行为",
@@ -113,6 +135,26 @@
    "updated_article": false
   },
   {
+   "id": "2ded57d42bdb0743",
+   "title": "小K播早报|8部门：支持民企牵头承担量子科技等重大技术攻关任务 英伟达 信用评级遭下调",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008079866?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T00:22:59Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e019a77a4eef6694",
    "title": "富途早报 | 特朗普对芯片出口限制法案存疑，未明确是否签署；英伟达制定CEO应急继任计划；Anthropic研究加密货币抵御量子攻击，比特币应声反弹；美国11月PCE将于今日21:30公布",
    "summary": "",
@@ -127,6 +169,26 @@
    "title_tickers": [
     "ANT",
     "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "四年自研，最后仍交给宁德时代： 蔚来 大圆柱电池的回头路",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223081854a69cc04b&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T00:14:05Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
    ],
    "cats": [],
    "score": 1,
@@ -566,6 +628,26 @@
    "updated_article": false
   },
   {
+   "id": "d26b4993710528a6",
+   "title": "NBA球星杜兰特遭 耐克 解约，联名鞋在官网6折甩卖，二手平台KD1标价超35万",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008079253?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-22T23:57:30Z",
+   "tickers": [
+    "NKE"
+   ],
+   "title_tickers": [
+    "NKE"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "9318d819fcdafed2",
    "title": "美股期货上涨 特朗普据报对芯片出口管制法案持谨慎态度",
    "summary": "",
@@ -806,6 +888,26 @@
    "updated_article": false
   },
   {
+   "id": "bf7add01c73b362f",
+   "title": "The Miami Heat have won 20 of 25 games, but a troubling trend keeps emerging - The Athletic",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM2VST0I3OUY4WE1iWjQ0SUowRHVQSWh5c1ctdmxuUHl5R3ZfaEF5SUpxT0pqcDFfcFNsRndZWk44TFBMaXJWT25zR0dfblpjdTlTQ3dwb212c2dnaVZoREs1OTFNVjZSNnJ0anJGU2xkeF9sdWQ2MEtFYUhpREctcnY1Z25mam5FcnB4X3JHZmtHQ0tPcjIxeEtscXNoUXdkSG9MLURyVk5lZHZ6UWN4ZVlzb1FjQTQ?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-22T23:36:47Z",
+   "tickers": [
+    "EMRH"
+   ],
+   "title_tickers": [
+    "EMRH"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "46039dca065e4aa6",
    "title": "After abrupt Nike-Kevin Durant split, what is Futures Basketball and what happens next?",
    "summary": "",
@@ -1004,6 +1106,26 @@
    "updated_article": false
   },
   {
+   "id": "289443ee9fac0a1e",
+   "title": "蔚来 知进退",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008080812?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-22T23:27:59Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "63c035852b50e7fa",
    "title": "No. 19 Ole Miss has little trouble handling Southern Miss",
    "summary": "",
@@ -1059,6 +1181,26 @@
    ],
    "cats": [],
    "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7b1d98f60eead6a9",
+   "title": "Better Home & Finance Holding Company (BETR) Signs Deal to Sell Birmingham Bank",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejJ0cXhYbXFVLW1mM19zSVdPc19uWkFST2JkbXdFREFhNlllcmIzLUlfc1dnVkU2NmFsWVcxZEFLU2lmeEswZlVDc1BDOG9EUFY4WENOWkljci1qMTZuUmhuQk5rbW9PN1NpTWZJOUY5TVRjY001TGNzWkI4QlhsQTAxT3oyMUpmRHgybWtsdWRIUDl2di03STBiSmV2RWRlR3ZkTDJEVWRIbDBHTWxRWFdzYmI3bmFkSWR4alE0TmNaTzNRRVVNUGRQdVotdEJHOUZz?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-22T23:22:00Z",
+   "tickers": [
+    "BETR"
+   ],
+   "title_tickers": [
+    "BETR"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -2609,7 +2751,7 @@
   },
   {
    "id": "c5ee2dc0da570371",
-   "title": "即将退休的国会议员以重大亏损抛售耐克股票，押注英伟达和 AMD 以期未来获利",
+   "title": "即将退休的国会议员以重大亏损抛售 耐克 股票，押注英伟达和AMD以期未来获利",
    "summary": "",
    "link": "https://news.futunn.com/post/1008073395?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -9254,7 +9396,7 @@
   },
   {
    "id": "f688b5ba05e34d17",
-   "title": "杰夫·贝索斯支持的Slate汽车公司正逼近与特斯拉和福特的竞争：“生产正在推进”",
+   "title": "杰夫·贝索斯支持的Slate汽车公司正逼近与 特斯拉 和福特的竞争：“生产正在推进”",
    "summary": "",
    "link": "https://news.futunn.com/post/1008064993?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16167,219 +16309,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "88a2aa58f17dfc44",
-   "title": "Meta can't use Section 230 against ad deception suit. $META",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9904952/Meta-cant-use-Section-230-against-ad-deception-suit-META.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-22T17:16:23Z",
-   "tickers": [
-    "META"
-   ],
-   "title_tickers": [
-    "META"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0e61bcfc54145cf9",
-   "title": "Meta can't use Section 230 against ad deception suit. $META",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9904952/Meta-cant-use-Section-230-against-ad-deception-suit-META.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-22T17:16:23Z",
-   "tickers": [
-    "META"
-   ],
-   "title_tickers": [
-    "META"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "46252802a7cb19e3",
-   "title": "英伟达 被标普全球评级下调至“AA-”；展望为负面",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008058255?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T17:16:08Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e29efd2e53c0d3be",
-   "title": "InventHelp Inventor Develops Improved Blood Pressure Cuff (HAD-738)",
-   "summary": "PITTSBURGH, Dec. 22, 2026 /PRNewswire/ -- \"As a medical assistant, I wanted to create a new blood pressure cuff that would gently warm and soothe to increase patient comfort and help promote a better reading,\" said an inventor from Miami, Florida. As a result, they developed the CUFF...",
-   "link": "https://www.prnewswire.com/news-releases/inventhelp-inventor-develops-improved-blood-pressure-cuff-had-738-302972447.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T17:15:00Z",
-   "tickers": [
-    "RDI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4dead8feb0975f7b",
-   "title": "Legend Holdings Corp (1PC.D) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PYjRkbzhmd3JnYjNaNElwWUV4ZlVkbV9jdmFRSG5Td0JHUEliZEMtQjduMzlmalIzazNtMVRobW9YWThXbUd4YVItS25CdG1XbThXR29oUWFkMVRmaDRwbzVlTVVyNWlId3c?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T17:14:53Z",
-   "tickers": [
-    "LEGN"
-   ],
-   "title_tickers": [
-    "LEGN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "88647d063d811594",
-   "title": "State Street SPDR MSCI ACWI ex-US ETF (CWI.N) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kM1ZWUU9aVzY1aTR0SWhfRDJOci1fRUNRdEZ3U0ZERm5Lam1WRVRSUHFBb1REMTUxMWFSV1ZXTThMcVU3WGtqMEJReVZMWHltdDlfMzJlMkpZalN4SkEyMFVscEVScWU0WTJz?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T17:14:46Z",
-   "tickers": [
-    "STT"
-   ],
-   "title_tickers": [
-    "STT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2cdaa82371480f65",
-   "title": "BofA's Moynihan on Spending, AI, Fed Policy, Regulation",
-   "summary": "Bank of America Corp. Chief Executive Officer Brian Moynihan says US consumer spending has been very strong and the labor market is in good shape. He also speaks about Federal Reserve monetary policy, housing, artificial intelligence and regulation of the banking industry. He speaks to Bloomberg's David Westin in New York. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-22/bofa-s-moynihan-on-spending-ai-fed-policy-regulation-video",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-22T17:14:34Z",
-   "tickers": [
-    "BAC"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-22T20:51:37.561439Z",
-   "id": "3c5900d82cf75228",
-   "title": "How to watch Golden Knights vs. Ducks: TV channel and streaming options for December 22",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T20:51:37.562991Z",
-   "id": "6cb247fa67f81402",
-   "title": "Democrats Are ‘Getting Religion Again.’ Is That Good for Democracy?",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T20:51:37.573782Z",
-   "id": "137fb8c32db26048",
-   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T20:51:37.644546Z",
-   "id": "e4ea04b20b90b7b9",
-   "title": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "LULU"
-   ]
-  },
-  {
-   "utc": "2026-12-22T20:51:37.660641Z",
-   "id": "440b42fd2d9dd11c",
-   "title": "S&P's Nvidia downgrade 'one more nail in the coffin,' market expert says",
-   "source": "Reuters",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-22T21:01:27.444123Z",
-   "id": "3d56c2d4c9de76c3",
-   "title": "Wednesday FX Option Expiries",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:01:27.505587Z",
-   "id": "6db097a8d3cd28a9",
-   "title": "Brent crude futures settle at $93.90/bbl, up $3.29, 3.63%",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-22T21:01:27.511994Z",
    "id": "fe82c09d64b436ee",
@@ -24453,6 +24385,78 @@
    "cats": [],
    "tickers": [
     "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-23T00:41:26.189219Z",
+   "id": "2e8ed040353647ee",
+   "title": "瑞穗证券维持 超微电脑 ( SMCI .US)持有评级，下调目标价至28美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T00:41:26.205056Z",
+   "id": "ef0f8100ccd1231f",
+   "title": "瑞杰金融维持 联合健康 ( UNH .US)买入评级，下调目标价至430美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T00:41:26.213474Z",
+   "id": "befce1d1dc6c79fa",
+   "title": "More Australians Selling Homes at Loss",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T00:41:26.859887Z",
+   "id": "9f900b8e2a0eb2d1",
+   "title": "Hillcrest Announces Debt Settlement | HLRTF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T00:41:27.097655Z",
+   "id": "0c79f6725c4d5e60",
+   "title": "Court orders US to reconsider Washington, DC, flight award to Alaska Airlines",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T00:41:27.128808Z",
+   "id": "b0805fbcb693fef0",
+   "title": "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T00:41:27.241623Z",
+   "id": "7b1d98f60eead6a9",
+   "title": "Better Home & Finance Holding Company (BETR) Signs Deal to Sell Birmingham Bank",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "BETR"
    ]
   }
  ]
