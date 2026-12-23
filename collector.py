@@ -633,8 +633,57 @@ def fetch_futu(watchlist):
     return out
 
 
+# Keenable 兜底搜索（2026-12-23 用户批准）：无 key 公共端点，只补覆盖洞
+# （前沿 AI 发布/独家/FDA 临床/并购谈判），不抢时效。失败静默跳过，
+# 结果走现有 age 硬过滤/判定/去重，不改变原有逻辑。索引延迟实测约
+# 2-10 分钟（通稿组），published_at 抽取不可靠，故以 acquired_at 为准、
+# published_at 合理时取较早者。
+KEENABLE_QUERIES = [
+    "OpenAI OR Anthropic OR \"Google DeepMind\" new model release launch",
+    "exclusive sources say people familiar takeover in talks to acquire",
+    "FDA approves complete response letter clinical hold topline results Phase 3",
+    "short report activist investor stake merger acquisition announced",
+]
+
+
+def fetch_keenable():
+    out, failed = [], 0
+    for q in KEENABLE_QUERIES:
+        try:
+            body = json.dumps({"query": q, "mode": "realtime",
+                               "published_after": "2h"}).encode()
+            data = json.loads(http(
+                "https://api.keenable.ai/v1/search/public", data=body,
+                headers={"Content-Type": "application/json",
+                         "X-Keenable-Title": "news-collector"},
+                timeout=15, retries=1))
+        except Exception as e:  # noqa: BLE001 - 兜底源失败不影响主源
+            failed += 1
+            print(f"[keenable] 查询失败: {e}")
+            continue
+        for r in data.get("results") or []:
+            if not r.get("title") or not r.get("url"):
+                continue
+            acq, pub = to_dt(r.get("acquired_at")), to_dt(r.get("published_at"))
+            # published_after 按抽取的 published_at 过滤、不可靠（旧稿会混入），
+            # 本地再按索引时间卡 2 小时，旧闻不进流水线
+            if not acq or now_utc() - acq > timedelta(hours=2):
+                continue
+            published = acq
+            if pub and acq and pub <= acq + timedelta(minutes=5) \
+                    and acq - pub <= timedelta(hours=3):
+                published = pub
+            host = urllib.parse.urlsplit(r["url"]).netloc.removeprefix("www.")
+            out.append(make_item(r["title"], r.get("snippet") or "",
+                                 r["url"], host or "keenable", published))
+    if failed == len(KEENABLE_QUERIES):
+        raise RuntimeError("keenable 全部查询失败")
+    return out
+
+
 def collect(watchlist):
-    sources = {"terminal": fetch_terminal, "futu": lambda: fetch_futu(watchlist)}
+    sources = {"terminal": fetch_terminal, "futu": lambda: fetch_futu(watchlist),
+               "keenable": fetch_keenable}
     for name, url, src in RSS_FEEDS:
         if "sec.gov" in url and not SEC_CONTACT_EMAIL:
             continue
