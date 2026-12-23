@@ -66,6 +66,7 @@ INBOX_MAX = 800             # 需覆盖 12 小时窗口，回锅旧闻检查靠�
 SEEN_KEEP_DAYS = 14
 PUSHED_KEEP_HOURS = 72
 DEDUP_HOURS = 24
+GATE_DEDUP_HOURS = 72  # 2026-12-23: gate标题去重查72h防feed重发旧闻（$NVDA）
 LOG_KEEP_LINES = 3000
 TERMINAL_STALE_MIN = 20
 
@@ -242,6 +243,16 @@ BUCKETS = {
                  r"\b(opec|oil (deal|exports?|shipments?)|crude (exports?|shipments?|prices?)|"
                  r"lng exports?|export (ban|controls?)|bans? exports?|rare earths?)\b",
               "", r"石油协议|原油协议|能源协议|贸易协议|关税|出口管制|稀土|制裁"),
+    # 2026-12-23 用户批准：经济数据 actual vs forecast 与航运/能源地缘
+    # 进宏观预筛（消费者信心92.2 vs 预期101.8、霍尔木兹油轮起火被
+    # no_ticker_no_bucket 丢弃教训）；判定层映射指数/能源龙头。
+    "macro_data": (3, r"(consumer confidence|consumer sentiment|nonfarm payrolls|"
+                      r"jobless claims|unemployment rate|cpi|ppi|pce|gdp|retail sales|"
+                      r"ism (manufacturing|services)|housing starts|durable goods)"
+                      r".{0,60}(vs|versus|expected|forecast|estimate|consensus|below|above|miss|beat)|"
+                      r"(strait of hormuz|red sea|suez canal|panama canal|oil tanker|"
+                      r"tanker (attack|fire|seized|hit)|shipping (lane|route|attack))",
+                   "", r"消费者信心|非农|失业率|霍尔木兹|油轮|航运"),
 }
 
 SEC_ITEMS = {"1.01": "重大协议", "1.02": "重大协议终止", "1.03": "破产/接管",
@@ -1078,6 +1089,41 @@ event_type 填 scoop_other，按 imp4 评估（不得判 5），tickers 填该�
 曝光，都是新闻不是旧闻，不得以“旧闻重提/同一风波”为由压分，按其对
 当事人去留与公司治理的增量影响判 importance。
 
+2026-12-23 用户批准新增规则（12/22 复盘实例）：
+- 信用评级≠分析师评级：S&P/Moody's/Fitch 因治理、监管调查、出口管制
+风险下调巨头信用评级/负面展望（如 $NVDA AA→AA-、CDS 大涨），
+event_type 填 regulatory 按 imp4 评估，不落评级类封顶；分析师评级/
+目标价仍按 D 节排除。信用评级「可能受影响」的 saga 侧面仍 imp≤3。
+- 同业映射扩展：竞品 FDA 批准/临床重大进展补同靶点竞品（如 $GILD
+获批补 $LEGN）；中国反制/稀土表态补稀土链龙头（如 $MP）。仍最多补
+2 只、event 写清传导。
+- 法院量化判决：法院判付明确金额（如 $GLXY 判付 1 亿美元终止费）
+是可量化新事实，direction 按实际利好/利空填，不得以「影响有限」
+封顶；金额相对市值显著时 imp4。
+- 巨头资产出售/已知交易批准步骤封顶：大公司出售非核心资产
+（$SHEL/$SAP/$BN 型）、已知交易的监管批准/交割步骤（$BRX 型），
+金额不足市值约 0.5% 或属已知流程的 imp≤3；官宣版已判 imp3 时
+媒体版不得仅因换源升到 imp4。
+- 激进投资者首次披露持仓≥3%（如 Elliott 披露 $AMRZ 持仓）按 imp4
+评估（event_type 填 scoop_other）；后续公开信/敦促出售无收购方
+价格仍不推。
+- 私募信贷赎回触顶：私募信贷/BDC 基金赎回请求触及上限、限制赎回、
+暂停赎回（如 $APO 型）是流动性压力信号，event_type 填 regulatory
+或 macro，按 imp4 评估，tickers 填相关上市主体/板块龙头。
+- 低层级源/X 的官方政策与 FDA 安全类：来源 tier 3/null 或 X 转述的
+官方政策、FDA 安全通告（如 $HIMS 肽类政策、$SN FDA 安全通告），
+若标题/摘要写明官方出处（FDA/白宫/部委）且内容具体，不得仅因
+信源层级压到 imp3，按内容本身判 imp4；无官方出处、无具体内容的
+社交媒体传闻仍 imp≤3。
+- 官宣无 ticker 反查：通稿标题只有药名/代号/子公司名时，根据药名、
+代号、子公司归属推断上市母公司填 tickers（如 cemdi-poze→$REGN、
+Saphnelo→$AZN），不确知才留空；禁止以无代码压分。Anthropic 已上市
+代码 $ANT（再次明确），不得称非上市公司。
+- 去重实体核对：同一公司不同药物/不同事件（如 $AZN 狼疮药三期 vs
+volrustomig 终止）不是同一事件，不得 duplicate；event_key 须含
+药物名/事件实体。原事件未曾推送时，本条 imp≥4 不得因同主题
+已判定过而降级。
+
 去重：<recent_pushed> 是过去 24 小时已推事件。同一事件（不论媒体、语言、链接）
 填 duplicate_of=其编号并 push=false；只有实质性新进展（金额/价格/范围变化、
 官方确认或否认此前传闻、交易终止、监管批复落地）时 is_update=true 且
@@ -1355,15 +1401,37 @@ def gate(dec, item, pushed, judged=None):
     except (TypeError, ValueError):
         return "缺少重要度"
     need = MIN_IMPORTANCE_UNKNOWN if item["tier"] is None else MIN_IMPORTANCE
+    # 2026-12-23 用户批准：低层级源/X的官方政策、FDA安全类 imp4
+    # 不硬拦（$HIMS/$SN教训）——标题含官方出处关键词时按 imp4 放行；
+    # Keenable兜底源已在源层提供二源覆盖，判定层按内容判。
+    if importance < need and importance >= 4 and re.search(
+            r"\b(fda|white house|treasury|commerce department|sec|doj|ftc|cms)\b|"
+            r"安全通告|官方|白宫|财政部|商务部", item["title"] + " " + item.get("summary", ""), re.I):
+        need = 4
     if importance < need:
         return f"重要度 {importance} < {need}"
     if dec.get("direction") not in ("利好", "利空"):
-        return "影响有限"
+        # 2026-12-23 用户批准：法院量化判决（$GLXY 判付1亿美元被
+        # 「影响有限」硬闸拦）豁免——标题/事件含法院判付+金额时不拦，
+        # 方向按判付方利空修正后放行后续闸门。
+        _txt = item["title"] + " " + str(dec.get("event") or "")
+        if re.search(r"(court|judge|jury|法院|法官).{0,60}(order|award|pay|判付|判决|赔偿)|"
+                     r"(判付|赔偿).{0,30}(美元|million|billion)", _txt, re.I) and \
+                re.search(r"\$[\d.,]+\s*(million|billion)|[\d.,]+\s*(亿|万)美元", _txt, re.I):
+            dec["direction"] = "利空"
+        else:
+            return "影响有限"
     pub = to_dt(item.get("published_utc"))
     if pub and importance < 5 and effective_age_minutes(pub, now_utc()) > 75:
         return "时效不足（发布已超 75 分钟且重要度不足 5）"
     if dec.get("event_type") == "rating" and importance < 5:
-        return "评级类重要度不足 5"
+        # 2026-12-23 用户批准：信用评级机构因调查/治理下调巨头
+        # （$NVDA S&P AA→AA-）不落评级封顶，imp4 放行；分析师评级仍拦。
+        _txt = item["title"] + " " + str(dec.get("event") or "")
+        if not (importance >= 4 and re.search(
+                r"(s&p|moody|fitch|信用评级).{0,80}(downgrad|cut|lower|negative outlook|下调|负面展望)|"
+                r"(credit rating|issuer rating).{0,40}(downgrad|cut|lower)", _txt, re.I)):
+            return "评级类重要度不足 5"
     if dec.get("event_type") in ("earnings", "commentary"):
         return f"排除类型 {dec.get('event_type')}"
     if dec.get("event_type") == "other" and importance > 3:
@@ -1381,7 +1449,10 @@ def gate(dec, item, pushed, judged=None):
             if (now_utc() - judged_at).total_seconds() < 2 * 3600:
                 continue
             shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
-            if shared and similarity(item["title"], j["title"]) >= 0.45:
+            # 2026-12-23 用户批准：原条目未推送且本条 imp>=4 时放行
+            # （商务部反制 imp4 被首发校验拦、原 imp3 未推教训）；
+            # 相似度门槛提高到 0.6 防不同药物/事件误杀（$AZN 教训）。
+            if shared and similarity(item["title"], j["title"]) >= 0.6 and importance < 4:
                 return "事件级首发校验未过（同事件 2 小时前已判定）"
     # imp5 并购/私有化与 FDA/临床豁免市值门槛（2026-12-19 用户批准，
     # $BMBL 私有化、$BYND CEO 被免被拦教训；高管变动不豁免防小票噪音）
@@ -1463,7 +1534,7 @@ def gate(dec, item, pushed, judged=None):
             same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
             shared = set(tickers) & set(p.get("tickers") or [])
             if similarity(item["title"], p.get("title", "")) >= 0.8:
-                return f"标题去重命中 {p['ref']}"
+                return f"标题去重命中 {p['ref']}"  # pushed 保留72h，防feed重发旧闻（2026-12-23 $NVDA旧闻）
             # macro 的 tickers 是产业链龙头而非事件主体：同龙头+标题粗相似
             # 不算同事件（贝森特 H200 上限 imp4 被 NVDA 同主题推送误拦教训），
             # macro 只靠 same_key 与标题高度相似（>=0.8，上一条已查）去重。
@@ -1474,8 +1545,12 @@ def gate(dec, item, pushed, judged=None):
             # 同 ticker + 同 event_type + 6 小时窗口：同一事件跨媒体改写标题也只推第一条。
             # macro 的 tickers 是产业链龙头而非事件主体，不适用此条（靠标题/event_key 去重），
             # 否则一条石油宏观推送会挡住 6 小时内龙头公司的同类真实新闻。
+            # 2026-12-23 用户批准：同ticker+同类型不再无条件拦，须事件
+            # 描述相似或 event_key 实体相同（$AZN不同药物、NYC配送法
+            # 被同事件去重误杀教训）；不同实体放行。
             if (dec.get("event_type") != "macro" and shared and p.get("event_type")
-                    and p["event_type"] == dec.get("event_type")):
+                    and p["event_type"] == dec.get("event_type")
+                    and (same_key or similarity(str(dec.get("event")), p.get("event", "")) >= 0.35)):
                 try:
                     pushed_at = datetime.fromisoformat(str(p.get("utc", "")).replace("Z", "+00:00"))
                     if (now_utc() - pushed_at).total_seconds() < 6 * 3600:
@@ -1500,6 +1575,13 @@ _SECTOR_LEADERS = [
     (r"\b(tariff|tariffs|trade war|customs)\b", ["SPY", "QQQ"]),
     (r"\b(airline|airlines|aviation|faa)\b", ["DAL", "UAL", "AAL"]),
     (r"\b(crypto|bitcoin|stablecoin|sec.*digital asset)\b", ["COIN", "MSTR"]),
+    # 2026-12-23: 反制/稀土、航运地缘、经济数据映射
+    (r"\b(rare earth|rare-earth|export controls? on.*(mineral|magnet)|countermeasure)",
+     ["MP", "UUUU"]),
+    (r"\b(hormuz|red sea|suez|oil tanker|tanker attack|shipping lane)",
+     ["XOM", "CVX", "FRO"]),
+    (r"\b(consumer confidence|consumer sentiment|nonfarm|jobless claims|"
+     r"unemployment rate|retail sales|ism )", ["SPY", "QQQ"]),
 ]
 
 
@@ -1715,7 +1797,7 @@ def process(candidates, older, now, deadline, status):
 
     recent_keys = sorted(
         (v for v in list(pushed.values()) + list(pending.values())
-         if to_dt(v["utc"]) >= now - timedelta(hours=DEDUP_HOURS)),
+         if to_dt(v["utc"]) >= now - timedelta(hours=GATE_DEDUP_HOURS)),
         key=lambda v: v["utc"], reverse=True)
     recent = [{**v, "ref": f"R{i + 1}"} for i, v in enumerate(recent_keys[:40])]
 
