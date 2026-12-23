@@ -157,7 +157,7 @@ TIER_DOMAINS = {
         "techcrunch.com", "digitimes.com", "trendforce.com", "statnews.com",
         "fiercebiotech.com", "politico.com", "apnews.com", "stocktitan.net"],
     3: ["futunn.com", "moomoo.com", "yahoo.com", "investing.com", "benzinga.com",
-        "financialjuice.com", "marketwatch.com", "msn.com"],
+        "financialjuice.com", "marketwatch.com", "msn.com", "bbrw.com"],
     9: ["fool.com", "zacks.com", "marketbeat.com", "simplywall.st",
         "investorplace.com", "247wallst.com", "insidermonkey.com",
         "seekingalpha.com", "gurufocus.com", "tipranks.com"],
@@ -1400,6 +1400,14 @@ def gate(dec, item, pushed, judged=None):
         importance = int(dec.get("importance"))
     except (TypeError, ValueError):
         return "缺少重要度"
+    # 2026-12-23 $DJT 教训：未分级小站把 9 天前的股东批准旧闻换标题重发，
+    # 发布时间是新的、判定给了 imp5。已知交易步骤（股东批准/完成收购/交割）
+    # 若只有未分级源在报、无一手/顶级源同日确认，按旧闻重发拦下。
+    if item["tier"] is None and re.search(
+            r"shareholders? (approve|back|vote)|approves? (the )?(merger|acquisition|deal)|"
+            r"completes? (the )?(acquisition|merger)|closes? (the )?(merger|acquisition|deal)|"
+            r"股东批准|完成收购|完成合并|交割完成", item["title"], re.I):
+        return "未分级源报道已知交易步骤，疑旧闻重发"
     need = MIN_IMPORTANCE_UNKNOWN if item["tier"] is None else MIN_IMPORTANCE
     # 2026-12-23 用户批准：低层级源/X的官方政策、FDA安全类 imp4
     # 不硬拦（$HIMS/$SN教训）——标题含官方出处关键词时按 imp4 放行；
