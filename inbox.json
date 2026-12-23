@@ -1,16 +1,80 @@
 {
- "updated_utc": "2026-12-23T08:11:25.404206Z",
+ "updated_utc": "2026-12-23T08:21:28.132841Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1706,
-  "new": 12,
-  "candidates": 149,
-  "judged": 3,
+  "fetched": 1693,
+  "new": 14,
+  "candidates": 147,
+  "judged": 6,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "d55b2d28c23ed14a",
+   "title": "European Gas Fluctuates",
+   "summary": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran. Meanwhile, concerns around disruptions to gas supplies continue as two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday. Bloomberg's Tom Mackenzie and Anna Edwards discuss. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-23T08:13:43Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro",
+    "macro_data"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2526bd5222de30b8",
+   "title": "韩安全机构发现冒充 Anthropic 招聘的钓鱼攻击",
+   "summary": "深潮 TechFlow 消息，12 月 23 日，据韩联社报道，韩国安全企业 East Security 旗下安全响应中心（ESRC）12 月 23 日表示，发现一起冒充全球人工智能企业 Anthropic 非公开招聘门户的钓鱼攻击，攻击者通过实时中继方式窃取企业办公用谷歌账号及双重认证（2FA）信息。ESRC 称，钓鱼网站 claude-talent.com 于本月 9 日注册，闲置 8 天后于 16 日上传钓鱼工具包，17 日开始运行。 与按固定顺序显示页面的普通钓鱼不同，该攻击由攻击者通过 Telegram 机器人实时操控受害者屏幕：受害者输入密码后，浏览器指纹信息被发送至攻击者 Telegram，随后受害者页面每秒向服务器查询指令，切换为攻击者选定的认证界面，并诱导受害者提交认证应用一次性密码（OTP）以及短信或邮件中的数字匹配批准，从而绕过多重认证（MFA）。 攻击还通过伪装谷歌企业单点登录（SSO）窗口针对特定企业员工账号，并以“浏览器内浏览器”（BitB）手法在网页内绘制地址栏和锁形图标，伪装成真实谷歌弹窗。该钓鱼页面屏蔽了 Gmail、雅虎、Outlook 等 39 个海外免费邮箱域名，仅接收与企业谷歌 Workspace 账号关联的登录信息； 窃取完成后显示“数日内发送面试通知”的完成页面以延迟受害者察觉。ESRC 根据其混淆钓鱼逻辑、使用品牌编号和登录提供方区分值等特征，推测该攻击使用了可更换冒充对象的钓鱼即服务（PhaaS）工具包 UPPER，并指出此类手法可能被复用于其他企业的招聘诱饵。ESRC 建议，招聘过程中若外部网站要求登录工作账号或提供认证码、手机批准，应中止操作并通过官方渠道核实；可将登录窗口拖出浏览器以确认是否为 BitB 假窗口；若未主动登录却收到手机批准通知，不要批准并立即修改密码；管理员应检查海外登录及 2FA、恢复信息变更记录，并",
+   "link": "https://www.techflowpost.com/newsletter/150950/akr20261223136300017-49b45e22c8",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-23T08:13:27Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "OTLK"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "30a63fa46ace5f21",
+   "title": "AAR Corp MRO Holdings Acquisition Completed in $4 Billion Enterprise Value Deal - Global Business Stories",
+   "summary": "# AAR Corp MRO Holdings Acquisition Completed in $4 Billion Enterprise Value Deal AAR Corp has completed its acquisition of a controlling 65 percent interest in MRO Holdings for about 1.7 billion dollars, bringing more than 10,000 team members into its aviation aftermarket platform. AAR Corp MRO Holdings acquisition is now complete, and the human scale of the deal is hard to miss. More than 10,000 team members from MRO Holdings are joining AAR after the company bought a controlling 65 percent equity interest for about 1.7 billion dollars. Behind the legal language are mechanics, inspectors, engineers and hangar teams across the Americas whose hands keep aircraft safe and ready to fly. AAR announced completion on December 22, 2026, closing a transaction first agreed on September 28, 2026 at",
+   "link": "https://globalbusinessstories.com/aar-corp-mro-holdings-acquisition",
+   "source": "globalbusinessstories.com",
+   "tier": null,
+   "published_utc": "2026-12-23T08:08:36Z",
+   "tickers": [
+    "AIR"
+   ],
+   "title_tickers": [
+    "AIR"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "1785365af37ae953",
    "title": "India court sets aside order for Franklin Templeton to refund 5 billion rupees to investors",
@@ -52,6 +116,91 @@
    "updated_article": false
   },
   {
+   "id": "b07fd7463d58db8d",
+   "title": "Greenland wants prosperity payoff from US and Danish military buildup",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LWm1BRjJISFpyV1NsMzl2OXZEdHBBcGJJcmhwTGNnQ3NXWWZ2MURXU3MtclBHQzNUdURiNmVqU2NzcVE0cWlVY2s1c25EM2hNUF9oeDJaaE56N1FuUy1xTDBEZTF3LWc?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T08:06:11Z",
+   "tickers": [
+    "GLND"
+   ],
+   "title_tickers": [
+    "GLND"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c00b49dcb01d619a",
+   "title": "Apollo to buy Shell's stake in Silicon Ranch for $1.46bn",
+   "summary": "# Apollo to buy Shell’s stake in Silicon Ranch for $1.46bn Shell expects approximately $1.28bn in net proceeds, subject to closing adjustments and regulatory approvals. December 23, 2026 ![](https://power-technology.com/wp-content/themes/goodlife-wp-B2B/assets/img/placeholder_purple.gif) Apollo-managed funds have agreed to purchase Shell’s entire equity interest in Silicon Ranch, a US-based solar and battery storage developer, for $1.46bn. The deal, expected to close in the first half of 2027, would make the Apollo-managed funds the company’s largest shareholder. Shell has held a minority stake in Silicon Ranch since 2018 through its subsidiary Shell New Energies US. Shell downstream, renewables and energy solutions president Machteld de Haan said: “This agreement reflects our active portf",
+   "link": "https://power-technology.com/news/apollo-buy-shell-stake-silicon-ranch",
+   "source": "power-technology.com",
+   "tier": null,
+   "published_utc": "2026-12-23T08:06:00Z",
+   "tickers": [
+    "PPBT",
+    "SHEL"
+   ],
+   "title_tickers": [
+    "SHEL"
+   ],
+   "cats": [
+    "deal",
+    "activist",
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "93ffbbcafc8e5860",
+   "title": "Parallel | Web Search and Research APIs for AI Agents",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZWV0oyQXFSdnJGQWNtWjZfOFh5akdYNUNsR3c0dkx5S0M5TlNBUzllU0c5bG5WMUtWcVdxUXQ0NTN1OHpia1UtbW5XTl9oUnF4UEdlSXVNMnctbERtejBDZmNVOFBOa1BhUi13ancwall4QW9XbDJtdWIxUWs2NmlQQmdNMldWLU13T25Ra1ZpRFVyS0l5bF8xbElScjJBdFoyY2ZaTWNhVTBNNUJEQjlaWQ?oc=5",
+   "source": "Parallel Web Systems",
+   "tier": null,
+   "published_utc": "2026-12-23T08:05:26Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "title_tickers": [
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "60f76a8cfd0acb7d",
+   "title": "לן בלווטניק רוכש שליש מכוח ההצבעה בחברת האם של CNBC",
+   "summary": "| # לן בלווטניק רוכש שליש מכוח ההצבעה בחברת האם של CNBC | |---| | חברת אקסס אינדסטריז תרכוש מבריאן רוברטס את מלוא מניות השליטה בוארסנט מדיה גרופ ● העסקה כוללת את ערוצי MS NOW, USA Network וערוץ E! ● מניית וארסנט זינקה ב-5.6% ונסגרה ב-41.52 דולר ● ההשלמה צפויה ברבעון הראשון של 2027 | ### עיקרי הדברים - **העסקה:** אקסס אינדסטריז של לן בלווטניק תרכוש מבריאן רוברטס 33.3% מכוח ההצבעה בוארסנט מדיה גרופ. - **הנכסים:** וארסנט מרכזת את CNBC, MS NOW, ערוץ E!, USA Network, Rotten Tomatoes ו-Fandango. - **תגובת השוק:** מניית וארסנט (VSNT) זינקה ב-5.6% ל-41.52 דולר; השלמת העסקה צפויה ברבעון הראשון של 2027. חברת ההשקעות אקסס אינדסטריז של המיליארדר לן בלווטניק חתמה (יום ג', 22.12.26) על הסכם מחייב לרכישת מניות השליטה בחברת המדיה האמריקנית וארסנט מדיה גרופ (Versant Media Group). המניות נרכשות מבריאן רוברט",
+   "link": "https://news1.co.il/Archive/001-D-528173-00.html",
+   "source": "news1.co.il",
+   "tier": null,
+   "published_utc": "2026-12-23T08:03:20Z",
+   "tickers": [
+    "MS",
+    "NOW",
+    "VSNT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "03729acadc81c651",
    "title": "本田终止与通用所有合作，Prologue本月底停产",
    "summary": "",
@@ -65,6 +214,26 @@
     "incident"
    ],
    "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "028d671b50db4ccb",
+   "title": "平台开始深绑定品牌：京东救追觅，救急之外还带走了一样东西",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008121361?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T08:01:52Z",
+   "tickers": [
+    "JD"
+   ],
+   "title_tickers": [
+    "JD"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -309,6 +478,73 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3f9cc80646e986fb",
+   "title": "Key facts: Imperial Brands rejects fourth bid; Vanguard reports 5.69%; FIL files Rule 8.3",
+   "summary": "# Key facts: Imperial Brands rejects fourth bid; Vanguard reports 5.69%; FIL files Rule 8.3 - Rejected a fourth Altria–Japan Tobacco takeover offer valuing it at £29.87bn; Japan Tobacco would acquire its U.S. business and Altria most other international operations. [2 sources](https://tradingview.com/news/reuters.com,2026:newsml_L6N47X0JV:0) - Vanguard disclosed a 5.69% interest in 42,757,458 Imperial Brands ordinary shares as of 21 December 2026, after buying 431 and selling 7,328 shares. [TradingView](https://tradingview.com/news/tradingview:9c580af8607ec:0) - FIL Limited filed a Rule 8.3 disclosure of its interests in Imperial Brands securities, including a transfer out of 937 ordinary shares. [London Stock Exchange](https://tradingview.com/news/reuters.com,2026-12-22:newsml_RSV3717Ia:0",
+   "link": "https://tradingview.com/news/tradingview:4405095f1fb78:0-key-facts-imperial-brands-rejects-fourth-bid-vanguard-reports-5-69-fil-files-rule-8-3",
+   "source": "tradingview.com",
+   "tier": null,
+   "published_utc": "2026-12-23T08:00:00Z",
+   "tickers": [
+    "LSEGY",
+    "MO"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b9a85375f7141def",
+   "title": "ABL Bio's Tovecimig Cleared the Efficacy Bar. The FDA Wants a Survival Trial.",
+   "summary": "# ABL Bio's Tovecimig Cleared the Efficacy Bar. The FDA Wants a Survival Trial. Tovecimig plus paclitaxel improved ORR and PFS in second-line biliary tract cancer. The $6M Compass milestone confirms trial completion; the FDA survival-trial request remains the real test. 18.0% of patients on tovecimig plus paclitaxel responded. 5.3% did on paclitaxel alone. That 12.7-point gap — 20 of 111 patients against 3 of 57 — is the number behind the $6 million milestone ABL Bio says it will receive from Compass Therapeutics, announced on December 21. COMPANION-002 randomized 168 patients 2:1 to tovecimig plus paclitaxel (n = 111) or paclitaxel alone (n = 57) after one prior systemic chemotherapy. The primary endpoint was objective response rate by blinded independent central review. Tovecimig met it:",
+   "link": "https://nexi.fund/abl-bio-tovecimig-biliary-cancer-2026",
+   "source": "nexi.fund",
+   "tier": null,
+   "published_utc": "2026-12-23T08:00:00Z",
+   "tickers": [
+    "CMPX",
+    "COMP",
+    "MIST"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2a40f1f0a6f89e33",
+   "title": "Key facts: EWAV agrees to merge with Helio Genomics; Helio shareholders back merger",
+   "summary": "# Key facts: EWAV agrees to merge with Helio Genomics; Helio shareholders back merger - Agreed to merge with Helio Genomics in a $480 million SPAC deal, subject to adjustments and closing conditions, with $9 million anchor and $3 million preferred-stock investments. [TradingView](https://tradingview.com/news/tradingview:36af911ab398f:0) - Helio shareholders agreed to vote in favor of the merger with East West Ave Acquisition. [TradingView](https://tradingview.com/news/tradingview:f8f39e37e0fa4:0)",
+   "link": "https://tradingview.com/news/tradingview:30fe8fb0654f3:0-key-facts-ewav-agrees-to-merge-with-helio-genomics-helio-shareholders-back-merger",
+   "source": "tradingview.com",
+   "tier": null,
+   "published_utc": "2026-12-23T08:00:00Z",
+   "tickers": [
+    "EWAV",
+    "HLEO"
+   ],
+   "title_tickers": [
+    "HLEO"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1157,6 +1393,26 @@
    "updated_article": false
   },
   {
+   "id": "6ac5111e046b65a9",
+   "title": "Northern Trust 2035 IL Distributing Ladder ETF (TIPB.N) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KN2hVQ3dkWjJFMlNlXzFlRTNldlJNSzlJZ3RVdUY3U284SzBzQThBZ2VGTl84NDloWnUtU2N3NzFxeS1mc2dJNzFUTTktZmFLWTYzcGZpRGg?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T07:08:32Z",
+   "tickers": [
+    "NTRS"
+   ],
+   "title_tickers": [
+    "NTRS"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5a85cd147e1b8443",
    "title": "RTW Biotech Portfolio Company Serapha Bio Completes Merger And Raises $230m",
    "summary": "# RTW Biotech portfolio company Serapha Bio completes merger and raises $230m ![RTW](https://www.directorstalkinterviews.com/wp-content/uploads/2026/01/RTW-Biotech-Opportunities-Ltd-768x256.jpg) - [December 23, 2026](https://www.directorstalkinterviews.com/date/2026/12/23) - 7:06 am **RTW Biotech Opportunities Ltd** (LON:RTW), the London Stock Exchange-listed investment company focused on identifying transformative assets with high growth potential across the life sciences sector, has noted the announcement by portfolio company **Serapha Bio, Inc.** of the completion of its merger with Boundless Bio, Inc. and the closing of $230 million of private financings. The combined company operates as Serapha Bio, Inc. and began trading on the Nasdaq under the ticker “AATD” on 22 December 2026. RTW ",
@@ -1728,6 +1984,26 @@
     "financing"
    ],
    "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b9d87b6a85d2c9b8",
+   "title": "ENDEAVOUR MINING PLC (EDV) Goldman Sachs Reports 3.971139% Total Position",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVVkUVVnR3BDclpSOEVhMEU2dlZudUI2UFlmN05fejZ2M0gyaWRGTGRpV0o4UXl6Q0pMeDV0UG9tekZZdlFqM3p6TFU5SXc1TE5ZZ2liNjJDTXFvNEpFY3k4dEhFTC1qZVpkMFZNT2xVSTlNNkNXeHhXb3Fta1ZaSFE1eUVHUVlVclgydU5UVFZmVF9FNWhINGRXR1lObGtmRmZXRjBVc3pfXzBMNktzQW9GVjVWTzRSbldYTTNRenhHUUloX25NTkZVZk8?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T07:00:00Z",
+   "tickers": [
+    "GS"
+   ],
+   "title_tickers": [
+    "GS"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -2531,6 +2807,26 @@
    "updated_article": false
   },
   {
+   "id": "d4f9613e1a928cc1",
+   "title": "LiveOne Inc (LVO.O) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkbkJJVGw3eFZIQUZxRXI3dUNZRXNYWWJqZHR0enFpU056OHZudHo3cVNDenpiYUhUOGhOSzRETDlsYi1HLUpFVUZaYnNocHZQNFBhVnpicGFuYjhjQUNDaVo2UlUzOXE1SEE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T06:23:53Z",
+   "tickers": [
+    "LVO"
+   ],
+   "title_tickers": [
+    "LVO"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "02c957b3039636a1",
    "title": "Wisdomtree Commodity Securities Ltd (WDCARP.L) | Stock Price & Latest News",
    "summary": "",
@@ -2629,6 +2925,25 @@
     "reg"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "aa19e47355f12814",
+   "title": "Claude artifacts can now use your camera and microphone, on web and desktop",
+   "summary": "# Claude artifacts can now use your camera and microphone, on web and desktop Anthropic's ClaudeDevs says artifacts can now request camera and microphone access, so prompt-built apps can follow your movement, respond to your voice or react to music. Each artifact asks for access first, and it is available on web and desktop for all plans, opt-in for Enterprise. ### [Google DeepMind rolls out a security oversight agent that checks AI agent actions before they run](https://vibehacker.com/news/google-deepmind-rolls-out-a-security-oversight-agent-that-checks-ai-agent-action) Google DeepMind shared an early assessment of a built in security oversight agent that inspects agent actions before they run, combining security rules with selective AI reasoning. It says the layer cut successful prompt i",
+   "link": "https://vibehacker.com/news/claude-artifacts-can-now-use-your-camera-and-microphone-on-web-and-desktop",
+   "source": "vibehacker.com",
+   "tier": null,
+   "published_utc": "2026-12-23T06:21:42Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3498,26 +3813,6 @@
    ],
    "score": 3,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 与宁德时代深化合作，提升电池系统与整车产品力",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223141446985b3910&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T06:00:00Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4587,22 +4882,22 @@
    "updated_article": false
   },
   {
-   "id": "93ffbbcafc8e5860",
-   "title": "Parallel | Web Search and Research APIs for AI Agents",
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车申请增强在可变形表面上的车辆运动控制专利，防止车辆控制模块降低施加到车辆的轮的牵引扭矩",
    "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZWV0oyQXFSdnJGQWNtWjZfOFh5akdYNUNsR3c0dkx5S0M5TlNBUzllU0c5bG5WMUtWcVdxUXQ0NTN1OHpia1UtbW5XTl9oUnF4UEdlSXVNMnctbERtejBDZmNVOFBOa1BhUi13ancwall4QW9XbDJtdWIxUWs2NmlQQmdNMldWLU13T25Ra1ZpRFVyS0l5bF8xbElScjJBdFoyY2ZaTWNhVTBNNUJEQjlaWQ?oc=5",
-   "source": "Parallel Web Systems",
-   "tier": null,
-   "published_utc": "2026-12-23T05:02:45Z",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223131828b629debf&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T05:01:58Z",
    "tickers": [
-    "RSSS"
+    "GM"
    ],
    "title_tickers": [
-    "RSSS"
+    "GM"
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": true,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -5318,7 +5613,7 @@
   {
    "id": "72f39fe1323252d5",
    "title": "Hong Kong Stocks Outperform as Buyers Target Beaten-Down Shares",
-   "summary": "Hong Kong stocks are outperforming regional peers as investors bought beaten-down shares while largely shifting out of AI-heavy names and markets.",
+   "summary": "Hong Kong stocks outperformed regional peers as investors bought beaten-down shares while largely shifting out of AI-heavy names and markets.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-stocks-outperform-as-buyers-target-beaten-down-shares",
    "source": "BBG",
    "tier": 1,
@@ -9914,7 +10209,7 @@
   },
   {
    "id": "17003795a774b781",
-   "title": "HitGen与 辉瑞 建立以多重目标为中心的战略合作关系",
+   "title": "HitGen与辉瑞建立以多重目标为中心的战略合作关系",
    "summary": "",
    "link": "https://news.futunn.com/post/1008082171?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16103,523 +16398,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "5d9e418338f944b5",
-   "title": "TNR Gold Announces Shareholder Approval of Plan of Arrangement with Altius Minerals Corporation | TRRXF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/TRRXF/tnr-gold-announces-shareholder-approval-of-plan-of-arrangement-with-m0hc8lp5vd82.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-22T21:34:00Z",
-   "tickers": [
-    "MTX"
-   ],
-   "title_tickers": [
-    "MTX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b181ff5ee0768a4e",
-   "title": "Stocks Weighed Down by US Crackdown on China Access to AI Chips",
-   "summary": "Get caught up.",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/stocks-weighed-down-by-us-crackdown-on-china-access-to-ai-chips",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-22T21:33:52Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fda3400a3a3b9ec1",
-   "title": "Court dismisses $3 billion lawsuit against Nestle brought by former Thai partners",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYVB3VFFsaGpWWGR2ZkpSUkNBUXljdWNrNU41V0FfZ29ySmtOSFBWV0NtM3l3dmhycnk2alFMNEloQ1dEaHNPRVVYVlJOclRFaXJqcTNweUk3am5PWkx3dEVNZW9lVG9wNGFpaDEybThhRDRjU3hkbm5GRDFDdjloWVE5a0p4U2dUcU1SOW5xMkdSVWY0NDYxRzh2dV9XajZTRFZrV1lFYVVLSXVidnBPSEdPYlFxbm9NM1BSQ1VILUF3NjBpZ0ZsMnl6TENTdw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T21:33:07Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "91921e2810dd7837",
-   "title": "Secomea accueille Eurazeo en tant que nouveau partenaire de croissance",
-   "summary": "Eurazeo a signé un accord pour acquérir une participation majoritaire dans la société danoise. Le cofondateur et PDG Michael Ferdinandsen réinvestira aux côtés d'Eurazeo. COPENHAGUE, Danemark, 22 décembre 2026 /PRNewswire/ -- Secomea, fournisseur mondial d'accès à distance sécurisé pour...",
-   "link": "https://www.prnewswire.com/news-releases/secomea-accueille-eurazeo-en-tant-que-nouveau-partenaire-de-croissance-302973979.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:33:00Z",
-   "tickers": [
-    "CRIS"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "62496594f2f9d467",
-   "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFscnlDX2VPMUttN0dMczg2b1JhV3lDUDFkN1Y2SE1SMVRmMVBKM2FqZC1iVVNYYjJPVG9xcmtpcTlHUkRGNVBOeEFJazQ2LWtwWGNPRXgxeVFKYWtaR0VNZ3N6TVVORVZpX25SbE1UMmYxZlY5b1ZWUTV0YVR0YkgwV09JRGNraXBNNUhJWW43SDFLSi1KNVoxS3ZOSEl2SFVIbHBQLXFKWWtmek1B?oc=5",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-22T21:31:01Z",
-   "tickers": [
-    "BN",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "BN",
-    "GOOGL"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7e31ec5af12e3b4d",
-   "title": "Akanda Receives Nasdaq Delisting Determination | AKAN SEC Filing - Form 6-K",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGVYMkROSm16Y2piVWRHcjV1U3JkYjVVb2NKa3UyY2FyalU5TGp2dzRJaFNFd2FVeWRqVzQ1dFVqcUZUODU4T2lIQ05qZDV5Y1BvTEdTVGREQnBiY2dBYzgtRHdWRTlvd2VsaGdiU3BqSzB6Vm5sVkJxYUVVc0hOX25IR3hTTTlxU3d2ZTVGX3RBZWtzcmJTYWxCem5nM1JPNGd1N2JRbDV6ODA?oc=5",
-   "source": "StockTitan",
-   "tier": null,
-   "published_utc": "2026-12-22T21:30:53Z",
-   "tickers": [
-    "AKAN",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "AKAN",
-    "NDAQ"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e228968814daa62e",
-   "title": "苹果 期权聚焦：12月22日成交59.82万张，未平仓合约497.91万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008069288?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "title_tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b7b8308599357f22",
-   "title": "亚马逊 期权聚焦：12月22日成交54.29万张，未平仓合约418.01万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008069285?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "title_tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c94ed17fed433d3d",
-   "title": "博通 期权聚焦：12月22日成交22.71万张，未平仓合约220.88万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008069418?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "title_tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ce37976725bdc40c",
-   "title": "Farmer Mac Announces Jeffrey A. Kaufmann as New Presidentially Appointed Director",
-   "summary": "WASHINGTON, Dec. 22, 2026 /PRNewswire/ -- The Federal Agricultural Mortgage Corporation (Farmer Mac; NYSE: AGM and AGM.A) announced today that Jeffrey A. \"Jeff\" Kaufmann of Cedar County, Iowa, has been confirmed by the United States Senate to serve on the company's Board of Directors...",
-   "link": "https://www.prnewswire.com/news-releases/farmer-mac-announces-jeffrey-a-kaufmann-as-new-presidentially-appointed-director-302973949.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "AGM"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "209d1b48a5a40926",
-   "title": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center",
-   "summary": "NEW YORK, Dec. 22, 2026 /PRNewswire/ -- WhiteFiber, Inc. (Nasdaq: WYFI) (\"WhiteFiber\" or the \"Company\"), a provider of artificial intelligence infrastructure solutions, today announced that its indirect wholly owned subsidiary, Enovum NC-1 Bidco, LLC, received $200 million in initial term...",
-   "link": "https://www.prnewswire.com/news-releases/whitefiber-announces-funding-of-200-million-initial-term-loan-from-stonepeak-credit-for-nc-1-data-center-302973960.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "NDAQ",
-    "WYFI"
-   ],
-   "title_tickers": [
-    "WYFI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7139297b0bccb2bf",
-   "title": "谷歌-C 期权聚焦：12月22日成交10.54万张，未平仓合约172.22万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008069443?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "506591ec144b2709",
-   "title": "谷歌-A 期权聚焦：12月22日成交25.21万张，未平仓合约397.38万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008069377?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8bd4439801e67eef",
-   "title": "Robin hood 期权聚焦：12月22日成交9.65万张，未平仓合约160.61万张",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008069448?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:30:00Z",
-   "tickers": [
-    "HOOD",
-    "RBNE"
-   ],
-   "title_tickers": [
-    "HOOD",
-    "RBNE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T01:06:31.576832Z",
-   "id": "70891a68e399e400",
-   "title": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:31.579124Z",
-   "id": "9e8aa376e000ff5e",
-   "title": "AI Chatbot Boyfriends Offer Women an Alternative to Real-Life Romance",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:31.858522Z",
-   "id": "b9d345881c480adc",
-   "title": "Hawley not rushing 2028 decision",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.517516Z",
-   "id": "380fbfa4c02fea97",
-   "title": "US 52-Week Bill High Yield Actual 4.515% (Forecast -, Previous 4.365%)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.525439Z",
-   "id": "5bcfe818062f5bb2",
-   "title": "Fed bids for 52-Week bills total $4.7 bln",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.551762Z",
-   "id": "ffe0df95721cb258",
-   "title": "us to sell $90 bln 4-week bills on December 24th, to settle on December 29th",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.603087Z",
-   "id": "e28880aa06e332d7",
-   "title": "Fear & Greed Index: 45/100 - Neutral",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.607544Z",
-   "id": "538dc8b6c9d87d8b",
-   "title": "Spanish court upholds Andrea Orcel’s Santander payout claim",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.608875Z",
-   "id": "ff03ab855c60cfc1",
-   "title": "US CB Consumer Confidence Actual 92.2 (Forecast 101.8, Previous 103.3)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.646592Z",
-   "id": "2cb8a1f08b1fd253",
-   "title": "Sen. Reed to summon CENTCOM's Cooper to Senate hearing in January.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.654333Z",
-   "id": "9df181f7ffff64e4",
-   "title": "Hegseth summoned to testify before Senate panel on Jan. 12 about the war against Iran - NYT.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.655040Z",
-   "id": "6172bb7cd85f9d4c",
-   "title": "Hegseth summoned to testify before Senate panel on Jan. 12 - NYT.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.716946Z",
-   "id": "3302e6337acae823",
-   "title": "英国电网运营商面临5亿英镑资金缺口",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.718271Z",
-   "id": "0c3a004c44157077",
-   "title": "美银证券维持吉利德科学( GILD .US)买入评级，上调目标价至186美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:32.734313Z",
-   "id": "2e4f817c712420e7",
-   "title": "哈门那将于2026年12月24日除权除息，1股派股息0.885USD",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:33.396692Z",
-   "id": "629b16ca7cee20f0",
-   "title": "PROSPERITY BANCSHARES, INC.® INVITES YOU TO JOIN ITS FOURTH QUARTER 2026 EARNINGS CONFERENCE CALL",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:33.447370Z",
-   "id": "2cdaef7197699c06",
-   "title": "Invisibl Cloud Solutions Inc. Joins NAFEMS as a Corporate Member, Strengthening Engagement with the Global Engineering Simulation Community",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:33.798071Z",
-   "id": "4949fa14d143f7c6",
-   "title": "Arnault Loses Billions as Louis Vuitton Struggles With China Woes",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:33.801936Z",
-   "id": "ac2e06b5a85b493a",
-   "title": "Silver Point’s Michael Gatto Steps Back From Private Credit Role",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:33.820968Z",
-   "id": "4ddb8aac2b3c307d",
-   "title": "Newsroom",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:33.846141Z",
-   "id": "22f0afb532617f14",
-   "title": "Workforce Solutions for North Central Texas Names Group CBS 2026 Local Employer of Excellence",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:06:33.928851Z",
-   "id": "aaca4a1ef5d46aae",
-   "title": "Jensen Huang Sticks to Unconventional Idea of Succession Planning",
-   "source": "The Information",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T01:11:43.620473Z",
-   "id": "27a7497ee6286d2b",
-   "title": "BofA's Moynihan: Labor market in good shape despite effects of AI.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T01:11:43.621227Z",
    "id": "06a1de5b78991db2",
@@ -24608,6 +24389,249 @@
    "cats": [],
    "tickers": [
     "AVGO"
+   ]
+  },
+  {
+   "utc": "2026-12-23T08:21:29.647154Z",
+   "id": "7065617148e2623d",
+   "title": "SAP verhandelt exklusiv über Übernahme des Planungssoftware-Spezialisten Pigment",
+   "source": "aktien.news",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:29.736850Z",
+   "id": "f540d935fe6dfeca",
+   "title": "Klingelnberg soll übernommen und von der Börse genommen werden",
+   "source": "moneycab.com",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:29.953307Z",
+   "id": "616e417ede1a1271",
+   "title": "British Tin Can Fights for Its Own Survival",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:30.371830Z",
+   "id": "9b3d834daa3a225d",
+   "title": "AhP-Techs Quantencomputing-Cloud-Plattform erzielt bedeutende Durchbrüche",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:30.381526Z",
+   "id": "cffced3133e55a8a",
+   "title": "Frost & Sullivan: Huawei Site Power Ranks No.1 in Global Telecom Power Market Share",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.231601Z",
+   "id": "33b40933ba2f64df",
+   "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+   "source": "Bloomberg.com",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.248084Z",
+   "id": "8e89d9354024905d",
+   "title": "Frost & Sullivan: Huawei Site Power Ranks No.1 in Global Telecom Power Market Share",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.256712Z",
+   "id": "a834b3b86951dc2d",
+   "title": "News from Spice Lounge Food Works",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.273975Z",
+   "id": "7d06f20a53981ba3",
+   "title": "CVA Innovation's IPO Draws Strong Subscription Demand: AI Scaler Ranks First Globally by Shipment Volume as Three Growth Curves Gain Momentum",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.313898Z",
+   "id": "bd65035a06593818",
+   "title": "ICG Enterprise Trust plc (ICGT) Buys Back 60,000 Shares at 1430 Pence Each",
+   "source": "TradingView",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.342683Z",
+   "id": "179f675727593052",
+   "title": "Goldwind Science & Technology Co Ltd (2208.H) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.350324Z",
+   "id": "3688e8912f6db56a",
+   "title": "BZ3.D - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.363592Z",
+   "id": "7933c94f5c547082",
+   "title": "Jadestone Energy PLC (JSE.L) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.367943Z",
+   "id": "92aa9f4e508a91b2",
+   "title": "Calamos Russell 2000 Structured Alt Protection ETF (CPRY.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.379462Z",
+   "id": "06ae0b5ce0f692d5",
+   "title": "LifeX 2060 Inflation-Protected Lngvty In ETF (LIAU.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.381322Z",
+   "id": "e76bea982ca1c260",
+   "title": "FT Vest US Equity Max Buffer ETF - Sept (SEPM.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.385850Z",
+   "id": "cb35c9c3d30e8c37",
+   "title": "88 Energy Ltd (88E.L) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.419268Z",
+   "id": "2efb92022b72c782",
+   "title": "As measles roars back in richer nations, Romania points to a grim future",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.533462Z",
+   "id": "58ca931404159441",
+   "title": "Sam Kerr’s shock return to Chelsea flips the WSL’s hierarchy of star power",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T08:21:31.658251Z",
+   "id": "aa19e47355f12814",
+   "title": "Claude artifacts can now use your camera and microphone, on web and desktop",
+   "source": "vibehacker.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-23T08:21:31.680425Z",
+   "id": "b9d87b6a85d2c9b8",
+   "title": "ENDEAVOUR MINING PLC (EDV) Goldman Sachs Reports 3.971139% Total Position",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GS"
+   ]
+  },
+  {
+   "utc": "2026-12-23T08:21:31.701959Z",
+   "id": "60f76a8cfd0acb7d",
+   "title": "לן בלווטניק רוכש שליש מכוח ההצבעה בחברת האם של CNBC",
+   "source": "news1.co.il",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "MS",
+    "NOW",
+    "VSNT"
+   ]
+  },
+  {
+   "utc": "2026-12-23T08:21:31.709579Z",
+   "id": "2526bd5222de30b8",
+   "title": "韩安全机构发现冒充 Anthropic 招聘的钓鱼攻击",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "OTLK"
    ]
   }
  ]
