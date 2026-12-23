@@ -1,16 +1,76 @@
 {
- "updated_utc": "2026-12-23T02:51:24.665296Z",
+ "updated_utc": "2026-12-23T03:01:43.497120Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1660,
-  "new": 14,
-  "candidates": 131,
-  "judged": 7,
+  "fetched": 1656,
+  "new": 10,
+  "candidates": 123,
+  "judged": 5,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "a62621216f722d5b",
+   "title": "勒索组织 SafePay 声称窃取苹果内部机密资料，威胁于 2027 年 1 月公开数据",
+   "summary": "深潮 TechFlow 消息，12 月 23 日，GoPlus 中文发文提醒，勒索软件团伙 SafePay 于 12 月 21 日在暗网博客声称窃取苹果大量内部研发及技术资料，并设定 23 天最后期限，要求苹果回应，否则将于 2027 年 1 月 13 日至 14 日公开全部数据。 据其披露，涉事资料包括产品设计文件、技术图纸、物料清单（BOM）、超过 5000 条内部 Radar 漏洞及支持工单记录、工程师邮件和内部通信等。SafePay 还公开 14 张疑似内部文件截图，部分标有“Apple Confidential”。目前相关证据仅限于攻击者公布的截图，事件真实性、数据来源及泄露规模均未获苹果官方确认。GoPlus 指出，若泄露属实，可能涉及未发布产品设计、硬件规格及内部漏洞信息。",
+   "link": "https://www.techflowpost.com/newsletter/150919/safepay-ransomware-claims-stolen-apple-data-threatens-jan-2027-leak",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-23T02:57:31Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "title_tickers": [
+    "AAPL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b880687a37e01894",
+   "title": "Letter: How service thinking is changing manufacturing",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XNkZqMmhVbkdzOFpmajV6RW5tVThkYXBITjM0US1TWjFYSno5OTloVFV5UmVaUGVvbTk3dXVFanVDVzJEV0UtY1dGZkFLMWdiQ25ZWkVwa2VuZG9XcXFVWDFRMU1NR1NMTjU3MEdRamk?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T02:57:22Z",
+   "tickers": [
+    "SCI"
+   ],
+   "title_tickers": [
+    "SCI"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c52f65ebfc148dbc",
+   "title": "Letter: A Gulf company’s positive take on Chinese AI tie-ups",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tdzFTTXdCaDV1MVl5cWJhZ210RGFFWFVlcHp6VWVibERQcjROUm8xTXNHWHJiTXUxM2ZWMnQxclhOMlJNa0JmVTl0VTlWdEc3NlZJcGZzVFd4UE9jZ01FTVd3RlhCU2FWY1F6ajRUZ1k?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T02:56:27Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "58cb29b2c80acaf5",
    "title": "UNC working to hire Ole Miss football GM Austin Thomas in same role: Source",
@@ -32,6 +92,48 @@
    "updated_article": false
   },
   {
+   "id": "0650d569d8bdbf04",
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+   "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-23T02:46:15Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "06dc1371e1298cc3",
+   "title": "Advent Files 13D Amendment on Definitive Healthcare Merger at $1.15",
+   "summary": "# Advent Files 13D Amendment on Definitive Healthcare Merger at \\$1.15 Advent International, L.P. filed Amendment No. 2 to its Schedule 13D on December 22, 2026, disclosing a merger agreement signed December 21, 2026, under which an Advent affiliate would acquire outstanding shares of Definitive Healthcare Corp. for $1.15 per share in cash. ### Key Highlights - **Merger price:** Parent will acquire outstanding Common Stock and OpCo Units not already held by certain Advent funds or Jason Krantz and affiliates for $1.15 per share in cash, without interest, according to the filing. Advent International, L.P., a Delaware limited partnership headquartered at Prudential Tower, 800 Boylston Street, Boston, MA, filed Amendment No. 2 to its Schedule 13D covering Class A Common Stock (CUSIP 24477E10",
+   "link": "https://kalkine.com/news/announcements/advent-files-13d-amendment-on-definitive-healthcare-merger-at-115",
+   "source": "kalkine.com",
+   "tier": null,
+   "published_utc": "2026-12-23T02:44:27Z",
+   "tickers": [
+    "DH",
+    "PRU"
+   ],
+   "title_tickers": [
+    "DH"
+   ],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "ab5412559aa5318a",
    "title": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
    "summary": "",
@@ -46,6 +148,26 @@
     "scoop"
    ],
    "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "08e181521c00c1ff",
+   "title": "Cincinnati's second-half burst subdues Marist",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT0NKTDJSbDhGS0RYLU1IV29jc0tPSmZmZXloWE5BLTMwbndWWGtvckt5UTQtN2ppVW82OS01SjhBN2NEYlFwbG9YZDBWUlN2dVNjcEZlN0xwSW45RHhtcE9XR043UGtLdS0zcEpIN1QyM2N4NW9DeEIxenluSE52YUZMdXNiS09fVVFSWG5UemQyOEwxZThjdUpfUDZmQ1VXaEJNZEhn?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T02:41:45Z",
+   "tickers": [
+    "CINF"
+   ],
+   "title_tickers": [
+    "CINF"
+   ],
+   "cats": [],
+   "score": 3,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -90,6 +212,26 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "437005cb0994795a",
+   "title": "China's JD.com to inject capital into struggling robot vacuum maker Dreame",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUWdwLTRsc3RpOUFtR0duamV6U2lBZ0FDUEpLLWY2SzBwaFRuRTVLVHJSUTdMX21lOE5kR1B0NmtjU2F3LV84MHZVRzVJS2c0WGpCSGIwYW9qXzNlMHVJVHI2NTdFdGo1QnY4Sy1WTDJ1WWlkZTAyMU56U0VIcXFIbWZwa0NreTZnTHlWRXdTdHdHbTU0UzJZLWRldlZNWmMwX1dBTWs0OWpQNEoycWR1RW5JMFlWUjkzNUZ6NlFwLXlsVkd1ck83NXBn?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T02:39:40Z",
+   "tickers": [
+    "JD"
+   ],
+   "title_tickers": [
+    "JD"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -194,6 +336,26 @@
     "mna"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "027fd9e986d9a7c7",
+   "title": "亚马逊 与Zipline达成合作 2027年将落地无人机30分钟配送",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008094466?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T02:28:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -704,6 +866,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "全球发布热， 亚马逊 云科技Agent故事走到哪一步？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223101438950aa0a2&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T01:59:06Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "6c641df9a2be0ec8",
    "title": "Oil prices fall slightly after Trump says no Iran attack plan",
    "summary": "",
@@ -717,6 +899,26 @@
     "macro"
    ],
    "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6d9816e525e3b210",
+   "title": "Gelteq Limited Enters into At The Market Offering Agreement on December 22, 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSU1xTWZIUm1kS0FHdGpHMTdQdVc5eTVScE1TbGJjdHZfWFk2dVM3cG9xSWtJMGxmUFNqNEpnRUlZdllCMlo2UzNnaEpNT3dXWnV6LXllMHdkRGtwSGY5MVluWTIxTUpMWmxBbXpIWV9nRGNSTEd2Z1hwNnQzdjZSanNDcFBOVWdjWm1jMU9hUXd5TXhWUld5M3hLdTY?oc=5",
+   "source": "Nasdaq",
+   "tier": null,
+   "published_utc": "2026-12-23T01:58:00Z",
+   "tickers": [
+    "GELS"
+   ],
+   "title_tickers": [
+    "GELS"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -2009,7 +2211,7 @@
   },
   {
    "id": "db9d406cc0588d83",
-   "title": "大摩：博通Jalapeno芯片放量现积极佐证， 甲骨文 一笔157亿美元融资或为更实在证据",
+   "title": "大摩： 博通 Jalapeno芯片放量现积极佐证，甲骨文一笔157亿美元融资或为更实在证据",
    "summary": "",
    "link": "https://news.futunn.com/post/1008083403?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2291,6 +2493,26 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "399a79fac20fba86",
+   "title": "骨髓瘤CAR-T獲美准 96%病人有反應",
+   "summary": "# 骨髓瘤CAR-T獲美准 96%病人有反應 美東時間22日，美國食品藥物管理局（FDA）加速核准吉利德（Gilead）旗下凱特（Kite）的CAR-T細胞療法Zenddmya（學名簡稱anito-cel），用於已試過3線以上治療、病情復發或治療無效的多發性骨髓瘤成人病人。這款療法只需輸注1次，公司主打嚴重副作用較少，晚期病人多了一個選項，吉利德也藉此正面挑戰嬌生（Johnson",
+   "link": "https://ripple.yam.com/Article/20261223898202",
+   "source": "ripple.yam.com",
+   "tier": null,
+   "published_utc": "2026-12-23T01:02:44Z",
+   "tickers": [
+    "GILD"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -6746,7 +6968,7 @@
   },
   {
    "id": "c5ee2dc0da570371",
-   "title": "即将退休的国会议员以重大亏损抛售 耐克 股票，押注英伟达和AMD以期未来获利",
+   "title": "即将退休的国会议员以重大亏损抛售耐克股票，押注英伟达和 AMD 以期未来获利",
    "summary": "",
    "link": "https://news.futunn.com/post/1008073395?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -13397,7 +13619,7 @@
   },
   {
    "id": "f688b5ba05e34d17",
-   "title": "杰夫·贝索斯支持的Slate汽车公司正逼近与 特斯拉 和福特的竞争：“生产正在推进”",
+   "title": "杰夫·贝索斯支持的Slate汽车公司正逼近与特斯拉和福特的竞争：“生产正在推进”",
    "summary": "",
    "link": "https://news.futunn.com/post/1008064993?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15224,6 +15446,24 @@
    "updated_article": false
   },
   {
+   "id": "5fbce20f61c9633d",
+   "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHRoQlVkN3BiQmp4aVdPaDJsOWYtVjlsaFR1Y253bXhHYjZkejl2Z3FJQ2lLYzE1dDkxbWotNE5NUko3TXBQOGhnZXFZLXRVOEROb1Atdl9JZWNvS200U2J2VjJBbnkxNVhqRFFQa05ncjZpY3NreldiUEdROEFZT21LYjZKMW5xYmphUnV3VQ?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-22T18:59:17Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "99d520b93975d655",
    "title": "FT Vest Nasdaq-100 Dual Directional Bffr ETF-Dec (DQDE.N) | Stock Price & Latest News",
    "summary": "",
@@ -15615,24 +15855,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5fbce20f61c9633d",
-   "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHRoQlVkN3BiQmp4aVdPaDJsOWYtVjlsaFR1Y253bXhHYjZkejl2Z3FJQ2lLYzE1dDkxbWotNE5NUko3TXBQOGhnZXFZLXRVOEROb1Atdl9JZWNvS200U2J2VjJBbnkxNVhqRFFQa05ncjZpY3NreldiUEdROEFZT21LYjZKMW5xYmphUnV3VQ?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-22T18:39:35Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16188,425 +16410,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "79e88ad58d9f0597",
-   "title": "Photronics, Inc. (PLAB.SG) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIbV9GSmNlSmcwVkRZVmVqVUFaUGRFYTRLM0dsQVpqd0xDbnZFd1ZXSzlVVUZUaDJ4MklEQ0xyUGNOaXpPaXEwMkFDUkxtNWdLaDRERzJWblBteTlOYTdleXZiVjdKVW5kS2JSQjFfQWV5OWs?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:29:14Z",
-   "tickers": [
-    "PLAB"
-   ],
-   "title_tickers": [
-    "PLAB"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eb55d2b22c4f697c",
-   "title": "AAHRPP Accredits Five Organizations, Including Four More Merck Sharp & Dohme Sites Within and Outside the U.S.",
-   "summary": "13 organizations earn reaccreditation WASHINGTON, Dec. 22, 2026 /PRNewswire/ -- ―The Association for the Accreditation of Human Research Protection Programs has awarded full accreditation to five more research organizations: a Georgia health system and four sites—in the U.S., Colombia,...",
-   "link": "https://www.prnewswire.com/news-releases/aahrpp-accredits-five-organizations-including-four-more-merck-sharp--dohme-sites-within-and-outside-the-us-302973862.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T18:29:00Z",
-   "tickers": [
-    "MRK",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "MRK"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c62226b5a784a869",
-   "title": "AAHRPP Accredits Five Organizations, Including Four More Merck Sharp & Dohme Sites Within and Outside the U.S.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZXZySm5MQmFiUVlWUUg0cGpISDhQS25JZ0lYeWJNcDJrT2pURjZXZlJQbVpQaUEwSHdUdVZfZXFkajdpTVFvMWd5UjRMMnZIVl9YS1ZCcno3b3cwOWwwWm5ib1EycWljbHg5bHF6cTRTakprTUNwbUhiSGpoUTVDeUY5MFQ5M2R6TnRKaUlEc2FJYWlNTk93M29IQVowMDV6QlB0U0lyRGd3ZUhTNzhuRmdlSEgwTVRBY200TEZ2VTRXTlp3dldaRlNTVExhN05HZloxWGtwQm1GWjk3SlR1T3NlQW10LWRrVF9lZHk3SDQ2Tld4?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T18:29:00Z",
-   "tickers": [
-    "MRK"
-   ],
-   "title_tickers": [
-    "MRK"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d4cf702cb40d96f8",
-   "title": "Nvidia Board Plans ‘Interim Chief Operating Team’ As Part of CEO Succession Plan",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTGx4TmNLWVRmcHF5TjJ0bmhpT2tNOFRQbjV0NlBPWG9ScEJ5LTR4WlhIdDl5MkVkNWRNWFZHbTczU1Q4WnloeTdybEhEamN3ZzNOQzNPN2J5dGFKMGdfSnlhenpmM0M1enJiZ1VLaG84OG9MelBuT3pOR19SSlEzRVZVRHlWMjNWTFVzM0RMV09keEpYbzNDVWZOajdqdWsxNXkxT2NDVy1BQ3ZUMG5hMUNwMA?oc=5",
-   "source": "The Information",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:29:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c631993396eb2510",
-   "title": "Critical Metals Equity Warrant Exp 23rd Feb 2029 (CRMLW.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BbnYzOFg4ZWxPN21OU2RBUjZ5cWpzbE9mbHdaOGZVTDFJajZDRDRWcllGeHIzXzlmN3VtcWt4aGx5V3Niem5vQzJRMGdOY29wQi1GR0tteGdNWnkxWFRBMy1oZWEyZHJpSEN5Qw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:28:32Z",
-   "tickers": [
-    "CRML"
-   ],
-   "title_tickers": [
-    "CRML"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "de1aa5812456a2f2",
-   "title": "Arcelormittal South Africa Ltd (ARCXF.PK) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zVTc1VGhlQWh2LWFNNEF0eWpMRVlZMDFXZkZUUzBLMXNkUzZweTdxdHlqVHJUbGo3cTZZUWdkTlMwX1NEZVVoM0ktcGc4c2I2dzhoUzZyaTZyR3VlWk1IeVNFcDQ0UlJDZG00Y1J3?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:28:00Z",
-   "tickers": [
-    "MT"
-   ],
-   "title_tickers": [
-    "MT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "12b9280649bb9a10",
-   "title": "Expion Energy, Inc (ENGY.OQ) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JM2VLTkFOWkQtdl96cGJFNzg5ZmFNWUZLM3Nyc0VNeGZXVFREaEFpTjlfbVRPeVU0U1h2bEVTUVVPa0FKLWJ1SGVyWUtQZFF1UnRBV1pGbV92QjBFdng0Q0pMbVNOS1Nyc1lrRA?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:27:57Z",
-   "tickers": [
-    "XPON"
-   ],
-   "title_tickers": [
-    "XPON"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fac49a2517e9bcf0",
-   "title": "Calamos Nasdaq Autocallable Income ETF (CAIQ.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KYUwySzRlMjNVOUg0VlZaRTdyYkVqM2NGN3ZPbDdHM3ljYUxoZ1hvdHNmWUpPeU5BT1R4bFFJOVNJZkdMdWRLdzE3NlkwLXQtaS1hdC1JTk0?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:27:45Z",
-   "tickers": [
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "NDAQ"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9855d4a67e119853",
-   "title": "Safran inks $570M deal for Triumph Geared Solutions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd213TjBqSzRuTVZrMENueDlqUWVEY3NCNndTTGF4dlZlR0k0Nm1VSngxUWRXWlBMaWJ1TjV6a09WaExWOHNYMmtKVEVEVDZqaUIwMVFkNndDNld0dzJoc0E0YURMYWs2N0tCaHhDTVdtOFNUWk9TTUh3SUpaZS10aUJQNEl0Q0dqNEUtUXNhcG5oNWVCQjB4ZA?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-22T18:27:37Z",
-   "tickers": [
-    "TFIN"
-   ],
-   "title_tickers": [
-    "TFIN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b555eca95432d22d",
-   "title": "Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off",
-   "summary": "Anthropic PBC shares fell sharply on Tuesday, as the stock continues to sell off following its big jump leading up to joining the technology-heavy Nasdaq 100 Index on Monday.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:27:25Z",
-   "tickers": [
-    "ANT",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "005612c4dd756ee9",
-   "title": "京东App上线“追觅年终清仓”页面 部分商品补贴后接近五折",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008061580?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-22T18:27:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-22T21:36:27.276796Z",
-   "id": "f7245f256d53895d",
-   "title": "BBCP.B",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:36:27.287588Z",
-   "id": "beb1092e9aec2db3",
-   "title": "Ace Buckner drops 34 as Clemson turns back Colgate",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:36:27.288168Z",
-   "id": "83ecf0b7ca52f174",
-   "title": "Report: LeBron James to pull support from Futures League",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:36:27.325047Z",
-   "id": "7f2e2b4eb82ba8ef",
-   "title": "Viscaria obtains credit approval for USD 535 million in underwritten project financing and announces intended share issues of approximately SEK 1,250 million in total – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:36:27.387005Z",
-   "id": "e05429b39756b30a",
-   "title": "St. Louis Blues vs Tampa Bay Lightning Box Score - December 22, 2026 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:36:27.446268Z",
-   "id": "18b61ad3ea2a90ef",
-   "title": "Cerence Announces Repurchase of $10 Million of 1.50% Convertible Senior Notes Due 2028",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CRNC"
-   ]
-  },
-  {
-   "utc": "2026-12-22T21:36:27.448544Z",
-   "id": "0448f453ddbfd8f3",
-   "title": "BankUnited, Inc. to Announce Fourth Quarter and Fiscal Year 2026 Results",
-   "source": "Business Wire",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "BKU"
-   ]
-  },
-  {
-   "utc": "2026-12-22T21:36:27.450174Z",
-   "id": "9c9a3e666f5b337a",
-   "title": "Copper Property CTL Pass Through Trust Releases Q3-2026 Penney Intermediate Holdings LLC Financial Statements and Master Lease Store Performance Disclosures",
-   "source": "Business Wire",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "CPPTL"
-   ]
-  },
-  {
-   "utc": "2026-12-22T21:36:27.450902Z",
-   "id": "91921e2810dd7837",
-   "title": "Secomea accueille Eurazeo en tant que nouveau partenaire de croissance",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CRIS"
-   ]
-  },
-  {
-   "utc": "2026-12-22T21:36:27.472116Z",
-   "id": "7ad2e4be02b7ff0d",
-   "title": "Akanda Corp. Announces Receipt of Nasdaq Delisting Determination and Intention to Request Hearing | AKAN Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "AKAN",
-    "NDAQ"
-   ]
-  },
-  {
-   "utc": "2026-12-22T21:36:27.477669Z",
-   "id": "d74a7501badcfdda",
-   "title": "Core Critical Metals Closes Oversubscribed $7.07 Million No-Warrant Flow-Through Financing at $0.70, a Premium to Market, to Drill Three Porphyry Copper-Molybdenum Centres at Lucky Mike, British Colum",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CLBK",
-    "CRML"
-   ]
-  },
-  {
-   "utc": "2026-12-22T21:41:27.228531Z",
-   "id": "d9f7c05cb7175392",
-   "title": "$SCHW OPENAI UNVEILS GPT‑6.3 ASTRA FOR CHATGPT FINANCIAL SERVICES, ADDING LSEG ESTIMATES AND GRATA DATA - OPENAI",
-   "source": "X",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:41:27.328839Z",
-   "id": "32c659fea9cb3328",
-   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:41:27.669527Z",
-   "id": "227df97c12903ab2",
-   "title": "AI’s Year of Uncertain Funding",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:41:27.826647Z",
-   "id": "eb273c571ab579c8",
-   "title": "Euro set for biggest yearly drop in more than a decade",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:41:27.829644Z",
-   "id": "4c65116cbf555684",
-   "title": "Chile files criminal complaint against Anglo staff over water pollution crisis",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:41:27.870770Z",
-   "id": "8b047765edcc0f40",
-   "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:41:27.884868Z",
-   "id": "8055faa735bd6f06",
-   "title": "At 99, TV Icon Hosts Final Episode of Long-Running Talk Show",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-22T21:41:27.944096Z",
    "id": "f31f2b89986a83b0",
@@ -24600,6 +24406,190 @@
    "cats": [],
    "tickers": [
     "LEO"
+   ]
+  },
+  {
+   "utc": "2026-12-23T03:01:44.635407Z",
+   "id": "1080183b902cd157",
+   "title": "恒指升幅扩大至逾600点 腾讯(00700.HK)阿里(09988.HK)升半成",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:44.642427Z",
+   "id": "00872f3f1b34431a",
+   "title": "融资客看好4股 买入占成交比例超三成",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:45.285371Z",
+   "id": "bc3b5e61fbc8b7bd",
+   "title": "Boeing (BA) Investors: Kahn Swick & Foti Alerts Shareholders to Class Action — Lead Plaintiff Deadline February 2, 2027",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:45.285414Z",
+   "id": "8a9eabe1becef48b",
+   "title": "Everest Group, Ltd. Notice of December 28, 2026 Application Deadline for Class Action Lawsuit - Contact Lewis Kahn, Esq. at Kahn Swick & Foti, LLC, Before Application Deadline",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:45.332906Z",
+   "id": "6dc49acc9738118a",
+   "title": "Einsia AI Unveils FrontierCutBench, Revealing the Capabilities and Limitations of AI Agents in Professional Video Editing and Creation",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:45.698458Z",
+   "id": "803a18e04d26aa04",
+   "title": "Issuance of Shares Under 2026 Employee Bonus Share Plan | ALKEF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:45.947114Z",
+   "id": "4fdf418791e08f5b",
+   "title": "Binance, KGI Financial and BNB Chain Sign MOU to Explore Tokenization and Digital Asset Solutions",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:45.955479Z",
+   "id": "75d613c94f0b98d7",
+   "title": "10th Hospitality Indonesia Conference (#HIC2027) Unveils Expanded Lineup of Industry Leaders Ahead of January 2027 Debut",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.026754Z",
+   "id": "0a1cc31900d64c87",
+   "title": "BJ Ransom, Saint Joseph's handle Penn State",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.028198Z",
+   "id": "0b575f9882b47f85",
+   "title": "ICE fires agent who fatally shot motorist in Maine traffic stop",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.031300Z",
+   "id": "46290b33f44a18da",
+   "title": "Abdou Toure leads balanced Arkansas past Central Michigan",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.066167Z",
+   "id": "675859cb4a69dd74",
+   "title": "South Korea to move central bank out of Seoul",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.066926Z",
+   "id": "0e86621ac73e961d",
+   "title": "Letter: The frontispiece of PM’s plan for Britain tells a story",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.067867Z",
+   "id": "ceb916e3c6870ca2",
+   "title": "Letter: The oh-so-British disease of middle-class political envy",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.071987Z",
+   "id": "57397a8c936c980e",
+   "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.076402Z",
+   "id": "84ee82a7828f1817",
+   "title": "Seattle Torrent vs Vegas Vanguards Box Score - January 16, 2027 - The Athletic",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:01:46.147483Z",
+   "id": "6d9816e525e3b210",
+   "title": "Gelteq Limited Enters into At The Market Offering Agreement on December 22, 2026",
+   "source": "Nasdaq",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "GELS"
+   ]
+  },
+  {
+   "utc": "2026-12-23T03:01:46.153322Z",
+   "id": "a62621216f722d5b",
+   "title": "勒索组织 SafePay 声称窃取苹果内部机密资料，威胁于 2027 年 1 月公开数据",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AAPL"
    ]
   }
  ]
