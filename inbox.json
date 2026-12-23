@@ -1,16 +1,57 @@
 {
- "updated_utc": "2026-12-23T03:21:35.827546Z",
+ "updated_utc": "2026-12-23T03:31:28.572343Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-atm": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1649,
-  "new": 10,
-  "candidates": 109,
-  "judged": 4,
+  "fetched": 1625,
+  "new": 5,
+  "candidates": 101,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "7a1e13feb2629cf8",
+   "title": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to",
+   "summary": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash American Energy, and lower costs. Jarrod was key in securing massive Energy WINS for the American People, including Historic Permitting Reform Legislation, and Billions of Dollars in Energy Deals for the United States. As a result, America is WINNING again on Energy. Jarrod is a longtime communications professional who has been with me in both my First and Second Terms. I am confident he will effectively communicate the many Policy Successes my Administration has in store over the next two years. He will be fantastic. Congratulations J",
+   "link": "https://www.trumpstruth.org/statuses/44041",
+   "source": "TRUMP-TS",
+   "tier": null,
+   "published_utc": "2026-12-23T03:26:14Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "title_tickers": [
+    "PPLI"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "16b353d4f7e37109",
+   "title": "Australia's Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzJKakhyUTlTZW01amtjb3UySTlwVG1ZRkdFV3lRVFBnV3hkYUs0Q0hJMU1vWjdZQjNta0RteVJqR1NuWkVxbGl3ei1MZHJGRUV2MzB5ZEJZWDYxZHhFOFBmVThqSG9mTlRVVXRKanV5b2Zqa29hN1otOTVBdDlkSTE0U0YycVo3WDVta3Y2UUxWemRCSThXVVFXQy1RTTNLVXlrVVJYcVc2YjJwREdnZmFPVlpkMnFHNTlFVGhYOHd2Znc?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T03:17:41Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "bb32c728a2f6e702",
    "title": "C.H. Robinson Completes $3.0 Billion Senior Notes Offering to Fund Pending RXO Acquisition",
@@ -86,6 +127,30 @@
     "macro"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f5497dd76594ff32",
+   "title": "Brookfield to Sell Australian Rail Business in $2 Billion Deal",
+   "summary": "Brookfield Infrastructure Partners Inc. agreed to sell its freight rail business Arc Infrastructure to the state of Western Australia, returning a key corridor for the nation’s commodity exports to public ownership.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/brookfield-to-sell-australian-rail-business-in-2-billion-deal",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-23T03:10:12Z",
+   "tickers": [
+    "BIP",
+    "BN",
+    "FRGT"
+   ],
+   "title_tickers": [
+    "BN"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -214,6 +279,24 @@
    "updated_article": false
   },
   {
+   "id": "2b3c610d87fba24f",
+   "title": "Philippines Plans 62% Increase in First-Quarter Debt Sales",
+   "summary": "The Philippine government plans to issue up to 1.34 trillion pesos ($21 billion) of Treasury bills and bonds in the first quarter, up 62% from its year-ago schedule, to fund an economy hit by Middle East oil shocks.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/philippines-plans-62-increase-in-first-quarter-debt-sales",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-23T02:56:31Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b880687a37e01894",
    "title": "Letter: How service thinking is changing manufacturing",
    "summary": "",
@@ -230,6 +313,49 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1abdca791dfb0bf9",
+   "title": "AI Security Operations in Late 2026: Google Titanium vs Claude Mythos 5 vs Open-Weight Kimi K3.1 Pro for Vulnerability Discovery",
+   "summary": "Three distinct models represent the current state of automated vulnerability discovery: Google Titanium, Anthropic's Claude Mythos 5, and Moonshot AI's open-weight Kimi K3.1 Pro. Each model takes a drastically different approach to distribution, data retention, and execution architecture. Google Titanium (also referenced as Gemini Titanium) is Google DeepMind's dedicated frontier cybersecurity model. Rather than modifying a general-purpose assistant, Google post-trained Titanium specifically on offensive and defensive security workflows. The model targets seven core functional areas: vulnerability discovery, exploit validation, penetration testing, automated patching, malware reverse engineering, security operations assistance, and AI red teaming. Anthropic approaches security operations t",
+   "link": "https://dev.to/overclock_now/ai-security-operations-in-late-2026-google-titanium-vs-claude-mythos-5-vs-open-weight-kimi-k31-5bnc",
+   "source": "dev.to",
+   "tier": null,
+   "published_utc": "2026-12-23T02:55:27Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "【SMM快讯】Vistra公布 亚马逊 1872兆瓦核电长约，另评估960兆瓦新项目",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223105519a44797f6&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T02:53:42Z",
+   "tickers": [
+    "AMZN",
+    "VST"
+   ],
+   "title_tickers": [
+    "AMZN",
+    "VST"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -439,26 +565,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "热点｜京东救追觅，救的不是“品牌”，是“出海接口”",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223104107950aa9c6&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T02:37:13Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -839,6 +945,24 @@
    "updated_article": false
   },
   {
+   "id": "4e1aa2c32997ec02",
+   "title": "Digest AI",
+   "summary": "# [Anthropic's Boris Cherny says AI coding tools are nearing 'software singularity'](https://digestai.news/story/claude-code-creator-boris-cherny-says-the-software-singularity-has-arr) Boris Cherny, creator of Claude Code at Anthropic, published a blog post on December 21, 2026, arguing that the industry has entered a \"software singularity.\" He defines this as the point where software becomes faster to build than to plan, noting that AI models can now automate projects requiring upwards of 30 hours… ### [Anthropic reports 14-day AI self-improvement pause cut compute use by 98%](https://digestai.news/story/anthropic-reports-98-cut-in-model-8-capabilities-work-during-waiting-p) Anthropic published preliminary results from a 14-day waiting period implemented after its Model 8 finished trainin",
+   "link": "https://digestai.news",
+   "source": "digestai.news",
+   "tier": null,
+   "published_utc": "2026-12-23T02:11:14Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1fdc286e9c1d9537",
    "title": "特斯拉 因涉驾驶辅助致命车祸遭起诉",
    "summary": "",
@@ -855,6 +979,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dc0d714a00cbbdf0",
+   "title": "DeskIn Advances Local AI Remote Management with Enhanced Security and Full-Desktop Control",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZXVWN2R5RTVCTmxUZTNmN25fUWpRVkw2Z1RYNHBfNHdVb0VISnRrRklPa21mNGE2SUJraXVTWEh5SmxJLXFwd1dkU09qQUdsbnZJLXMzaG1jVEhJcWV1b2JFaVJST2g5VDNVMlpOZXhjSHMxdWdKR1hRZk5MOHBxNXFpdFIzeWJFc0R3bVdzRmppdWpsXzQyTzA3enFuYUVqc0E4dGhFWGxZTzBPNjhpdWJsWXFyRnZrYXlQMGQ5aXZIS0hGUXlDdjhfWDJhX0dreUJsOUcybW5TSUVVeFJKR0trcDlTUQ?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T02:10:49Z",
+   "tickers": [
+    "ENHA"
+   ],
+   "title_tickers": [
+    "ENHA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1312,24 +1456,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "16b353d4f7e37109",
-   "title": "Australia's Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzJKakhyUTlTZW01amtjb3UySTlwVG1ZRkdFV3lRVFBnV3hkYUs0Q0hJMU1vWjdZQjNta0RteVJqR1NuWkVxbGl3ei1MZHJGRUV2MzB5ZEJZWDYxZHhFOFBmVThqSG9mTlRVVXRKanV5b2Zqa29hN1otOTVBdDlkSTE0U0YycVo3WDVta3Y2UUxWemRCSThXVVFXQy1RTTNLVXlrVVJYcVc2YjJwREdnZmFPVlpkMnFHNTlFVGhYOHd2Znc?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T01:53:43Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -2335,24 +2461,6 @@
    "updated_article": false
   },
   {
-   "id": "4e1aa2c32997ec02",
-   "title": "Digest AI",
-   "summary": "# [Anthropic's Boris Cherny says AI coding tools are nearing 'software singularity'](https://digestai.news/story/claude-code-creator-boris-cherny-says-the-software-singularity-has-arr) Boris Cherny, creator of Claude Code at Anthropic, published a blog post on December 21, 2026, arguing that the industry has entered a \"software singularity.\" He defines this as the point where software becomes faster to build than to plan, noting that AI models can now automate projects requiring upwards of 30 hours… ### [Anthropic reports 98% cut in Model 8 capabilities work during waiting period](https://digestai.news/story/anthropic-reports-98-cut-in-model-8-capabilities-work-during-waiting-p) Anthropic published results on December 21, 2026, from its first pilot waiting period designed to slow AI-assist",
-   "link": "https://digestai.news",
-   "source": "digestai.news",
-   "tier": null,
-   "published_utc": "2026-12-23T01:20:15Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "83fbd82e5af0a815",
    "title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
    "summary": "SUZHOU, China and MÖLNDAL, Sweden, Dec. 23, 2026 /PRNewswire/ -- Suzhou Ribo Life Science (06938.HK) and its subsidiary Ribocure Pharmaceuticals AB (together \"Ribo\") today announced the submission of a Clinical Trial Application (CTA) to the European Medicines Agency (EMA) for a Phase 2...",
@@ -2570,7 +2678,7 @@
   },
   {
    "id": "db9d406cc0588d83",
-   "title": "大摩：博通Jalapeno芯片放量现积极佐证， 甲骨文 一笔157亿美元融资或为更实在证据",
+   "title": "大摩： 博通 Jalapeno芯片放量现积极佐证，甲骨文一笔157亿美元融资或为更实在证据",
    "summary": "",
    "link": "https://news.futunn.com/post/1008083403?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7345,7 +7453,7 @@
   },
   {
    "id": "c5ee2dc0da570371",
-   "title": "即将退休的国会议员以重大亏损抛售 耐克 股票，押注英伟达和AMD以期未来获利",
+   "title": "即将退休的国会议员以重大亏损抛售耐克股票，押注英伟达和 AMD 以期未来获利",
    "summary": "",
    "link": "https://news.futunn.com/post/1008073395?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16318,289 +16426,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "13e694f9a43c38cc",
-   "title": "Lexaria Bioscience Corp (LEXX.OQ) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xUnV3dnlnVzVLa1ZqeGttdV80cEJyTWtZUjQ0UHJfV1JfRERPb0NEbHhySnJ2Z3BOOWxwTGxJWVB1eEdiUkZGSDBIS2U4VVNla085Y3FmNW8xOFNvNWR2OUpjclFlQ2xfN0x5Tg?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:34:04Z",
-   "tickers": [
-    "LEXX"
-   ],
-   "title_tickers": [
-    "LEXX"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eb29f76e07e0c020",
-   "title": "State Street SPDR Bloomberg Intl Corp Bd ETF (IBND.N) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UMlNrZVVlelN6alhZUzRYN1RRY1NONVJvZzhXa2VaUGJ1SlBWdlE5VUhtb2oxZHhmR21oT0V3THlpdEdnUTNYdUpRZFA1ZHFVNm1XTkNkS2U?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:33:04Z",
-   "tickers": [
-    "STT"
-   ],
-   "title_tickers": [
-    "STT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "39acac2263d8d146",
-   "title": "State Street My2029 Corporate Bond ETF (MYCI.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wdVA1aVUweDVxOHJtVzdQLW5qaWRXdEs1WTBTRnk2S1lhdC1XTldqcFRSWmY0OUdYTTJlaGxFY0RBeFdENFlPZVluNEwzQTg0dU1UUng2TzNYSG1CODZOa2hWUHJiMUFJcFFz?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:33:03Z",
-   "tickers": [
-    "STT"
-   ],
-   "title_tickers": [
-    "STT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "405cd4aa24997283",
-   "title": "WisdomTree EM ex-State-Owned Enterprises (XSOE.N) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10cjZ0OHNYWGhBcHhTeHFfQ2N0aWFxcFA4VEhFZGtremc5SzRzMHRrUllKRUhKdW9qZ0xpODBWR05maDI3TVpCSkxYcGhMdjZLd2VhdEdaYzJNUUZuUVRMRnlJS1d4TDdieFJz?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:33:03Z",
-   "tickers": [
-    "WT"
-   ],
-   "title_tickers": [
-    "WT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e23dc92392327c3b",
-   "title": "Titan NRG Inc (TTNN.PK) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DbG5zUjBNcFlENDhnSWFVUEFtTmxwUEJsYzZPdkF5UHpxTUg2bk83NDlHc0h2M2Z1WEVHdjBWSWotZGt2cTFOdFd0S3JUQnJRdno5Z09CVk1odDlUZGdiMGpHaXlubjBEMkVHeQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-22T18:33:03Z",
-   "tickers": [
-    "TWI"
-   ],
-   "title_tickers": [
-    "TWI"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-22T21:51:30.926511Z",
-   "id": "e06e1a5956170618",
-   "title": "Dollar Overbought, But Limited Appetite for Profit-Taking",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.032718Z",
-   "id": "09c8e5dab2b16c1b",
-   "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.084480Z",
-   "id": "2cf285aa8aff88b0",
-   "title": "现货白银跌破 41 美元/盎司，日内跌 2.60%。",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.274174Z",
-   "id": "51623ae42cc39879",
-   "title": "泰尔西咨询维持 Gap Inc( GAP .US)买入评级，维持目标价26美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.275118Z",
-   "id": "20fc9c9a773e8cc1",
-   "title": "DZ Bank将 GE 航天航空的评级从持有下调至卖出，目标价为$295",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.344884Z",
-   "id": "eb9cddf14352babd",
-   "title": "铂力特：放弃华力创股权转让优先购买权构成关联交易",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920794Z",
-   "id": "07a4dd7e6b207b22",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Ford Motor Company - F",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920816Z",
-   "id": "16fb58483f16d641",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Babcock & Wilcox Enterprises, Inc. of Class Action Lawsuit - BW",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920851Z",
-   "id": "25715aa71257c73f",
-   "title": "Arbor Realty Trust, Inc. Investors Seeking Lead Plaintiff Role Have Until January 8th to Contact Bragar Eagel & Squire, P.C. Regarding Their Rights -ABR",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920866Z",
-   "id": "5c5c86d113c5d1c0",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920880Z",
-   "id": "1e530fb6e405f2d4",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920893Z",
-   "id": "5aa5775ddfc75485",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cytokinetics, Incorporated - CYTK",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920906Z",
-   "id": "e563b69fa14ce42f",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Deluxe Corporation - DLX",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920917Z",
-   "id": "89d9de1f77511542",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Hormel Foods Corporation - HRL",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:31.920929Z",
-   "id": "0a02bd6a9371cc59",
-   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Torrid Holdings Inc. - CURV",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:32.245694Z",
-   "id": "4503e3ff0db5a144",
-   "title": "CMC Group to Present Knowledge Infrastructure for Manufacturing AI at CES 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:32.471806Z",
-   "id": "f7d30e8c1d326088",
-   "title": "Bridgeline to Report Financial Results for the Fourth Quarter of Fiscal 2026 | BLIN Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-22T21:51:32.477301Z",
-   "id": "aa539d9a9bfe1ee6",
-   "title": "SMX Takes AI Into the Molecular World, Opening a New Frontier for Industrial Innovation | SMX Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-22T21:51:32.675345Z",
    "id": "1ffaf581286f3af7",
@@ -24602,6 +24430,193 @@
    "tickers": [
     "AAPL",
     "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-23T03:31:29.132697Z",
+   "id": "4ce22a8a387525f6",
+   "title": "Hacks, bank protection, homes sell at a loss: Australia Briefing",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:29.134523Z",
+   "id": "e42d0dc96df7edbb",
+   "title": "UKMTO: Received time-late report that a tanker was struck by an unknown projectile on the starboard side in the vicinity of Basrah Oil Terminal in Iraq",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:29.137133Z",
+   "id": "c98050c8eb1773b2",
+   "title": "Ending assistance without accountability in South Sudan",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:29.196333Z",
+   "id": "be52868bbf472140",
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:29.333990Z",
+   "id": "f8840f599bcf3f8b",
+   "title": "Trump to Axios' Ravid about Israel's PM Eisankot Meeting: \"I feel good about the meeting. There is a lot of good spirit - Phone Interview.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:30.227703Z",
+   "id": "aefcf9b9c9c075c9",
+   "title": "德银上调开市客( COST .US)目标价至1155美元：高单位数同店增长仍可期，特别股息成短期拖累",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:30.227742Z",
+   "id": "9e2aade1ee40d231",
+   "title": "德银上调开市客目标价至1155美元：高单位数同店增长仍可期，特别股息成短期拖累",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:31.035326Z",
+   "id": "f6d0efa1bb71fe58",
+   "title": "Fervo Energy (FRVO) IPO Investors: Kahn Swick & Foti Alerts Shareholders to Class Action — Lead Plaintiff Deadline January 19, 2027",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:31.898681Z",
+   "id": "e030cd68874314aa",
+   "title": "News from STR8 Industries",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:31.951384Z",
+   "id": "6ff0eaeecb7dc363",
+   "title": "STZ.DE",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:31.954493Z",
+   "id": "61d7240b74b8e5ae",
+   "title": "Reuters Misinformation Monitor",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:31.970396Z",
+   "id": "2777242375421414",
+   "title": "DePaul, with bench depth, overwhelms Canisius",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:31.974159Z",
+   "id": "de15ed699888e17a",
+   "title": "Big fourth quarter powers Wizards over Raptors",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:31.988918Z",
+   "id": "3a06cd871ba76b4c",
+   "title": "Zach Benson lifts sizzling Sabres past Penguins",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:32.007845Z",
+   "id": "ccc158b70de46141",
+   "title": "ADO Den Haag vs Willem II Tilburg Box Score - March 20, 2027 - The Athletic",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T03:31:32.046017Z",
+   "id": "dc0d714a00cbbdf0",
+   "title": "DeskIn Advances Local AI Remote Management with Enhanced Security and Full-Desktop Control",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ENHA"
+   ]
+  },
+  {
+   "utc": "2026-12-23T03:31:32.086999Z",
+   "id": "1abdca791dfb0bf9",
+   "title": "AI Security Operations in Late 2026: Google Titanium vs Claude Mythos 5 vs Open-Weight Kimi K3.1 Pro for Vulnerability Discovery",
+   "source": "dev.to",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-23T03:31:32.093088Z",
+   "id": "7a1e13feb2629cf8",
+   "title": "I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Ene",
+   "source": "TRUMP-TS",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "PPLI"
    ]
   }
  ]
