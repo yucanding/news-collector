@@ -1,22 +1,84 @@
 {
- "updated_utc": "2026-12-23T17:01:31.048084Z",
+ "updated_utc": "2026-12-23T17:06:25.520930Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1679,
-  "new": 12,
-  "candidates": 144,
-  "judged": 5,
-  "pushed": 1
+  "fetched": 1796,
+  "new": 14,
+  "candidates": 152,
+  "judged": 1,
+  "pushed": 0
  },
  "items": [
   {
+   "id": "78c364a3859dd6ea",
+   "title": "午间头条：Biogen和Novartis违反欧盟规定； Meta 智能眼镜据报道在荷兰面临潜在禁令",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008170681?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T17:04:47Z",
+   "tickers": [
+    "BIIB",
+    "META",
+    "NVS"
+   ],
+   "title_tickers": [
+    "BIIB",
+    "META",
+    "NVS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d0b90bfe8ffe4dc7",
+   "title": "HVAC Expert Jimmy Hunter Shows How to Adjust Winter Indoor Humidity as Temperatures Drop",
+   "summary": "Foggy windows can signal when homeowners should lower their humidifier settings to prevent moisture damage during cold weather. KEY HIGHLIGHTS Winter indoor humidity generally falls within a recommended range of 30 to 50 percent. Colder outdoor temperatures may require lower humidifier...",
+   "link": "https://www.prnewswire.com/news-releases/hvac-expert-jimmy-hunter-shows-how-to-adjust-winter-indoor-humidity-as-temperatures-drop-302974475.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T17:01:00Z",
+   "tickers": [
+    "POWW"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "41c4ddfc3c52737a",
+   "title": "At least two people dead from factory explosion in China's Shanxi, Xinhua reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHBJNDlyV2w0U0hLYnBoVU5ZU0Zmd3FDT0FzZUctbVZidm9hT2dZeG93NC1kYzY0d0FoZW1nQmpMRUlDcHROTWwtM0xUSjZ2WGFYUFp6cUhydzA4MWtlRWF2bThlSzZLVmtKQmw0U3llMmJ0T29OTFhJN1huU0YxZGozd0NFOXlTTkpJSEFseGswR1NVOGpqd3RHWEhOcW1JQVZOVlNRMl9uN3ZL?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T17:00:30Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "title_tickers": [
+    "PPLI"
+   ],
+   "cats": [
+    "incident"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "179af069d1ef99c3",
    "title": "US chip curbs have limitations",
-   "summary": "Among the biggest victims of the would-be law, which would curb chip sales to China and other adversaries, is Dutch company ASML.",
+   "summary": "Dutch company ASML would be among the biggest victims of a bill that, if President Donald Trump signs it, would curb chip sales to China and other adversaries.",
    "link": "https://www.semafor.com/article/12/23/2026/us-chip-curbs-have-limitations",
    "source": "Semafor",
    "tier": 2,
@@ -48,6 +110,78 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "46d91d04e19d30b7",
+   "title": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference",
+   "summary": "With DVT making headlines following diagnoses among high-profile athletes, VISION27 will explore the latest research in vein health and clot treatment WASHINGTON, Dec. 23, 2026 /PRNewswire/ -- From Philadelphia Eagles quarterback Jalen Hurts to other high-profile athletes, blood clots...",
+   "link": "https://www.prnewswire.com/news-releases/center-for-vein-restoration-to-spotlight-blood-clots-and-new-vein-treatments-at-national-conference-302973901.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T17:00:00Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5a1f792e21229067",
+   "title": "Arcline-Backed Continental Aerospace Technologies Announces Acquisition of Aircraft Specialties Services",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYnVGM2xmbUVVSGpSeC1kMmRIbmw3dUoxT1NIVm1WNDMwdlQxeU1wejhndmNxMUJGZ3dEVlNHampiVU8zYmt0d28yME5VNFJKTDJXV0IxZ1ZLS2dIRUR6WHdOYlNRelVCaFZ4aGlRV2cxSlFxMnNlTF9GZW1qWmtkdFN0Zk1GeGlsa21XSEl4TzA3cTlpci1GSXdRN2g2SW1yVzZkTnRWcEs2Smlic3pZaC1WWjRvck5SODlzRmw3RHpWZFlMLTZvTERtU3VuMVBxRy1CRUZRd2VVcTdabUdyS3RZYWRWVVVoQXJab21hbzJlUQ?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T17:00:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "50bfe31e4c6418a8",
+   "title": "DRAGON BALL LEGENDS RELEASES VIDEO RECAP OF ITS DOWNTOWN LA TAKEOVER",
+   "summary": "New Video Shows All 62 Bus Stop Ads and the LED Ad Truck as LEGENDS FESTIVAL 2026 Continues TOKYO, Dec. 23, 2026 /PRNewswire/ -- Bandai Namco Entertainment Inc. today released a video recap of the DRAGON BALL LEGENDS takeover of Downtown Los Angeles (DTLA), along with all 62 designs...",
+   "link": "https://www.prnewswire.com/news-releases/dragon-ball-legends-releases-video-recap-of-its-downtown-la-takeover-302974474.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T16:59:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "fc6706ee86d089b6",
+   "title": "DRAGON BALL LEGENDS RELEASES VIDEO RECAP OF ITS DOWNTOWN LA TAKEOVER",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzVWaTY5WmJIb1B5NF9PekRWRHZuOE1EVlpHSWt0Unl4SHM5eDJLM0xmbmxSUU16aXZVUVJPeGlvR0hxRWFzaGJ4b1QyZ1ZxR0tCUEl4d0REaUI0N0VialZ1NGxCZkJaanhhTUpjZV9OdzlvQzQ2d0NUaTZ2R1M5WGRabGpzb3NqcmhabDZjSjZvazRZSlR2TmVvMzNlZEhxMHZ0c1l6YjdnM0JxRWtlX3FHNUQxdXBPaWJoa3YzYmRiQQ?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T16:59:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -287,6 +421,28 @@
    "updated_article": false
   },
   {
+   "id": "7477309c552a3e67",
+   "title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 With New Research Blocks",
+   "summary": "# Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 With New Research Blocks ## Overview - [Anthropic](https://particle.news/entity/anthropic/g/11csrrqr2z?ref=cluster:22681354) launched Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, Dec. 21, promoting stronger coding, legal and professional‑work performance at the same API prices and making Sonnet 5.6 the default for free users. - Opus 5.6 now blocks assistance for [LLM pretraining](https://particle.news/entity/large-language-model/g/11kc9956b3?ref=cluster:22681354) and the two models screen or redirect requests on cryptanalysis, cybersecurity, advanced biology and some advanced math so flagged prompts fall back to older models. - [Anthropic](https://particle.news/entity/anthropic/g/11csrrqr2z?ref=cluster:22681354) published a 276‑page S",
+   "link": "https://particle.news/story/anthropic-releases-claude-opus-56-and-sonnet-56-with-new-research-blocks",
+   "source": "particle.news",
+   "tier": null,
+   "published_utc": "2026-12-23T16:43:29Z",
+   "tickers": [
+    "ANT",
+    "RSSS"
+   ],
+   "title_tickers": [
+    "ANT",
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4ae60b8221a29c66",
    "title": "每日焦点股：通用汽车是否已出现反转？",
    "summary": "",
@@ -303,6 +459,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "de4fe492c2a41ba4",
+   "title": "Form 8.5 (EPT/RI) - Prologis_ Inc. Amend – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFEzWnJ5RE1DNzFNRFhiUmNMcE5EUmNqZExZbTJPNmVYQXpINE1zOTFXYW5US3o3dHlpVkhNQ1FmNjJnZHdhX1BzTnYwSy1xejVPUThvbDJuMU80UlZ3ZHdYX3BEZkliTWQ2LVdLc0VWZXFiZVYwZGcxRGJYWWRaS254VnlFSjAwejJkMVdyUDc3cXFM?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T16:42:58Z",
+   "tickers": [
+    "PLD"
+   ],
+   "title_tickers": [
+    "PLD"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -409,10 +585,58 @@
    "updated_article": false
   },
   {
+   "id": "3c8862a148035e51",
+   "title": "Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906354/Specific-change-ASML-is-seeking-concerns-the-companys-ability-to-service-its-hundred-million-dollar-machines---CNBC-ASML-NVDA.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T16:37:27Z",
+   "tickers": [
+    "ASML",
+    "NVDA",
+    "SCI"
+   ],
+   "title_tickers": [
+    "ASML",
+    "NVDA",
+    "SCI"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "f0185a28316b760f",
    "title": "ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9906353/ASML-plans-lobbying-push-against-US-AI-chip-bill-that-targeted-Nvidia---CNBC-NVDA-ASML.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T16:35:51Z",
+   "tickers": [
+    "ASML",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "ASML",
+    "NVDA"
+   ],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "598cf1402c0c0d3c",
+   "title": "ASML plans lobbying push against US AI chip bill that targeted Nvidia - CNBC. $NVDA $ASML",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906353/ASML-plans-lobbying-push-against-US-AI-chip-bill-that-targeted-Nvidia---CNBC-NVDA-ASML.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-23T16:35:51Z",
@@ -677,6 +901,24 @@
    "updated_article": false
   },
   {
+   "id": "958cbbd52c8e50fc",
+   "title": "Third oil tanker attacked off Iraq's Basra port - Security and port sources",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906336/Third-oil-tanker-attacked-off-Iraqs-Basra-port---Security-and-port-sources.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T16:25:46Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "193131bd620bf1c0",
    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
@@ -696,6 +938,24 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f0d3b40c13c56e85",
+   "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEdYMXlKVXRsa1J0MlA5T3ZwNnhtSUFOdVNKMlVrQnNfVVkzbUt4UUF6dWs4YUFBNmFjV3huUjZwbkNGTXlTaXE4OWFFTXRZWU1QNFRHU1BNUnF4VVhicktSLUdCZnI4Q0lHRUFZVWNacTV6UFZKWnh0YUxiczVsalc5YUM5aVlfcDM1Ny1rc1RCUQ?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T16:24:24Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -914,6 +1174,24 @@
    "updated_article": false
   },
   {
+   "id": "278c7f036c859f00",
+   "title": "Europe tries to carve out AI robot edge between US and China",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDRGaGVqVGQxbmxIMDFZaHRuS3A1WTNvTmNtT08tRWNJWlJXS05fdmVoVG0wYU1IV0k3d05ZdDFONDhXWk90Vjh4cDdrUWU1R0pOdGRlWUFmWUR2TnJYNS1NUWxLY0lySDZsaTVkV1lQVU1CZV96SVg5LThENy1SNjdmUnVZRzhPbERMRXM2QjRYb25yQnc?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T16:17:13Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e4f6b16fb504047a",
    "title": "Zenddmya: 95% ORR, 61% CR Win FDA Nod",
    "summary": "# Zenddmya: 95% ORR, 61% CR Win FDA Nod Wednesday, December 23, 2026 3 min read Updated Dec 23, 2026 FDA granted Zenddmya (anito-cel) accelerated myeloma approval on 21 Dec 2026. iMMagine-1: 95% ORR, 61% CR, 25.6-month DOR. FDA granted accelerated approval to Zenddmya (anitocabtagene autoleucel) on 21 December 2026 for adults with relapsed or refractory multiple myeloma after three or more prior lines. In iMMagine-1, FDA put overall response at 95% and complete or stringent complete response at 61.0%. Median duration of response was 25.6 months. FDA adjudicated the independent review in 113 efficacy-evaluable patients inside the dose range. Overall response was 95% (95% CI 88.8 to 98.0). Complete plus stringent complete response was 61.0% (51.4 to 70.1). Median duration of response was 25.",
@@ -1010,6 +1288,26 @@
    "updated_article": false
   },
   {
+   "id": "a4665ff398536e13",
+   "title": "'Too perfect': What Hollywood's biggest stars said about Clint Eastwood",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEYjkxMG5ScEFlTTZBTXhNT2V6LUJYQ283Z1VEMmxWb0t4MGZEakJPTlhBcmUtd3JWX2RyRkNQZVNKMjhxVmdycWVBYTVkeEhRLWFITFQyeVRzbUJpWVpKVWYwQjExQnM?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T16:13:00Z",
+   "tickers": [
+    "PERFF"
+   ],
+   "title_tickers": [
+    "PERFF"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "42fa05a3919fded0",
    "title": "Zion Williamson and Aday Mara the focus as Pelicans, Thunder meet",
    "summary": "",
@@ -1045,24 +1343,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "41c4ddfc3c52737a",
-   "title": "Factory explosion occurs in China's Shanxi, Xinhua reports",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHBJNDlyV2w0U0hLYnBoVU5ZU0Zmd3FDT0FzZUctbVZidm9hT2dZeG93NC1kYzY0d0FoZW1nQmpMRUlDcHROTWwtM0xUSjZ2WGFYUFp6cUhydzA4MWtlRWF2bThlSzZLVmtKQmw0U3llMmJ0T29OTFhJN1huU0YxZGozd0NFOXlTTkpJSEFseGswR1NVOGpqd3RHWEhOcW1JQVZOVlNRMl9uN3ZL?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T16:11:20Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -1459,6 +1739,26 @@
    "updated_article": false
   },
   {
+   "id": "ecd883db07380da4",
+   "title": "'Too perfect': What Hollywood's biggest stars said about Clint Eastwood",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yUGZEdklDMFVGeHNrY2xhVElyN1FqWW1la2FZeGVQNVl1R2IzeXIwSFFZRGI0SlJIb2xzX0duZlhmeGotaVlJVkVBcEo2aUE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T15:54:10Z",
+   "tickers": [
+    "PERFF"
+   ],
+   "title_tickers": [
+    "PERFF"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "98d87077916d5379",
    "title": "优步将柏林定为下一个欧洲机器人出租车市场",
    "summary": "",
@@ -1672,6 +1972,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "07f4d137689f259e",
+   "title": "Log in - The New York Times",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ05XcFpPeXNscVN1ZGZ1cTZJWndPdDBsdllZMTZWdngyTDRIOVkzSEM5ckdXLWsyUXhPcVdoSnY1OVdpb0xXUFMxUmJkZjhubmpLWDZlbUNVTFFhSmdnX2E1aElzQXdPNnFNRmE1RnZMdDlIaTdyMFB3QmdhbS12OWdQSUZSYmVwNWhldUN2RWFBVy1ncnRqSHQ3UEY4VFRIX2plZ0VITnZ2R0o1czlNbHJ5SnhRazlCdkI1cVY2RDlMeTA2VVNTcUtQMUZNMkJaMGItUnF4eEt3TFBCMDdNZ09KUWNmcWlOMTlUZ01kYWVkeWZlZkhv?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T15:38:40Z",
+   "tickers": [
+    "NYT"
+   ],
+   "title_tickers": [
+    "NYT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2386,26 +2706,6 @@
    ],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "07f4d137689f259e",
-   "title": "- The New York Times",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZ05XcFpPeXNscVN1ZGZ1cTZJWndPdDBsdllZMTZWdngyTDRIOVkzSEM5ckdXLWsyUXhPcVdoSnY1OVdpb0xXUFMxUmJkZjhubmpLWDZlbUNVTFFhSmdnX2E1aElzQXdPNnFNRmE1RnZMdDlIaTdyMFB3QmdhbS12OWdQSUZSYmVwNWhldUN2RWFBVy1ncnRqSHQ3UEY4VFRIX2plZ0VITnZ2R0o1czlNbHJ5SnhRazlCdkI1cVY2RDlMeTA2VVNTcUtQMUZNMkJaMGItUnF4eEt3TFBCMDdNZ09KUWNmcWlOMTlUZ01kYWVkeWZlZkhv?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T15:16:52Z",
-   "tickers": [
-    "NYT"
-   ],
-   "title_tickers": [
-    "NYT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3210,7 +3510,7 @@
   },
   {
    "id": "020cc22f6ffa96cc",
-   "title": "大摩盘点2026年美股互联网板块：整体估值较十年均值折价26% 谷歌(GOOGL.US)、 亚马逊 ( AMZN .US)估值吸引力凸显",
+   "title": "大摩盘点2026年美股互联网板块：整体估值较十年均值折价26% 谷歌( GOOGL .US)、亚马逊(AMZN.US)估值吸引力凸显",
    "summary": "",
    "link": "https://news.futunn.com/post/1008165131?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4850,7 +5150,7 @@
   },
   {
    "id": "06437e3ab79cb946",
-   "title": "花旗看好AI驱动增长，点名Meta、 亚马逊 及谷歌A为明年互联网板块首选股",
+   "title": "花旗看好AI驱动增长，点名Meta、亚马逊及谷歌A为明年互联网板块首选股",
    "summary": "",
    "link": "https://news.futunn.com/post/1008159631?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16080,633 +16380,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "651917d54639e94f",
-   "title": "BIRK Legal News: Birkenstock Customer Demand Issues Trigger Securities Fraud Investigation; Investors with Losses Encouraged to Contact BFA Law",
-   "summary": "Birkenstock Customer Demand Issues Trigger Securities Fraud Investigation; Investors with Losses Encouraged to Contact BFA Law",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426649/0/en/birk-legal-news-birkenstock-customer-demand-issues-trigger-securities-fraud-investigation-investors-with-losses-encouraged-to-contact-bfa-law.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T11:36:00Z",
-   "tickers": [
-    "BIRK"
-   ],
-   "title_tickers": [
-    "BIRK"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f31f74ccbe586ecb",
-   "title": "Compass Pathfinder Limited: Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
-   "summary": "# Compass Pathfinder Limited: Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression - NDA includes clinical data from more than 1,000 participants across two highly statistically significant Phase 3 trials and a Phase 2b study, supporting the potential for COMP360 to establish a new standard of care in TRD - FDA has granted a Priority Review with a customary 6-month PDUFA action date, however, COMP360 was previously granted a National Priority Voucher and the FDA stated in its filing acceptance letter that it plans to act early on this NDA under an expedited review - As noted in the acceptance letter, the FDA has not identified any potential review issues and does not currently plan to hold an advisory committee meeting to discuss this",
-   "link": "https://finanznachrichten.de/nachrichten-2026-12/70458130-compass-pathfinder-limited-compass-pathways-announces-fda-acceptance-of-comp360-new-drug-application-for-treatment-resistant-depression-004.htm",
-   "source": "finanznachrichten.de",
-   "tier": null,
-   "published_utc": "2026-12-23T11:36:00Z",
-   "tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "title_tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d2d0e7a3b9079afd",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "summary": "### [Beef Supplier's Deal Could Lead To Higher Prices, CMA Warns](https://law360.com/mergersacquisitions/articles/2570705/beef-supplier-s-deal-could-lead-to-higher-prices-cma-warns) The antitrust authority said Wednesday that European meat supplier ABP Food Group's deal to acquire a minority stake in Dovecote Park could lead to higher prices and lower quality in the supply of beef to retailers and customers in the U.K. ### [Soccer Investment Group Loses Bids In French Club Sale Suit](https://law360.com/mergersacquisitions/articles/2570636/soccer-investment-group-loses-bids-in-french-club-sale-suit) A Texas Business Court judge on Tuesday dealt two setbacks to Houston-based sports investment group Blue Crow Sports Group LLC in litigation over the group's acquisition of a French soccer club,",
-   "link": "https://law360.com/mergersacquisitions/news?nl_pk=5a5ff951-8278-498d-8bf2-345bb991e31a&page=14",
-   "source": "law360.com",
-   "tier": null,
-   "published_utc": "2026-12-23T11:34:47Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "reg",
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "607086076c603518",
-   "title": "SAP to acquire AI planning platform Pigment",
-   "summary": "# SAP to acquire AI planning platform Pigment The proposed deal will bring Pigment’s agentic AI planning capabilities into the SAP portfolio, with a non-disruptive adoption path for existing customers SAP has entered exclusive discussions to acquire AI-native enterprise planning platform provider Pigment. “With Pigment, we are leapfrogging traditional enterprise planning and accelerating toward a new era of AI-driven decision-making,” said Christian Klein, CEO of SAP SE. “By combining Pigment’s AI-native planning platform with SAP’s business context, we aim to fundamentally transform how autonomous enterprises anticipate, decide and act.” Eléonore Crespo and Romain Niccoli, Pigment’s co-CEOs and co-founders, will continue to lead the business, leveraging SAP’s global scale and resources to",
-   "link": "https://itpro.com/business/acquisition/sap-to-acquire-ai-planning-platform-pigment",
-   "source": "itpro.com",
-   "tier": null,
-   "published_utc": "2026-12-23T11:33:28Z",
-   "tickers": [
-    "CNTX",
-    "SAP"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "859b9b130a73c7f5",
-   "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-   "summary": "Treasuries drifted in a narrow range after the Federal Reserve’s preferred inflation gauge came in slightly higher than economists expected, cementing the bond market’s outlook for further interest-rate hikes in the new year.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-23T11:33:12Z",
-   "tickers": [
-    "OTLK"
-   ],
-   "title_tickers": [
-    "OTLK"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bbc27fc75dce3235",
-   "title": "知乎-W(02390.HK)12月22日耗资3万美元回购2.5万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008144953?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T11:33:08Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "127c06a5e8c700f0",
-   "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T11:32:59Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "420da89a42d0692b",
-   "title": "Form 8 (DD) - Prologis_Inc. – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTG1VOVprZUg0WlpINERDbUxQM2F4VDlCR2c3Rzc3azRoUWRnQzFyZFZUbHV6UUF6c3UyaUdnM0NGWWRYRW9KZXVaekpkYzBTU3BvclJMajJNc1hMb0dnR1drcXc4SHE2VDFwU3hXcGg4X1pORk1ValhYMnNiVEVLUWFZQjcxUHQ3SGRVenp0SlRRWDA2?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T11:32:44Z",
-   "tickers": [
-    "PLD"
-   ],
-   "title_tickers": [
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "14a8985201af359d",
-   "title": "Great Investing Expectations Are Boosting America’s Economy",
-   "summary": "Plus, chip export curbs spooked investors",
-   "link": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-23T11:31:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ff9be0b3b50e57a6",
-   "title": "Republican Party Risks Ignoring the Voters Who Delivered Trump’s Wins",
-   "summary": "Booing Vice President JD Vance makes for clicky headlines. But the Republican Party has bigger problems than a rebellion of young conservative populists during a niche political gathering.",
-   "link": "https://www.bloomberg.com/opinion/articles/2026-12-23/republican-party-risks-ignoring-the-voters-who-delivered-trump-s-wins",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-23T11:30:32Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ea06d0e260f31e63",
-   "title": "Invesco Large Cap Value ETF (PWV.N) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4taFRzZHVvOTlRUFlpM2hjQklxdlB6cTkyVEVhM3dRSXUyZTNHVnNHdEltNzl0aTgwU0tzRy1CU3pBd0ItY1dVTTQ3ZWgtd1JUUzRrNGhrdw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T11:30:16Z",
-   "tickers": [
-    "IVZ"
-   ],
-   "title_tickers": [
-    "IVZ"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5691b228045f7572",
-   "title": "New York Cancer & Blood Specialists Partners with 1104Health to Expand Access to Subspecialty Expertise and Clinical Research Opportunities",
-   "summary": "NYCBS is the first enterprise practice on 1104Health's Shared Care Network, bringing subspecialty expertise and clinical trials into community care.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426646/0/en/new-york-cancer-blood-specialists-partners-with-1104health-to-expand-access-to-subspecialty-expertise-and-clinical-research-opportunities.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T11:30:00Z",
-   "tickers": [
-    "EXE",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "EXE",
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9d5d5f8c21b26b79",
-   "title": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression | CMPS Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/CMPS/compass-pathways-announces-fda-acceptance-of-comp360-new-drug-ueiuwedq06bm.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T11:30:00Z",
-   "tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "title_tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fde3d7d9f10b8be3",
-   "title": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTXhNaXp2akxyaWpJTmhiT09LR0g4M0tzZGctMXhYdi1ubUdtRnlfZWcyVWY3c2p0U3hFekpWYmN1TzRjeVhZZGVrVm5tOTFjWE1kMVE1alFyQjJoYlhXaGRUVnltVXZWUHNaX2l0eE5tMUdZQTMwMl9xVlRweUxlZ0dMeTFNenYwYmZWaEJOaFdBdU5DYmdrenFBRTYwdzZDZnhRYmZENTR2dVpuT2JCSXlBSnNfQVFHSWNLcENsR211QmVfTS1LTkFBRFh3eU0tejZJVVRkR1hqMkpncUV6Zy1rLTZXYklHYVhNQ0haV1pQQ1RBdHVPXw?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-23T11:30:00Z",
-   "tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "title_tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7a422dc557d82814",
-   "title": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression – Company Announcement - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDFYNUZVYUsteFdKcFMxZTFTMjB3VXpGbG5ZWTFfeHhrLTVZUVREanBvVmYwX19EYWRMWEJhMHRBWEhLZUp6T1paX1NKSl85bkZ0LVBnQW9lZ01YczV2UENHMG1LZzNrR3lSc0FaODMwaUVtRDEzYkZodHU4SU1yWHZyS0JYZWJNV1dRLVZtcjNTNWlDbnpsNDc1TGxSWUZPQzlVQVhB?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T11:30:00Z",
-   "tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "title_tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T14:01:32.616072Z",
-   "id": "00c2be6e864a3574",
-   "title": "Form 8.3 - The Vanguard Group, Inc.: SEGRO plc – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.628405Z",
-   "id": "ec409b0296232437",
-   "title": "NYSE Celebrates Recent Launch of 23/5 Trading on NYSE Arca: NYSE Content Update – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.664456Z",
-   "id": "ad3016fc29a0cbd5",
-   "title": "Form 8.5 MTU BNPP SA – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.676011Z",
-   "id": "142927854888254c",
-   "title": "Form 8.3 - IMPERIAL BRANDS PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.688613Z",
-   "id": "6a7be0f71ede9a47",
-   "title": "Form 8.3 - The Vanguard Group, Inc.: Imperial Brands plc – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.694586Z",
-   "id": "27cfee89b0b771c7",
-   "title": "Form 8.3 - The Vanguard Group, Inc.: Vesuvius plc – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.696340Z",
-   "id": "26a5d3139948678d",
-   "title": "Canadian Investment Regulatory Organization Trading Halt - RTE – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.709499Z",
-   "id": "5167eb2c39f048c0",
-   "title": "Form 8.3 - The Vanguard Group, Inc.: Melrose Industries plc – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.715785Z",
-   "id": "d6dc3644f185780a",
-   "title": "FirstFT",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:01:32.955762Z",
-   "id": "55c2ecf97f1bfc9c",
-   "title": "Sunday Showdowns: ACR Poker Players Score Big as $4M MOSS Nears Its $500K Main Event Finale",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ROLR"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:32.966564Z",
-   "id": "cbca566c7acf3ba1",
-   "title": "plusOne Closes 2026 as America's #1 Vibrator Brand, Powered by Breakout Expansion and Triple-Digit Retail Growth",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "EXE",
-    "ULTA"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:32.968808Z",
-   "id": "d50249850d1445ba",
-   "title": "Print Banners NYC Delivers Exceptional Displays at EPIC Wealth Summit",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "SMMT"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:32.971319Z",
-   "id": "b39c5d513d0a13e6",
-   "title": "Jeonbuk National University Study Examines How People Judge Public-Sector Corruption",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "PPLI",
-    "SCI"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:33.033328Z",
-   "id": "bcd64964f0528135",
-   "title": "American Eagle Gold Reviews a Strong Year at NAK and Expands Drilling into 2027 | AMEGF Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "AMEGF"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:33.035884Z",
-   "id": "b2fc968cabe174df",
-   "title": "Medical Care Technologies Inc. (OTCID:MDCE) Subsidiary Infinite Auctions Surpasses $1 Million in Q4 Private Sales While Managing $20 Million Sports Memorabilia Portfolio | MDCE Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "MDCE"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:33.041253Z",
-   "id": "314b5cd53319dd9c",
-   "title": "ClearOne and Vivani Medical Announce Issuance of Cortical Stimulator Patent to Vivani Subsidiary Cortigent | CLRO Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CLRO",
-    "VANI"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:33.046087Z",
-   "id": "f5010449d61fa3ff",
-   "title": "Boxlight Symphony 1.6 Helps Districts Reach Every School at Once and Gives Time Back to School Staff | BOXL Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "BOXL"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:01:33.048830Z",
-   "id": "48bd5f65d778826c",
-   "title": "Progress Software Recognized as a Challenger in the 2026 Gartner® Magic Quadrant™ for Digital Experience Platforms | PRGS Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "IT"
-   ]
-  },
-  {
-   "utc": "2026-12-23T14:06:26.994755Z",
-   "id": "231818dbb1f5de29",
-   "title": "「美联储传声筒」Nick Timiraos：美国 11 月核心 PCE 同比升至 3.4% 创三年新高，剔除住房的核心服务再度走强",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:27.412489Z",
-   "id": "ac5a86b57dee965b",
-   "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
-   "source": "NYT",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:27.419014Z",
-   "id": "9a610a09fdec1f58",
-   "title": "Developer seeks to turn Hong Kong’s largest transitional housing site into ‘talent flats’",
-   "source": "SCMP",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:27.431451Z",
-   "id": "84776d6d626f971c",
-   "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:27.966042Z",
-   "id": "d4c18708ddfa7af4",
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:28.003685Z",
-   "id": "3403ac1b0c1850cc",
-   "title": "真格基金戴雨森通关 GTA 6 后谈 AI：有些体验无法被加速，也不该被压缩",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:28.202836Z",
-   "id": "4df979b9c673d218",
-   "title": "杰富瑞上调吉利德目标价至197美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:28.202861Z",
-   "id": "9843c67308de2f90",
-   "title": "Leerink Partners 将 吉利德科学 目标价从",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:28.209953Z",
-   "id": "5c29f81d47fe557c",
-   "title": "古茗咖啡供应链、门店运营等接入千问办公，采购流程提效超50%",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:28.209984Z",
-   "id": "4b4e0e1f156e2a46",
-   "title": "Rosenblatt Securities将Alphabet的目标价从$380调整至$410",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T14:06:28.237893Z",
-   "id": "48bf333a74e39db4",
-   "title": "华能国际电力股份(00902)：曹庆伟、李贵桃获委任为非执行董事",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T14:06:28.710805Z",
    "id": "fcb8cdb9168f2563",
@@ -24623,6 +24299,303 @@
    "tickers": [
     "ANT",
     "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-23T17:06:25.548710Z",
+   "id": "4e28089cef09a60d",
+   "title": "Russia Hits Ukraine With Massive Strike Ahead of Trump-Brokered Truce",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:25.562863Z",
+   "id": "7b26ade9cf55d0bd",
+   "title": "US plans for possible Cuba strikes - NYT.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:25.575543Z",
+   "id": "20e47b1cbc9c9660",
+   "title": "UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:25.578981Z",
+   "id": "6b57d58be9dbd61f",
+   "title": "Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:26.716360Z",
+   "id": "0959f2e83c204dd0",
+   "title": "AI Visibility for Pool Cleaning Companies Reaches Double Digits for Six of 87 Ranked Companies",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:26.716375Z",
+   "id": "e44a1ff64a2538c6",
+   "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Tenax Therapeutics, Inc. (NASDAQ: TENX) — Investors Who Suffered Losses Are Encouraged to Contact the Firm",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:26.945532Z",
+   "id": "69360cb8920fac50",
+   "title": "For the Third Time: Bank Hapoalim Distributes Its Own Shares to Hundreds of Thousands of Customers",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:26.959891Z",
+   "id": "5ea34835e1b21be0",
+   "title": "In HelloNation, Insurance Expert Chris Semans Shares Life Insurance Planning Strategies",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.064340Z",
+   "id": "ab20b0ad72944fbe",
+   "title": "Alps Dx Awarded Virginia Catalyst Grant to Advance Automation in Oral Fluid Testing",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.173597Z",
+   "id": "aaf1fb9cf44199db",
+   "title": "Club Studio® Brings a New Wave of Fitness to South Austin",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.226507Z",
+   "id": "8918e09b42f5eb29",
+   "title": "Impauer Technologies Expands PauerOne With Global Fiat On-Ramp Capabilities, Supporting Access to Digital Assets Across 180+ Countries | IMPTF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.297450Z",
+   "id": "f99d9ebf9bc5267c",
+   "title": "Arch Insurance North America Appoints D. Matthew Olsen Head of Surety | ACGL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.312197Z",
+   "id": "9ece2e260c0cf398",
+   "title": "NexMetals Closes Upsized C$19 Million Marketed Private Placement | NEXM Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.576010Z",
+   "id": "e0472c6689e4f782",
+   "title": "China expels ex-Chongqing mayor, cites corruption, 'political' books",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.639395Z",
+   "id": "29514e4df5637917",
+   "title": "Pew Welcomes Short-Term Funding to Fix U.S. National Parks and Public Lands, but Says More Is Needed",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.646612Z",
+   "id": "e4174e355319d8e5",
+   "title": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.649304Z",
+   "id": "1ce46cef2c442f4e",
+   "title": "HVAC Expert Jimmy Hunter Shows How to Adjust Winter Indoor Humidity as Temperatures Drop",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.689093Z",
+   "id": "93fc2fa0f1caa855",
+   "title": "Airo Lam Ltd (AIRO.M3) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.696161Z",
+   "id": "be85b4d8028b411f",
+   "title": "Our top Emotional Currency picks of 2026",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.744638Z",
+   "id": "0d773eebd02164dc",
+   "title": "Post Stabilisation Notice BAWAG 5yr USD Covered – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.747096Z",
+   "id": "2c5470ae25346163",
+   "title": "Mid Wynd International Investment Trust Plc - Transaction in Own Shares – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.750673Z",
+   "id": "d36220c2ec6d1ab5",
+   "title": "Yext Appoints Dan Garcia as Chief Information Security Officer – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.768547Z",
+   "id": "159a2d4b328074d8",
+   "title": "POS-Transaction in Own Shares – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.774029Z",
+   "id": "118c05824bae9427",
+   "title": "Holding(s) in Company",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.794169Z",
+   "id": "28664af22bd08ec8",
+   "title": "Liverpool working to finalise deal to sign Cille Nilsen from Rosenberg",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.806189Z",
+   "id": "e24b5d6c65122fb9",
+   "title": "Wild ‘embarrassed’ by Kings, but what happened in their locker room afterward spoke volumes",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T17:06:27.881835Z",
+   "id": "46d91d04e19d30b7",
+   "title": "Center for Vein Restoration to spotlight blood clots and new vein treatments at national conference",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-23T17:06:27.882944Z",
+   "id": "d0b90bfe8ffe4dc7",
+   "title": "HVAC Expert Jimmy Hunter Shows How to Adjust Winter Indoor Humidity as Temperatures Drop",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "POWW"
+   ]
+  },
+  {
+   "utc": "2026-12-23T17:06:27.918349Z",
+   "id": "7477309c552a3e67",
+   "title": "Anthropic Releases Claude Opus 5.6 and Sonnet 5.6 With New Research Blocks",
+   "source": "particle.news",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "RSSS"
    ]
   }
  ]
