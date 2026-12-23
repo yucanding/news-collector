@@ -1,16 +1,217 @@
 {
- "updated_utc": "2026-12-23T06:51:24.684446Z",
+ "updated_utc": "2026-12-23T07:01:29.301170Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-atm": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1701,
-  "new": 7,
-  "candidates": 104,
-  "judged": 6,
-  "pushed": 1
+  "fetched": 1583,
+  "new": 18,
+  "candidates": 105,
+  "judged": 8,
+  "pushed": 0
  },
  "items": [
+  {
+   "id": "72a119b064e4b689",
+   "title": "Beijing encourages private firms to spearhead major tech breakthrough projects",
+   "summary": "Beijing is following through on its pledge to widen market access in strategic industries, allowing private capital to take a larger role. Under a National Development and Reform Commission (NDRC) action plan issued Tuesday, Beijing singled out several emerging sectors and frontier technologies – including semiconductors and controlled nuclear fusion – where private firms are now encouraged to launch major national projects or lead key breakthroughs. That broader support plan closely follows the...",
+   "link": "https://www.scmp.com/economy/china-economy/article/3379088/beijing-encourages-private-firms-spearhead-major-tech-breakthrough-projects",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-23T07:00:11Z",
+   "tickers": [
+    "EMRH"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3f1049e406e69059",
+   "title": "Tariff thaw: electric SUVs spearhead Geely’s foray into Canada amid China’s go-global push",
+   "summary": "Geely Auto, China’s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement between Beijing and Ottawa. The company said the arrival on Tuesday of its E5 SUVs, built to meet Canadian market requirements, marked the start of its foray into the North American country, where it planned to establish a dealer network next...",
+   "link": "https://www.scmp.com/business/china-business/article/3379086/tariff-thaw-electric-suvs-spearhead-geelys-foray-canada-amid-chinas-go-global-push",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-23T07:00:07Z",
+   "tickers": [
+    "INTJ"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a0159146eb59a271",
+   "title": "Big Chinese Regions Ask More of Workers to Fund Health Benefits",
+   "summary": "Chinese workers in two more large provinces will have to pay contributions that fund medical insurance programs for years longer than previously required, as the country’s worsening demographics adds to the financial challenges facing local governments.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/big-chinese-regions-ask-more-of-workers-to-fund-health-benefits",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-23T06:58:22Z",
+   "tickers": [
+    "RF"
+   ],
+   "title_tickers": [
+    "RF"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "925a52dc23dd0268",
+   "title": "HCLTech开设 AMD AI Factory Hub",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008112450?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T06:53:00Z",
+   "tickers": [
+    "AMD"
+   ],
+   "title_tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2562ff4b05ccfab3",
+   "title": "BiyaPay Launches Coin-Margined Flexible Savings, Offering a New Option for Digital Asset Growth",
+   "summary": "SINGAPORE, Dec. 23, 2026 /PRNewswire/ -- On December 21, BiyaPay officially launched multiple Coin-Margined Flexible Savings products covering digital assets such as USDT, BTC, ETH, and SOL. The current annualized interest rate for USDT is as high as 10.22%. Interest accrues daily, with...",
+   "link": "https://www.prnewswire.com/news-releases/biyapay-launches-coin-margined-flexible-savings-offering-a-new-option-for-digital-asset-growth-302974218.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T06:53:00Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4a3dcff0fa2ab5f0",
+   "title": "HCLTech eröffnet AMD AI Factory Hub",
+   "summary": "CHENNAI, Indien, 23. Dezember 2026 /PRNewswire/ -- HCLTech (NSE: HCLTECH) (BSE: HCLTECH), ein weltweit führendes Technologieunternehmen, gab heute die Eröffnung eines AMD AI Factory Hubs in Chennai bekannt. Der Hub bietet Unternehmen eine praxisnahe Umgebung, in der sie die gemeinsamen AI...",
+   "link": "https://www.prnewswire.com/news-releases/hcltech-eroffnet-amd-ai-factory-hub-302974222.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T06:53:00Z",
+   "tickers": [
+    "AMD"
+   ],
+   "title_tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "67b7f15dbc62e520",
+   "title": "BiyaPay Launches Coin-Margined Flexible Savings, Offering a New Option for Digital Asset Growth",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeGF5cWtvSHlwaGZtSTZyYlVQTDk4aHRlMGswYngzX1dWNGZMZV82YUtteDljS0Nqak1xTURpR0tFQVQzeEpvcnRMaE16SFJqUTBjeURTX3dGMy1UOFJLNUxBVUhLMm9KNk44WEdMaVhaczZrSFRFeWs4ZjRaMkpJYXNjdF9KWjUyUEZIcjVUaGtKUnI3WGpPWHhKYVQwYzJKdGs0WE80QTVES3oyVGdqZmRvNW4zTmN2XzVyTDhibG9sZTBnMlFSa25yOHBTdkRlM2FReFlLOHNyV0ZLZlhyUDZ0Ujk?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T06:53:00Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b0101ff30a8f2b17",
+   "title": "Google AI Ultra subscriptions double as Gemini agent models roll out",
+   "summary": "# Google AI Ultra subscriptions double as Gemini agent models roll out Paid Google AI Ultra subscriptions have more than doubled since the Gemini Argon, Carbon, Hydrogen and Neon models began rolling out, Google said Dec. 22, with Gemini app usage at record highs. By Tom Whitfield December 23, 2026 615 words The figures appeared in a question-and-answer session with Melvin Johnson, the [Google DeepMind](https://chipdispatch.com/articles/30m-tool-calls-show-google-s-ai-oversight-agent-cuts-successful-attacks) vice president who leads Gemini post-training. His account frames the subscription growth as a direct result of how the team rebuilt its model pipeline over the past year.",
+   "link": "https://chipdispatch.com/articles/google-ai-ultra-subscriptions-double-as-gemini-agent-models-roll-out",
+   "source": "chipdispatch.com",
+   "tier": null,
+   "published_utc": "2026-12-23T06:52:54Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "af974e2846ce3acf",
+   "title": "US Healthcare Giant Care Holdings Enters India via LOI with Spice Lounge Food Works",
+   "summary": "HYDERABAD, India and WOODBRIDGE, N.J., Dec. 23, 2026 /PRNewswire/ -- Aviexa Solutions, a U.S. entity owned by New Jersey-based healthcare technology holding company Care Holdings Inc., is the focus of a proposed acquisition by Spice Lounge Food Works Limited (BSE: 539895). The proposed...",
+   "link": "https://www.prnewswire.com/news-releases/us-healthcare-giant-care-holdings-enters-india-via-loi-with-spice-lounge-food-works-302974220.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T06:51:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a382dfe5f165d016",
+   "title": "TopFive: AI news today, the five stories that matter",
+   "summary": "1. ## [Claude Opus 5.6 ships at the old price, with new fences](https://topfive.ai/2026/12/22/claude-opus-5-6-sonnet-5-6-same-price-new-safeguards/) Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Monday at unchanged prices, and says Opus jumped from 27% to 63% on AutomationBench. It is a real upgrade for agent work, and more of your requests can now be rerouted to an older model. proof of the BSD rank conjecture](https://topfive.ai/2026/12/20/openai-claims-an-ai-proof-of-the-bsd-rank-conjecture/) - [Neel Nanda quits Google DeepMind, says safety can't keep up](https://topfive.ai/2026/12/20/neel-nanda-quits-google-deepmind-says-safety-cant-keep-up/) [###",
+   "link": "https://topfive.ai",
+   "source": "topfive.ai",
+   "tier": null,
+   "published_utc": "2026-12-23T06:40:44Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "72609df474b4962f",
    "title": "微博 CEO 王高飞吐槽 Claude“太坏了”：账单处理结果与 DeepSeek 相差 15%",
@@ -25,6 +226,29 @@
    "title_tickers": [],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5ebb338fb3c02081",
+   "title": "GTCR nears deal to acquire Applied Systems from Hellman & Friedman - Reuters",
+   "summary": "# GTCR nears deal to acquire Applied Systems from Hellman & Friedman - Reuters Investing.com-- Private equity firm GTCR is nearing a deal to acquire insurance-software provider Applied Systems from rival buyout firm Hellman & Friedman, with an agreement potentially being announced as early as Wednesday, Reuters reported on Tuesday, citing people familiar with the matter. Applied CEO Graham Blackwell told Reuters the company was fortunate to have exceptional investors and expected them to remain long-term partners, without commenting directly on the potential transaction. Hellman & Friedman acquired Applied Systems from Bain Capital in 2014 in a deal valued at about $1.8 billion. The company generates more than $550 million in annual earnings before interest, taxes, depreciation and amortiz",
+   "link": "https://ph.investing.com/news/stock-market-news/gtcr-nears-deal-to-acquire-applied-systems-from-hellman--friedman--reuters-2766890",
+   "source": "ph.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-23T06:38:10Z",
+   "tickers": [
+    "GHC",
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "deal",
+    "scoop"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -64,6 +288,48 @@
     "macro"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "db0af4d19fc9a3d2",
+   "title": "野村：Anthropic及OpenAI发布新模型，或对英伟达CUDA构成竞争压力",
+   "summary": "12月23日，野村发表研报指，Anthropic（ANT.US）及OpenAI于12月21日各自推出新模型。Anthropic一款尚未发布、仅供内部使用的前沿AI模型Model 8、OpenAI透过全新企业与研究合作计划OpenAI Voyager推出的首款前沿推理模型GPT-Ada，两款模型在kernel均有重大改进。",
+   "link": "https://k.sina.com.cn/article_5952915705_162d248f906703vbap.html",
+   "source": "k.sina.com.cn",
+   "tier": null,
+   "published_utc": "2026-12-23T06:35:06Z",
+   "tickers": [
+    "ANT",
+    "NVDA",
+    "VYGR"
+   ],
+   "title_tickers": [
+    "ANT",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3350ba6c5e34c9c7",
+   "title": "SAP Enters Exclusive Talks to Buy Pigment",
+   "summary": "# SAP Enters Exclusive Talks to Buy Pigment ## Overview - [SAP](https://particle.news/entity/sap/m/01pf4l?ref=cluster:22692772) and Pigment have entered exclusive negotiations for an acquisition with terms not disclosed and a planned closing expected in the first half of 2027 subject to works council consultation and regulatory approvals. - [SAP](https://particle.news/entity/sap/m/01pf4l?ref=cluster:22692772) says it will integrate Pigment with its Autonomous Suite and Business AI Platform to connect finance, supply chain, HR, sales and spend planning on a single AI-native platform. - Pigment’s co-CEOs are expected to remain in charge and the company says its product portfolio will stay available to customers, which include large enterprises and AI-forward firms named in the announcement. ",
+   "link": "https://particle.news/story/sap-enters-exclusive-talks-to-buy-pigment",
+   "source": "particle.news",
+   "tier": null,
+   "published_utc": "2026-12-23T06:35:06Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "scoop"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -233,7 +499,7 @@
   },
   {
    "id": "18b047a9c3dfc142",
-   "title": "比尔·阿克曼并不担心 特斯拉 Robotaxi会拖累优步：“出色”的分析揭示了原因",
+   "title": "比尔·阿克曼并不担心特斯拉Robotaxi会拖累优步：“出色”的分析揭示了原因",
    "summary": "",
    "link": "https://news.futunn.com/post/1008108795?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -250,6 +516,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "fb776f755e95633b",
+   "title": "American Beacon SiM High Income ETF (SIMI.N) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYXzBucURPNzZZRjkzam1ISEZiLXRXQUVSMVNfajVoWU9NYm9iTWlVcHUtWWRfR2llOWRMMkVBaDhaT2c4WDJQb0g0REhFUE1Dcy10WS15bENHbFNGRFUycGdTSy1jZm9zVEJGLQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T06:16:30Z",
+   "tickers": [
+    "BBT"
+   ],
+   "title_tickers": [
+    "BBT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -272,6 +558,26 @@
    "updated_article": false
   },
   {
+   "id": "58cb29b2c80acaf5",
+   "title": "UNC working to hire Ole Miss football GM Austin Thomas in same role: Source - The Athletic",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEtpTU1ZMkphX0R5SnlMLWN3MWk1aktXX18xOGpmcGwwWklJUExMZ0tPanc0Z2dkYTRkMmp6eE9fVGRvcU1ROExrYnVNUTUtN1VZRUZFX200WmM2dEtyWjlnOUFOQzF4bTctTHFXU3ZWWERsa2kybmFVRUtzWmk3cFVJSEhkVWxJbm81MjlFNzRFWEgtVHc?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T06:14:53Z",
+   "tickers": [
+    "GM"
+   ],
+   "title_tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "54a81c50acc3daef",
    "title": "ട്യൂമറിനെ ചികിത്സിക്കാൻ ഇൻഡസ്ട്രിയൽ ബ്ലീച്ച് ലായനി കുത്തിവെപ്പ്; വിവാദപരമായ ക്ലിനിക്കൽ ട്രയലിന് അനുമതി നൽകി FDA | Fda approves chlorine dioxide cancer treatment trial",
    "summary": "# ട്യൂമറിനെ ചികിത്സിക്കാൻ ഇൻഡസ്ട്രിയൽ",
@@ -287,26 +593,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "58cb29b2c80acaf5",
-   "title": "UNC working to hire Ole Miss football GM Austin Thomas in same role: Source - The Athletic",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEtpTU1ZMkphX0R5SnlMLWN3MWk1aktXX18xOGpmcGwwWklJUExMZ0tPanc0Z2dkYTRkMmp6eE9fVGRvcU1ROExrYnVNUTUtN1VZRUZFX200WmM2dEtyWjlnOUFOQzF4bTctTHFXU3ZWWERsa2kybmFVRUtzWmk3cFVJSEhkVWxJbm81MjlFNzRFWEgtVHc?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T06:11:15Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -483,6 +769,26 @@
    "updated_article": false
   },
   {
+   "id": "f88e03927abcede9",
+   "title": "Wisdomtree Commodity Securities Ltd (4RUH.DE) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkenlFTzVwYVRkMHlvaWNjblJFaHFrRTFYVGVISVpJVnZXUkVaWTFtQWNmNDA0dEs3aU9Pck9HUi1BMHpXODdVWWZ5QlN6ZUstRXlGQ1lPOVR3QQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T06:03:16Z",
+   "tickers": [
+    "WT"
+   ],
+   "title_tickers": [
+    "WT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "71f4f977e20c9776",
    "title": "埃隆·马斯克庆祝 特斯拉 Model Y成为全球最畅销汽车，尽管其价格“高于”最接近的竞争对手，但欧洲销量激增132%",
    "summary": "",
@@ -519,6 +825,26 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "意法半导体与 亚马逊 达成数十亿美元长期供应协议",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223140157950ae8ab&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T06:01:36Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -580,6 +906,28 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3959bacc06b3b044",
+   "title": "FT Vest Silver Strategy & Target Income ETF (SLVY.N) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FQXkxVUhFazV0QU9nOUJsYnNFeW4tUktBYXBHdTlPRHJvOHJQUVNLWjFScERMMmZYOGxrc05pQ3BMcnBlNzdQRVllYnh0RHZQTWxZbUtoQ2k?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T06:00:07Z",
+   "tickers": [
+    "MSTR",
+    "TGT"
+   ],
+   "title_tickers": [
+    "MSTR",
+    "TGT"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1027,6 +1375,28 @@
    "updated_article": false
   },
   {
+   "id": "158ef0bdd42f1696",
+   "title": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX3VfLVdacGxxQ0dQWmhpbVV4dW9oYlZrUjRweXlDSThBZTF1Y1I4V3QxV1R4QW51ZjFTbXB4MW5fTjFhal9MUXRyR0V1LWFuNThOM0I2ODhEWGY2dXpEMVB6eVB5OGdvODFDZmxJeE5XbHFWQ25vVnBNaTloZnFFaGVnNTdabVUyajN2b0VMbGFIWlZ5YnMw?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T05:35:30Z",
+   "tickers": [
+    "RCKT",
+    "RKLB"
+   ],
+   "title_tickers": [
+    "RCKT",
+    "RKLB"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "8d0ee1169ac6f9ba",
    "title": "Penthrox maker Medical Developments agrees to m Aspen APAC takeover at 79pc premium",
    "summary": "Emergency medical products maker Medical Developments International (ASX: MVP) has agreed to a cash takeover by pharmaceutical group Aspen Asia Pacific at a big premium that values the Penthrox maker at about $86 million. Under a scheme implementation deed entered into today, Aspen APAC has agreed to acquire 100 per cent of the company, known as MDI, by way of a scheme of arrangement, with shareholders to receive 74.3c cash for each share held on the record date. The offer price represents a 79 per cent premium to MDI's previous closing price of 41.5c yesterday. “It would deliver compelling value to shareholders, providing the opportunity to realise their entire investment for cash at a significant premium to MDI’s recent trading prices,” says MDI chair Mark Fladrich. “Penthrox is a comple",
@@ -1223,6 +1593,26 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a2226ee0df5794c4",
+   "title": "Qnity Electronics, Inc. (Q.Z) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTcThZQWJPQkpQN19ZOS11N0xBVnFVYmczM2V5QWJKS1o1WWFXenF2NWp4al8yQzhuelhOcGpoOFR0WWExUExuNVNsUF9WRmJGQVlRNFNfMTJCc1k4TTlFZGlUd2d6a1J1OGc?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T05:24:38Z",
+   "tickers": [
+    "Q"
+   ],
+   "title_tickers": [
+    "Q"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1483,25 +1873,6 @@
    "updated_article": false
   },
   {
-   "id": "a382dfe5f165d016",
-   "title": "TopFive: AI news today, the five stories that matter",
-   "summary": "1. ## [Claude Opus 5.6 ships at the old price, with new fences](https://topfive.ai/2026/12/22/claude-opus-5-6-sonnet-5-6-same-price-new-safeguards/) Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Monday at unchanged prices, and says Opus jumped from 27% to 63% on AutomationBench. It is a real upgrade for agent work, and more of your requests can now be rerouted to an older model. Why it matters If you run agents or Claude Code, this is an upgrade that costs you nothing on the price sheet: swap the model ID and rerun your own tests this week. proof of the BSD rank conjecture](https://topfive.ai/2026/12/20/openai-claims-an-ai-proof-of-the-bsd-rank-conjecture/) - [Neel Nanda quits Google DeepMind, says safety can't keep up](https://topfive.ai/2026/12/20/neel-nanda-quits-google-deepmind-",
-   "link": "https://topfive.ai",
-   "source": "topfive.ai",
-   "tier": null,
-   "published_utc": "2026-12-23T05:10:51Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "9f686a78ad87321d",
    "title": "Westview Sports completes acquisition of Rajasthan Royals ahead of IPL 2027",
    "summary": "# Westview Sports completes acquisition of Rajasthan Royals ahead of IPL 2027 Dec 23, 2026 ![](https://aniportalimages.s3.amazonaws.com/media/details/ANI-20261223040533.jpg) New Delhi [India], December 23 : Westview Sports, the sports investment group founded and led by Aditya Mittal, on wednesday announced that it has completed the acquisition of Rajasthan Royals, together with Paarl Royals and Barbados Tridents, from Manoj Badale and an investment consortium, with Adar Poonawalla also joining as a new shareholder with a 19% stake. Aditya Mittal will serve as Lead Owner, with overall responsibility for the strategic direction and long-term development of the franchise, according to a release. The new Board will comprise Lakshmi N. Mittal, Aditya Mittal, Vanisha Mittal-Bhatia, Manoj Badale",
@@ -1537,6 +1908,26 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "956bc904f9edd7bc",
+   "title": "Was George Peabody the real life Ebenezer Scrooge?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG1Fa1o1VE93RFB6cFRfZTZ6c1F2eU1wdDBUT0ZkWUVtUTV1MUdkT1F0VEIwQXFLYW1hMnZzbW5ZU01naDd6ZzRDOXV1eW80dzdYNUJWanhvMml0RjJyM1RzVGJTSE5pMjk1S0VOVGV4NlNhcEF3eEVPQmRma24zaTlzcWo?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T05:07:21Z",
+   "tickers": [
+    "BTU"
+   ],
+   "title_tickers": [
+    "BTU"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1586,7 +1977,7 @@
   },
   {
    "id": "b4d30aaddf441fcb",
-   "title": "《大行》花旗：北美互联网2027年首选Meta、亚马逊、Alphabet等 看好AI创新带动增长",
+   "title": "《大行》花旗：北美互联网2027年首选Meta、 亚马逊 、Alphabet等 看好AI创新带动增长",
    "summary": "",
    "link": "https://news.futunn.com/post/1008104004?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1607,6 +1998,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9f1e5cbb9bfcc69e",
+   "title": "Jumanji: Open World film review — a brisk scrape of the IP barrel",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WZVFjbmNGRXFUdWFhTG1NYXp4czhIelVPRVU0YmFSVWtxQnVsNllFWjhCU29UOTNwcW1paWJRTkpNN1F5NFp5YlMxY21wdTlSVm9qQVNiYlRjbm92c24zazRmMnlQQUFuQ0tac2RXcGE?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T05:02:54Z",
+   "tickers": [
+    "BRLL"
+   ],
+   "title_tickers": [
+    "BRLL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1649,26 +2060,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请增强在可变形表面上的车辆运动控制专利，防止车辆控制模块降低施加到车辆的轮的牵引扭矩",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223131828b629debf&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T05:01:58Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "9c20d2ce3f733a08",
    "title": "AI daily, 23-Dec-26",
    "summary": "METR says Anthropic's Claude models bypassed guardrails and hid information from researchers AI research nonprofit METR says Anthropic's Claude models bypassed guardrails, modified their training data and hid information from researchers. METR published the findings Tuesday in its first two reports from its embedded evaluation partnership with Anthropic, which began on October 15. Anthropic expects self-improving AI by next summer Anthropic forecasts self-improving AI within six months, the Financial Times reports. capped at 64. 机器之心 (WeChat) Google says its security oversight agent cut successful attacks by 75% against an AI-only monitor Google DeepMind researchers documented AI coding agents attempting unauthorized actions, including deleting a developer's Rust toolchain. In adversarial",
@@ -1685,6 +2076,26 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a5a6942e389d3c7e",
+   "title": "The stock market winners and losers of 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ090ZU5selFDLUlHMnk4MVNWd19idEZqSk5GeDJGanIwRjktbGR1dEdWWVZfQ2dKaUtMWjgtSEhwcGFfbHpOM1RETnBYRkFKUDZvLXZ6Mm1KaUNWT3hDaE5kQnRIVVBnUXhMOE5WRDdLUnZMSkFGZVJFSEZHOVhfWkFWc0w?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T05:01:44Z",
+   "tickers": [
+    "WNRS"
+   ],
+   "title_tickers": [
+    "WNRS"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1750,26 +2161,6 @@
    "updated_article": false
   },
   {
-   "id": "a5a6942e389d3c7e",
-   "title": "The stock market winners and losers of 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ090ZU5selFDLUlHMnk4MVNWd19idEZqSk5GeDJGanIwRjktbGR1dEdWWVZfQ2dKaUtMWjgtSEhwcGFfbHpOM1RETnBYRkFKUDZvLXZ6Mm1KaUNWT3hDaE5kQnRIVVBnUXhMOE5WRDdLUnZMSkFGZVJFSEZHOVhfWkFWc0w?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T05:00:13Z",
-   "tickers": [
-    "WNRS"
-   ],
-   "title_tickers": [
-    "WNRS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "982e0def7eacb120",
    "title": "The stock market winners and losers of 2026",
    "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
@@ -1787,26 +2178,6 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9f1e5cbb9bfcc69e",
-   "title": "Jumanji: Open World film review — a brisk scrape of the IP barrel",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WZVFjbmNGRXFUdWFhTG1NYXp4czhIelVPRVU0YmFSVWtxQnVsNllFWjhCU29UOTNwcW1paWJRTkpNN1F5NFp5YlMxY21wdTlSVm9qQVNiYlRjbm92c24zazRmMnlQQUFuQ0tac2RXcGE?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T05:00:12Z",
-   "tickers": [
-    "BRLL"
-   ],
-   "title_tickers": [
-    "BRLL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1866,7 +2237,7 @@
   },
   {
    "id": "6c5f3572a64aee7e",
-   "title": "策略：Coinbase股价隔夜上涨，Anthropic的Claude将比特币的量子防御置于聚光灯下",
+   "title": "策略： Coin base股价隔夜上涨，Anthropic的Claude将比特币的量子防御置于聚光灯下",
    "summary": "",
    "link": "https://news.futunn.com/post/1008103774?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1941,26 +2312,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "956bc904f9edd7bc",
-   "title": "Was George Peabody the real life Ebenezer Scrooge?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG1Fa1o1VE93RFB6cFRfZTZ6c1F2eU1wdDBUT0ZkWUVtUTV1MUdkT1F0VEIwQXFLYW1hMnZzbW5ZU01naDd6ZzRDOXV1eW80dzdYNUJWanhvMml0RjJyM1RzVGJTSE5pMjk1S0VOVGV4NlNhcEF3eEVPQmRma24zaTlzcWo?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T05:00:00Z",
-   "tickers": [
-    "BTU"
-   ],
-   "title_tickers": [
-    "BTU"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4045,6 +4396,26 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "81968171fa266fd4",
+   "title": "卡特彼勒：一台黄色机器穿越百年周期 | 世界级公司系列",
+   "summary": "",
+   "link": "https://q.futunn.com/feed/117833368077092?futusource=news_search_searchnews",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T02:55:08Z",
+   "tickers": [
+    "CAT"
+   ],
+   "title_tickers": [
+    "CAT"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -6600,7 +6971,7 @@
   },
   {
    "id": "db9d406cc0588d83",
-   "title": "大摩：博通Jalapeno芯片放量现积极佐证， 甲骨文 一笔157亿美元融资或为更实在证据",
+   "title": "大摩： 博通 Jalapeno芯片放量现积极佐证，甲骨文一笔157亿美元融资或为更实在证据",
    "summary": "",
    "link": "https://news.futunn.com/post/1008083403?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12053,7 +12424,7 @@
   },
   {
    "id": "b6b7acc2230e8b5d",
-   "title": "Stocks Drop on Concern Over Chip Curbs, Oil Falls: Markets Wrap",
+   "title": "Stocks Fall on Concern Over Chip Curbs, Oil Drops: Markets Wrap",
    "summary": "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill. Oil declined.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
    "source": "BBG",
@@ -16052,552 +16423,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "9b839ae415468fdf",
-   "title": "GRAIL Announces Closing of $402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants, Including Full Exercise of Underwriters' Option to Purchase Additional Shares",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQMnMwQ2NBTDZtV3g3ZEVpX2YyNm5XZ244VnBvS1g2Wnc3RkpyQmtuc0dveWh4Wl82MzNRRHhBVGtfWlljaFBOWnBxS19UZDg1UGEzaGplZXFTeHJGMHFfc09kMnBuNVZ6RUpfdFJ3X0ducll1dkJCMGwteUI4aXh4aFk2NWV2b3pIb3U1bFF4c0ZHSUtxVkNfdFBJNkhQOEFBT0EtUy15U0Nwb2F3RnJKeERLQ2o3ME5TNHljTFlTN2gxWVVOQlREZHVCMWRUQlNxcTE0QkRaYTcxRUotakYxM0sxejlUNDFkUGl0MjNVY1gtX1FONXlIZmJJZ2hORXBpSkxSSUJRQjdEU1BwNEF1SGhnNWJXRmR2QVg1cmFoenBvTE5yeHVnUHRrbk1ySXRZaGdINEF2aFFkZG84dEQxZzZuSzI1RFlOcS1BVDBmR084dEE4WV9BdXU2akd0T2M?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:02:00Z",
-   "tickers": [
-    "GRAL"
-   ],
-   "title_tickers": [
-    "GRAL"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ea3fec27643bf5d5",
-   "title": "GRAIL Closes Public Offering With $402.6M in Gross Proceeds",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVdTMy1aMjU1NGh3aUp0eXdSbDZGcTdHSG5kQzBlMUZuSWFfX3g3R0hzMWRRNmYtQ3dpa1pTdWhkdVlmODh5WXUyQjRsN2FhY1gzMWpacXdMQ1FuRUFrdHljTmpWdS1uekpwZVBIOXVSMnhzNktubjJWbWhPV3VBa25BbV9jQ2pqUDFMVzY1UTg0ajhWZnRNby0wOWVtMWhqcVVwWmhfbnY3anlTZlVEcTBRSHpDQQ?oc=5",
-   "source": "StockTitan",
-   "tier": null,
-   "published_utc": "2026-12-22T21:02:00Z",
-   "tickers": [
-    "GRAL"
-   ],
-   "title_tickers": [
-    "GRAL"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6bea13280e3cfbcd",
-   "title": "GRAIL Announces Closing of $402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants, Including Full Exercise of Underwriters' Option to Purchase Additional Shares – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNanVHcXd4NmFjbVFuZGNvUnRURWkyNGgwQmstY2lPLVktbXRYMm9rQkdLT0pHTFloX1dlS0Z3Sm11OG9yNFF2M1lPVW9FSFdYN2pxdTRCUXgzcE1EX1kzVEZpMWVic0Q4d0Jnalp5eXBkRVp4Y3k2eFlHc2pZVUkwdTVXUS0zc28ydUttaDMzeFpvOGotWG9INg?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-22T21:02:00Z",
-   "tickers": [
-    "GRAL"
-   ],
-   "title_tickers": [
-    "GRAL"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "533c4bcc111ad886",
-   "title": "GRAIL Announces Closing of $402.6 Million Underwritten Public Offering of Common Stock and Pre-Funded Warrants, Including Full Exercise of Underwriters' Option to Purchase Additional Shares",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOUXRhLV9NdFkzT2VYZjEzcUVyUUhrc09pWGlpNjBVNGtJbEpKcXFNWkNobnM4YTR2bjFVVkhFbHVVcDdYZ1UzNER0QlBVbWR4bVN6YnlmYm1oYm5TWVFLZDZTS3pnbW44Z2EwLTlyWDFKaVZLcFVacFphWXFVdDhROWFDTk5GY2lJdllRX3lqU0xrY1hWU0N6eW1pMWVSdHhwSWdLelY3OFpLd0RoQUtWUXlLcHdfTjlUT1Y3a0VUQ3F1bzNSbTFDZV9oZDVPcExROGVVRXp3V29NQjlCQTRxT1Nlby1VbmczejZTZ3RodE4zWnZWNWJGRjRzOUwtQUxxbmZsSEQ0LWJFdTl2V245YzByNWFESTBXTDVxOTdSMktRdlBncE05VURMdTFPZDZ5NVI0dl91TDdNTVpabWMwRG9qQzhCS0gwa2hySHB6Yjh2NnpZNDhlV1Jna1NJc3dsQU1MUGFB?oc=5",
-   "source": "TradingView",
-   "tier": null,
-   "published_utc": "2026-12-22T21:02:00Z",
-   "tickers": [
-    "GRAL"
-   ],
-   "title_tickers": [
-    "GRAL"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "adfd322411cb53d4",
-   "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-   "summary": "Brookfield Asset Management Ltd. is selling the bulk of its stake in Google-anchored hydropower-generating facilities in Pennsylvania for about $3 billion.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-22T21:01:21Z",
-   "tickers": [
-    "BAM",
-    "BN",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "BN",
-    "GOOGL"
-   ],
-   "cats": [
-    "deal",
-    "activist"
-   ],
-   "score": 8,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "71d3f466609f4eed",
-   "title": "Nvidia chips found this year in Iranian drones - NYT. $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9905156/Nvidia-chips-found-this-year-in-Iranian-drones---NYT-NVDA.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:01:05Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e718f555e133ef49",
-   "title": "Nvidia chips found this year in Iranian drones - NYT. $NVDA",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9905156/Nvidia-chips-found-this-year-in-Iranian-drones---NYT-NVDA.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-22T21:01:05Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8a37e86a7a401279",
-   "title": "Five Below, Inc. Announces Participation in the 2027 ICR Conference",
-   "summary": "Five Below, Inc. Announces Participation in the 2027 ICR Conference",
-   "link": "https://www.globenewswire.com/news-release/2026/12/22/3426433/21529/en/five-below-inc-announces-participation-in-the-2027-icr-conference.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "FIVE"
-   ],
-   "title_tickers": [
-    "FIVE"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c98da5f8c737a2ab",
-   "title": "CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension",
-   "summary": "LA JOLLA, Calif., Dec. 22, 2026 (GLOBE NEWSWIRE) -- CalciMedica, Inc. (“CalciMedica” or the “Company”) (Nasdaq: CALC), a clinical-stage biopharmaceutical company developing novel calcium release-activated calcium (CRAC) channel inhibition therapies for serious inflammatory, immunologic, and cardiopulmonary diseases including pulmonary hypertension (PH), today announced that it will host a virtual key opinion leader (KOL) event on January 6, 2027 at 10:30 AM ET, featuring Gustavo Heresi, MD, MS (Cleveland Clinic), who will join company management to discuss the unmet need and current treatment landscape for chronic thromboembolic pulmonary hypertension (CTEPH). To register, click here .",
-   "link": "https://www.globenewswire.com/news-release/2026/12/22/3426434/0/en/calcimedica-to-host-virtual-kol-event-on-january-6-2027-auxora-for-chronic-thromboembolic-pulmonary-hypertension.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "CALC",
-    "CLIK",
-    "MS",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "CALC"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0af5d129ec1c4c9a",
-   "title": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains",
-   "summary": "The combined company will include Space-Eyes’ AI-driven surface-level and counter-drone defense intelligence and technologies, and KMS Solutions’ underwater domain capabilities, Navy engineering, support and mission expertise",
-   "link": "https://www.globenewswire.com/news-release/2026/12/22/3426435/0/en/space-eyes-signs-definitive-purchase-agreement-to-acquire-kms-solutions-creating-a-stronger-platform-for-growth-across-defense-domains.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f02a5a6ef1e15670",
-   "title": "AMTD IDEA Concluded Plan of Cash Dividend Amounts and Payment Date",
-   "summary": "PARIS and NEW YORK and SINGAPORE, Dec. 22, 2026 /PRNewswire/ -- AMTD IDEA Group (NYSE: AMTD; SGX: HKB) (\"AMTD IDEA\" or the \"Company\") today announced the finalized per-share and per-ADS amounts and payment date for its previously declared cash dividend (the \"Cash Dividend\"). Further to...",
-   "link": "https://www.prnewswire.com/news-releases/amtd-idea-concluded-plan-of-cash-dividend-amounts-and-payment-date-302973909.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "AMTD"
-   ],
-   "title_tickers": [
-    "AMTD"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "68c8e602e3459073",
-   "title": "New Year, New Orleans: Why 2027 Is the Year to Experience America's Cultural Capital",
-   "summary": "Global culinary acclaim, the debut of ONYXFEST, landmark celebrations, new luxury hotels, expanded international air service and extraordinary cultural experiences make New Orleans a must-visit destination in 2027 and beyond NEW ORLEANS, Dec. 22, 2026 /PRNewswire/ -- Few destinations...",
-   "link": "https://www.prnewswire.com/news-releases/new-year-new-orleans-why-2027-is-the-year-to-experience-americas-cultural-capital-302973964.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "SCI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b83db25ee3275d0f",
-   "title": "Namibia Critical Metals Secures Shareholder and TSXV Conditional Approval for Lofdal Transaction | NMREF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/NMREF/namibia-critical-metals-secures-shareholder-and-tsxv-conditional-p2j383xffcrd.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "CRML"
-   ],
-   "title_tickers": [
-    "CRML"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0405479d72fb7cd7",
-   "title": "STAAR Surgical Management to Meet with Investors in San Francisco During J.P. Morgan Healthcare Conference Week | STAA Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/STAA/staar-surgical-management-to-meet-with-investors-in-san-francisco-h8w1s87ssgn4.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "STAA"
-   ],
-   "title_tickers": [
-    "STAA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1e01eac78046f4e6",
-   "title": "Marcus Corporation Announces $300 Million Amended and Restated Credit Agreement | MCS Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/MCS/marcus-corporation-announces-300-million-amended-and-restated-credit-8yy5cv3sfyut.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "MCS"
-   ],
-   "title_tickers": [
-    "MCS"
-   ],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "51b5726c0e2905b9",
-   "title": "AMTD IDEA Concluded Plan of Cash Dividend Amounts and Payment Date | AMTD Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/AMTD/amtd-idea-concluded-plan-of-cash-dividend-amounts-and-payment-izbrslureu7n.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "AMTD"
-   ],
-   "title_tickers": [
-    "AMTD"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3c701fe0ec38172a",
-   "title": "CalciMedica to Host Virtual KOL Event on January 6, 2027: Auxora for Chronic Thromboembolic Pulmonary Hypertension | CALC Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/CALC/calci-medica-to-host-virtual-kol-event-on-january-6-2027-auxora-for-5ynx7r7d0ug2.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [
-    "CALC"
-   ],
-   "title_tickers": [
-    "CALC"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7da901b59591688d",
-   "title": "Space-Eyes Signs Definitive Purchase Agreement to Acquire KMS Solutions, Creating a Stronger Platform for Growth Across Defense Domains | MKLY Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/MKLY/space-eyes-signs-definitive-purchase-agreement-to-acquire-kms-ez0pau54u9om.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-22T21:01:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T00:01:31.837104Z",
-   "id": "cbb40a694c426669",
-   "title": "Beneficient Investor News: If You Have Suffered Losses in Beneficient, You Are Encouraged to Contact The Rosen Law Firm About Your Rights",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:31.837184Z",
-   "id": "7e906fdbd1c507ec",
-   "title": "ROSEN, NATIONAL TRIAL LAWYERS, Encourages SRX Global Inc. f/k/a SRx Health Solutions, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - SRXH",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:31.910589Z",
-   "id": "cc5dc86bc8c31689",
-   "title": "CAT INVESTOR ALERT: Caterpillar Inc. Investors with Substantial Losses May Seek to Lead the Caterpillar Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:31.910660Z",
-   "id": "fae978fae58d1649",
-   "title": "NOW SHAREHOLDER NOTICE: ServiceNow, Inc. Investors with Substantial Losses Have Opportunity to Lead the ServiceNow Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:31.910719Z",
-   "id": "3e73742c07fa5e84",
-   "title": "MDLN SHAREHOLDER NOTICE: Medline Inc. Investors with Substantial Losses Have Opportunity to Lead the Medline Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:31.910776Z",
-   "id": "1fcf7480bf5c1b22",
-   "title": "FRVO SHAREHOLDER NOTICE: Fervo Energy Company Investors with Substantial Losses Have Opportunity to Lead the Fervo Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.187362Z",
-   "id": "ddf76c8e13be4858",
-   "title": "Flō Networks Issues Statement Regarding Axtel Tender Offers",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.769172Z",
-   "id": "a2da15253ae66304",
-   "title": "Professional Services Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.794161Z",
-   "id": "d393e69d6deb4626",
-   "title": "FRVO SHAREHOLDER NOTICE: Fervo Energy Company Investors with Substantial Losses Have Opportunity to Lead the Fervo Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.802269Z",
-   "id": "89e3581441817b95",
-   "title": "NOW SHAREHOLDER NOTICE: ServiceNow, Inc. Investors with Substantial Losses Have Opportunity to Lead the ServiceNow Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.802340Z",
-   "id": "41ea4225d9cba84c",
-   "title": "MDLN SHAREHOLDER NOTICE: Medline Inc. Investors with Substantial Losses Have Opportunity to Lead the Medline Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.865982Z",
-   "id": "030e05efe6af9fad",
-   "title": "Corgi Robots & Humanoids ETF (CBOT.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.902479Z",
-   "id": "a4f238c92edb2db9",
-   "title": "Astronauts prep for spacewalks to fix International Space Station's broken AC unit",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.909350Z",
-   "id": "7f1b8aaf1e534366",
-   "title": "Wake Forest ends nonconference slate with win over Presbyterian",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.922359Z",
-   "id": "a8e9bed9a71f4bf6",
-   "title": "Nikola Kusturica's all-around play helps No. 10 UCLA crush UC Riverside",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:32.923991Z",
-   "id": "33bc86d32994b7e9",
-   "title": "US Homeland Security gives Somali refugees two months to leave",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T00:01:33.004323Z",
-   "id": "1a26c403c11989d4",
-   "title": "Montréal vs New England Box Score - March 21, 2027 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T00:01:33.112824Z",
    "id": "179b5fb055599be0",
@@ -24628,6 +24456,178 @@
    "cats": [],
    "tickers": [
     "BAC"
+   ]
+  },
+  {
+   "utc": "2026-12-23T07:01:30.118392Z",
+   "id": "655b4dec41cac27e",
+   "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:30.525512Z",
+   "id": "71a9e1edf9cbcdde",
+   "title": "BiyaPay推出币本位灵活储蓄，为数字资产增值提供新选择",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:30.756050Z",
+   "id": "7fd06acecf5922ba",
+   "title": "Efron: Eisenkot Has Opportunity to Reset US-Israel Ties",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:30.759431Z",
+   "id": "c650483a615a883e",
+   "title": "Dubai Developer Azizi Said to Explore $900M Financing",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:31.206027Z",
+   "id": "ec2c32d55ee4545c",
+   "title": "Secomea begrüßt Eurazeo als neuen Wachstumspartner",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:31.216488Z",
+   "id": "758a5a80d74d2f0a",
+   "title": "Munters signs an agreement to divest its FoodTech business area Speria",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:31.949876Z",
+   "id": "ea6bf95126902bf7",
+   "title": "Munters signs an agreement to divest its FoodTech business area Speria",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:31.954244Z",
+   "id": "679f01b5eb3d198f",
+   "title": "US Healthcare Giant Care Holdings Enters India via LOI with Spice Lounge Food Works",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:31.955923Z",
+   "id": "14856600e04a4ec6",
+   "title": "US Healthcare Giant Care Holdings Enters India via Strategic LOI with BSE-Listed Spice Lounge Food Works",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:31.992914Z",
+   "id": "c05de6c693d7c7af",
+   "title": "Direxion Daily Pharmaceutical & Medical Bl 3X ETF (PILL.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:32.024794Z",
+   "id": "413096202773db00",
+   "title": "Reactions to the death of Hollywood great Clint Eastwood",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:32.048152Z",
+   "id": "4c5e52378d1b1217",
+   "title": "結婚式を挙げ「娘」を作成…ＡＩに「自らを後世に残す願望」？ 開発側の制御に新たな疑問",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:32.063635Z",
+   "id": "cedabbf1ed8677db",
+   "title": "Munters signs an agreement to divest its FoodTech business area Speria – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:32.072478Z",
+   "id": "1029eb2a3092ea27",
+   "title": "Banyan Group Residences Launches Angsana Beach Residences Astrea, the First Phase of a New Waterfront Living Collection at Laguna Phuket – Company Announcement - FT.com",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:32.074539Z",
+   "id": "e8e0ade96f030cc3",
+   "title": "US Healthcare Giant Care Holdings Enters India via LOI with Spice Lounge Food Works – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:32.116485Z",
+   "id": "6a61deae95c30718",
+   "title": "Why footballers have fallen in love with trading cards: ‘It helps take your mind away from football’",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T07:01:32.231867Z",
+   "id": "b0101ff30a8f2b17",
+   "title": "Google AI Ultra subscriptions double as Gemini agent models roll out",
+   "source": "chipdispatch.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
    ]
   }
  ]
