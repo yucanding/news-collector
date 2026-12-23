@@ -1544,9 +1544,16 @@ def gate(dec, item, pushed, judged=None):
             if similarity(item["title"], p.get("title", "")) >= 0.8:
                 return f"标题去重命中 {p['ref']}"  # pushed 保留72h，防feed重发旧闻（2026-12-23 $NVDA旧闻）
             # macro 的 tickers 是产业链龙头而非事件主体：同龙头+标题粗相似
-            # 不算同事件（贝森特 H200 上限 imp4 被 NVDA 同主题推送误拦教训），
-            # macro 只靠 same_key 与标题高度相似（>=0.8，上一条已查）去重。
-            if same_key or (dec.get("event_type") != "macro" and shared and (
+            # 不算同事件（贝森特 H200 上限 imp4 被 NVDA 同主题推送误拦教训）。
+            # macro 的 same_key 单独命中也不算同事件：模型生成的 event_key
+            # 可能过粗撞车（2026-12-23 镓罚款与稀土限制考虑同为
+            # rare_earth|macro|china，路透原文 imp4 被误杀、晚推 33 分钟），
+            # 须标题或事件描述也相似才拦；真重复换源报道标题相似度约 0.5。
+            if dec.get("event_type") == "macro":
+                if same_key and (similarity(item["title"], p.get("title", "")) >= 0.45 or
+                                 similarity(str(dec.get("event")), p.get("event", "")) >= 0.35):
+                    return f"代码去重命中 {p['ref']}"
+            elif same_key or (shared and (
                     similarity(item["title"], p.get("title", "")) >= 0.45 or
                     similarity(str(dec.get("event")), p.get("event", "")) >= 0.5)):
                 return f"代码去重命中 {p['ref']}"
