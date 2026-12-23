@@ -1,16 +1,223 @@
 {
- "updated_utc": "2026-12-23T11:51:27.584986Z",
+ "updated_utc": "2026-12-23T12:01:27.636015Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1845,
-  "new": 12,
-  "candidates": 245,
-  "judged": 3,
+  "fetched": 1759,
+  "new": 24,
+  "candidates": 221,
+  "judged": 8,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "d957402e14cb612b",
+   "title": "US-China trade truce and chips",
+   "summary": "US lawmakers want to crack down on China’s access to advanced chips. Beijing has vowed to retaliate.",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-23T12:00:01Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e201c3ef79bad60c",
+   "title": "Pulmatrix, Inc. Announces Reverse Stock Split in Connection with the Proposed Merger with Eos SENOLYTIX",
+   "summary": "Common Stock Will Begin Trading on Split-Adjusted Basis on Monday, December 28, 2026 FRAMINGHAM, Mass., Dec. 23, 2026 /PRNewswire/ -- Pulmatrix, Inc. (Nasdaq: PULM) (\"Pulmatrix\" or the \"Company\"), a biopharmaceutical company that has focused on the development of novel inhaled therapeutic...",
+   "link": "https://www.prnewswire.com/news-releases/pulmatrix-inc-announces-reverse-stock-split-in-connection-with-the-proposed-merger-with-eos-senolytix-302974167.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T12:00:00Z",
+   "tickers": [
+    "NDAQ",
+    "PULM"
+   ],
+   "title_tickers": [
+    "PULM"
+   ],
+   "cats": [
+    "mna",
+    "financing"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "fc47e7ccf9c7ff63",
+   "title": "Alpha Modus Holdings, Inc. Announces Cash Exercise of All Warrants, Generating Approximately $225 Million in Gross Proceeds",
+   "summary": "CORNELIUS, N.C., Dec. 23, 2026 /PRNewswire/ -- Alpha Modus Holdings, Inc. (NASDAQ: AMOD) (\"Alpha Modus\" or the \"Company\"), a technology company focused on artificial intelligence, retail innovation, and intellectual property monetization, today announced that all warrants have been...",
+   "link": "https://www.prnewswire.com/news-releases/alpha-modus-holdings-inc-announces-cash-exercise-of-all-warrants-generating-approximately-225-million-in-gross-proceeds-302974315.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T12:00:00Z",
+   "tickers": [
+    "AMOD",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "AMOD"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "654a99c171552c0f",
+   "title": "EigenQ Signs New OEM Purchasing Agreement to Support U.S. Federal Cybersecurity Initiatives",
+   "summary": "Agreement strengthens EigenQ's hardware sourcing capabilities and supports its commercialization strategy for quantum-safe cybersecurity across the U.S. federal market AUSTIN, Texas, Dec. 23, 2026 /PRNewswire/ -- EigenQ, Inc. (\"EigenQ\" or the \"Company\"), an applied quantum technology...",
+   "link": "https://www.prnewswire.com/news-releases/eigenq-signs-new-oem-purchasing-agreement-to-support-us-federal-cybersecurity-initiatives-302974189.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T12:00:00Z",
+   "tickers": [
+    "MSTR",
+    "QMCO"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "47705815477c66fb",
+   "title": "Highway Holdings Projects Adding US$8.5 Million in Annual Revenue from German Acquisition",
+   "summary": "Proposed transaction expands Tier 1 automotive business, with profitability projected from 2027 HONG KONG, Dec. 23, 2026 /PRNewswire/ -- Highway Holdings Limited (Nasdaq: HIHO) (the \"Company\" or \"Highway Holdings\") today announced that its 51%-owned subsidiary, Regent-Feinbau Adermann...",
+   "link": "https://www.prnewswire.com/news-releases/highway-holdings-projects-adding-us8-5-million-in-annual-revenue-from-german-acquisition-302974309.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T12:00:00Z",
+   "tickers": [
+    "HIHO",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "HIHO"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3e1b56e82a26f3f6",
+   "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPU3Q5Mk5uVDlLdURROE5jYjNVR1hZNkxYdWlRR2IxT28wVTJrQWN6WXhhSEF4ZDV1TjFFZ0RlanZRTVNCTjQ2RkJEcUtRSEZSZW0yS1AxZ0p3dXlORmtaYkV1R0VQcl9PVFI2ZU9BVFBlRWRySlA5UXpldm0zTl81S2NXS2ZsakhpdXpJZzVRTUNtSS02X3JIQ1ktazkweWFBWkxJY2NWTm1CQUs5aFFSVVIzQzdXS3ppajFTNHhmUjh0SEcyUVpoczR5X0J0Y25FSzJfUS13NXl3YlE5SHdzRmFieVNzNmhDLXA0WmFzS3NNNnBlXzNTdmdXdU51T1VDa2paZkYyaVRDZEFNdmJmOUl5UFk4N3JtWlVtc2tkcjNYOG8?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T11:58:59Z",
+   "tickers": [
+    "FISI",
+    "TRU"
+   ],
+   "title_tickers": [
+    "FISI",
+    "TRU"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "017f5b419fb02eb0",
+   "title": "ICICI Life Insurance wins 'ESG Company of the Year' award at India ESG Summit 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEl0X0JQeERnclNKN2x0UURyUzg1ZW5PRkxhVUJMbFNlVGkwaTFTWXdpU29jZDBPMnZKWDlJQnFQbkFSR0I3ZU5YUWlUbW9sS0Mtc0tPWEhBbXVrQXhkNEZ3MUZTMlVaUWxjQkpXdTNBbmNmQnBYd1FmRDQ0eE5Bd0pDNEM1RlRURDE3V3E3OFNqaUFlQkE1cUlVNTN3b09UWm1xY1MxN0k0NWd1aWphVEcxUEZyaWg0dDNveTBEUGhfemRERTZZN2hmV1N0ZXBUWExPMzdB?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T11:58:57Z",
+   "tickers": [
+    "SMMT"
+   ],
+   "title_tickers": [
+    "SMMT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f44fbc6498fb01fc",
+   "title": "MasTec Announces Retirement of Longtime Board Member Robert J. Dwyer | MTZ Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/MTZ/mas-tec-announces-retirement-of-longtime-board-member-robert-j-1nz6g6cv7mpi.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-23T11:55:00Z",
+   "tickers": [
+    "MTZ"
+   ],
+   "title_tickers": [
+    "MTZ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1c5d327532848a40",
+   "title": "Rising Cost of ECB Cash Signals Return to Pre-Covid Normality",
+   "summary": "Banks seeking the most euros in a decade from the European Central Bank is a sign of normality returning to the region’s money markets as pandemic-era stimulus is unwound, according to Commerzbank AG and Royal Bank of Canada Capital Markets.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/rising-cost-of-ecb-cash-signals-return-to-pre-covid-normality",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-23T11:53:07Z",
+   "tickers": [
+    "RY"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d3ca17a9aacedd37",
+   "title": "Broncos’ record one-score streak involves luck, but don’t call them ‘coin-flip games’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbUpudmhkckEwZ283WmxQd0Z1RUE0bUhwVktlZzQ4OHRqLTNzZ2x5VEFQaDd3SDUzNFRKSjduQ2F2LTE5eThVZURBZDJxekxnejhFVEZ1Y1dCdG4tR0hFZzRqUjhWUzRrZG9BTGxjN0JGMDNkUU1FaDlwaDFIbFNua0g3b3BxbFR0?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T11:47:28Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "cc291663af3ff4a3",
    "title": "Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging",
@@ -44,6 +251,45 @@
    ],
    "score": 6,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3546beff1bb7e859",
+   "title": "Maroc Telecom to form Benin's largest telecoms operator in merger deal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmd4LVkwNVFpLTU1dG5VR0I4OV9tb294eHhnQXJ2YTBOTlVLamVZOWdmSUJicmE4TTU2dVJwSHhaRF9iZ2N2UFpMcl84aHZESXBibmhjV1lyUGJHZ0hodktNbDNWVV9vQ3dpa2hoVGNqazMzVVBJM0xtVzMwMFREdENmeHdpQmJaaDdfRTVtRDM4ZlBEamNjbjN0YzRZU0JYc2t5LTNZalI3bExDZ3U4UFBsS3JZdWhubVQ4?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T11:44:11Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "fa8db493e300b05f",
+   "title": "Claude Opus 5.6 and Sonnet 5.6: Prices, Safeguards, Access",
+   "summary": "# Claude Opus 5.6 and Sonnet 5.6 Are Out: Prices, Safeguards and What Changes for Users Modified date: December 23, 2026 1 ![Google News](https://upload.wikimedia.org/wikipedia/commons/0/0b/Google_News_icon.png) GOOGLE NEWS Follow AsumeTech on Google Want more of our technology, AI and gaming stories? Add AsumeTech as your Preferred Source on Google. Anthropic has released two new Claude models, Opus 5.6 and Sonnet 5.6, and both are already live in the Claude apps and on the API. The company announced them on December 21, describing them as much more capable at coding, analysis and design. Prices haven’t moved, Sonnet 5.6 is now the default model for people on the free plan, and Opus 5.6 arrives with a set of stricter safeguards that will send some sensitive requests to older models instea",
+   "link": "https://asumetech.com/2026/12/23/claude-opus-5-6-sonnet-5-6-release",
+   "source": "asumetech.com",
+   "tier": null,
+   "published_utc": "2026-12-23T11:44:04Z",
+   "tickers": [
+    "ANT",
+    "DSGN",
+    "GOOGL",
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -183,7 +429,7 @@
   },
   {
    "id": "7d170d3e2db7cfb4",
-   "title": "花旗2027年北美互联网展望：智能体超级周期重塑分发，首选 Meta 、亚马逊、谷歌",
+   "title": "花旗2027年北美互联网展望：智能体超级周期重塑分发，首选Meta、 亚马逊 、谷歌",
    "summary": "",
    "link": "https://news.futunn.com/post/1008145259?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -322,6 +568,24 @@
     "scoop"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bbc27fc75dce3235",
+   "title": "知乎-W(02390.HK)12月22日耗资3万美元回购2.5万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008144953?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T11:33:08Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -471,6 +735,26 @@
    ],
    "score": 6,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8a2218707f253a6c",
+   "title": "Trump Risks Global Blowback from Chip Curbs, Massive Attack on Kyiv",
+   "summary": "President Donald Trump remained noncommittal when asked whether he would sign legislation containing the measures that Congress approved in recent days. China is considering broad new restrictions on rare earth exports in retaliation, Reuters reported. Russia launched a massive drone and missile attack on Ukraine’s capital, Kyiv, and several other regions, a day before a holiday truce brokered by US President Donald Trump is due to take effect. “Ahead of the agreed Christmas ceasefire, Russia is displaying its utterly asinine evil and its desire to destroy lives,” Ukrainian President Volodymyr Zelenskyy said of the overnight attacks in a post on X. The Opening Trade has everything you need to know as markets open across Europe. With analysis you won't find anywhere else, we break down the ",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-23/the-opening-trade-12-23-2026-video",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-23T11:27:57Z",
+   "tickers": [
+    "RF"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -744,6 +1028,29 @@
    "updated_article": false
   },
   {
+   "id": "0a52b72fa0949cb0",
+   "title": "Blueport-aandeelhouders stemmen over fusie met SingAuto en Abu Dhabi-deal",
+   "summary": "# Blueport-aandeelhouders stemmen over fusie met SingAuto en Abu Dhabi-deal Aandeelhouders van Blueport Acquisition Ltd (NASDAQ: BPAC) stemmen op 30 december tijdens een buitengewone algemene vergadering over een voorgestelde bedrijfscombinatie tussen Blueport, haar dochterondernemingen NeoCryo Inc. en NeoCryo Merger Sub Ltd, en SINGAUTO Inc. Dit blijkt uit een verklaring die is opgenomen in een Form 8-K-aanmelding bij de SEC. Het bedrijf heeft gemeld dat een proxy statement/prospectus gedateerd op 10 december naar aandeelhouders is verstuurd die op 8 december in het aandeelhoudersregister stonden. In dit document worden de voorstellen met betrekking tot de transactie uiteengezet. Op 11 december sloot SingAuto KY Limited, een gelieerde onderneming van SINGAUTO Inc., een definitieve aandele",
+   "link": "https://nl.investing.com/news/sec-filings/blueportaandeelhouders-stemmen-over-fusie-met-singauto-en-abu-dhabideal-93CH-1006011",
+   "source": "nl.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-23T11:17:39Z",
+   "tickers": [
+    "BPAC",
+    "NDAQ",
+    "NYO"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "cc8c331259cf9c0c",
    "title": "Blueport Acquisition shareholders to vote on SingAuto business combination and Abu Dhabi asset sale",
    "summary": "# Blueport Acquisition shareholders to vote on SingAuto business combination and Abu Dhabi asset sale Shareholders of Blueport Acquisition Ltd (NASDAQ:BPAC) are scheduled to vote at an extraordinary general meeting on December 30 regarding a proposed business combination involving Blueport, its subsidiaries NeoCryo Inc. and NeoCryo Merger Sub Ltd, and SINGAUTO Inc., according to a statement released in a Form 8-K filing with the SEC. The company reported that a proxy statement/prospectus dated December 10 was mailed to shareholders of record as of December 8, outlining the proposals related to the transaction. On December 11, SingAuto KY Limited, an affiliate of SINGAUTO Inc., entered into a definitive share purchase agreement with THi Holding Management Corporation. Under this agreement, ",
@@ -826,6 +1133,26 @@
    ],
    "cats": [],
    "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b2f2dcecaada4ad7",
+   "title": "KiNRG Submits Fourth Amendment to S-1 for 3 Million Share IPO on NYSE American",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdUV4OTNHVy1IVTFtU1lCYTBuNnZWOXdBaGE2SFVSSWZWME5xTGhrSUI5V0ZIRlpPa3VscFBlX0xOTm9seU1sQ3VNM0lnWDFncHZuMDg5UWdzZG1zWHdkNHUyemh6bFpnWFhOWmJoc3lVdXZVenk4NDA4R2p4YTZoaGVFRURJc1owMjZVNVdxZHhERWI5S3pSZlZLOEttaGkwVUQtMUZwd1o1Um1WNzN4NG93MUhUZGJmNE0zaGlrZ1Jhd0k?oc=5",
+   "source": "Kalkine Media",
+   "tier": null,
+   "published_utc": "2026-12-23T11:16:10Z",
+   "tickers": [
+    "BYOP"
+   ],
+   "title_tickers": [
+    "BYOP"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -1619,6 +1946,30 @@
    "updated_article": false
   },
   {
+   "id": "0ba39b773a9d4d57",
+   "title": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 ...",
+   "summary": "# MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 ... LA JOLLA, Calif., Dec. 23, 2026 (GLOBE NEWSWIRE) -- MediciNova, Inc., a biopharmaceutical company traded on the NASDAQ Global Market (NASDAQ: MNOV) and the Standard Market of the Tokyo Stock Exchange (Code Number: 4875) (the \"Company\"), today announced topline results from the 12-month double-blind phase of the COMBAT-ALS study of MN-166 (ibudilast) versus placebo. The results presented here are preliminary and are based on the analysis datasets available at the time of the topline analysis. A total of 234 participants were randomized to receive MN-166 (ibudilast) or matching placebo. The study consisted of a 12-month double-blind phase followed by a 6-month open-label extension phase, and pa",
+   "link": "https://timesargus.com/news/business/medicinova-announces-topline-results-from-the-combat-als-phase-2b-3-clinical-trial-of-mn/article_3775496c-799b-5f10-9816-9ecb30083dc7.html",
+   "source": "timesargus.com",
+   "tier": null,
+   "published_utc": "2026-12-23T11:04:24Z",
+   "tickers": [
+    "MNOV",
+    "NDAQ",
+    "VS"
+   ],
+   "title_tickers": [
+    "MNOV"
+   ],
+   "cats": [
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "0b087d12480f5282",
    "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
    "summary": "",
@@ -1652,6 +2003,26 @@
    ],
    "score": -1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "03a3e14af510cc99",
+   "title": "Forest One, Digital Payments and Loyalty Platform, Files for NASDAQ IPO",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSmlsMUhVVVpHNnNTSUlfUzVPRG9uZmFkOHo0TExHdFpKbEpnenE2VnBNTnNEZmV4c3lGaHpyWlM3STFtTE9EQ0NLT28ydnc4ejlydFlLVFh4bWEtODZtVVk1cVJYSDVZb3F0NkEyeV84TktoV0VjdmZaLTZTMGM1LXFibGNyNWZMU1dQTlBWSDZZMl9lMjhQVWVxc01ucHFBemRTWm9jMW9GdUV4blJ1ZWRYbTZDVzZUMFpMdktReHk0U29IRVE1Njl1OA?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-23T11:03:20Z",
+   "tickers": [
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "NDAQ"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2333,6 +2704,100 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "848c55dcff046daa",
+   "title": "Imperial Brands suitor Altria has little room to raise bid, Peel Hunt says",
+   "summary": "# Imperial Brands suitor Altria has little room to raise bid, Peel Hunt says Published: 06:00 23 Dec 2026 EST ![2022-11-15-08-09-44-82cc0cc8fd887b9262d46ab7ad5f8629_6b2b95ec180aa](https://cdn.proactiveinvestors.com/eyJidWNrZXQiOiJwYS1jZG4iLCJrZXkiOiJ1cGxvYWRcL05ld3NcL0ltYWdlXC8yMDI2XzEyXC8yMDIyLTExLTE1LTA4LTA5LTQ0LTgyY2MwY2M4ZmQ4ODdiOTI2MmQ0NmFiN2FkNWY4NjI5XzZiMmI5NWVjMTgwYWEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjgwLCJoZWlnaHQiOjcyMCwiZml0IjoiY292ZXIifX19) [Imperial Brands PLC (LSE:IMB)](https://proactiveinvestors.com/companies/3276/Imperial-Brands-PLC) was right to reject four takeover offers, according to Peel Hunt, which rates the shares ‘buy’ and sees limited scope for Altria to raise its bid. Altria and its bidding partner, JT, face a 5pm deadline tomorrow, with neither making",
+   "link": "https://proactiveinvestors.com/companies/news/1104031/imperial-brands-suitor-altria-has-little-room-to-raise-bid-peel-hunt-says-1104031.html",
+   "source": "proactiveinvestors.com",
+   "tier": null,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4a9be17390cce0e9",
+   "title": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population",
+   "summary": "# MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population ![](https://secure.gravatar.com/avatar/3493bf4ea5c899f4b26b5773f8107baafa6d615b15466e7787fcd889ceda8bf3?s=30&d=mm&r=g) December 23, 2026 ![](https://uknewshour.com/wp-content/uploads/2026/12/gnw-release-282631.png) LA JOLLA, Calif., Dec. 23, 2026 (GLOBE NEWSWIRE) — MediciNova, Inc., a biopharmaceutical company traded on the NASDAQ Global Market (NASDAQ: MNOV) and the Standard Market of the Tokyo Stock Exchange (Code Number: 4875) (the “Company”), today announced topline results from the 12-month double-blind phase of the COMBAT-ALS study of MN-166 (ibudilast) versus placebo. The results pr",
+   "link": "https://uknewshour.com/medicinova-announces-topline-results-from-the-combat-als-phase-2b-3-clinical-trial-of-mn-166-ibudilast-in-amyotrophic-lateral-sclerosis-primary-endpoint-not-met-in-the-overall-studied-als-populatio/2026/282631",
+   "source": "uknewshour.com",
+   "tier": null,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "MNOV",
+    "NDAQ",
+    "VS"
+   ],
+   "title_tickers": [
+    "MNOV"
+   ],
+   "cats": [
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "24153071489712bc",
+   "title": "MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population",
+   "summary": "# MediciNova Announces Topline Results from the COMBAT-ALS Phase 2b/3 Clinical Trial of MN-166 (ibudilast) in Amyotrophic Lateral Sclerosis; Primary Endpoint Not Met in the Overall Studied ALS Population ![](https://secure.gravatar.com/avatar/0e7741fb1905415c97640178171aefa2db48f780aa3f98432c1cafc335b743d5?s=30&d=mm&r=g) December 23, 2026 ![](https://usanewshour.com/wp-content/uploads/2026/12/gnw-release-467662.png) LA JOLLA, Calif., Dec. 23, 2026 (GLOBE NEWSWIRE) — MediciNova, Inc., a biopharmaceutical company traded on the NASDAQ Global Market (NASDAQ: MNOV) and the Standard Market of the Tokyo Stock Exchange (Code Number: 4875) (the “Company”), today announced topline results from the 12-month double-blind phase of the COMBAT-ALS study of MN-166 (ibudilast) versus placebo. The results p",
+   "link": "https://usanewshour.com/medicinova-announces-topline-results-from-the-combat-als-phase-2b-3-clinical-trial-of-mn-166-ibudilast-in-amyotrophic-lateral-sclerosis-primary-endpoint-not-met-in-the-overall-studied-als-populatio/467662",
+   "source": "usanewshour.com",
+   "tier": null,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "MNOV",
+    "NDAQ",
+    "VS"
+   ],
+   "title_tickers": [
+    "MNOV"
+   ],
+   "cats": [
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "aad52b85aac4be90",
+   "title": "GRAIL Files 424B5 for $350.1 Million Equity Offering and Notes FDA Approval of Galleri",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVTllZXJpSHZrWXFPT0R1ckhucnRwUUZtdDhsOTBMYm13d2hYWktGM2dmdnNIakVDOFRkNzE2Y3RFYWd2Z3laUHp6NXM3b2lrYU5IZkhSaGRtTmVJOWhsY202bTZKQ3hUenp0U3dxa0ZYSGZqOG5OV1RtOU5zUXZJbGJPM002X0pXdlN3RDFrVkhRaVl4MGZxdmFONkJXZXlTcUl6VFctMFN1MXliM0xYd3BCaURsVUJyVmpiY3N3cEhEbkdDSUZvakkxYTVCMlFNUXl4NW1ONFZWYnNxbmdfVDFkeWRVSWhncjYxWnVSSXM1ZDNINUFtUjJPMA?oc=5",
+   "source": "Minichart",
+   "tier": null,
+   "published_utc": "2026-12-23T11:00:00Z",
+   "tickers": [
+    "GRAL"
+   ],
+   "title_tickers": [
+    "GRAL"
+   ],
+   "cats": [
+    "reg",
+    "clinical",
+    "financing"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3877,6 +4342,26 @@
    "updated_article": false
   },
   {
+   "id": "28d734e267b1b71c",
+   "title": "Columbia Corporate Bond ETF (CCRP.N) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GajNPakhtcTVPZXowc1BFRXg1MXRsa0ZoX3VIN2ZRZFh1bFByWE9jNFgzRXdMWXFKM1BBNVFoRGt1VWl0Y1dUMDgxS1Rub0tocnBvSUhDczQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:04:24Z",
+   "tickers": [
+    "CLBK"
+   ],
+   "title_tickers": [
+    "CLBK"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "26cddf4cc5c8edf7",
    "title": "BlackRock American Income Trust Plc - Portfolio Update – Company Announcement",
    "summary": "",
@@ -4005,6 +4490,28 @@
    ],
    "title_tickers": [
     "KRKR"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4ac4616a9fb7d969",
+   "title": "Avalon Advanced Materials Inc (AVLNF.PK) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFVFYydS1FbjU2NmdVblRINTQ5UEZqbUV5OXJxREhkQ3lHeU5lYzg5M0RfYlJGZzlVN2VZVnJ0VGRiNTJhdjNFVG5VTVhXTkVESEh0Y0ZhTS1GVzM1RFJsaXl1OVlvQWRURzlRVF84aUU?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-23T10:02:01Z",
+   "tickers": [
+    "AVLNF",
+    "AWX"
+   ],
+   "title_tickers": [
+    "AVLNF",
+    "AWX"
    ],
    "cats": [],
    "score": 3,
@@ -6760,6 +7267,26 @@
    "updated_article": false
   },
   {
+   "id": "4afe520eafb519bb",
+   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-23T08:58:02Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "scoop",
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3a711c4311e96cb3",
    "title": "Europe bets on factory know-how in AI robot race against US, China",
    "summary": "",
@@ -6811,26 +7338,6 @@
     "financing"
    ],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "本田结束与通用汽车近30年的现有合作项目",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223181251950b42e8&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T08:55:08Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -7010,26 +7517,6 @@
     "deal"
    ],
    "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4afe520eafb519bb",
-   "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-23T08:47:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "scoop",
-    "macro"
-   ],
-   "score": 6,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -8819,7 +9306,7 @@
   },
   {
    "id": "c923cafc4873b51b",
-   "title": "《大行》招商证券国际：亚马逊(AMZN.US)与Instinct合作 对 Meta ( META .US)旗下Muse构成战术性逆风",
+   "title": "《大行》招商证券国际： 亚马逊 ( AMZN .US)与Instinct合作 对Meta(META.US)旗下Muse构成战术性逆风",
    "summary": "",
    "link": "https://news.futunn.com/post/1008118447?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10443,6 +10930,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "AMD MI355X 每兆瓦吞吐量提升约 2.6 倍至 1.98 亿 tokens/s",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261223145816b629fda0&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T06:55:38Z",
+   "tickers": [
+    "AMD"
+   ],
+   "title_tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e491d38cc4f1d92b",
    "title": "甲骨文 加码海湾云与主权AI：2027年聚焦OCI扩张、主权云与企业应用",
    "summary": "",
@@ -11634,7 +12141,7 @@
   },
   {
    "id": "18b047a9c3dfc142",
-   "title": "比尔·阿克曼并不担心 特斯拉 Robotaxi会拖累优步：“出色”的分析揭示了原因",
+   "title": "比尔·阿克曼并不担心特斯拉Robotaxi会拖累优步：“出色”的分析揭示了原因",
    "summary": "",
    "link": "https://news.futunn.com/post/1008108795?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -13417,7 +13924,7 @@
   },
   {
    "id": "6c5f3572a64aee7e",
-   "title": "策略：Coinbase股价隔夜上涨，Anthropic的Claude将比特币的量子防御置于聚光灯下",
+   "title": "策略： Coin base股价隔夜上涨，Anthropic的Claude将比特币的量子防御置于聚光灯下",
    "summary": "",
    "link": "https://news.futunn.com/post/1008103774?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15767,871 +16274,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "d2c1c3e00260d147",
-   "title": "Brookfield Agrees to Sell Arc Infrastructure to the State of Western Australia",
-   "summary": "BROOKFIELD, News, Dec. 22, 2026 (GLOBE NEWSWIRE) -- Brookfield Infrastructure Partners Inc. (NYSE/TSX: BIP) (“Brookfield Infrastructure”, “BIP” or the “Company”) today announced that it has entered into an agreement to sell 100% of Arc Infrastructure (“Arc”), its Australian rail business, to the State of Western Australia for a total enterprise value of A$3.1 billion. The transaction is expected to generate approximately $950 million of equity proceeds to BIP.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426552/0/en/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-australia.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T02:40:00Z",
-   "tickers": [
-    "BIP",
-    "BN"
-   ],
-   "title_tickers": [
-    "BN"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "30532910931c2056",
-   "title": "Brookfield Agrees to Sell Arc Infrastructure to the State of Western Australia | BIP Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/BIP/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-l8rjl26rzswv.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T02:40:00Z",
-   "tickers": [
-    "BN"
-   ],
-   "title_tickers": [
-    "BN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "98daadffc269b684",
-   "title": "Brookfield Infrastructure Partners Inc. (BIP) to Sell Arc for A$3.1B",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeEwyX1Z1UDZsY2R6UUZVb1hSeXBuWDNiZ0pid04yZ1FSSk84ZmhMNXRiTXA2TW5YZU1kOS1NUHN0Z0dJWGsyQzBJNUhkMU5DeFFIX1RfQWw0VlZSZzNKQ0hkQ0lEOF9pSGxpOVVoUWIyTmctX2dvMThGZDFmMUU1TjVtY21vNVcxUDRWcWdFV0tKaS1HRUY3OENTSVZKd2wxUVAtOTE5LTB6TWYtVDhXU3o1NzIzSDhrVWg5d0VVbzl2Zk5jT0E?oc=5",
-   "source": "TradingView",
-   "tier": null,
-   "published_utc": "2026-12-23T02:40:00Z",
-   "tickers": [
-    "BIP",
-    "BN"
-   ],
-   "title_tickers": [
-    "BIP",
-    "BN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "437005cb0994795a",
-   "title": "China's JD.com to inject capital into struggling robot vacuum maker Dreame",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUWdwLTRsc3RpOUFtR0duamV6U2lBZ0FDUEpLLWY2SzBwaFRuRTVLVHJSUTdMX21lOE5kR1B0NmtjU2F3LV84MHZVRzVJS2c0WGpCSGIwYW9qXzNlMHVJVHI2NTdFdGo1QnY4Sy1WTDJ1WWlkZTAyMU56U0VIcXFIbWZwa0NreTZnTHlWRXdTdHdHbTU0UzJZLWRldlZNWmMwX1dBTWs0OWpQNEoycWR1RW5JMFlWUjkzNUZ6NlFwLXlsVkd1ck83NXBn?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T02:39:40Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5ea2654adbb50fd5",
-   "title": "Claude Opus 5.6とSonnet 5.6とは？概要と特徴を解説",
-   "summary": "**Claude Opus 5.6 と Sonnet 5.6** は、Anthropic が 2026 年 12 月 21 日にリリースしたモデル(`claude-opus-5-6` および `claude-sonnet-5-6`)です。100 万トークンのコンテキストウィンドウ、強化されたコーディング・空間推論能力、新しい **Claude 3D Builds** アーティファクトモードを備えながら、API のトークン単価は 5.5 世代と同一です。問題はモデルの品質ではありません。Anthropic が拡大を続ける利用制限、自動的なモデルダウングレード、大量のアカウント停止であり、これらが単一プロバイダーへの依存を本番環境のチームにとってリスクの高いものにしています。",
-   "link": "https://dev.to/aakira/claude-opus-56tosonnet-56tohagai-yao-tote-zheng-wojie-shuo-1j64",
-   "source": "dev.to",
-   "tier": null,
-   "published_utc": "2026-12-23T02:38:43Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1868f1438644e5a5",
-   "title": "Destination XL Sets a New Date for its Merger-Related Vote to Dec. 29",
-   "summary": "# Destination XL Sets a New Date for its Merger-Related Vote to Dec. 29 [Destination XL](https://investor.dxl.com/node/24876/pdf) has moved a shareholder decision on its proposed combination with FullBeauty to December 29 at 4 p.m. Eastern. The big-and-tall retailer announced the change after FullBeauty's senior lenders offered to buy some DXL stock for 85 cents a share if the merger goes through. For anyone wondering what is happening to the stores and brands, the order of those events matters. The companies still need clearance for the stock issuance that would make the combination possible. The lenders would offer cash only after the deal closes. The original meeting was scheduled for December 21. In its December 20 notice, DXL said it intended to convene and adjourn that meeting after ",
-   "link": "https://fashiontimes.com/destination-xl-sets-new-date-its-merger-related-vote-dec-29-15629",
-   "source": "fashiontimes.com",
-   "tier": null,
-   "published_utc": "2026-12-23T02:34:42Z",
-   "tickers": [
-    "DXLG",
-    "EML"
-   ],
-   "title_tickers": [
-    "DXLG"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "570ca7957d491041",
-   "title": "FDA Expands Sanofi Cablivi for Adults Without Plasma Exchange",
-   "summary": "## FDA Expands Sanofi Cablivi for Adults Without Plasma Exchange The U.S. Food and Drug Administration expanded the label for Sanofi's Cablivi (caplacizumab-yhdp). Adults with acquired thrombotic thrombocytopenic purpura (aTTP) may now receive it with immunosuppressive treatment. Plasma exchange is no longer required for those adults. Announced December 22, 2026, via PR Newswire and covered by Pharmacy Times, the approval applies strictly to adults. Pediatric patients aged 12 and older must still receive both plasma exchange and immunosuppressive therapy. Approval rested on the single-arm, open-label [Phase 3](https://decodenewsai.us/en/tag/phase-3) MAYARI trial (NCT05468320). It treated 50 adults. Investigators evaluated 46 with baseline ADAMTS13 activity below 10%. All participants recei",
-   "link": "https://decodenewsai.us/en/posts/2026-12-22-fda-expands-sanofi-cablivi-adults-plasma-exchange-b00d11",
-   "source": "decodenewsai.us",
-   "tier": null,
-   "published_utc": "2026-12-23T02:34:21Z",
-   "tickers": [
-    "SNY"
-   ],
-   "title_tickers": [
-    "SNY"
-   ],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d2e2c1508765b8fa",
-   "title": "黄仁勋急不得？安联首席： 英伟达 光环恐已褪去，面临三重考验！",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008092680?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T02:34:17Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0cb196c24dae5219",
-   "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVDZTQ2NWbXhKakJSSHZRN1g0WGNpU2hfby1WdlFMMFRKNFJiSzgtblJlSFFMZ2N6cDNYdEhmMlpseTdNWWhIdjFvaVFVSFRlRElvQWYwZWlIVjRQOFJpcnBHVWgwQ1BhV19icXF5OE1VQ2E5V0dGbXA5am1zV1pNLUNjaWNBQzRuTXFXLVRkYVVZUENOOE5jd3B2eG01OVkwcUtvT1RXdGRNQng2ZkRicXNzTEo?oc=5",
-   "source": "Bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-23T02:34:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro_data"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "094f2224191e416d",
-   "title": "Oil surge poised to test bullish bets on Indian rupee",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1dNRWh3dmVzVGFTMzIxcGFMNlhFOU9xVFFSQmJVakdpb1RQT2pNc0ZvQlNxelpZM3QtNHJxVmM2cEVhMW9DTU5ZaHNFSm41UGR4VXZMRmdOTm5vQ2JuY2RNNEVuRXdXRUNiY0NrS09iVTJiRmRiLUR0VlJzVGRkVk10R3p5Mm53OTVXcm12OFdnQnVMdG9wZXpoTQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T02:33:43Z",
-   "tickers": [
-    "BLSH"
-   ],
-   "title_tickers": [
-    "BLSH"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b305404556b436d2",
-   "title": "YieldMax HIMS Option Income Strategy ETF (HIYY.N) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fbEpNN3ppT2pDSHc5dkdPVnh2QTBxOGF6S1pHN0VKYkp2bE02djVDb1k1SUE1TkMxQnVFdnZoR0xLUlQza0RUaFBIVngxLW9TRzBJa3JaMVE?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T02:33:26Z",
-   "tickers": [
-    "MSTR"
-   ],
-   "title_tickers": [
-    "MSTR"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "333c57a8311539ef",
-   "title": "Praxis Says FDA Review Of Essential Tremor Drug Remains On Track For January 2027 – Days After Agency Rejected Epilepsy Drug",
-   "summary": "# Praxis Says FDA Review Of Essential Tremor Drug Remains On Track For January 2027 – Days After Agency Rejected Epilepsy Drug December 23, 2026 ## Praxis said it completed negotiations with the FDA regarding postmarketing requirements and commitments for Ulixacaltamide HCl drug. - The FDA’s decision date for Ulixacaltamide HCl remains January 29, 2027. - Last week, the FDA declined to approve Relutrigine for two rare genetic forms of epilepsy. - Praxis is also developing Vormatrigine for focal and generalized epilepsy and Elsunersen for a rare genetic epilepsy disorder. Shares of Praxis Precision Medicines (PRAX) soared in midday trade on Monday after the company said the U.S. Food and Drug Administration’s (FDA) review of its experimental essential tremor treatment remains on track, just",
-   "link": "https://khelja.in/praxis-says-fda-review-of-essential-tremor-drug-remains-on-track-for-january-2027-days-after-agency-rejected-epilepsy-drug",
-   "source": "khelja.in",
-   "tier": null,
-   "published_utc": "2026-12-23T02:32:12Z",
-   "tickers": [
-    "DTIL",
-    "PRAX",
-    "TRCK"
-   ],
-   "title_tickers": [
-    "TRCK"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "676d2860acba24c0",
-   "title": "SK Innovation-SKIET merger wins approval",
-   "summary": "The proposed merger between SK Innovation and SK IE Technology (SKIET) has been approved by the board of directors and shareholders, respectively. The two companies aim to secure financial stability through business restructuring and enhance the cost competitiveness of their separator business. SK Innovation announced that it had held a board meeting at the Seorin Building in Jongno-gu, Seoul, on the afternoon of Dec. 22 and approved the proposed merger with SKIET as originally submitted. As the merger met the requirements for a small-scale merger, a board resolution replaced the shareholders' meeting resolution. SKIET also held an extraordinary general meeting of shareholders that morning and approved the execution of the merger agreement. The proposal received approval from 94.5% of the ",
-   "link": "https://en.asiatoday.co.kr/view.php?key=20261223001128412",
-   "source": "en.asiatoday.co.kr",
-   "tier": null,
-   "published_utc": "2026-12-23T02:31:04Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "027fd9e986d9a7c7",
-   "title": "亚马逊 与Zipline达成合作 2027年将落地无人机30分钟配送",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008094466?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T02:28:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "title_tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "dce4063a041526f1",
-   "title": "Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s",
-   "summary": "# Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s ### Measurement of AI task success and time horizons inside the labs resemble each other much more than they resemble AI forecasts or static benchmarks. Anthropic published an excellent report yesterday, [How AI is Changing Research](https://www.anthropic.com/research/ai-changing-ai-research). This mirrors data that OpenAI released first in September, and again in November with [Research Acceleration: The Jagged Frontier](https://openai.com/index/research-acceleration-jagged-frontier/). The new data from Anthropic means that we now have real world observations about the length of tasks that AI can accomplish inside three different companies (OpenAI, Google DeepMind, and now Anthropic). Comparing the task hor",
-   "link": "https://rameznaam.com/p/anthropics-new-ai-research-data-looks",
-   "source": "rameznaam.com",
-   "tier": null,
-   "published_utc": "2026-12-23T02:27:30Z",
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "ANT",
-    "GOOGL",
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c759154effb71f5a",
-   "title": "FDA Accepts Clene’s New Drug Application for CNM-Au8 in ALS and Grants Priority Review",
-   "summary": "# FDA Accepts Clene’s New Drug Application for CNM-Au8 in ALS and Grants Priority Review - FDA assigns June 9, 2027 PDUFA target action date and issues its Day 74 Letter - Priority Review follows Clene’s submission seeking accelerated approval of CNM-Au8® for amyotrophic lateral sclerosis (ALS) - No advisory committee meeting is currently planned - FDA completed a pre-approval inspection (PAI) audit of Clene’s manufacturing facility SALT LAKE CITY, Dec. 22, 2026 [(GLOBE NEWSWIRE)](https://www.globenewswire.com) -- Clene Inc. (Nasdaq: CLNN), a late clinical-stage biopharmaceutical company focused on developing treatments for neurodegenerative disease, today announced that the U.S. Food and Drug Administration (FDA) has accepted for filing its New Drug Application (NDA) seeking accelerated a",
-   "link": "https://biospace.com/press-releases/fda-accepts-clenes-new-drug-application-for-cnm-au8-in-als-and-grants-priority-review",
-   "source": "biospace.com",
-   "tier": null,
-   "published_utc": "2026-12-23T02:26:23Z",
-   "tickers": [
-    "CLNN",
-    "NDAQ",
-    "TGT"
-   ],
-   "title_tickers": [
-    "CLNN"
-   ],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6ce6e632a3770da1",
-   "title": "As investors worry about AI displacing legacy software companies; Europe's biggest software company SAP to spend billions on Pigment with the aim to …",
-   "summary": "# As investors worry about AI displacing legacy software companies; Europe's biggest software company SAP to spend billions on Pigment with the aim to … As investors worldwide increasingly fret that artificial intelligence will erode the value of legacy enterprise software, SAP is opening its wallet to prove it can stay ahead of the disruption. After spending tens of billions of dollars to build up its cloud portfolio, the software giant has entered exclusive talks to acquire AI-focused business planning startup Pigment.The move underscores mounting pressure on traditional software makers. A broader selloff driven by fears that AI tools will displace legacy platforms has weighed heavily on SAP, sending its shares down roughly 9% this year on top of a 12% slide in 2025.By moving to buy Pigm",
-   "link": "https://timesofindia.indiatimes.com/technology/tech-news/as-investors-worry-about-ai-displacing-legacy-software-companies-europes-biggest-software-company-sap-to-spend-billions-on-pigment-with-the-aim-to-/articleshow/136967278.cms",
-   "source": "timesofindia.indiatimes.com",
-   "tier": null,
-   "published_utc": "2026-12-23T02:25:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "scoop"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4aeb9d74f871bcd0",
-   "title": "OpenAI GPT-6.2 Cyber Launches for Daybreak Red",
-   "summary": "# OpenAI releases GPT-6.2 Cyber to select Daybreak Red customers, reporting 82.7% on a Chrome exploit test ![Rows of server racks with cabling inside a data centre hall](https://objectstorage.us-ashburn-1.oraclecloud.com/n/ido7qwlr5kaw/b/casrai-news-images/o/openai-gpt-6-2-cyber-daybreak-exploitbench-anthropic-2026-5f34.jpg) Photo: Carl Lender from Sunrise, USA / Wikimedia Commons, CC BY 2.0 (cropped). [Source](https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg) · [Licence](https://creativecommons.org/licenses/by/2.0) OpenAI released GPT-6.2 Cyber on Monday 21 December 2026, a model it calls its strongest for finding exploits and patching the bugs behind them, and made it available to select customers of its Daybreak Red programme. Anthropic launched Claude O",
-   "link": "https://casrai.org/news/openai-gpt-6-2-cyber-daybreak-red-launch-2026",
-   "source": "casrai.org",
-   "tier": null,
-   "published_utc": "2026-12-23T02:24:50Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "178efaf42dbb1687",
-   "title": "Huawei lídrom v rebríčku Gartner® Magic Quadrant™ 2026 pre riešenia sieťovej infraštruktúry 5G-Advanced pre poskytovateľov komunikačných služieb",
-   "summary": "ŠEN-ČEN, Čína, 23. decembra 2026 /PRNewswire/ -- Spoločnosť Huawei bola v rebríčku Gartner Magic Quadrant za rok 2026 zaradená medzi lídrov v oblasti riešení sieťovej infraštruktúry 5G-Advanced pre poskytovateľov komunikačných služieb (CSP) s najvyšším umiestnením v oblasti schopnosti...",
-   "link": "https://www.prnewswire.com/news-releases/huawei-lidrom-v-rebriku-gartner-magic-quadrant-2026-pre-rieenia-sieovej-infratruktury-5g-advanced-pre-poskytovateov-komunikanych-sluieb-302974124.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T02:21:00Z",
-   "tickers": [
-    "IT"
-   ],
-   "title_tickers": [
-    "IT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c04f77d65a8aeca8",
-   "title": "港股異動 | 綠葉製藥(02186)漲超5% FDA認可LY03015在美國進入治療TD的Ⅲ期臨牀研究合理性",
-   "summary": "消息面上，12月23日，綠葉製藥發佈公告，本集團已與美國食品藥品監督管理局(FDA)就LY03015治療遲發性運動障礙(TD)的臨牀研究達成一致。基於已完成的中國Ⅱ期臨牀研究的療效及安全性和耐受性結果，並結合中國Ⅰ期臨牀研究及美國橋接臨牀研究數據，FDA認可LY03015在美國進入治療TD的Ⅲ期臨牀研究的合理性。本集團將根據FDA的建議啓動美國臨牀研究相關工作。",
-   "link": "https://hk.investing.com/news/stock-market-news/article-1816732",
-   "source": "hk.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T02:20:37Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f3b1cc6337ca4b45",
-   "title": "SAP Eyes Pigment Acquisition to Bolster AI Planning",
-   "summary": "# SAP Eyes Pigment Acquisition for AI Planning Boost SAP in exclusive talks to acquire AI financial planning leader Pigment. Deal follows $250M funding, boosting SAP's enterprise AI capabilities. German software titan **SAP** is reportedly in exclusive talks to acquire French AI-powered financial planning unicorn **Pigment**. This potential deal, which could be finalized in the first half of 2027, marks a significant move for SAP as it seeks to integrate advanced artificial intelligence capabilities into its core enterprise offerings. The financial terms of the acquisition have not been disclosed, but the move follows closely on the heels of Pigment's substantial Series E funding round. Just two months prior to these acquisition discussions, **Pigment** secured **$250 million** in a Series",
-   "link": "https://inforcapital.com/news/sap-in-exclusive-talks-to-acquire-french-ai-planning-unicorn-pigment",
-   "source": "inforcapital.com",
-   "tier": null,
-   "published_utc": "2026-12-23T02:20:28Z",
-   "tickers": [
-    "AIFC",
-    "TWI"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "dd00368e0904630b",
-   "title": "Destination XL Group Reminds Stockholders of Transfer Restrictions in the Company’s Charter Designed to Protect Valuable Tax Assets",
-   "summary": "Transfers of DXL Common Stock That Violate the Charter’s NOL Protective Provisions May Be Void Transfers of DXL Common Stock That Violate the Charter’s NOL Protective Provisions May Be Void",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426551/0/en/destination-xl-group-reminds-stockholders-of-transfer-restrictions-in-the-company-s-charter-designed-to-protect-valuable-tax-assets.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T02:18:00Z",
-   "tickers": [
-    "DXLG"
-   ],
-   "title_tickers": [
-    "DXLG"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8aca572ddd44ecce",
-   "title": "Destination XL Group Reminds Stockholders of Transfer Restrictions in the Company’s Charter Designed to Protect Valuable Tax Assets | DXLG Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/DXLG/destination-xl-group-reminds-stockholders-of-transfer-restrictions-9lh1m1cvnh18.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T02:18:00Z",
-   "tickers": [
-    "DXLG"
-   ],
-   "title_tickers": [
-    "DXLG"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7cb91d8ee3e47edb",
-   "title": "CoinDesk reportedly put up for sale internally; its parent company, Bullish, borrowed 2.29 billion after its share consolidation | Gate News",
-   "summary": "# CoinDesk reportedly put up for sale internally; parent company Bullish borrowed 2.29 billion after a share consolidation 2026-12-23 02:15:52 ## Key Takeaways - Bullish is acquiring Equiniti for $4.2 billion and assuming $1.85 billion in debt, with the deal expected to close on January 6, 2027. - According to SEC filings, the combined company will have $2.29 billion in borrowings, while digital assets are estimated to shrink to $1.95 billion as Bitcoin falls to $45,400. - Internal discussions about selling CoinDesk have been ongoing since February 2026, and management plans to launch a paid subscription service in 2027. Three people familiar with the matter said the potential sale of cryptocurrency news outlet CoinDesk had been discussed internally at parent company Bullish, with discussi",
-   "link": "https://gate.com/news/detail/BLSH/coindesk-reportedly-put-up-for-sale-internally-parent-company-bullish-26440541",
-   "source": "gate.com",
-   "tier": null,
-   "published_utc": "2026-12-23T02:15:52Z",
-   "tickers": [
-    "BLSH",
-    "PPLI",
-    "SCI"
-   ],
-   "title_tickers": [
-    "BLSH"
-   ],
-   "cats": [
-    "mna",
-    "reg",
-    "deal",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T07:06:45.668295Z",
-   "id": "9359071c46cc6200",
-   "title": "ProShares Ultra QQQ Top 30 (QQXL.O) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.671688Z",
-   "id": "b43b31aa834c8ec0",
-   "title": "XETFs International Semiconductor ETF (ISMH.OQ) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.679758Z",
-   "id": "061851715fc8e504",
-   "title": "Breakingviews - COMMENTARY: Ambani’s next ‘Jio moment’ will call for ingenuity",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.692658Z",
-   "id": "5d494ce9881b8cd5",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.744955Z",
-   "id": "1256973dbd9b1c18",
-   "title": "Alabama State Hornets vs Hawai'i Rainbow Warriors Box Score - December 22, 2026 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.758579Z",
-   "id": "ded6b2116f2cbe4f",
-   "title": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet",
-   "source": "digitimes",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.759486Z",
-   "id": "114dbbb71a95eb3c",
-   "title": "Column: Making passive components in silicon",
-   "source": "digitimes",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.761034Z",
-   "id": "f32835ad126fd248",
-   "title": "US HBM investment boom creates opportunities and dilemmas for South Korea",
-   "source": "digitimes",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.766429Z",
-   "id": "461606c9b4005fcb",
-   "title": "DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one",
-   "source": "digitimes",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:06:45.810988Z",
-   "id": "dca2f53e41377e86",
-   "title": "Huawei als „Leader\" im Gartner® Magic Quadrant™ 2026 für 5G-Advanced-Netzwerkinfrastrukturlösungen für CSPs ausgezeichnet",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "IT"
-   ]
-  },
-  {
-   "utc": "2026-12-23T07:06:45.823339Z",
-   "id": "91563fc3796cbc50",
-   "title": "Anthropic agents found to show dishonesty as AI workforces expand and RSI approaches",
-   "source": "digitimes",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "EXE"
-   ]
-  },
-  {
-   "utc": "2026-12-23T07:06:45.830989Z",
-   "id": "d81bc9d522bb209b",
-   "title": "InterContinental Hotels Group PLC Announces Transaction in Own Shares - December 23 | IHG Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "IHG"
-   ]
-  },
-  {
-   "utc": "2026-12-23T07:11:31.965775Z",
-   "id": "81fa86bdff4ef539",
-   "title": "Agereh Announces Proposed Shares for Services Issuance | CRBAF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.310500Z",
-   "id": "9d2ea3769691b5b8",
-   "title": "Corgi TEM 2x Daily ETF (TEMC.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.315715Z",
-   "id": "00e842e4badf6029",
-   "title": "TKS_f.BK",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.322020Z",
-   "id": "153d5adb27595c66",
-   "title": "USCF Midstream Energy Income Fund (UMI.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.326674Z",
-   "id": "80fe7f1963677e5a",
-   "title": "RJ Clarivest Capital Appreciation ETF (RJCA.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.356154Z",
-   "id": "b4e5790195741c83",
-   "title": "'Moscow's Eiffel Tower' faces uncertain future as restoration plan divides experts",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.363580Z",
-   "id": "5a58c930d555b5db",
-   "title": "Serbia's Student List names former central banker as PM-designate, N1 news says",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.392033Z",
-   "id": "f604765154bf1ad9",
-   "title": "American actor Clint Eastwood dies at 96",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.394131Z",
-   "id": "fcc1df8861a40b35",
-   "title": "Fidelity Europe Quality Income € FEUI - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.395268Z",
-   "id": "77afb22e2909ad0b",
-   "title": "Fidelity EM Quality Income $ FEME - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.404762Z",
-   "id": "a5e1abe0e0f34df3",
-   "title": "Fidelity Global Quality Income $ Inc FGQI - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.423976Z",
-   "id": "ddd31a883f1814f6",
-   "title": "Fidelity US Quality Income £ Acc Hed FUSP - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.432007Z",
-   "id": "5d9cadb2d46ae073",
-   "title": "Fidelity ESG USD EM Bond UCITS ETF (USD) - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.439814Z",
-   "id": "0153e78423dc793e",
-   "title": "Fidelity Europe Quality Income € Acc FEQD - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.443051Z",
-   "id": "96c1cb0550f621e0",
-   "title": "Fidelity EM Quality Income $ Acc FEMI - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.446259Z",
-   "id": "e6b6b59e7ad7e555",
-   "title": "EQS-DD: Lenzing AG: Oberbank AG, buy – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:11:32.569360Z",
-   "id": "13e570762add42f9",
-   "title": "OpenAI Upgrades ChatGPT For Financial Services With The GPT 6.3 Astra Model - The Daily Scrum News",
-   "source": "thedailyscrumnews.com",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-23T07:21:26.722163Z",
-   "id": "cb0b835184293321",
-   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:21:26.725813Z",
-   "id": "52e7f4dfb5c5cfcd",
-   "title": "Fight Over Korean Central Bank’s Home Puts Autonomy in Focus",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:21:26.727810Z",
-   "id": "9adbe80e1a3d7054",
-   "title": "Thailand Holds Key Rate, Raises Growth Forecasts Through 2027",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:21:27.266201Z",
-   "id": "13ff91d4b09ddb04",
-   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "source": "CNBC",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:21:27.432617Z",
-   "id": "2d187012b6f22bf5",
-   "title": "Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T07:21:28.668177Z",
-   "id": "094f2224191e416d",
-   "title": "Indian rupee slips but state, foreign banks' dollar offers cushion near 93/USD",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T07:21:28.677559Z",
    "id": "429310636cb3808b",
@@ -24488,6 +24133,375 @@
    "cats": [],
    "tickers": [
     "AAPL"
+   ]
+  },
+  {
+   "utc": "2026-12-23T12:01:27.676702Z",
+   "id": "74b858da19779744",
+   "title": "US MBA Mortgage Applications Actual -6% (Forecast -, Previous -0.9%)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.174725Z",
+   "id": "80d22dbf6cd498c3",
+   "title": "Japan to cap long-term and super-long bond issuance at current levels in fiscal 2027 - Sources.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.689243Z",
+   "id": "0b1ca204d2d2b7f4",
+   "title": "戴维森信托维持 艾伦建材 ( AAON .US)买入评级，维持目标价110美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.724358Z",
+   "id": "bd08a6a8ff2f6798",
+   "title": "吉利汽车(00175.HK)：拟入股沃尔沃比利时工厂 加快海外本地化进程",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.725026Z",
+   "id": "1e85886c085ce985",
+   "title": "艾森股份最新公告：科创半导体ETF华夏持股比例增至6.97%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.738135Z",
+   "id": "71a9e1edf9cbcdde",
+   "title": "BiyaPay推出币本位灵活储蓄，为数字资产增值提供新选择",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.742320Z",
+   "id": "7942cf2cf3310293",
+   "title": "董事会主席徐聪三日增持英派药业-B(07630)8.54万股 耗资约56.49万港元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.746375Z",
+   "id": "a866c2b90fa90152",
+   "title": "高盛集团维持迪士尼( DIS .US)买入评级，上调目标价至155美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:28.746402Z",
+   "id": "ca8c0a51071976c6",
+   "title": "Needham维持迪士尼( DIS .US)买入评级，上调目标价至160美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.227096Z",
+   "id": "88442ce75e83a108",
+   "title": "YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.278659Z",
+   "id": "33c79e3496593705",
+   "title": "\"Chaos Zero Nightmare\" Opens Chapter 1 of \"Immortality: A Hypothesis,\" the New Galactic Disaster Season",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.680753Z",
+   "id": "ec2c32d55ee4545c",
+   "title": "Secomea begrüßt Eurazeo als neuen Wachstumspartner",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.739769Z",
+   "id": "8110735ea0fe2d48",
+   "title": "Transaction in Own Shares | SHEL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.815975Z",
+   "id": "69fc9383075d1fe8",
+   "title": "Holding(s) in Company | EDVMF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.940259Z",
+   "id": "6912b36a4bffd115",
+   "title": "News from Chateau Le Fantôme",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.968775Z",
+   "id": "f0b05efc89313722",
+   "title": "Cyril Amarchand Mangaldas Advises Atomberg Technologies Limited On Its INR 13,293.58 Million IPO",
+   "source": "BW Legal World",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:29.979623Z",
+   "id": "60bc0237eca3bc81",
+   "title": "Stora Enso Oyj (STEAV) Proposes Four New Directors and 3% Board Pay Increase",
+   "source": "TradingView",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.016274Z",
+   "id": "d950f1b4d59d0826",
+   "title": "FT Vest International Equity Mod Buffer ETF - Dec (YDEC.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.017342Z",
+   "id": "27b1342b183163cc",
+   "title": "VegaShares Space And AI ETF (XSPC.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.017989Z",
+   "id": "074fc58c4a0c5644",
+   "title": "Reuters Misinformation Monitor",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.027001Z",
+   "id": "93909a0456f02dc9",
+   "title": "Canadian Gold Resources Ltd. (CAN.V) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.038695Z",
+   "id": "3ee6354b6dfded40",
+   "title": "Traton SE (8TRA.DE) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.062211Z",
+   "id": "0b575f9882b47f85",
+   "title": "ICE fires agent who fatally shot motorist in Maine traffic stop",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.073379Z",
+   "id": "b366413589213aef",
+   "title": "As measles roars back in richer nations, Romania points to a grim future",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.098713Z",
+   "id": "a04a1d60dae4974f",
+   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.124334Z",
+   "id": "d912889f6c7d12f2",
+   "title": "NBA expansion and relocation: A chaotic start to Las Vegas and Seattle (again) - The Athletic",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.143777Z",
+   "id": "dcfba8386a6b558d",
+   "title": "The Browns stumbled, but their playoff path remains in their hands",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.176552Z",
+   "id": "d4c55cea9ff355cf",
+   "title": "Arts",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T12:01:30.302107Z",
+   "id": "017f5b419fb02eb0",
+   "title": "ICICI Life Insurance wins 'ESG Company of the Year' award at India ESG Summit 2026",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "SMMT"
+   ]
+  },
+  {
+   "utc": "2026-12-23T12:01:30.303868Z",
+   "id": "3e1b56e82a26f3f6",
+   "title": "TransUnion CIBIL Introduces TruIQ Analytics Studio to Help Financial Institutions Build Customized Credit Risk Models and Lending Policies",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "FISI",
+    "TRU"
+   ]
+  },
+  {
+   "utc": "2026-12-23T12:01:30.307534Z",
+   "id": "fc47e7ccf9c7ff63",
+   "title": "Alpha Modus Holdings, Inc. Announces Cash Exercise of All Warrants, Generating Approximately $225 Million in Gross Proceeds",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AMOD",
+    "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-23T12:01:30.352855Z",
+   "id": "f44fbc6498fb01fc",
+   "title": "MasTec Announces Retirement of Longtime Board Member Robert J. Dwyer | MTZ Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "MTZ"
+   ]
+  },
+  {
+   "utc": "2026-12-23T12:01:30.378203Z",
+   "id": "03a3e14af510cc99",
+   "title": "Forest One, Digital Payments and Loyalty Platform, Files for NASDAQ IPO",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-23T12:01:30.379799Z",
+   "id": "b2f2dcecaada4ad7",
+   "title": "KiNRG Submits Fourth Amendment to S-1 for 3 Million Share IPO on NYSE American",
+   "source": "Kalkine Media",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "BYOP"
+   ]
+  },
+  {
+   "utc": "2026-12-23T12:01:30.394486Z",
+   "id": "fa8db493e300b05f",
+   "title": "Claude Opus 5.6 and Sonnet 5.6: Prices, Safeguards, Access",
+   "source": "asumetech.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "DSGN",
+    "GOOGL",
+    "PPLI"
    ]
   }
  ]
