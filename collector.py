@@ -680,10 +680,19 @@ def fetch_keenable():
             # 本地再按索引时间卡 2 小时，旧闻不进流水线
             if not acq or now_utc() - acq > timedelta(hours=2):
                 continue
-            published = acq
-            if pub and acq and pub <= acq + timedelta(minutes=5) \
-                    and acq - pub <= timedelta(hours=3):
-                published = pub
+            # 2026-12-23 $LLY 教训：HCPLive 12-07 旧稿被 Keenable 重新索引，
+            # acquired_at 是新的、published_at 抽成当天整点，标题还是
+            # "News | HCPLive" 这种栏目页标题，判定 imp5 当新临床数据推了。
+            # 通用栏目页标题直接丢；published_at 缺失或与索引时间对不上
+            # （无法核实首发时间）也丢，不再拿 acquired_at 冒充发布时间。
+            if re.match(r"(news|home|latest|breaking|top stories|healthcare|"
+                        r"clinical|fda)\s*[|\-–—]", r["title"].strip(), re.I) \
+                    or len(r["title"].split()) <= 2:
+                continue
+            if not pub or pub > acq + timedelta(minutes=5) \
+                    or acq - pub > timedelta(hours=3):
+                continue
+            published = pub
             host = urllib.parse.urlsplit(r["url"]).netloc.removeprefix("www.")
             out.append(make_item(r["title"], r.get("snippet") or "",
                                  r["url"], host or "keenable", published))
@@ -1408,6 +1417,10 @@ def gate(dec, item, pushed, judged=None):
             r"completes? (the )?(acquisition|merger)|closes? (the )?(merger|acquisition|deal)|"
             r"股东批准|完成收购|完成合并|交割完成", item["title"], re.I):
         return "未分级源报道已知交易步骤，疑旧闻重发"
+    if item["tier"] is None and re.match(
+            r"(news|home|latest|breaking|top stories)\s*[|\-–—]",
+            item["title"].strip(), re.I):
+        return "未分级源通用栏目页标题，疑旧稿重新索引"
     need = MIN_IMPORTANCE_UNKNOWN if item["tier"] is None else MIN_IMPORTANCE
     # 2026-12-23 用户批准：低层级源/X的官方政策、FDA安全类 imp4
     # 不硬拦（$HIMS/$SN教训）——标题含官方出处关键词时按 imp4 放行；
