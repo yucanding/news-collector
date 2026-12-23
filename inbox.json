@@ -1,19 +1,56 @@
 {
- "updated_utc": "2026-12-23T19:01:31.460408Z",
+ "updated_utc": "2026-12-23T19:06:26.897458Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1625,
-  "new": 22,
-  "candidates": 168,
-  "judged": 5,
+  "fetched": 1753,
+  "new": 6,
+  "candidates": 170,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "a50640fcc58d32b5",
+   "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+   "summary": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
+   "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2026-12-23T19:00:42Z",
+   "tickers": [
+    "MTX"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1665e4f86c78f988",
+   "title": "The S&P 500 and Nvidia are flashing warning signs heading into 2027, says Todd Gordon",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU0wbVNlZFlTeWxTa25WY0ZQZ0hIX01jLWRfS1FNNndKX1RJWFVnS1RWZUhLS19Sa2xWQk9RRDg4eHo5Y1dQb1NtaXZSb0JCMldqdlJSdkNreTFoRHBVU3h4eExqUlR6MV92UjNoRHc5Uzk0bk9ZY21QcFFFallwWkRNMnJTYjNXUzJ4UlR2SnBkczVRaUZKWWRVTzBOb1NlVW9MeF9qa2tkd0xsOTN4NUN4SS12T1FQZ2FMcy00bGRLSng0?oc=5",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-23T18:58:25Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "3c8b0f8e9d4807e6",
    "title": "Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there - Israel's N12 News",
@@ -35,10 +72,68 @@
    "updated_article": false
   },
   {
+   "id": "707443476b933e25",
+   "title": "Senior Israeli official: Parties intend to formulate a joint action plan and move forward from there - Israel's N12 News",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906501/Senior-Israeli-official-Parties-intend-to-formulate-a-joint-action-plan-and-move-forward-from-there---Israels-N12-News.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T18:55:22Z",
+   "tickers": [
+    "JYNT"
+   ],
+   "title_tickers": [
+    "JYNT"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3cef0a875eed0d0c",
+   "title": "EQS-PVR: Adtran Holdings, Inc.: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution – Company Announcement - FT.com",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT2htU1IwenlQcThzQlZaNTh2OU5FWDN0SFlXTFU4MVpVeTNfbjdJcmEwaktLMy1CcVlHOTJNUjhYU3hSNktTckNMQVpOdVZzYmlobUphR3Myc29rbmN0aUVGdnY5MTZ2X0x6Y1RKc243NnNNSWtDNDFkYU1HR251Z20tTU5pTDFaa0pqZTFGODMyS3d0V0dNcTNnMXFXRHNfNFE?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T18:53:00Z",
+   "tickers": [
+    "ADTN"
+   ],
+   "title_tickers": [
+    "ADTN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "0adf4cbd71e9f6b1",
    "title": "Trump on attack on Iran: \"There is nothing urgent\" - Israel's N12 News",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9906498/Trump-on-attack-on-Iran-There-is-nothing-urgent---Israels-N12-News.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T18:51:31Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "84a9ea57d67e6cbe",
+   "title": "Trump on attack on Iran: \"There is nothing urgent\" - Israel's N12 News",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906498/Trump-on-attack-on-Iran-There-is-nothing-urgent---Israels-N12-News.aspx?xy=rss",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-23T18:51:31Z",
@@ -113,6 +208,26 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "258dcc25829e7d57",
+   "title": "Assured Guaranty Advances Key Strategic Objectives in 2026 – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUW5VTU5NYklsYlVZck9pYW9WYnhOUjVNZ052N0gyQ0ppby1XbkV1UW5lUUFsWTJWb2MwMmVSXzVrNk9XYUtUYUJneFRIbl9hMGJEWE4wbVdYQ3I2Ql81cS04MDJZM3JjTEhWeUFWWXdYeEQ2bVF5Rk9wRVU4OGFwYTBYLTJZZS1jMUhvbXQzVGVnVFVsQ0JJTFN4YXNXR05hLVoxQW1B?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T18:50:00Z",
+   "tickers": [
+    "AGO"
+   ],
+   "title_tickers": [
+    "AGO"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -270,26 +385,6 @@
    ],
    "cats": [],
    "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a50640fcc58d32b5",
-   "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
-   "summary": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
-   "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-   "source": "NYT",
-   "tier": 1,
-   "published_utc": "2026-12-23T18:34:37Z",
-   "tickers": [
-    "MTX"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1749,6 +1844,26 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6f3811061bd2b102",
+   "title": "¿Quién debería establecer las normas de seguridad de la IA en Estados Unidos?",
+   "summary": "Microsoft quiere que el Gobierno pruebe los modelos más avanzados antes de su lanzamiento y que se establezcan límites legales para las capacidades especialmente peligrosas. Anthropic propone evaluadores independientes dentro de los laboratorios de IA, con la posibilidad de que el Gobierno intervenga si encuentran indicios de un riesgo catastrófico. OpenAI ha propuesto crear una agencia federal con facultades de inspección y de establecer puntos de control de seguridad. Demis Hassabis, cofundador de Google DeepMind, se inclina por separado por un organismo de normalización financiado por la industria, inspirado en FINRA, entidad de autorregulación del sector financiero.",
+   "link": "https://harava.news/es/articles/2026/12/23/ai-firms-us-safety-rules-focus",
+   "source": "harava.news",
+   "tier": null,
+   "published_utc": "2026-12-23T18:00:00Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "MSFT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -7228,7 +7343,7 @@
   },
   {
    "id": "020cc22f6ffa96cc",
-   "title": "大摩盘点2026年美股互联网板块：整体估值较十年均值折价26% 谷歌(GOOGL.US)、 亚马逊 ( AMZN .US)估值吸引力凸显",
+   "title": "大摩盘点2026年美股互联网板块：整体估值较十年均值折价26% 谷歌( GOOGL .US)、亚马逊(AMZN.US)估值吸引力凸显",
    "summary": "",
    "link": "https://news.futunn.com/post/1008165131?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8850,7 +8965,7 @@
   },
   {
    "id": "06437e3ab79cb946",
-   "title": "花旗看好AI驱动增长，点名Meta、 亚马逊 及谷歌A为明年互联网板块首选股",
+   "title": "花旗看好AI驱动增长，点名Meta、亚马逊及谷歌A为明年互联网板块首选股",
    "summary": "",
    "link": "https://news.futunn.com/post/1008159631?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16277,526 +16392,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "efe3d64f0f203728",
-   "title": "Perimeter Medical Imaging AI Announces Annual Meeting Results, Amendment to Incentive Plan and Issuance of Stock Options – Company Announcement - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFpfVFhhOWZTemZzTlRTaF9rVFV2NEdEOXp3UXRlWlZHZXJGQXl2WWNXWXBoQ3hoSFA0ekQxeTZOREMxaU14RDBzU3B5M3VCVVZkZkpmbExuVGpsWDRuWG1UelZHYUdFeXM4ZWRSaXlWOUM4dGE5dkJYOFdmZ0dsLWRJMU9qaElDcXJDZGRZS29qXzZocnBCZg?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:00:00Z",
-   "tickers": [
-    "PRM"
-   ],
-   "title_tickers": [
-    "PRM"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7af7ea0fd2fa228c",
-   "title": "Labcorp to Speak at the 45th Annual J.P. Morgan Healthcare Conference – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQllKRGtNUUh3WVozNk11YjBjVUJ3QlRPdmJ4LTNtaWU5b201MmJPeUV5c29wLU01SHNMNzM1VmxKV2pleDl3TFZHX2VPN2NZeWgtbEVwTFpVLVQyZktRTlVoQU1yQ2EybUtOSlh5bW52ME5ITDhtOVo3V3JPOTdrdVhIeWNMbmI4dEQ4YVIxYW9yMElUSGV2eA?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:00:00Z",
-   "tickers": [
-    "LH"
-   ],
-   "title_tickers": [
-    "LH"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "18a6ddf7c3548d9d",
-   "title": "LTM Launches BlueVerse™ QuantumAssure™ to Address Cryptographic Risk in the AI and Quantum Era",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZXJPM2lZVDRRbmJ3d20zeHFOYnpicGNVV29ucHRIblhYWWptNmlwMEZxdnV5RlEzd1NSYWt4ZTliVDBodmNWeC1yZi1YX2FsRzNBSTJieTBrcjBiZzRTWDFCRkpsS0FTOGE4SjNGMUZ6cmVqQ2swOW1ENGs3ZUdDc2x5SHBsaFJVVk5maFFzQzcybWlxaENuMVhCdGoxQm5SZll5MDRn?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:00:00Z",
-   "tickers": [
-    "QMCO"
-   ],
-   "title_tickers": [
-    "QMCO"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d4b4112149ca522d",
-   "title": "LogProstyle Inc. Announces Publication of Company-Sponsored Research Update Report",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFhJbzh2RzA4VXl5WkpYdmxaMTZHRmJsQkJtN1VGby1xM3Vzam5PWkJSOWdtdERvTzM3b2ZaWk9tcjJpd0RISGlGMXRPN1hkRXR6Z1llZmRkWFNieXNXSEZUSHdGQmQxMzEtTWRtVEdjeVdvNUNXbFhUVFpDR18wNVQ5eGU0ZVZpWW5KdGsyRDlDRHRKYXFOSmZWdG5RaUpqQlEteFZR?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:00:00Z",
-   "tickers": [
-    "LGPS",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "LGPS",
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5cb11d35e1a47a06",
-   "title": "BLUENERGIES ANNOUNCES APPOINTMENT OF ADVISORS, EXTENSION OF AGREEMENT WITH CURZIO RESEARCH, INC. AND SHARES FOR SERVICES AGREEMENTS – Company Announcement - FT.com",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcUJ2Nl9YTnJISWdkb3pUSDZhdGFwMzR1S2NMSjNEcU9kaEZ4RUlDNDJxSGpFbXJrMHI3WWF0TVJMMjRheVM4TldIUVhKdFZCSlF4dUdxczlVdFBDdl9xLXJaOHlfN29LcU9DbVRyeDB4VzR5ZjRmTnVkTE9fTEg1UmJsOTlaNVdQdVVmTUVFUDIydEtSSkE?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:00:00Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7f70ee5496fc9fb2",
-   "title": "McKesson Corporation Announces Third Quarter Fiscal 2027 Earnings Release Date",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3RBcFRMNUJjSmg1YVQ2dElOWlRIZUZmaTV0LWd3TmhCLUlnYjRJSzRBOUhsSzJEM0g5UjJKYUUwa29jVEVvbi1NdHIydHNodEdaRjNCeG9ncmw4aWRBSVA2bEdOVXgwTjI5am9yT2V2dnJPRWViS1M1WEZuZVlmcEx4RkQya1B0WlVrelZHbUpNNnpWSUpTOGxpNFdqRGtBT0hXYkF3?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:00:00Z",
-   "tickers": [
-    "MCK"
-   ],
-   "title_tickers": [
-    "MCK"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T15:11:28.631607Z",
-   "id": "f5b33a6d678f9f45",
-   "title": "FRVO UPCOMING DEADLINE: Levi & Korsinsky Alerts FERVO ENERGY COMPANY Stockholders of Securities Class Action - Contact the Firm",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631617Z",
-   "id": "a35a45e9591e11e6",
-   "title": "Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 25, 2027 in Montauk Renewables, Inc. Lawsuit - MNTK",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631628Z",
-   "id": "664f4b29b7ee3693",
-   "title": "TCOM Shareholder Alert: January 29, 2027 Lead Plaintiff Deadline in Trip.com Group Limited Securities Class Action - Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631637Z",
-   "id": "19a3b3fa20961e0c",
-   "title": "Levi & Korsinsky Reminds PORTILLO'S INC. Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 11, 2027 - PTLO",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631651Z",
-   "id": "a3a00358f8ee6461",
-   "title": "KGC DEADLINE: Levi & Korsinsky Reminds Kinross Gold Corporation Investors of Upcoming Securities Class Action Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631659Z",
-   "id": "b42193acf4042085",
-   "title": "Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 8, 2027 in Arbor Realty Trust, Inc. Lawsuit - ABR",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631675Z",
-   "id": "54b48e62cd87c4fa",
-   "title": "MNTN UPCOMING DEADLINE: Levi & Korsinsky Alerts MNTN, Inc. Stockholders of Securities Class Action - Contact the Firm",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631685Z",
-   "id": "a1b5b606c12e704b",
-   "title": "CVRX Shareholder Alert: CVRx, Inc. Securities Class Action Lawsuit - Investors With Losses May Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631693Z",
-   "id": "75c2f432ea0fef38",
-   "title": "Levi & Korsinsky Reminds Lennar Corporation Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 11, 2027 - LEN",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631703Z",
-   "id": "9f98e3ef8809aacc",
-   "title": "INTC Shareholder Alert: Investors With Losses May Seek to Lead the Class Action in Intel Corporation Securities Lawsuit - Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631714Z",
-   "id": "87b812f893b2ce3d",
-   "title": "FMC Deadline Alert: Levi & Korsinsky Reminds FMC Corporation (FMC) Investors of Securities Class Action Deadline on January 19, 2027",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631733Z",
-   "id": "230e4d0c87cf2893",
-   "title": "BBW Investor Alert: Build-A-Bear Workshop, Inc. Securities Class Action Notice - Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631745Z",
-   "id": "76e7d63541ae7194",
-   "title": "OI Shareholder Alert: December 28, 2026 Lead Plaintiff Deadline in O-I Glass, Inc. Securities Class Action - Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631755Z",
-   "id": "4f3d6d89ff916834",
-   "title": "EG Investor Alert: Everest Group, Ltd. Securities Class Action Notice - Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631765Z",
-   "id": "3df161e9aa260d2c",
-   "title": "TIGR Shareholder Alert: Investors With Losses May Seek to Lead the Class Action in UP Fintech Holding Securities Lawsuit - Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:28.631775Z",
-   "id": "844165bcd849125c",
-   "title": "TENX Shareholder Alert: Investors With Losses May Seek to Lead the Class Action in Tenax Therapeutics Securities Lawsuit - Contact Levi & Korsinsky",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.654747Z",
-   "id": "1da195ea573f147e",
-   "title": "Turkey Weighs Paying Whistleblowers to Prevent New Fund Scandals",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.805580Z",
-   "id": "38499240491153fc",
-   "title": "Indie Film Studio InTension Industries Lets Horror Fans Pick Its Next Director on Platform Built by Digital Silk",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.835628Z",
-   "id": "60dcec099ef5c410",
-   "title": "Alphabet Holds 29 Stocks, but 95% of Its Stock Portfolio Is One: $84 Billion of SpaceX",
-   "source": "TIKR.com",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.868225Z",
-   "id": "1139ad69c9c2a391",
-   "title": "MTZ.F - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.887940Z",
-   "id": "1586449ec9e3bd99",
-   "title": "Paraguay deploys soldiers to tackle 'climate catastrophe' after deadly storms",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.888571Z",
-   "id": "bf8935f39359d29c",
-   "title": "Transcript - Reuters",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.961133Z",
-   "id": "59a4461246584ed7",
-   "title": "Dodge & Cox - Dodge & Cox - Form 8.3 - Imperial Brands PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:29.969289Z",
-   "id": "d73ebcf17646577f",
-   "title": "PharmaEssentia Announces Publication of Review Article Exploring a Potential Disease-Modifying Therapy for Polycythemia Vera – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:11:30.223431Z",
-   "id": "bb5c3c48fecd916f",
-   "title": "News from Old Southern Brass",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "SO"
-   ]
-  },
-  {
-   "utc": "2026-12-23T15:11:30.294169Z",
-   "id": "5e6d7faefe949101",
-   "title": "OpenAI, Anthropic и Meta запустили гонку голосовых ИИ-интерфейсов",
-   "source": "gorogly.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "META"
-   ]
-  },
-  {
-   "utc": "2026-12-23T15:21:25.989388Z",
-   "id": "5cecf6509fefc689",
-   "title": "Fear & Greed Index: 52/100 - Neutral",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:26.005341Z",
-   "id": "38334347e6b0ada3",
-   "title": "Aluminum Spot Premiums Ease After Weeks of Extreme Tightness",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:26.009424Z",
-   "id": "08a0391b322d36d2",
-   "title": "US New-Home Sales Slump to Slowest Pace in Four Years",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:26.036330Z",
-   "id": "13a6298c9d581915",
-   "title": "Pay Bumps Await Securitized Debt Traders After 2026 AI Binge",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:26.302835Z",
-   "id": "ee5516e6665f5776",
-   "title": "Why Britain’s Tin Can Industry and Food Supply Are at Risk",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:26.306265Z",
-   "id": "dcb5bfc0c3eb2a73",
-   "title": "Scrapping Specialists Chase Windfall as Retired Nuclear Subs Clog Docks",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:26.674759Z",
-   "id": "d21f4fef796535e7",
-   "title": "OpenAI 将于明日退役 GPT-5.6 Sol、Terra，上线仅 167 天",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:27.175141Z",
-   "id": "d44bf5806fea9a0f",
-   "title": "瑞穗下调 泛林集团 目标价至275美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:27.184644Z",
-   "id": "285064a5afc08678",
-   "title": "双元科技(688623.SH)：聘任泮茜茜担任公司董事会秘书",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:27.590453Z",
-   "id": "c2a863e87fd2ad5d",
-   "title": "CATERPILLAR STOCKHOLDER ALERT: Julie & Holleman LLP Investigates Potential Claims on Behalf of Caterpillar Inc. Investors",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:27.715791Z",
-   "id": "6bbe363c719132ad",
-   "title": "Faruqi & Faruqi, LLP Urges O-I Glass, Inc. (NYSE: OI) Investors to Seek Counsel Before the December 28, 2026 Lead Plaintiff Deadline in the Securities Class Action",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:27.728124Z",
-   "id": "721b6acf6649c227",
-   "title": "Tigé Boats Earns Texas Mutual Platinum Safety Partner Award for Second Consecutive Year",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T15:21:27.728147Z",
-   "id": "7e882c0ee4eab94c",
-   "title": "MAGH Deadline Alert: Levi & Korsinsky Reminds Magnitude International Limited (MAGH) Investors of Securities Class Action Deadline on February 2, 2027",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T15:21:27.728165Z",
    "id": "9b4789cda559e6de",
@@ -24612,6 +24210,405 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:26.958983Z",
+   "id": "e58c33222c37fb89",
+   "title": "National Security Advisor Allon will arrive in Washington in the coming weeks for talks with his counterparts - Israel's N12 News",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:26.967290Z",
+   "id": "6ae95298f84c5d19",
+   "title": "Israel and US agree after meeting to resume discussions at the Israeli-American Strategic Forum on Iran - Israel's N12 News",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.471608Z",
+   "id": "3de2941b69703a78",
+   "title": "French presidential election first round set for April 11 - Elysee",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.475892Z",
+   "id": "21946f8045edf23b",
+   "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.478304Z",
+   "id": "dded3bcd8b2288dd",
+   "title": "SpaceX(SPCX.O) 股价上涨 5.5%，创 10月 21 日以来最高水平",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.492387Z",
+   "id": "fe37bf9715788929",
+   "title": "The Era of Cheap Tech Is Over. AI Is Only Part of the Story.",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.512072Z",
+   "id": "c5230c37a43c2bcc",
+   "title": "Dollar Rises After U.S. Inflation Data",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.593558Z",
+   "id": "02f8f08cba46acea",
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.797537Z",
+   "id": "01b234b69c89e31a",
+   "title": "AI Turned Video Games Into a Very Expensive Hobby",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.805561Z",
+   "id": "d47841326a1cc514",
+   "title": "Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:27.807056Z",
+   "id": "7087f5745bc43936",
+   "title": "US MBA 30-Yr Mortgage Rate Actual 7.30% (Forecast -, Previous 7.32%)",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:28.003211Z",
+   "id": "905e53af40f078a7",
+   "title": "Europe’s Booze Makers Can Keep the Good Times Going",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:28.275750Z",
+   "id": "bc64b0c4af767878",
+   "title": "Japan to reduce 2-year JGB issuance from January.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:28.276919Z",
+   "id": "e18646841330af79",
+   "title": "Japan to compile second supplementary budget of ¥14.1 trillion.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:28.278077Z",
+   "id": "beecaa9f16b00aaf",
+   "title": "Japan's debt-servicing costs said to hit record ¥34.7 trillion.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:28.363324Z",
+   "id": "cb0b835184293321",
+   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:28.415162Z",
+   "id": "b04173238bc99a62",
+   "title": "董事长李青增持祖龙娱乐(09990)3.4万股 每股作价约1.38港元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:28.452065Z",
+   "id": "bc76eb2e1181262c",
+   "title": "半导体估值跌破标普500指数，美光科技跻身低市盈率榜单",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.109006Z",
+   "id": "87533f44ee087d0b",
+   "title": "Power On: A Year in Review, Tech Edition",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.352456Z",
+   "id": "3b990dc1921b3f0b",
+   "title": "Equator Opens Private Beta Applications for Perp-Backed Lending on Hyperliquid",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.355020Z",
+   "id": "f18a74a7d2ef3142",
+   "title": "Halper Sadeh LLC is Investigating Whether ARTV, FSSL, ASH, INSM are Obtaining Fair Deals for their Shareholders",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.355040Z",
+   "id": "6e631abc0a237176",
+   "title": "DEADLINE ALERT for MNTN, Inc. (MNTN), Montauk Renewables, Inc. (MNTK), Innodata Inc. (INOD), and Magnitude International Limited (MAGH): The Law Offices of Howard G. Smith Reminds Investors of Opportu",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.442440Z",
+   "id": "08830adec2a5c3e1",
+   "title": "EQUITY ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SIF, LITE, LIND and CARS - IS IT A FAIR DEAL FOR YOU?",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.461716Z",
+   "id": "ade96837c91cc101",
+   "title": "WAYNE COUNTY COMMUNITY COLLEGE DISTRICT IS FIRST IN MICHIGAN APPROVED TO OFFER WORKFORCE PELL GRANTS",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.465958Z",
+   "id": "0049e5069b41a14c",
+   "title": "MV Transportation Congratulates Mark Aesch on Confirmation as FTA Administrator",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:29.471949Z",
+   "id": "fc46b8348b25af5f",
+   "title": "The Inner Circle acknowledges Celine Ferland, DNP, APRN, ANP-C as a Pinnacle Professional Member Inner Circle of Excellence",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.161651Z",
+   "id": "c8c841b61300e30c",
+   "title": "PreveCeutical Medical Inc. Announces Grant of Canadian Patent for Novel Disulfide-Based Compounds for Peptide Synthesis and Drug Delivery | PRVCF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.624172Z",
+   "id": "5a58c930d555b5db",
+   "title": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.719872Z",
+   "id": "2021b7bc2b67f0ea",
+   "title": "Orano and EDF Secure the Nuclear Fuel Cycle Beyond 2040",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.740538Z",
+   "id": "4e7af51dd9e4b7bd",
+   "title": "WAYNE COUNTY COMMUNITY COLLEGE DISTRICT IS FIRST IN MICHIGAN APPROVED TO OFFER WORKFORCE PELL GRANTS",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.753489Z",
+   "id": "48b47ec12543b5e3",
+   "title": "MV Transportation Congratulates Mark Aesch on Confirmation as FTA Administrator",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.764241Z",
+   "id": "5bb852ec62338040",
+   "title": "The Inner Circle acknowledges Celine Ferland, DNP, APRN, ANP-C as a Pinnacle Professional Member Inner Circle of Excellence",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.887039Z",
+   "id": "66d3432b8feb8327",
+   "title": "Democrats demand answers on Trump overhaul of US public lands agencies",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.898747Z",
+   "id": "628e3a0d28007151",
+   "title": "American writer William Kennedy, author of 'Ironweed,' dies at 98, media report",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.960791Z",
+   "id": "59e5ac76ee19c942",
+   "title": "Transaction in Own Shares – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:30.966320Z",
+   "id": "882cfe45d95dac38",
+   "title": "Transaction in Own Shares – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:31.000378Z",
+   "id": "f485a4febe28ec52",
+   "title": "Seymour Asset Management's Tim Seymour on naughty or nice stock list",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T19:06:31.177983Z",
+   "id": "93abaf46bfc183ef",
+   "title": "Εκεί που οι πράκτορες AI εργάζονται και οι άνθρωποι πασχίζουν να επιβλέπουν",
+   "source": "kathimerini.gr",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "RDDT",
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-23T19:06:31.186569Z",
+   "id": "6f3811061bd2b102",
+   "title": "¿Quién debería establecer las normas de seguridad de la IA en Estados Unidos?",
+   "source": "harava.news",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "MSFT"
+   ]
   }
  ]
 }
