@@ -1,16 +1,172 @@
 {
- "updated_utc": "2026-12-23T21:36:26.478348Z",
+ "updated_utc": "2026-12-23T21:42:31.491560Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1724,
-  "new": 29,
-  "candidates": 189,
-  "judged": 8,
+  "fetched": 1240,
+  "new": 22,
+  "candidates": 208,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "88393563988ee29e",
+   "title": "International Battery Company, Inc. and Silver Pegasus Acquisition Corp. Announce $600 Million Business Combination to Accelerate Turnkey Gigafactory Solutions and Advanced Battery Technology",
+   "summary": "San Jose, California, Dec. 23, 2026 (GLOBE NEWSWIRE) -- International Battery Company, Inc. (“IBC” or the “Company”), a provider of turnkey gigafactory solutions through its GigaNX™ platform and a developer of advanced battery technologies, and Silver Pegasus Acquisition Corp. (“SPEG”) (Nasdaq: SPEG), a special purpose acquisition company, today announced that they have entered into a definitive business combination agreement (the “BCA”) that would result in IBC becoming a publicly listed company under the name International Battery Company Technologies, Inc.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427145/0/en/international-battery-company-inc-and-silver-pegasus-acquisition-corp-announce-600-million-business-combination-to-accelerate-turnkey-gigafactory-solutions-and-advanced-battery-tec.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T21:39:00Z",
+   "tickers": [
+    "NDAQ",
+    "SPEG"
+   ],
+   "title_tickers": [
+    "SPEG"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "23b6b0dc223365a5",
+   "title": "International Battery Company, Inc. and Silver Pegasus Acquisition Corp. Announce $600 Million Business Combination to Accelerate Turnkey Gigafactory Solutions and Advanced Battery Technology | SPEG Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/SPEG/international-battery-company-inc-and-silver-pegasus-acquisition-z03guzcv7yvj.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-23T21:39:00Z",
+   "tickers": [
+    "SPEG"
+   ],
+   "title_tickers": [
+    "SPEG"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6785a8c0d89e34d0",
+   "title": "Trump on China Agreement: We will have some positive \"increases\".",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906632/Trump-on-China-Agreement-We-will-have-some-positive-increases.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:38:26Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "clinical",
+    "macro"
+   ],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "176cef0c2d83efbf",
+   "title": "Trump: Both sides will avoid further escalation during six-month US-China trade truce extension.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906631/Trump-Both-sides-will-avoid-further-escalation-during-six-month-US-China-trade-truce-extension.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:38:03Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ba20c87f507bab3b",
+   "title": "Direxion Announces Reverse Split of SKHL & CONX",
+   "summary": "NEW YORK, Dec. 23, 2026 /PRNewswire/ -- Direxion, a leading provider of ETFs for tactical traders, has announced it will execute a reverse split of the issued and outstanding shares of the Direxion Daily SK Hynix Bull 2X ETF and Direxion Daily COIN Bull 2X ETF (the \"Funds\"). The total...",
+   "link": "https://www.prnewswire.com/news-releases/direxion-announces-reverse-split-of-skhl--conx-302974577.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-23T21:38:00Z",
+   "tickers": [
+    "COIN",
+    "SKHY"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "777138b3758ee5de",
+   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-23T21:37:12Z",
+   "tickers": [
+    "CRWV",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "CRWV",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ff6de78e28518303",
+   "title": "US and China Agree to Extend Trade Truce by Six Months",
+   "summary": "Get caught up.",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-and-china-agree-to-extend-trade-truce-by-six-months",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-23T21:36:41Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "42d514b9c6064f76",
    "title": "WYFI: WhiteFiber Inc. filed SEC Form 8-K: Other Events, Financial Statements and Exhibits",
@@ -35,12 +191,12 @@
   },
   {
    "id": "2dd6e4bddab6f518",
-   "title": "SpaceX Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+   "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
    "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
    "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
    "source": "NYT",
    "tier": 1,
-   "published_utc": "2026-12-23T21:31:33Z",
+   "published_utc": "2026-12-23T21:31:34Z",
    "tickers": [
     "RCKT",
     "SCI"
@@ -567,6 +723,246 @@
    "updated_article": false
   },
   {
+   "id": "2278b0334e871fcc",
+   "title": "NEBIUS 期权聚焦：12月23日成交12.9万张，未平仓合约185.19万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181259?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "NBIS"
+   ],
+   "title_tickers": [
+    "NBIS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "728faadc62307e2a",
+   "title": "奈飞 期权聚焦：12月23日成交40.68万张，未平仓合约488.85万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181233?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "NFLX"
+   ],
+   "title_tickers": [
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7f7b32dc5b964926",
+   "title": "耐克 期权聚焦：12月23日成交18.01万张，未平仓合约190.46万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181248?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "NKE"
+   ],
+   "title_tickers": [
+    "NKE"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d11d9f755db1fcfb",
+   "title": "Service Now 期权聚焦：12月23日成交11.58万张，未平仓合约132.21万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181283?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "SCI"
+   ],
+   "title_tickers": [
+    "SCI"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "36c240c75a3af367",
+   "title": "英伟达 期权聚焦：12月23日成交540.64万张，未平仓合约1,998.36万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181219?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4d20665f17b83676",
+   "title": "甲骨文 期权聚焦：12月23日成交14.08万张，未平仓合约352.39万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181256?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "98bfb2199738684c",
+   "title": "Palantir 期权聚焦：12月23日成交27.33万张，未平仓合约284.12万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181236?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "PLTR"
+   ],
+   "title_tickers": [
+    "PLTR"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "66d0b366ebb68339",
+   "title": "超微电脑 期权聚焦：12月23日成交18.57万张，未平仓合约243.16万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181246?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "SMCI"
+   ],
+   "title_tickers": [
+    "SMCI"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "79691b450abdb1d4",
+   "title": "闪迪 期权聚焦：12月23日成交39.57万张，未平仓合约677.29万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181235?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "SNDK"
+   ],
+   "title_tickers": [
+    "SNDK"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "71a01eb882270bb0",
+   "title": "特斯拉 期权聚焦：12月23日成交197.89万张，未平仓合约510.69万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181218?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "title_tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "372cbecabcbc89a2",
+   "title": "台积电 期权聚焦：12月23日成交13.99万张，未平仓合约205.26万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181257?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "TSM"
+   ],
+   "title_tickers": [
+    "TSM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3ffe0cc3fa2d8705",
+   "title": "优步期权聚焦：12月23日成交12.76万张，未平仓合约143.29万张",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008181261?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:30:00Z",
+   "tickers": [
+    "UBER"
+   ],
+   "title_tickers": [
+    "UBER"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "f466c80586a1037f",
    "title": "Petrobras, EDF Power Solutions to develop $212 million wind farm in Brazil",
    "summary": "",
@@ -802,6 +1198,31 @@
    "updated_article": false
   },
   {
+   "id": "26a10a82610da737",
+   "title": "SAP enters exclusive talks to acquire AI planning platform Pigment",
+   "summary": "# SAP enters exclusive talks to acquire AI planning platform Pigment German enterprise software group SAP has entered exclusive negotiations to acquire Pigment, a Paris-based enterprise planning software provider whose customers include Unilever, Siemens, Danone, Uber and Anthropic. “With Pigment, we are leapfrogging traditional enterprise planning and accelerating toward a new era of AI-driven decision-making,” said Christian Klein, CEO of SAP SE. “By combining Pigment’s AI-native planning platform with SAP’s business context, we aim to fundamentally transform how autonomous enterprises anticipate, decide and act.” Pigment co-founders and co-CEOs Eléonore Crespo and Romain Niccoli will continue to manage the company following the acquisition. They expect SAP’s international distribution n",
+   "link": "https://beinsure.com/news/sap-enters-exclusive-talks-to-acquire-ai-planning-platform-pigment",
+   "source": "beinsure.com",
+   "tier": null,
+   "published_utc": "2026-12-23T21:21:58Z",
+   "tickers": [
+    "ANT",
+    "CNTX",
+    "SAP",
+    "UBER",
+    "UL"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "scoop"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "7b67bd57fe9c1f15",
    "title": "Robin hood 向首席执行官Vladimir Tenev授予最多2,075万股绩效股票单位；行权条件包括股价目标需达到$278至$834，并满足财务指标",
    "summary": "",
@@ -968,23 +1389,21 @@
    "updated_article": false
   },
   {
-   "id": "777138b3758ee5de",
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T21:17:19Z",
+   "id": "4942c942db02f35c",
+   "title": "12月24日收盘：美股三大指数收涨 道指重回50000点上方 英伟达 反弹4%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008180334?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:16:47Z",
    "tickers": [
-    "CRWV",
     "NVDA"
    ],
    "title_tickers": [
-    "CRWV",
     "NVDA"
    ],
    "cats": [],
-   "score": 3,
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1798,6 +2217,29 @@
    "updated_article": false
   },
   {
+   "id": "93f09dafa37380a7",
+   "title": "Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis",
+   "summary": "# Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis Source: GlobeNewswire Wed, December 23, 2026 at 9:05 PM UTC **Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis** - *The New Drug Application (NDA) is supported by Phase 3 ABTECT induction and maintenance results and an integrated assessment of safety data across the obefazimod clinical development program* - *The NDA submission marks a key milestone toward potential commercialization of obefazimod* **PARIS, France – December 23, 2026 – 10:05 PM CET** – [Abivax SA](https://www.globenewswire.com/Tracker?data=2WNDE0m0UiidO8tntYEiCzBxCYBaEul-JuL_YdPlhuRc38SLQpSb4z8tnqYtadqWWJBcOvEm615wJcnNEppdsQ==) (Euronext Paris: FR0012333284 – ABVX / ",
+   "link": "https://finance.yahoo.com/healthcare/articles/abivax-submits-drug-application-u-210500343.html",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "published_utc": "2026-12-23T21:05:00Z",
+   "tickers": [
+    "ABVX",
+    "MIST"
+   ],
+   "title_tickers": [
+    "ABVX"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b061db7aa33876cc",
    "title": "SVAQ shareholders approve merger with quantum firm EigenQ",
    "summary": "# SVAQ shareholders approve merger with quantum firm EigenQ PALO ALTO, Calif. - Silicon Valley Acquisition Corp. () shareholders today approved a business combination with EigenQ, Inc., a quantum cybersecurity company, at an extraordinary general meeting. The closing of the transaction is expected before the end of 2026, pending Nasdaq’s approval of an initial listing application and satisfaction of remaining closing conditions, according to a press release statement. Following the closing, the combined company is expected to operate as EigenQ Holdings, Inc., with common stock and warrants trading on the Nasdaq Global Market under the ticker symbols \"EIGQ\" and \"EIGQW,\" respectively. Dan Nash, chairman and chief executive of SVAQ, cited EigenQ’s position \"at the intersection of AI, cybersec",
@@ -2321,6 +2763,30 @@
    ],
    "title_tickers": [
     "ORCL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "734b94e4ac420314",
+   "title": "AI research news this week: OpenAI releases model-generated proof of Birch and…",
+   "summary": "It follows work from university labs and from the research teams at OpenAI, Google DeepMind, Anthropic, Meta and others: new training methods, evaluations, interpretability, safety results and surprising failures. 173 Research stories this week, from 65 publishers. The biggest: [OpenAI releases model-generated proof of Birch and Swinnerton-Dyer rank conjecture](https://digestai.news/story/openai-releases-model-generated-preprint-asserting-rank-case-of-bsd-co). OpenAI claims its internal model proved the BSD rank conjecture for all elliptic curves over Q. This marks a potential milestone in AI's ability to solve major unsolved mathematical problems. If verified, it demonstrates that large language models can produce rigorous, formalizable proofs for complex number theory questions, shifting",
+   "link": "https://digestai.news/category/research",
+   "source": "digestai.news",
+   "tier": null,
+   "published_utc": "2026-12-23T20:54:01Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "META",
+    "MIST",
+    "RSSS"
+   ],
+   "title_tickers": [
+    "RSSS"
    ],
    "cats": [],
    "score": 2,
@@ -7009,7 +7475,7 @@
   },
   {
    "id": "e1eeef3f5e0c8972",
-   "title": "英特尔 在中国拥有$220亿的市场机会。它能否将英伟达的挫折转化为胜利？",
+   "title": "英特尔在中国拥有$220亿的市场机会。它能否将 英伟达 的挫折转化为胜利？",
    "summary": "",
    "link": "https://news.futunn.com/post/1008172708?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10118,6 +10584,26 @@
    ],
    "score": 5,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "全新 蔚来 ET5T升级盘点：车身动力底盘均有变化",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612240025269770af81&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T16:21:14Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16010,602 +16496,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "b39c5d513d0a13e6",
-   "title": "Jeonbuk National University Study Examines How People Judge Public-Sector Corruption",
-   "summary": "Service experiences and confidence in anti-corruption safeguards show different associations with perceived corruption risk among public officials. JEONBUK-DO, South Korea, Dec. 23, 2026 /PRNewswire/ -- Public-sector corruption is associated with reduced trust in government and shapes...",
-   "link": "https://www.prnewswire.com/news-releases/jeonbuk-national-university-study-examines-how-people-judge-public-sector-corruption-302973242.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T13:58:00Z",
-   "tickers": [
-    "PPLI",
-    "SCI"
-   ],
-   "title_tickers": [
-    "PPLI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "589aff9c7c96c0d9",
-   "title": "Jeonbuk National University Study Examines How People Judge Public-Sector Corruption",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORjJqSmx5VGUzUks5MVBoeTl5QnpxclM3VWEyTXJTNXJxNDYzUTloLU9fMTdjQjM0Nk5PR2VvOWY4bEdJbE9zM1VxNUU3Y0Q1Z3hST0ZKSDhKdklqcTNmWnZ2YWtUcG00Qy1VcVViNmlwalJBWGN3OXFkSWFTdzF4M1ZxeE5fdG85TFJ3enVwNjREdm1rOS13b0d5dGRmYlptRUZvcWRlMDgySms0OVktMk1NcVc3d0Jzc2ZxQTdtdFFINTlzOWZ0Nm5URjZwbnZQVGFMS2dlRQ?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T13:58:00Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [
-    "PPLI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d3a295bfc328a7f2",
-   "title": "Flux Power Holdings, Inc. Secures $400,000 in Additional Private Placement of Series B Preferred Stock",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlpEdmpjUy0ySGVWb2NOSHljMXBRekQ0ak41WVkxWk5kTVhST09vYzJZaldPN0dNZzVFeXNDM0pjRnVoSmRnVEptYkpXT01kY3Q5YnljTDhRbVFZNlo5OXZPbUo3RnBOSmtVREpPRmRQa080dFNmZnI4QUpqRlZBNjVuQnV4VVk2Si1URGZvdWFNRHZpS3RJaE56RnpCMF9lSTQtbWJ1S044TmhxN0lVY0laV1pxMzFZVmc?oc=5",
-   "source": "Nasdaq",
-   "tier": null,
-   "published_utc": "2026-12-23T13:58:00Z",
-   "tickers": [
-    "FLUX"
-   ],
-   "title_tickers": [
-    "FLUX"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "340504d55f91f7dd",
-   "title": "Print Banners NYC Delivers Exceptional Displays at EPIC Wealth Summit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMndDLU12TG5vRUVCWFE0ck5ka2k2Qi1PTWo2Zi1ldXhFckJnUDJWRWhRNW1rQTdOT0U1RWszWlEtSlJYcWgxYjJabDVCZFZSTmQweVpzYVdGU0JrWmtkN2ZiWXBVTzZ2YU9RS2JuR1FCUkUzd3NjSlV4RTBBSTByMFExZlpBVjVJVllvNXhvdEpMNFlBX095OHA4cXpZSkFRcmd4WkFSZTFZTU5yZWRKN3ZPWHpqRXpvYld4OWZ3aDJKRDA?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T13:58:00Z",
-   "tickers": [
-    "SMMT"
-   ],
-   "title_tickers": [
-    "SMMT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "cbca566c7acf3ba1",
-   "title": "plusOne Closes 2026 as America's #1 Vibrator Brand, Powered by Breakout Expansion and Triple-Digit Retail Growth",
-   "summary": "A 1,500+ Door Debut At Ulta Beauty, And New Launches On TikTok Shop And Sam's Club, plusOne Looks to Expand Across Women's Wellness in 2027 BOSTON, Dec. 23, 2026 /PRNewswire/ -- plusOne, the leaders in high-quality and accessible holistic women's wellness, is closing out 2026 with...",
-   "link": "https://www.prnewswire.com/news-releases/plusone-closes-2026-as-americas-1-vibrator-brand-powered-by-breakout-expansion-and-triple-digit-retail-growth-302974060.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T13:57:00Z",
-   "tickers": [
-    "EXE",
-    "ULTA"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b2fc968cabe174df",
-   "title": "Medical Care Technologies Inc. (OTCID:MDCE) Subsidiary Infinite Auctions Surpasses $1 Million in Q4 Private Sales While Managing $20 Million Sports Memorabilia Portfolio | MDCE Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/MDCE/medical-care-technologies-inc-otcid-mdce-subsidiary-infinite-etxe0tr8jnt2.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T13:57:00Z",
-   "tickers": [
-    "MDCE"
-   ],
-   "title_tickers": [
-    "MDCE"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f0532fd0eb748a4d",
-   "title": "Scandinavian Enviro Systems files for bankruptcy – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWJ6SUZyTzRVNndtOEhwaG9UM2pKdmVmRXEzc0g3aDlXZVQ5RjV5WXphWEo4bEgySUZiaDN1TUhMeHJ5RDVZeldPODVkd01yWmU3UThPSEV5UG9KVS1hdWRONURxMGZWWGc2cWNJVGttelp5Tld1cjlRYUh1dXpOLWtUcFR5dDlCXzhxSklQcTJzTzFqaFh6S3VCQzZDT0hYZjF5djBfNGZKLW15SmZiZFZrcFd2SUc0NFlN?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:57:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7d5eadb44b9ca114",
-   "title": "Form 8.3 - The Vanguard Group, Inc.: Prologis, Inc. – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3Y2OFR3aDJ4OElpMUp6dVFtSC1qRHBBRHF6ckdseEh2OC12eHotdE9jRXBDMEg0OWtwak5rekNqc2ZGUEh3NkNuaUFqRW1QTWhGQXJrV0pMZVZ0cnlzck92V2REUHhSc1ZlTGpPWnd3RWpZeTVlNHh2Z25uNC00Y0M1N1ozc0VDVk40VkxHZjFkUnNzLWZtRHd3RWdiRWh2RThMcVpZYnFhZDA?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:57:00Z",
-   "tickers": [
-    "PLD"
-   ],
-   "title_tickers": [
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c180cd65f4e639df",
-   "title": "Christmas ballet goes ahead at war-scarred Kyiv opera house",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xQkJOblE4YmJBMVlOdGRZUUV3U3R2QU5qSGZiZWtlV2ZCTlFCaWJXSTZQT3Ntcnl3djNvdS0yaXg4bGJMU2F3Zk5Qa1NwdjZxRkdMSzVxSnAwNVdk?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:55:35Z",
-   "tickers": [
-    "OPRA"
-   ],
-   "title_tickers": [
-    "OPRA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "14434b33584aa7eb",
-   "title": "Form 8.3 - The Vanguard Group, Inc.: DCC plc – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzBiNzhZcGhoWHJQNEk1a3VJbHlQbV9rTjcwVDFwYW14RDRHaXRteFNFSUVLcnBXemxCLTl0bE15OVd2VVJBT0I1V3ZDMjFCcGVCYmdYbHJfMkNrYlZOaWkxVS1iNXFfemI1a3F4eTRodlJLVGwxRktjejBqMkx5MFc5T1NoZGllMzhqOGxPS1dvbTNoM0J0WEZGQlNGT0hESE85dGVVeWxicFE?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:55:00Z",
-   "tickers": [
-    "DCCPF"
-   ],
-   "title_tickers": [
-    "DCCPF"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "09c5c062b5a8aee7",
-   "title": "Baldwin Insurance Group แก้ไขสัญญาควบรวมกิจการเพื่ออัปเดตการจัดการหุ้นที่มีข้อจํากัด",
-   "summary": "# Baldwin Insurance Group แก้ไขสัญญาควบรวมกิจการเพื่ออัปเดตการจัดการหุ้นที่มีข้อจํากัด Baldwin Insurance Group, Inc. (แนสแด็ก:) ประกาศเมื่อวันพุธที่ผ่านมาว่า บริษัทได้เข้าทําสัญญาแก้ไขข้อตกลงการควบรวมกิจการที่เปิดเผยก่อนหน้านี้กับ Square Acquisition Parent, Inc. และบริษัทที่เกี่ยวข้อง การแก้ไขดังกล่าวซึ่งมีผลตั้งแต่วันที่ 22 ธ.ค. 2026 ปรับเปลี่ยนบทบัญญัติเกี่ยวกับการจัดการหุ้นที่มีข้อจํากัดของบริษัทที่ยังไม่ได้รับสิทธิ์ ณ เวลาที่การควบรวมมีผลบังคับใช้ หุ้น BWIN ซื้อขายอยู่ที่ประมาณ $32.36 ซึ่งใกล้เคียงกับระดับสูงสุดในรอบ 52 สัปดาห์ที่ $32.70 และพุ่งขึ้นประมาณ 33% ในช่วงหกเดือนที่ผ่านมา สะท้อนให้เห็นว่าตลาดได้รับรู้ราคาของดีลนี้แล้ว บริษัทมีมูลค่าตลาดรวมประมาณ 4.55 พันล้านดอลลาร์ และมีรายได้เกือบ 1.85 พันล้านดอลลาร์ในช่วงสิบสองเดือนที่ผ่านมา Baldwin Insurance Group ยังเปิดเผยด้วยว่าได้ยื่นเ",
-   "link": "https://th.investing.com/news/sec-filings/article-93CH-863891",
-   "source": "th.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T13:54:41Z",
-   "tickers": [
-    "BWIN"
-   ],
-   "title_tickers": [
-    "BWIN"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5cb1d88f734bd7ab",
-   "title": "Ethiopia Slaps Egypt With $22.5 Billion Claim Over Obstruction",
-   "summary": "Ethiopia has demanded $22.5 billion in compensation from Egypt, accusing Cairo of obstructing nearly two dozen major water and hydropower projects that the Horn of Africa nation says would have delivered significant economic benefits.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/ethiopia-slaps-egypt-with-22-5-billion-claim-over-obstruction",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:54:36Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "25e24d3b4f3b08af",
-   "title": "Baldwin Insurance Group изменила соглашение о слиянии",
-   "summary": "# Baldwin Insurance Group изменила соглашение о слиянии Baldwin Insurance Group, Inc. () объявила в среду о подписании поправки к ранее раскрытому соглашению о слиянии с Square Acquisition Parent, Inc. и связанными с ней структурами. Поправка, датированная 22 декабря 2026 года, изменяет положения, касающиеся порядка обращения с некоторыми невестинговыми ограниченными акциями компании на момент вступления сделки в силу. Акции BWIN, торгующиеся на уровне около $32,36 — близко к 52-недельному максимуму в $32,70 — выросли примерно на 33% за последние полгода, что отражает оценку сделки рынком. Рыночная капитализация компании составляет приблизительно $4,55 млрд, а выручка за последние двенадцать месяцев достигла почти $1,85 млрд, показав рост примерно на 25% в годовом выражении. По данным [Inv",
-   "link": "https://ru.investing.com/news/sec-filings/article-93CH-3512730",
-   "source": "ru.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T13:54:16Z",
-   "tickers": [
-    "BWIN"
-   ],
-   "title_tickers": [
-    "BWIN"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "750fdf4552a80dd7",
-   "title": "مجموعة Baldwin للتأمين تعدّل اتفاقية الاندماج لتحديث معالجة الأسهم المقيّدة",
-   "summary": "# مجموعة Baldwin للتأمين تعدّل اتفاقية الاندماج لتحديث معالجة الأسهم المقيّدة أعلنت شركة Baldwin Insurance Group, Inc. () يوم الأربعاء أنها أبرمت تعديلاً على اتفاقية الاندماج المُعلنة سابقاً مع شركة Square Acquisition Parent, Inc. والكيانات المرتبطة بها. ويعدّل هذا التعديل، المؤرخ في 22/12/2026، الأحكام المتعلقة بمعالجة بعض الأسهم المقيّدة غير المُستحقة للشركة عند سريان الاندماج. وتتداول أسهم BWIN عند نحو 32.36 دولار، قريباً من أعلى مستوياتها خلال 52 أسبوعاً البالغ 32.70 دولار، إذ ارتفعت بنحو 33% خلال الأشهر الستة الماضية، مما يعكس تسعير السوق للصفقة. وتبلغ القيمة السوقية للشركة نحو 4.55 مليار دولار، فيما سجّلت إيرادات تقارب 1.85 مليار دولار خلال الاثني عشر شهراً الماضية، بنمو سنوي يبلغ نحو 25%. ووفقاً لـ [InvestingPro](https://sa.investing.com/pro/BWIN)، تبدو أسهم BWIN مقيّمة بأقل من قيمت",
-   "link": "https://sa.investing.com/news/sec-filings/article-93CH-3477295",
-   "source": "sa.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T13:54:12Z",
-   "tickers": [
-    "BWIN"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6b8d2d397ef24d9b",
-   "title": "Baldwin Insurance Group amends merger agreement to update treatment of restricted shares",
-   "summary": "# Baldwin Insurance Group amends merger agreement to update treatment of restricted shares Baldwin Insurance Group, Inc. () announced Wednesday that it has entered into an amendment to its previously disclosed merger agreement with Square Acquisition Parent, Inc. and related entities. The amendment, dated December 22, 2026, modifies provisions concerning the treatment of certain unvested company restricted shares at the effective time of the merger. BWIN shares, trading at around $32.36 — near their 52-week high of $32.70 — have surged roughly 33% over the past six months, reflecting the market’s pricing of the deal. The company carries a market capitalization of approximately $4.55 billion and posted revenue of nearly $1.85 billion over the last twelve months, with ~25% year-over-year gro",
-   "link": "https://uk.investing.com/news/stock-market-news/baldwin-insurance-group-amends-merger-agreement-to-update-treatment-of-restricted-shares-93CH-5050810",
-   "source": "uk.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T13:54:10Z",
-   "tickers": [
-    "BWIN"
-   ],
-   "title_tickers": [
-    "BWIN"
-   ],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "886300bb0240b7c3",
-   "title": "Baldwin Insurance Group altera acordo de fusão para atualizar tratamento de ações restritas",
-   "summary": "# Baldwin Insurance Group altera acordo de fusão para atualizar tratamento de ações restritas A Baldwin Insurance Group, Inc. () anunciou na quarta-feira que firmou um aditamento ao seu acordo de fusão previamente divulgado com a Square Acquisition Parent, Inc. e entidades relacionadas. O aditamento, datado de 22.12.2026, modifica disposições relativas ao tratamento de determinadas ações restritas não adquiridas da empresa no momento em que a fusão entrar em vigor. As ações BWIN, negociadas a cerca de US$ 32,36 — próximo à máxima de 52 semanas de US$ 32,70 — acumulam alta de aproximadamente 33% nos últimos seis meses, refletindo a precificação do acordo pelo mercado. De acordo com um comunicado à imprensa arquivado na Securities and Exchange Commission (SEC), o Comitê de Remuneração da emp",
-   "link": "https://br.investing.com/news/sec-filings/baldwin-insurance-group-altera-acordo-de-fusao-para-atualizar-tratamento-de-acoes-restritas-93CH-2160547",
-   "source": "br.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T13:54:01Z",
-   "tickers": [
-    "BWIN"
-   ],
-   "title_tickers": [
-    "BWIN"
-   ],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "df25a1f58739d0f5",
-   "title": "Applied Systems Signs Definitive Agreement to Be Acquired by GTCR",
-   "summary": "GTCR to Acquire Applied Systems as Insurance Software Leader Accelerates AI Strategy; Hellman & Friedman to Retain Minority Stake GTCR to Acquire Applied Systems as Insurance Software Leader Accelerates AI Strategy; Hellman & Friedman to Retain Minority Stake",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426765/27604/en/applied-systems-signs-definitive-agreement-to-be-acquired-by-gtcr.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T13:54:00Z",
-   "tickers": [
-    "MSTR"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0db54017f20ab69a",
-   "title": "Musicians On Call Brings Hope for the Holidays to Hospital Patients Nationwide",
-   "summary": "Musicians On Call celebrates Hope for the Holidays with special visits from recording artists and an exclusive virtual holiday concert for hospitals.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3426764/0/en/musicians-on-call-brings-hope-for-the-holidays-to-hospital-patients-nationwide.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T13:54:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "19fbe11d04416680",
-   "title": "Invesco Ltd. - Invesco Ltd: Form 8.3 - Prologis Inc; Public dealing disclosure – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLU5CaFJIcWdCS2hITnI4c3p5VHROUDFVX0t2aXZzU0g0UWFlZVR3RUh2LUFnSE1IQ0c3ckszcHc5YThuc3hJdjlVMHdaY2wwQnFORUlaVDBnZ0ZKYU4yRk54TnRrdVpLeVZPWTRTenh5akk2c2R0ZEx0YUpzbnhwRmdBM2czY1dSRnQ5Q1IwSzNBTXF4?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:54:00Z",
-   "tickers": [
-    "IVZ",
-    "PLD"
-   ],
-   "title_tickers": [
-    "IVZ",
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5062535939414b94",
-   "title": "The Baldwin Insurance Group Inc修订合并协议，更新限制性股份处理条款",
-   "summary": "# The Baldwin Insurance Group Inc修订合并协议，更新限制性股份处理条款 The Baldwin Insurance Group Inc ()于周三宣布，已就此前披露的与Square Acquisition Parent, Inc.及相关实体签订的合并协议达成修订。该修订协议日期为2026年12月22日，主要对合并生效时若干未归属公司限制性股份的处理方式作出调整。BWIN股价目前约为$32.36，接近其52周高点$32.70，过去六个月累计涨幅约33%，反映出市场对该交易的定价预期。公司市值约为45.5亿美元，过去十二个月营收近18.5亿美元，同比增长约25%。据[InvestingPro](https://cn.investing.com/pro/BWIN)显示，BWIN目前相对于其公允价值估算似乎被低估，该平台的Pro研究报告对此次合并对股票前景的影响提供了更深入的分析。 根据向美国证券交易委员会（SEC）提交的新闻稿声明，公司薪酬委员会在合并母公司事先书面同意的前提下，现可指定部分或全部公司限制性股份在合并生效时予以注销，并转换为最终母公司的限制性股票单位。这些单位将代表在归属时获得最终母公司一个普通单位的权利，并适用与合并前限制性股份相同的服务归属时间表，包括加速归属权利及没收条款。 The Baldwin Insurance Group Inc还披露，已就定于2027年1月6日召开的股东虚拟特别会议向SEC提交补充委托书材料。届时，以2026年11月12日为股权登记日的股东将就拟议合并协议进行审议和表决。 Inc因与待完成合并相关的高管薪酬调整而备受关注。公司薪酬委员会已批准提前向高管人员支付2026年度奖金，该奖金原定于2027年第一季度发放。这一决定是2026年9月14日签署的合并协议的组成部分。与此相关，The Baldwin ",
-   "link": "https://cn.investing.com/news/sec-filings/article-93CH-3726471",
-   "source": "cn.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T13:53:50Z",
-   "tickers": [
-    "BWIN"
-   ],
-   "title_tickers": [
-    "BWIN"
-   ],
-   "cats": [
-    "mna",
-    "reg",
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8084bd5c41d90275",
-   "title": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-   "summary": "US equity futures edge higher as investors await PCE data that could shape the Fed’s decision on whether to raise interest rates next month. Oil falls as President Trump says he has no immediate plan to strike Iran following his meeting with new Israeli Prime Minister Gadi Eisenkot. China is reportedly considering new rare earth export curbs in response to US legislation limiting its access to advanced AI chips. Christopher Hodge of Natixis joins “Bloomberg Brief” to look ahead to PCE and the Fed’s rate path in 2027. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-23T13:53:40Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e8cd7b8a9aabc14e",
-   "title": "Baldwin Insurance Group amandemen perjanjian merger terkait saham terbatas",
-   "summary": "# Baldwin Insurance Group amandemen perjanjian merger terkait saham terbatas Baldwin Insurance Group, Inc. () mengumumkan pada Rabu bahwa perusahaan telah menandatangani amandemen atas perjanjian merger yang sebelumnya telah diungkapkan dengan Square Acquisition Parent, Inc. dan entitas terkait. Amandemen yang tertanggal 22 Desember 2026 ini memodifikasi ketentuan mengenai perlakuan atas sejumlah saham terbatas perusahaan yang belum vested pada saat efektifnya merger. Saham BWIN diperdagangkan di sekitar $32,36 — mendekati level tertinggi 52 minggu di $32,70 — dan telah melonjak sekitar 33% dalam enam bulan terakhir, mencerminkan harga pasar atas kesepakatan tersebut. Perusahaan memiliki kapitalisasi pasar sekitar $4,55 miliar dan mencatat pendapatan hampir $1,85 miliar dalam dua belas bul",
-   "link": "https://id.investing.com/news/sec-filings/baldwin-insurance-group-amandemen-perjanjian-merger-terkait-saham-terbatas-93CH-3159291",
-   "source": "id.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T13:53:22Z",
-   "tickers": [
-    "BWIN"
-   ],
-   "title_tickers": [
-    "BWIN"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6d584b64cc0b2f26",
-   "title": "Altria, Japan Tobacco launch last bid for Imperial Brands",
-   "summary": "# Altria, Japan Tobacco launch final bid for Imperial Brands as takeover deadline looms Updated / Wednesday, 23 Dec 2026 13:53 Altria and Japan Tobacco today launched a best and final bid of up to £31.32 billion for Imperial Brands, an eleventh-hour attempt to win over the British tobacco group and its investors ahead of a regulatory deadline. Under UK takeover rules, the companies have until December 24 to make a definitive offer for Imperial Brands or walk away. Altria and Japan Tobacco have gone public with their takeover bid in an effort to win over Imperial shareholders and persuade its board to engage in talks to secure a deal that would reshape the global tobacco industry.",
-   "link": "https://rte.ie/news/business/2026/1223/1603928-altria-japan-tobacco-launch-last-bid-for-imperial-brands",
-   "source": "rte.ie",
-   "tier": null,
-   "published_utc": "2026-12-23T13:52:46Z",
-   "tickers": [
-    "MO"
-   ],
-   "title_tickers": [
-    "MO"
-   ],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T17:01:34.077919Z",
-   "id": "00eb63c93787e347",
-   "title": "Yext Appoints Dan Garcia as Chief Information Security Officer | YEXT Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.080717Z",
-   "id": "29caac8004f5f7f8",
-   "title": "Vivoryon Therapeutics N.V. Extraordinary General Meeting Being Held on February 4, 2027 | VVY Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.080764Z",
-   "id": "fcb55e22d2ee00fc",
-   "title": "Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027 | BAH Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.693398Z",
-   "id": "dcfb69cbb3617578",
-   "title": "Jobley Named a G2 Leader for Fourth Straight Quarter--and a Momentum Leader for the First Time",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.753793Z",
-   "id": "ccec20fef375564b",
-   "title": "Zakay Law Group, APLC Files a Class Action Against the Kern Medical, Alleging Failure to Implement and Maintain Appropriate Security Measures, Causing Unauthorized Access to Sensitive Personal Informa",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.758389Z",
-   "id": "9d0131e3d15030b9",
-   "title": "In HelloNation, Criminal Defense Attorney Mitchell A. Stone Explains How a Florida DUI Can Become a Felony DUI",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.795584Z",
-   "id": "106d46ab948f7f8b",
-   "title": "Indian billionaire Nithin Kamath's Zerodha wins first IPO banking job, for insurer Acko",
-   "source": "Billionaires.Africa",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.803260Z",
-   "id": "1f0f0d17f546773b",
-   "title": "Monthly US PCE inflation slows in November, but price pressures remain elevated",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.898529Z",
-   "id": "878591dd49be0942",
-   "title": "A UN succession crisis reflects our uncertain times. Now what happens?",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.932379Z",
-   "id": "1c64c2e48259dd89",
-   "title": "Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027",
-   "source": "Financial Times",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.978563Z",
-   "id": "429b78ced3e88018",
-   "title": "Taiga Announces Renewal of Senior Credit Facility",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T17:01:34.982764Z",
-   "id": "9dce87679a2dd078",
-   "title": "FT Edit",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T17:01:35.006854Z",
    "id": "e13571848847037a",
@@ -24686,6 +24579,132 @@
    "cats": [],
    "tickers": [
     "ECO"
+   ]
+  },
+  {
+   "utc": "2026-12-23T21:42:31.885369Z",
+   "id": "9262ba5f65f656c2",
+   "title": "Why open-weight models matter",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:32.059289Z",
+   "id": "24a9a7d9717f5bfe",
+   "title": "Effective Fed Funds Rate 4.14% Dec. 22 vs 4.14% Dec. 21",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:32.354923Z",
+   "id": "9534633b49271af2",
+   "title": "美媒：AI 破解加密技术取得新进展，企业安全升级时间窗口急剧收窄",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:32.502786Z",
+   "id": "15fb9fa54eb6b786",
+   "title": "今日美国比特币ETF净流出3,241枚BTC，以太坊ETF净流出17,315枚ETH",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:32.507700Z",
+   "id": "963c8122f10874db",
+   "title": "奈飞 从利润丰厚的周边商品业务中获利——彭博社",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:32.515931Z",
+   "id": "8ef228498917b9fb",
+   "title": "Freedom Broker下调 耐克 目标价至43美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:32.933354Z",
+   "id": "38225943f80e76c0",
+   "title": "Deadline Alert: Alibaba Group Holding Limited Investors Have Until January 19, 2027 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:33.011728Z",
+   "id": "4d47eb819ec538d9",
+   "title": "SharkNinja, Inc. Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into SharkNinja, Inc. (SN)",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:33.247864Z",
+   "id": "0894e0700643f5c4",
+   "title": "Pew Welcomes Short-Term Funding to Fix U.S. National Parks and Public Lands, but Says More Is Needed",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:33.398070Z",
+   "id": "48cbf9f6a44b5c4f",
+   "title": "In HelloNation, Criminal Defense Attorney Mitchell A. Stone Explains How a Florida DUI Can Become a Felony DUI",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:33.486003Z",
+   "id": "62afe19f796a10d1",
+   "title": "Jobley Named a G2 Leader for Fourth Straight Quarter--and a Momentum Leader for the First Time",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-23T21:42:33.968737Z",
+   "id": "734b94e4ac420314",
+   "title": "AI research news this week: OpenAI releases model-generated proof of Birch and…",
+   "source": "digestai.news",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "META",
+    "MIST",
+    "RSSS"
    ]
   }
  ]
