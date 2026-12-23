@@ -119,8 +119,8 @@
   "error": null
  },
  "gn-ft": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "wsj-business": {
   "fails": 0,
@@ -151,6 +151,10 @@
   "error": null
  },
  "gn-fda": {
+  "fails": 0,
+  "error": null
+ },
+ "keenable": {
   "fails": 0,
   "error": null
  }
