@@ -1,16 +1,105 @@
 {
- "updated_utc": "2026-12-24T05:01:38.911197Z",
+ "updated_utc": "2026-12-24T05:07:41.973485Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1665,
-  "new": 15,
-  "candidates": 83,
-  "judged": 7,
-  "pushed": 2
+  "fetched": 1219,
+  "new": 13,
+  "candidates": 89,
+  "judged": 8,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "cbb634c0920a59fc",
+   "title": "天鸽互动(01980.HK)12月24日耗资5.15万港元回购10万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008212439?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T05:05:41Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "522966b2086e5057",
+   "title": "US eyes $45 billion gain from EU ban on Russian LNG: FT",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9907056/US-eyes-45-billion-gain-from-EU-ban-on-Russian-LNG-FT.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-24T05:02:02Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal",
+    "macro"
+   ],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "320f5a176012d0cc",
+   "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+   "summary": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+   "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T05:00:27Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal",
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3989ba0b38a7bbcf",
+   "title": "Novotel owner Accor explores splitting CEO and chair roles",
+   "summary": "French hotel group is under pressure from activist investor Parvus to overhaul its leadership and governance",
+   "link": "https://www.ft.com/content/029555c2-d7b5-4089-91a5-fc80ea736a29?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T05:00:27Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "activist"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "b8a4d086db4826fb",
    "title": "Pope Leo and King Charles Have the Right Idea About Trump and AI",
@@ -25,6 +114,103 @@
    "title_tickers": [],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ef3cf643920a442d",
+   "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+   "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+   "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T05:00:18Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0d669d9781c382c6",
+   "title": "Trump family crypto ventures hard hit in digital assets slump",
+   "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+   "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T05:00:18Z",
+   "tickers": [
+    "CRCW"
+   ],
+   "title_tickers": [
+    "CRCW"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0cb56042227aef53",
+   "title": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+   "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+   "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T05:00:09Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ea6d52b034dcc475",
+   "title": "Inside Moderna’s cancer vaccine factory",
+   "summary": "The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?",
+   "link": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T05:00:09Z",
+   "tickers": [
+    "MRNA"
+   ],
+   "title_tickers": [
+    "MRNA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f97c7ca58437f5c4",
+   "title": "Steel coil to welded pipes: what linking UK and EU carbon markets will mean for British industry",
+   "summary": "UK import tariffs on steel will be lower than the EU’s country-specific charges",
+   "link": "https://www.ft.com/content/a3404d6e-10f3-4eac-8058-de79986a183e?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T05:00:09Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -45,6 +231,66 @@
    ],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2a41c6d173393711",
+   "title": "Abu Dhabis Creative Media Authority und Abu Dhabi Film Commission zeigen unveröffentlichte Aufnahmen von Dreharbeiten und Darstellern in der Liwa-Wüste für Dune: Part Three",
+   "summary": "Mit der Veröffentlichung neuer Einblicke hinter die Kulissen sowie Eindrücke der Darsteller von der Liwa-Wüste festigt Abu Dhabi seine Rolle als Arrakis in allen drei Dune-Filmen von Denis Villeneuve ABU DHABI, VAE, 24. Dezember 2026 /PRNewswire/ -- Bislang unveröffentlichtes Filmmaterial...",
+   "link": "https://www.prnewswire.com/news-releases/abu-dhabis-creative-media-authority-und-abu-dhabi-film-commission-zeigen-unveroffentlichte-aufnahmen-von-dreharbeiten-und-darstellern-in-der-liwa-wuste-fur-dune-part-three-302974216.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-24T05:00:00Z",
+   "tickers": [
+    "CREAF"
+   ],
+   "title_tickers": [
+    "CREAF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1983abff31d5900b",
+   "title": "Creative Media Authority y Abu Dhabi Film Commission presentan material inédito de Dune: Parte tres",
+   "summary": "Creative Media Authority y Abu Dhabi Film Commission presentan material inédito del rodaje en el desierto de Liwa y declaraciones del reparto de Dune: Parte tres Abu Dabi consolida su papel como Arrakis en las tres películas de Dune dirigidas por Denis Villeneuve, con la revelación de...",
+   "link": "https://www.prnewswire.com/news-releases/creative-media-authority-y-abu-dhabi-film-commission-presentan-material-inedito-de-dune-parte-tres-302973663.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-24T05:00:00Z",
+   "tickers": [
+    "CREAF"
+   ],
+   "title_tickers": [
+    "CREAF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "260acee67a0a17a3",
+   "title": "Abu Dhabi's Creative Media Authority & Abu Dhabi Film Commission Showcase Unseen Footage of Liwa Desert Production and Cast for Dune: Part Three",
+   "summary": "Abu Dhabi cements its place as Arrakis across all three of Denis Villeneuve's Dune films, as new behind-the-scenes content and cast impressions of Liwa Desert is unveiled ABU DHABI, UAE, Dec. 24, 2026 /PRNewswire/ -- Never-before-seen content from behind the scenes of Dune: Part Three's...",
+   "link": "https://www.prnewswire.com/news-releases/abu-dhabis-creative-media-authority--abu-dhabi-film-commission-showcase-unseen-footage-of-liwa-desert-production-and-cast-for-dune-part-three-302974242.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-24T05:00:00Z",
+   "tickers": [
+    "CREAF"
+   ],
+   "title_tickers": [
+    "CREAF"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -224,6 +470,27 @@
    "updated_article": false
   },
   {
+   "id": "0387acd5013fc603",
+   "title": "Horizon Industrial Parks to Acquire Hiranandani Group’s Remaining JV Stake",
+   "summary": "# Horizon Industrial Parks to Acquire Hiranandani Group’s Remaining JV Stake Horizon Industrial Parks (NSE: HORIZONIND, BSE: 544880), India’s only scaled, listed pure-play industrial and logistics platform, today announced that it has entered into an agreement to acquire the Hiranandani Group’s balance 20% stake in the industrial & logistics joint venture for an all-in price of ~Rs 353 crores. Post acquisition, Horizon will own 100% of this portfolio. The transaction closing is subject to shareholder approval.",
+   "link": "https://rprealtyplus.com/news-views/horizon-industrial-parks-to-acquire-hiranandani-groups-remaining-jv-stake-128322.html",
+   "source": "rprealtyplus.com",
+   "tier": null,
+   "published_utc": "2026-12-24T04:36:35Z",
+   "tickers": [
+    "JYNT"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4b496c7e889f32ed",
    "title": "Can JSW Become India's Next Car Giant?",
    "summary": "JSW’s new SUV offers a glimpse of how Indian companies can tap advanced Chinese car technology. But its high price and heavy reliance on sourcing parts from China could complicate the steelmaker’s automotive ambitions. Bloomberg's Alisha Sachdev reports. (Source: Bloomberg)",
@@ -293,28 +560,6 @@
     "macro"
    ],
    "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "AMD 携京东推AI超算主机，192GB统一内存加码端侧智能体",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224123229977168b2&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-24T04:29:13Z",
-   "tickers": [
-    "AMD",
-    "JD"
-   ],
-   "title_tickers": [
-    "AMD",
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1121,6 +1366,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "投产一拖再拖，通用汽车加拿大电池重镇为何等不来\"收获期\"？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224123828b62b66b6&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T03:37:21Z",
+   "tickers": [
+    "GM"
+   ],
+   "title_tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "550b4ab1dafb57d9",
    "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
    "summary": "### [AI Content Platform Lumina To Go Public In $500M SPAC Deal](https://law360.com/mergersacquisitions/articles/2570324/ai-content-platform-lumina-to-go-public-in-500m-spac-deal) Artificial intelligence platform Lumina AI Group Inc., led by Torres & Zheng at Law PC, has unveiled plans to go public by merging with Womble Bond Dickinson US LLP-advised special-purpose acquisition company Future Money Acquisition Corp. in a deal that provides for a company net value of $500 million. ### [Don't Miss It: Fenwick, Latham Steer Latest Hot Deals](https://law360.com/mergersacquisitions/articles/2570954/don-t-miss-it-fenwick-latham-steer-latest-hot-deals) A lot can happen in the world of mergers and acquisitions and equity fundraising over the course of a couple of weeks, and it's difficult to keep ",
@@ -1163,17 +1428,19 @@
   {
    "id": "239f4383e315ab90",
    "title": "Organigram Shareholders Approve $561M Aurora Acquisition - Memesita",
-   "summary": "# Organigram Shareholders Approve $561M Aurora Acquisition December 24, 2026 Organigram shareholders approved Aurora's acquisition in a deal valuing Aurora at approximately C$561 million on a fully diluted equity value basis. “With 94% of the [votes cast in favour, Aurora](https://stratcann.com/news/organigram-and-aurora-shareholder-votes-clear-path-for-acquisition/) shareholders have sent a clear message and endorsement of our Board’s recommendation,” said Miguel Martin, Executive Chairman and CEO of Aurora, Stratcann reported. “Today’s vote is a strong endorsement from our shareholders of our vision to build a global leader in nationally legal [cannabis markets](https://finance.yahoo.com/news/organigram-announces-shareholder-approval-acquisition-213000696.html),” said James Yamanaka, CEO",
+   "summary": "# Organigram Shareholders Approve $561M Aurora Acquisition December 24, 2026 Organigram shareholders approved Aurora's acquisition in a deal valuing Aurora at approximately C$561 million on a fully diluted equity value basis. Organigram’s vote passed by 95.48 percent, representing 57,452,098 votes in favour out of 60,172,794 cast, Yahoo Finance reported. “With 94% of the [votes cast in favour, Aurora](https://stratcann.com/news/organigram-and-aurora-shareholder-votes-clear-path-for-acquisition/) shareholders have sent a clear message and endorsement of our Board’s recommendation,” said Miguel Martin, Executive Chairman and CEO of Aurora, Stratcann reported. Organigram’s offer to buy Aurora followed a Curaleaf hostile bid rejected earlier this year, Thestar reported. Court approval remains ",
    "link": "https://memesita.com/organigram-shareholders-approve-561m-aurora-acquisition",
    "source": "memesita.com",
    "tier": null,
    "published_utc": "2026-12-24T03:36:21Z",
-   "tickers": [],
+   "tickers": [
+    "CURLF"
+   ],
    "title_tickers": [],
    "cats": [
     "mna"
    ],
-   "score": 4,
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -4164,7 +4431,7 @@
   {
    "id": "1628e51bb1042f2d",
    "title": "China Threatens to Retaliate Against US Over New Tech Curbs",
-   "summary": "China threatened to retaliate against the US over legislation tightening export controls on advanced chips and manufacturing equipment, raising the prospect of a renewed trade tensions despite the Trump administration’s assurances that Washington and Beijing are extending their trade truce.",
+   "summary": "China threatened to retaliate against the US over legislation tightening export controls on advanced chips and manufacturing equipment, raising the prospect of renewed economic tensions even as both sides confirm an extension of their trade truce.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs",
    "source": "BBG",
    "tier": 1,
@@ -5049,7 +5316,7 @@
   },
   {
    "id": "9b4b6e4c0d2e3c07",
-   "title": "减重药下一战打到2027：礼来(LLY.US)、辉瑞(PFE.US)、 安进 ( AMGN .US)排队引爆GLP-1下一波催化",
+   "title": "减重药下一战打到2027： 礼来 ( LLY .US)、辉瑞(PFE.US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
    "summary": "",
    "link": "https://news.futunn.com/post/1008190350?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6684,7 +6951,7 @@
   {
    "id": "30edd052dc6fb88e",
    "title": "Latest Oil Market News and Analysis for Dec. 24",
-   "summary": "Oil steadied — following a slump of more than 3% on Wednesday — as traders assessed threats to shipping in the Middle East and a US claim that crude shipments through the Strait of Hormuz remained robust.",
+   "summary": "Oil dropped for a second day, as the US refrained from fresh attacks against Iran and said crude shipments through the Strait of Hormuz remained robust even with a pickup in strikes against shipping.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
    "source": "BBG",
    "tier": 1,
@@ -16066,391 +16333,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "3b92e72c475d6e14",
-   "title": "Altria/JT Make ‘Best and Final’ Offer in Imperial Bid",
-   "summary": "# Altria/JT Make ‘Best and Final’ Offer in Imperial Bid [![](https://tobaccoreporter.com/wp-content/uploads/2026/12/2027-E-Vapor-Symposium-Banner-970x90-1.jpg)](https://www.khlaw.com/events/2027-e-vapor-nicotine-and-tobacco-law-symposium) In a press release Dec. 23, Altria Group said it and Japan Tobacco have submitted a “best-and-final proposal” to acquire Imperial Brands for £40 in cash per share, valuing it at approximately £30.2 billion. The proposal represents a 47.5% premium to Imperial Brands’ three-month volume-weighted average share price through Nov. 25, and a 32% premium to its closing share price on that date. The offer increases the consortium’s previous cash proposal by £3.60 per share. In addition to the cash consideration, shareholders could receive certain declared dividen",
-   "link": "https://tobaccoreporter.com/2026/12/23/altria-jt-make-best-and-final-offer-in-imperial-bid",
-   "source": "tobaccoreporter.com",
-   "tier": null,
-   "published_utc": "2026-12-23T19:23:30Z",
-   "tickers": [
-    "BANR",
-    "MO"
-   ],
-   "title_tickers": [
-    "MO"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ca285cd03c652514",
-   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM0g1Q1dZQ0ZWbW9iQV82bXZrMXBpWURtYUhRU2IxSEg3TkwySUNXb1pPTHo0d3Vad09GUXhEdEtkZWhTWjBsR3BHeHRYS1hhM204VnJhSUZSMWpTVGZnLWg4dkNNUFhMZnRxc2d0WGZETllzSV9wZUI5ejhETUJGZHlOQXl6VWNJMWRJaWN6b3Q3anhuMWFCYThuNlk3ZndHblFhTFlaNzRfWnBFVTlz?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:19:23Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a157dbce2159e9a4",
-   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-   "summary": "Ukrainian President Volodymyr Zelensky told Axios in an interview Wednesday that he warned President Trump that Russia was planning a massive attack against Ukraine ahead of a Christmas ceasefire and urged him to intervene. Hours after their Tuesday phone call, Russia launched what Zelensky described as one of its heaviest bombardments of the war. Why it matters: Trump has viewed a nine-day holiday ceasefire and large-scale prisoner exchange between Russia and Ukraine that he helped broker as significant diplomatic achievements that could spur momentum toward a breakthrough to end the war. Zelensky said that in talks with the Trump administration, Ukraine has proposed extending the ceasefire beyond Jan. 8 into a longer-term cessation of hostilities. But the Russian escalation ahead of the ",
-   "link": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:19:02Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1a6faeba20d1559e",
-   "title": "RH ANNOUNCES THE OPENING OF RH MOUNTAIN HOUSE ASPEN | RH Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/RH/rh-announces-the-opening-of-rh-mountain-house-6zebcj3nf4rh.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:15:00Z",
-   "tickers": [
-    "EQF"
-   ],
-   "title_tickers": [
-    "EQF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4fd4f23ce15d4e0d",
-   "title": "Telsey Advisory's Dana Telsey on why she likes Ross Stores",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmZqS1JJc2V1M0lya0MyeU1GelRGa21wbDNHMjN3dWx6UEx1X2YxVDhzVHg1eC12VUkxNWs4RjU2YUowUVJGaTBPMVFEQ3R6T3BzZmxUd2gtNUJCdjBvS3VkQzQ4T1VzQk5oTjBISWVndzVwWi1oeHpBYzEtM0dOdU5DeUNnZTRGcFo2Sk9qeEZTeEdfeWVSazEyWi1aV0lUckE?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:14:05Z",
-   "tickers": [
-    "ROST"
-   ],
-   "title_tickers": [
-    "ROST"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "49ed5087f12749be",
-   "title": "此前报道，美国网络安全和基础设施安全局（CISA）将Service Now AI平台漏洞列入已知被利用漏洞目录；设定12月25日为修复截止日期",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008175492?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T19:13:10Z",
-   "tickers": [
-    "SCI"
-   ],
-   "title_tickers": [
-    "SCI"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bfd7d6e251539fc9",
-   "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T19:10:12Z",
-   "tickers": [
-    "CRCW"
-   ],
-   "title_tickers": [
-    "CRCW"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "91ac63f527b573fc",
-   "title": "Bunker Hill Silver Closes C$14.7 Million Offering With 48-Month Warrants",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORzBSODIzUHZoTUlCZkt2NGxub2M2SHllXzhvLTdQWkNiRTlxcHA4aktuTGhsVDBqeXZIZWV5YlFBYkVGeFExNE1rWi1DRVdCU1J5d0Q1RFZJZUpGNVBrTUJnbmRfYTI1TExmbEhodGtmWEUyX2FyLWdxeXVfWWtabU1JY3QtMXVTdUZaU3Jwa0dCTHJFV1h5cXlmNGZuZm5KYVFNaXZGU2Y2a3drN3Z3TGhGbU8tM2VLUmNVR0EyRXN5NWx4d3E0MTJyUHUyOTA?oc=5",
-   "source": "TradingView",
-   "tier": null,
-   "published_utc": "2026-12-23T19:09:58Z",
-   "tickers": [
-    "BHLL"
-   ],
-   "title_tickers": [
-    "BHLL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bd473832d88589da",
-   "title": "OpenAI, Anthropic, Moonshot AI and Tencent ship new models across reasoning and cost tiers",
-   "summary": "# OpenAI, Anthropic, Moonshot AI and Tencent ship new models across reasoning and cost tiers American labs target enterprise reasoning and security research, while Chinese developers cut inference prices and optimize for domestic chips. Anthropic released [Claude Opus 5.6](https://vectorwire.ai/models/opus5-6) and [Claude Sonnet 5.6](https://vectorwire.ai/models/sonnet-5-6) with updated capabilities in coding, analysis, visual understanding and professional workflows. Claude Opus 5.6 targets tasks including auditing large codebases, building simulations and analyzing extensive documents, and Anthropic said the model more than doubled its predecessor's business workflows score. Claude Sonnet 5.6 serves high-volume and everyday tasks and is now the default model for free Claude users, with p",
-   "link": "https://vectorwire.ai/article/openai-anthropic-moonshot-ai-and-tencent-ship-new-models-across-reasoning-and-co-3f08cc",
-   "source": "vectorwire.ai",
-   "tier": null,
-   "published_utc": "2026-12-23T19:07:14Z",
-   "tickers": [
-    "ANT",
-    "RSSS",
-    "TGT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d65c088cff338f80",
-   "title": "Gold Futures Edge Up After PCE-Induced Dip",
-   "summary": "Gold futures shook off weakness that followed an above-estimate U.S. PCE inflation reading and settled higher despite a pickup in the U.S. dollar and yields.",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-higher-as-key-u-s-data-loom-bcade0ae?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-23T19:06:00Z",
-   "tickers": [
-    "RDI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "96fd0bab309f9710",
-   "title": "Cornell, Georgetown, Notre Dame to settle financial aid antitrust claims for $113 million",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTjFlUVRhNWFEUE9tM0lrek9rVlQ0cGk5RTNhd2dwRGhBNUZOSmJOVUNMRWtzbTBsSkRHa01zN0VpMGNzYUFhOHJFVW8ya0JVdWdDN1dlM21VTTNFcV9wSVJwd1pVdzFzTmJTSjJkZzRZa25OX2VCRGs2TG5nblFENzZaSTNLZ2tWdkRfWVVrSWVRYTJIY0F0eEMwbG9xS2RtYkpTSUFtdUIzd2IyUU42VEVGR2dOWnJLVlFacm16V0dnd1VpS18taFhuTHg?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T19:05:27Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c66df3c8a075ee64",
-   "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "link": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:04:58Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e7d63f8434d9ff58",
-   "title": "市场传闻：DAZN探索多种选项，包括与华特迪士尼合作",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008175156?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T19:04:52Z",
-   "tickers": [
-    "DIS"
-   ],
-   "title_tickers": [
-    "DIS"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T21:42:33.011728Z",
-   "id": "4d47eb819ec538d9",
-   "title": "SharkNinja, Inc. Investigation Notice: Levi & Korsinsky Notifies Investors of Pending Investigation Into SharkNinja, Inc. (SN)",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:42:33.247864Z",
-   "id": "0894e0700643f5c4",
-   "title": "Pew Welcomes Short-Term Funding to Fix U.S. National Parks and Public Lands, but Says More Is Needed",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:42:33.398070Z",
-   "id": "48cbf9f6a44b5c4f",
-   "title": "In HelloNation, Criminal Defense Attorney Mitchell A. Stone Explains How a Florida DUI Can Become a Felony DUI",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:42:33.486003Z",
-   "id": "62afe19f796a10d1",
-   "title": "Jobley Named a G2 Leader for Fourth Straight Quarter--and a Momentum Leader for the First Time",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:42:33.968737Z",
-   "id": "734b94e4ac420314",
-   "title": "AI research news this week: OpenAI releases model-generated proof of Birch and…",
-   "source": "digestai.news",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "META",
-    "MIST",
-    "RSSS"
-   ]
-  },
-  {
-   "utc": "2026-12-23T21:51:28.680448Z",
-   "id": "2ed2263a13a9bc66",
-   "title": "Deadline Alert: Montauk Renewables, Inc. Investors Have Until January 25, 2027 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:51:29.491928Z",
-   "id": "655ab4169cacb44b",
-   "title": "Early Warning News Release for Land Grand International Holding Limited | SGQRF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:51:29.663987Z",
-   "id": "00eb63c93787e347",
-   "title": "Yext Appoints Dan Garcia as Chief Information Security Officer | YEXT Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:51:29.666410Z",
-   "id": "29caac8004f5f7f8",
-   "title": "Vivoryon Therapeutics N.V. Extraordinary General Meeting Being Held on February 4, 2027 | VVY Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:51:29.666438Z",
-   "id": "fcb55e22d2ee00fc",
-   "title": "Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027 | BAH Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:51:29.782723Z",
-   "id": "506c711b7b283f31",
-   "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:51:29.835046Z",
-   "id": "28e39c9aa9d133b0",
-   "title": "Hardware Technology & Innovation Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T21:51:29.849317Z",
    "id": "5596eb047c150850",
@@ -24564,6 +24449,132 @@
    "cats": [],
    "tickers": [
     "GPCR"
+   ]
+  },
+  {
+   "utc": "2026-12-24T05:07:42.009140Z",
+   "id": "480771a3e50cb59d",
+   "title": "The SpaceX moonshot | FT Film",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:42.010557Z",
+   "id": "91061d401070b46f",
+   "title": "UK imports of prefabricated Chinese steel surge to £950mn",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:42.012616Z",
+   "id": "7856f0117da45f16",
+   "title": "Pimco weighs $300mn football transfer rights deal with Apollo",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:42.019468Z",
+   "id": "8fe9027033ca087d",
+   "title": "National Lottery under pressure to meet giving pledges as ticket sales fall",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:42.032593Z",
+   "id": "74771ab299ce10aa",
+   "title": "Year in a word: Lower-value human capital",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:42.034195Z",
+   "id": "6f81e8af88496502",
+   "title": "Bolt considers spinning out autonomous vehicle division",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:42.044484Z",
+   "id": "ffea0ba47cd51fa9",
+   "title": "Britain’s grid operator pays the price for unrealistic green targets",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:42.047766Z",
+   "id": "f91f594774760e19",
+   "title": "The SpaceX moonshot | FT Film",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:43.280001Z",
+   "id": "db7729d5e0c2d3ee",
+   "title": "L'Autorité des médias créatifs d'Abou Dhabi et la Commission du film d'Abou Dhabi présentent des images inédites de la production et du casting dans le désert de Liwa pour Dune, troisième partie",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T05:07:43.941574Z",
+   "id": "2a41c6d173393711",
+   "title": "Abu Dhabis Creative Media Authority und Abu Dhabi Film Commission zeigen unveröffentlichte Aufnahmen von Dreharbeiten und Darstellern in der Liwa-Wüste für Dune: Part Three",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CREAF"
+   ]
+  },
+  {
+   "utc": "2026-12-24T05:07:43.942985Z",
+   "id": "1983abff31d5900b",
+   "title": "Creative Media Authority y Abu Dhabi Film Commission presentan material inédito de Dune: Parte tres",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CREAF"
+   ]
+  },
+  {
+   "utc": "2026-12-24T05:07:43.944535Z",
+   "id": "260acee67a0a17a3",
+   "title": "Abu Dhabi's Creative Media Authority & Abu Dhabi Film Commission Showcase Unseen Footage of Liwa Desert Production and Cast for Dune: Part Three",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CREAF"
    ]
   }
  ]
