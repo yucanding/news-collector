@@ -62,6 +62,7 @@ HEALTHCHECK_URL = os.environ.get("HEALTHCHECK_URL", "").strip()
 PUSH_WINDOW_MINUTES = int(os.environ.get("PUSH_WINDOW_MINUTES") or 120)  # 2 小时硬线
 FUTURE_TOLERANCE_MIN = 5
 WINDOW_HOURS = 12
+JUDGED_KEEP_HOURS = 36  # 判定历史保留36h供事件级首发校验（$CMRC隔夜转述教训）
 INBOX_MAX = 800             # 需覆盖 12 小时窗口，回锅旧闻检查靠它
 SEEN_KEEP_DAYS = 14
 PUSHED_KEEP_HOURS = 72
@@ -160,6 +161,8 @@ TIER_DOMAINS = {
         "financialjuice.com", "marketwatch.com", "msn.com", "bbrw.com"],
     9: ["fool.com", "zacks.com", "marketbeat.com", "simplywall.st",
         "investorplace.com", "247wallst.com", "insidermonkey.com",
+        "wallstreetobserver.com", "decodenewsai.us", "narrowit.com",
+        "khelja.in", "gsmglobalnews.com",
         "seekingalpha.com", "gurufocus.com", "tipranks.com"],
 }
 TIER_NAMES = {
@@ -1027,6 +1030,11 @@ importance 不得超过 3、direction 不得默认利好（除非对目标方股
 大幅溢价且目标本身是上市公司，此时按目标方判断）。顶级媒体独家谈判爆料可推；非独家转述的并购传闻，
 交易金额在约 50 亿美元以上且目标明确的，也可推（写明“传闻、未证实”）；
 金额小或来源为社交媒体的传闻不推。早期阶段写明“早期、可能不成”。
+现金收购上市公司目标（私有化、明确每股现金价、溢价约 20% 以上）：
+目标方股价必然向收购价靠拢，importance 至少 4，不得因目标市值小
+或对大盘无影响压到 3（2026-12-24 $CMRC 教训）。但转述此前已宣布
+的交易（昨晚/盘后已宣布、今早写盘前涨幅）不是首发，importance
+上限 3。
 - 做空报告：写明做空方自述持仓，指控用“指控/称”，不得当事实。
 - 郭明錤/Jukan 等供应链爆料：写明“据其调查/据报道，尚未官宣”。
 - 临床试验数据（topline/一二三期读数/FDA 批准拒绝）event_type 必须填
@@ -1459,6 +1467,11 @@ def gate(dec, item, pushed, judged=None):
         return "other 类型重要度超过 3（临床/capex 须强制归类）"
     # 事件级首发硬校验：同事件 2 小时前已被判定过（无论推没推），
     # 本条不是首发，非实质进展不推（黑名单晚推约 6 小时教训）。
+    # 2026-12-24 $CMRC 教训：昨晚 GNW 原稿判 imp3 未推，今早小站转述
+    # 判 imp5 推出。旧校验只拦 imp<4 且标题相似度要 0.6，两条全漏。
+    # 新规：同 event_key（或同代码+同类型+标题相似>=0.35）且本条信源
+    # 不优于原判定信源时一律拦，不看 importance；信源明显更好
+    # （如原小站 imp3、后顶级媒体 imp4）仍放行（商务部反制教训）。
     if judged and dec.get("is_update") is not True:
         for j in judged.values():
             if not isinstance(j, dict) or not j.get("title"):
@@ -1467,14 +1480,20 @@ def gate(dec, item, pushed, judged=None):
                 judged_at = datetime.fromisoformat(str(j.get("utc", "")).replace("Z", "+00:00"))
             except Exception:
                 continue
-            if (now_utc() - judged_at).total_seconds() < 2 * 3600:
+            age_s = (now_utc() - judged_at).total_seconds()
+            if age_s < 2 * 3600 or age_s > JUDGED_KEEP_HOURS * 3600:
                 continue
+            if tier_rank(item) < j.get("rank", 9):
+                continue  # 本条信源更好，允许重新判定推送
             shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
-            # 2026-12-23 用户批准：原条目未推送且本条 imp>=4 时放行
-            # （商务部反制 imp4 被首发校验拦、原 imp3 未推教训）；
-            # 相似度门槛提高到 0.6 防不同药物/事件误杀（$AZN 教训）。
-            if shared and similarity(item["title"], j["title"]) >= 0.6 and importance < 4:
-                return "事件级首发校验未过（同事件 2 小时前已判定）"
+            if not shared:
+                continue
+            same_key = j.get("event_key") and j["event_key"] == str(dec.get("event_key", "")).lower()
+            same_event = same_key or (
+                j.get("event_type") == dec.get("event_type")
+                and similarity(item["title"], j["title"]) >= 0.35)
+            if same_event:
+                return "事件级首发校验未过（同事件此前已判定，本条为转述）"
     # imp5 并购/私有化与 FDA/临床豁免市值门槛（2026-12-19 用户批准，
     # $BMBL 私有化、$BYND CEO 被免被拦教训；高管变动不豁免防小票噪音）
     _imp5_exempt = importance >= 5 and dec.get("event_type") in ("mna", "regulatory", "clinical")
@@ -1486,6 +1505,14 @@ def gate(dec, item, pushed, judged=None):
             and re.search(r"complete response letter|\bCRL\b|完整回复函|临床暂停|clinical hold",
                           item["title"] + " " + str(dec.get("event") or ""), re.I)))
     _imp5_exempt = _imp5_exempt or _clinical_exempt
+    # 2026-12-24 用户批准：现金收购上市公司目标（私有化/明确每股现金价/
+    # 溢价）imp4 豁免市值门槛，不因目标市值小压分（$CMRC GNW 原稿
+    # 17:21 抓到却判 imp3、隔夜小站转述 imp5 才推教训）。
+    if importance >= 4 and dec.get("event_type") == "mna" and re.search(
+            r"take[- ]private|go private|per share in cash|all-cash|premium|"
+            r"私有化|每股.{0,12}现金|溢价",
+            item["title"] + " " + item.get("summary", "") + " " + str(dec.get("event") or ""), re.I):
+        _imp5_exempt = True
     if dec.get("large_cap") is not True and dec.get("gov_exception") is not True and not _imp5_exempt:
         return "市值门槛"
     if not str(dec.get("event") or "").strip():
@@ -1761,7 +1788,7 @@ def process(candidates, older, now, deadline, status):
     state = load_json("pushed.json", {}, strict=True)
     pushed = prune(state.get("pushed", {}), PUSHED_KEEP_HOURS, now)
     pending = prune(state.get("pending", {}), PUSH_WINDOW_MINUTES / 60, now)
-    judged = prune(load_json("judged.json", {}).get("judged", {}), WINDOW_HOURS, now)
+    judged = prune(load_json("judged.json", {}).get("judged", {}), JUDGED_KEEP_HOURS, now)
     log, n_pushed = [], 0
 
     def persist():
@@ -1885,7 +1912,9 @@ def process(candidates, older, now, deadline, status):
                     "matched_tickers": it.get("tickers")})
         for member in it["members"]:
             judged[member] = {"utc": iso(now), "rank": tier_rank(it),
-                              "title": it["title"], "tickers": clean_tickers(dec, it)}
+                              "title": it["title"], "tickers": clean_tickers(dec, it),
+                              "event_type": dec.get("event_type"),
+                              "event_key": str(dec.get("event_key", "")).lower()}
         if refusal:
             print(f"[不推] {it['title'][:60]} <- {refusal}")
             continue
