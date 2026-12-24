@@ -1,31 +1,71 @@
 {
- "updated_utc": "2026-12-24T11:01:33.559816Z",
+ "updated_utc": "2026-12-24T11:06:25.554876Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-atm": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-reuters": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1187,
-  "new": 15,
-  "candidates": 111,
-  "judged": 2,
+  "fetched": 1724,
+  "new": 12,
+  "candidates": 119,
+  "judged": 7,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b5248c6c5dc89248",
+   "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge",
+   "summary": "Plus, Imperial Brands says it’s ready to agree to takeover",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-24T11:04:03Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a9bfce91637d388a",
+   "title": "Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue",
+   "summary": "The Sports media company said it expects to deliver revenue of $6.3 billion for 2026 and to be profitable on its preferred earnings metric.",
+   "link": "https://www.wsj.com/business/earnings/sports-streamer-dazn-expects-6-3-billion-in-2026-revenue-b1ffc59e?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-24T11:02:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d25980b708a695c3",
+   "title": "NLS Homes Marks 10 Years as A Cash Home Buyer in Las Vegas",
+   "summary": "Local cash home buyer now operates as NLS Homes | Cash Home Buyers and has added free guides for Southern Nevada homeowners",
+   "link": "https://www.globenewswire.com/news-release/2026/12/24/3427231/0/en/nls-homes-marks-10-years-as-a-cash-home-buyer-in-las-vegas.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-24T11:02:00Z",
+   "tickers": [
+    "SO"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "f77f67475d27d4e8",
    "title": "Netflix enfrenta una crisis: despidos, caída en bolsa y menos éxitos",
@@ -48,6 +88,65 @@
    "updated_article": false
   },
   {
+   "id": "6c506ddb20e7fd6b",
+   "title": "Could Kevin Durant sue Nike? How lifetime contracts work, why the shoe company might want out",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlg1RmVxQXl6Sjk3ektQWTdNaHNfT2hVRF9XUmJ0ZENaR2tFb0JnYklyYzg4SFV5d0hjZ2luZmdVUG1XRmRHcEN5LXRrMGxmRURlZ0pKMVZlRHZMcENCOHc2SUFQa1RTOGItMjB6ZGNDQ3hLeDEyVlUxcFFqSldGdFV3akwyYmhnMHQ5aVRTMFNjSW1jTzFHV0NQRXRxUTBPMWcwWQ?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-24T11:00:14Z",
+   "tickers": [
+    "NKE"
+   ],
+   "title_tickers": [
+    "NKE"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "91d761d36964b092",
+   "title": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
+   "summary": "The US sanctioned a privately owned Cuban company for the first time, sowing fears among members of the island’s nascent entrepreneurial class that they’re being dragged into Washington’s maximum-pressure campaign.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/trump-ramps-up-pressure-on-cuba-with-first-sanctions-on-private-business",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-24T11:00:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3ea77678c77d3b2c",
+   "title": "Buying a castle — the ultimate ‘Irish dream’",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVnBqRzlkaUc3Z3J0ZUhsdDdwalpqeG0wTHF2cGVmX2pJdS1YSUpNNnhFc0JoQ3kxWTIwcGItdHU0c0dlbXdYWTF6UnFzMzBlUWJnTmltZDYxZm8tNWNLSk9QbGZqRGxLaDJRUzR5NldUVThJWlQ4bmJhWl9BRjN2ejB5WUQ?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-24T10:59:47Z",
+   "tickers": [
+    "CSTL"
+   ],
+   "title_tickers": [
+    "CSTL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c75bb3b2e9cce5d0",
    "title": "Altria Update Regarding Best and Final* Proposal for Imperial Brands plc | MO Stock News",
    "summary": "",
@@ -64,6 +163,46 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0baf5892a5b16023",
+   "title": "Altria Update Regarding Best and Final* Proposal for Imperial Brands plc",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeXVsNTl6OG1KRkhlcDVLOWE1UWhWSXNCTW9YR2d3LWU2OGpfRktFc2JGN3piWEhnaEhsbUphdTFIZUVqU05iN0t6WDhYelBsSmNycUlWLVduSDZXOURWM2piRlhhd2FkZDNRRlNWal9XTTZneTdONXcxWG54TUd5VFJLVnMxR1I3ZlFHMEtMZExnNmJwZEQyXzY4R0kwLWlOaU5GRDdtd0s0MzFsY3JVTWI2V3FleVQwa3lhSGtMZEFVNkVFZ0Nr?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-24T10:57:00Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e9be50fb9c0c6c5e",
+   "title": "Altria Update Regarding Best and Final* Proposal for Imperial Brands plc – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDhON0R0bXBpR0ZTdHZOR2IwNUk5dkt6MXlmZE05bC1lWTBxbFg5MHB4VkR0aDA1cGVRVW5GenJJb1o5YVl2ZzhuQ3p0NjVMZHBqNF8zV3dBcEliRzNBNXMwYmhLaWRrSlFOUXYxNXR0WjNQMXktaVQxS2treFl3QmhKUXQ1b2lST3VfOHdPd0l6aGVxVTc0Qjh0Yk5lU1RtN1NQbWF3?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-24T10:57:00Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -326,6 +465,24 @@
    "updated_article": false
   },
   {
+   "id": "817ec1a3e438d551",
+   "title": "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir",
+   "summary": "Sam Altman est loin d’être le seul à s’inquiéter de la rapidité avec laquelle progressent les intelligences artificielles. Le 18 décembre, [Neel Nanda annonçait sa démission de Google DeepMind](https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html), où il dirigeait depuis trois ans l’équipe chargée de décrypter le fonctionnement des IA du géant américain. De son côté, en quittant Google DeepMind, Neel Nanda a choisi de rejoindre METR, une organisation indépendante spécialisée dans l’évaluation des risques liés à l’intelligence artificielle. Or, à la veille de la prise de parole de Sam Altman, celle-ci publiait justement [les conclusions de deux enquêtes menées pend",
+   "link": "https://numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html",
+   "source": "numerama.com",
+   "tier": null,
+   "published_utc": "2026-12-24T10:33:03Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4e68b974dfc5dc67",
    "title": "Watch the Biggest Interviews at the DealBook Summit",
    "summary": "",
@@ -362,6 +519,26 @@
    "cats": [
     "mna",
     "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "83c3502faa4eab61",
+   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "summary": "Emerging-market stocks and currencies advanced as the US and China agreed to extend their trade truce by six months, easing concerns over global trade and lifting investor appetite for riskier assets.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-24T10:31:09Z",
+   "tickers": [
+    "EMRH"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "macro"
    ],
    "score": 6,
    "link_is_redirect": false,
@@ -695,6 +872,25 @@
    "updated_article": false
   },
   {
+   "id": "7b2735efa664c458",
+   "title": "Have You Found These Features in Your Phone’s Web Browser?",
+   "summary": "Google Chrome and Apple’s Safari have gained new skills in recent updates, but you need to know where to look for them.",
+   "link": "https://www.nytimes.com/2026/12/24/technology/personaltech/chrome-safari-browser-new-features.html",
+   "source": "New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-24T10:02:22Z",
+   "tickers": [
+    "AAPL",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "871a97997fbc9ace",
    "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
    "summary": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
@@ -921,6 +1117,26 @@
     "macro"
    ],
    "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e511458b1dc139d7",
+   "title": "Moon River Moly Ltd (MRIVF.PK) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5RVThkMlBKSDUwT19NcUZCQ3gtUklTdVpKbTZkTUExaE1ESFBNRGxRQzB0YVZMaW5QaHoteEt0SmlrUTNuNnhOdXR5Mm5UcTZfQUEwamNWQ2phNjBqV2hjNQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-24T09:54:11Z",
+   "tickers": [
+    "RVRF"
+   ],
+   "title_tickers": [
+    "RVRF"
+   ],
+   "cats": [],
+   "score": 3,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -1378,6 +1594,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4ec6405330af4a4c",
+   "title": "Sprott Copper Miners ETF (COPP.OQ) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBreHNUaDJxQ2hHUnYzTnYyMUZITElCQTMtU0RzTnNuVndnRlEyeE5uTDlRQlQ5d1dySEd5amtKQlpSTlRXMHRVRFRSOUdtd3RPMUFxT0dDbk85T2tlQ3FNamhCX3hmcFZYajhSTw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-24T09:24:53Z",
+   "tickers": [
+    "SII"
+   ],
+   "title_tickers": [
+    "SII"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -6396,7 +6632,7 @@
   },
   {
    "id": "8fbd9270fca9e7cf",
-   "title": "AI交易重燃，“最懂公司的人”却密集减持美光、 博通 等科技股! 这轮AI反弹只是下跌中继?",
+   "title": "AI交易重燃，“最懂公司的人”却密集减持美光、博通等科技股! 这轮AI反弹只是下跌中继?",
    "summary": "",
    "link": "https://news.futunn.com/post/1008219118?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8114,6 +8350,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "投产一拖再拖，通用汽车加拿大电池重镇为何等不来“收获期”？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224132942950c8184&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T05:15:28Z",
+   "tickers": [
+    "GM"
+   ],
+   "title_tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "172256bbdf54812b",
    "title": "博杰股份(002975.SZ)：公司产品长期应用于包括苹果、 META 、微软等全球著名高科技公司",
    "summary": "",
@@ -9450,28 +9706,6 @@
     "macro"
    ],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "AMD 携京东推AI超算主机，192GB统一内存加码端侧智能体",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224123229977168b2&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-24T04:29:13Z",
-   "tickers": [
-    "AMD",
-    "JD"
-   ],
-   "title_tickers": [
-    "AMD",
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -14412,7 +14646,7 @@
   },
   {
    "id": "9b4b6e4c0d2e3c07",
-   "title": "减重药下一战打到2027：礼来(LLY.US)、辉瑞(PFE.US)、 安进 ( AMGN .US)排队引爆GLP-1下一波催化",
+   "title": "减重药下一战打到2027： 礼来 ( LLY .US)、辉瑞(PFE.US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
    "summary": "",
    "link": "https://news.futunn.com/post/1008190350?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15945,502 +16179,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "133b1466ab2c59cc",
-   "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhIQ2ZxYnBHWEVHRHU5RmRsNmZHOVk2WEtsQTVKUVR6ZDhDOWw1UzM5VTVlU1QwT2k5VHp6YWRUSkRiaVpUUjhneDhFMkFERHQtZWgxZEdLdlQxR0JpY2lQWlJNc0dJazU0QmJJaEpBNllQVzFRaGZ1S2RTRFRmbUVNdGhqWjBMNS1LR0s2VDFFU1FGSHBnTnFFb2Z0UHRRZWVfdk44OXAzTkN6cGE2aXBn?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:27:02Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c5bde7756041a76f",
-   "title": "Cable One Delisted From NYSE Due to Low Share Price",
-   "summary": "Cable One Inc. said it has been suspended from the New York Stock Exchange for failing to maintain a minimum market value of $15 million over 30 consecutive trading days.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/cable-one-delisted-from-nyse-due-to-low-share-price",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:26:36Z",
-   "tickers": [
-    "CABO"
-   ],
-   "title_tickers": [
-    "CABO"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0f24b25384a34640",
-   "title": "Ministry of State Security of the People's Republic of China",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVHNPb3B6eHE4OHNsX29YNFZaRUhBUC1VVXJPdXgxUmNDYkdBV3ZKVVVVbVR3elNuMlBxdjVRWUhfb1ZBUlJsWTNQeWpEZzdsc0lmZkVTZ0c1NU9OYXNhbVYtSnpfcXNQWGtGM2NSUXlpSXFma1dUT2dxVTBBdVV4Tm1BYm1GSWFmd25sUGxUMHg1aWxIaGlIbDJQVGg?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:25:30Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [
-    "PPLI"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c35ba5ad140e25f",
-   "title": "Australia's Praemium's wealth management platform hit by cyberattack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHo2RWNnZ2twaF9ydUF0Q0hQMnBPdzdLWUdpOHBXR3Vnd25jalh2NkFrZjZrbjZUME1sb08xbFRTTHc0b0tKaF9wRHhhamM5b2prRDNSMnJiSE5wWFlDdzJCRE5WWXVxa3AzX1k4SkxkYUhYYWVKTDY0TFdQcUoxZlBDcHpCVENGY0tGNnlMczdJVUg2djRrejViRUlMVGVvN0dvajlBV25LdUw5dnlRV3F3WTBzQXJuLTUw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:24:33Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "37a2a9a5b177729a",
-   "title": "Exclusive | Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGM1NlBQQTlKaEdGYW9WdmZ5OHVWOUFEM2NDUi16bmxzNU1PaVppNDB4NjhJbjhXVm9pcWswTlBUaF9WbGhOS1VUNXNUTVJJR09LZUJsUi1jbWZCSXhON09kUEtzUGI5TlY3Y01XbzFERkhzcG9TamNuWEFSamxIWERRUy00RWhqRlpNX01zTmhqcWxUSzFfVGxLTFJCWVJkMWNCVGxMM2Z5czVMUXRRZy1nTzZMTkRzcUhCaWpON0w?oc=5",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:21:07Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "175eb2796b948dcd",
-   "title": "Montage International Announces Plans to Expand Its Portfolio With Acquisition of Luxury Wellness Brand Sensei",
-   "summary": "Montage International announces plans to expand its portfolio with the acquisition of luxury wellness brand Sensei.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427175/0/en/montage-international-announces-plans-to-expand-its-portfolio-with-acquisition-of-luxury-wellness-brand-sensei.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T23:17:00Z",
-   "tickers": [
-    "EXE"
-   ],
-   "title_tickers": [
-    "EXE"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "06df28594d0a04b3",
-   "title": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkhQM21uTUFvbDJ2dDRhZzVFRmljS1hOSEVfYlNoZDJYSnFLeHlfbno2Q3JNRTVmdXE2ZHc0QWVBSjV6dUgzbkVjV2pCSl95SU1zckF0c0tybDBFeHBXbDJWZ3V6UmNxaHZjOVJKZzE4MWljOXV1V253dFJranl3OVA3ZW5vMkFSTEVQOG5hTWsxMDJ4a0kwQmNZSnVMOVZVMnc?oc=5",
-   "source": "The Information",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:15:00Z",
-   "tickers": [
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "30edd052dc6fb88e",
-   "title": "Latest Oil Market News and Analysis for Dec. 24",
-   "summary": "Oil dropped for a second day as the US refrained from fresh attacks against Iran and said crude shipments through the Strait of Hormuz remained robust even with a pickup in strikes against tankers.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:10:41Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro",
-    "macro_data"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7bc8931fa1303936",
-   "title": "Drugs Made in America מעדכנת את תנאי המיזוג עם Power Analytics",
-   "summary": "# Drugs Made in America מעדכנת את תנאי המיזוג עם Power Analytics Drugs Made in America Acquisition Corp. (נאסד\"ק: DMAA) הודיעה ביום רביעי כי הקומבינציה העסקית המוצעת שלה עם Power Analytics Global Corp. (PAGC) תמשיך תחת תנאים מתוקנים, בעקבות תפוגת המועד האחרון לרכישה המתוכננת של PAGC את APQC Inc והרכוש הרוחני הקשור ל-UltraSolar. על פי הודעה המבוססת על תיוק ב-SEC, המועד האחרון לרכישת APQC חלף ב-1 בנובמבר 2026 מבלי שהושלמה. כתוצאה מכך, המיזוג בין Drugs Made in America Acquisition ל-PAGC ימשיך על בסיס עצמאי, ללא נכסי APQC ו-UltraSolar. במסגרת ההסכם המתוקן, שווי הסיום החוזי של PAGC נקבע על $1.71 מיליארד, בירידה מ-$2.85 מיליארד קודם לכן. השלמת רכישת APQC אינה עוד תנאי לסיום הקומבינציה העסקית. יחידות DMAA (DMAAU) נסחרות כעת ב-$10.95, סמוך לשפל של 52 שבועות שעמד על $10.43, עם שווי שוק של כ-$265 מי",
-   "link": "https://il.investing.com/news/sec-filings/article-93CH-1065005",
-   "source": "il.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:08:13Z",
-   "tickers": [
-    "DMAA"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "af10d27c05d199f9",
-   "title": "Drugs Made in America Acquisition updates merger terms with Power Analytics",
-   "summary": "# Drugs Made in America Acquisition updates merger terms with Power Analytics Drugs Made in America Acquisition Corp. (NASDAQ:DMAA) announced Wednesday that its proposed business combination with Power Analytics Global Corp. (PAGC) will proceed under revised terms, following the expiration of the deadline for PAGC’s planned acquisition of APQC Inc and related UltraSolar intellectual property. According to a statement based on an SEC filing, the deadline for the APQC acquisition passed on November 1, 2026, without completion. As a result, the merger between Drugs Made in America Acquisition and PAGC will continue on a standalone basis, excluding the APQC and UltraSolar assets. Under the amended agreement, the contractual closing valuation for PAGC has been set at $1.71 billion, reduced from",
-   "link": "https://ca.investing.com/news/stock-market-news/drugs-made-in-america-acquisition-updates-merger-terms-with-power-analytics-93CH-5028515",
-   "source": "ca.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:08:09Z",
-   "tickers": [
-    "DMAA",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "DMAA"
-   ],
-   "cats": [
-    "mna",
-    "reg",
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "da625ad2ac89788d",
-   "title": "Drugs Made in America Acquisition تعدّل شروط اندماجها مع Power Analytics",
-   "summary": "# Drugs Made in America Acquisition تعدّل شروط اندماجها مع Power Analytics أعلنت شركة Drugs Made in America Acquisition Corp. (NASDAQ: DMAA) يوم الأربعاء أن اندماجها المقترح مع شركة Power Analytics Global Corp. (PAGC) سيمضي قدماً وفق شروط معدّلة، وذلك عقب انتهاء الموعد النهائي المحدد لاستحواذ PAGC على شركة APQC Inc وحقوق الملكية الفكرية المرتبطة بمشروع UltraSolar. وبحسب بيان مستند إلى وثيقة مقدّمة إلى هيئة الأوراق المالية والبورصات الأمريكية (SEC)، فقد انقضى الموعد النهائي لاستحواذ APQC في 01/11/2026 دون إتمامه. وبناءً على ذلك، سيستمر الاندماج بين Drugs Made in America Acquisition وPAGC على أساس مستقل، مع استبعاد أصول APQC وUltraSolar. وبموجب الاتفاقية المعدّلة، جرى تحديد قيمة إغلاق العقد لشركة PAGC عند 1.71 مليار دولار، بعد أن خُفّضت من 2.85 مليار دولار في السابق. كما لم يعد إتمام استحواذ",
-   "link": "https://sa.investing.com/news/sec-filings/article-93CH-3477652",
-   "source": "sa.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:07:48Z",
-   "tickers": [
-    "DMAA",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "DMAA"
-   ],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3ca4787164c9e6aa",
-   "title": "Drugs Made in America met à jour les termes de sa fusion avec Power Analytics",
-   "summary": "# Drugs Made in America met à jour les termes de sa fusion avec Power Analytics Drugs Made in America Acquisition Corp. (NASDAQ:DMAA) a annoncé mercredi que son projet de rapprochement avec Power Analytics Global Corp. (PAGC) se poursuivra selon des termes révisés, suite à l’expiration du délai prévu pour l’acquisition par PAGC d’APQC Inc et de la propriété intellectuelle UltraSolar associée. Selon un communiqué basé sur un dépôt auprès de la SEC (le régulateur boursier américain), le délai pour l’acquisition d’APQC a expiré le 01/11/2026 sans avoir été finalisée. En conséquence, la fusion entre Drugs Made in America Acquisition et PAGC se poursuivra de manière autonome, en excluant les actifs d’APQC et d’UltraSolar. L’accord de fusion, tel qu’amendé, reste en vigueur. Les deux parties ent",
-   "link": "https://fr.investing.com/news/sec-filings/drugs-made-in-america-met-a-jour-les-termes-de-sa-fusion-avec-power-analytics-93CH-3745739",
-   "source": "fr.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:07:21Z",
-   "tickers": [
-    "DMAA",
-    "NDAQ"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3d2d33ef4bdfc761",
-   "title": "Drugs Made in America aktualizuje warunki fuzji z Power Analytics",
-   "summary": "# Drugs Made in America aktualizuje warunki fuzji z Power Analytics Drugs Made in America Acquisition Corp. (NASDAQ: DMAA) ogłosiła w środę, że proponowane połączenie biznesowe z Power Analytics Global Corp. (PAGC) będzie kontynuowane na zmienionych warunkach, po upływie terminu planowanego przejęcia przez PAGC spółki APQC Inc oraz powiązanej własności intelektualnej UltraSolar. Zgodnie z oświadczeniem opartym na dokumentach złożonych w SEC, termin przejęcia APQC upłynął 01.11.2026 r. bez sfinalizowania transakcji. W rezultacie fuzja między Drugs Made in America Acquisition a PAGC będzie kontynuowana na zasadzie samodzielnej, z wyłączeniem aktywów APQC i UltraSolar. Na mocy zmienionej umowy, kontraktowa wycena PAGC na moment zamknięcia transakcji została ustalona na 1,71 mld $, co stanowi ",
-   "link": "https://pl.investing.com/news/sec-filings/drugs-made-in-america-aktualizuje-warunki-fuzji-z-power-analytics-93CH-1696754",
-   "source": "pl.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:07:05Z",
-   "tickers": [
-    "DMAA",
-    "NDAQ"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-24T04:31:50.376145Z",
-   "id": "9af602227a6284a0",
-   "title": "Celtics rally late, sink Blazers in OT for 10th straight win",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.377070Z",
-   "id": "f7bb1aacd5527515",
-   "title": "Timberwolves hang on, hand Bucks' ninth straight loss",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.378516Z",
-   "id": "1b3794bc2097c3b6",
-   "title": "No. 14 St. John's takes down Seton Hall for 7th straight meeting",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.393730Z",
-   "id": "3fa5cf4dfbca0ca7",
-   "title": "Tian Zheng enters SLT testing, eyes 30% 2027 revenue growth",
-   "source": "digitimes",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.486162Z",
-   "id": "6fb4bfc7189c79c0",
-   "title": "Google DeepMind's Antigravity agent rewrote 174,000 lines of Fortran in 59 minutes",
-   "source": "theneuralfeed.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "DTIL",
-    "GOOGL",
-    "RSSS"
-   ]
-  },
-  {
-   "utc": "2026-12-24T04:36:27.141223Z",
-   "id": "0c4122b163c9dc99",
-   "title": "Super Funds Warn on Cybersecurity, Bathla Comeback Bid: Australia Briefing",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:36:29.085346Z",
-   "id": "c9f5b5604e51b9b4",
-   "title": "A giant leap in Paediatric and Neonatal care at Zydus Hospital, Ahmedabad",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:36:29.134475Z",
-   "id": "3fefc35e27d1bdbf",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:36:29.150076Z",
-   "id": "01029da5da882fca",
-   "title": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:36:29.155098Z",
-   "id": "0fc57b3d1b29047f",
-   "title": "0164.HK - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:36:29.167298Z",
-   "id": "505b00a11eec7f39",
-   "title": "Hot-shooting Grizzlies score 75 in first half, cruise past Raptors",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:36:29.180921Z",
-   "id": "81558dc1613eecd8",
-   "title": "Alperen Sengun, Rockets prolong 76ers' losing skid",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:36:29.200435Z",
-   "id": "41c500002d7fe80b",
-   "title": "Heedo Abu Laban",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:41:32.533095Z",
-   "id": "1cb06dd1592ae4bc",
-   "title": "Trump: The stock market has gone up since Lutnick testified.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:41:32.533135Z",
-   "id": "f4e8934b163cc3b1",
-   "title": "‘Grand Theft Auto VI’ Review: A World of Choices Worth the Wait",
-   "source": "WSJ",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:41:32.537520Z",
-   "id": "51205d405bf9802e",
-   "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:41:32.929865Z",
-   "id": "06b116d4d39c2fc5",
-   "title": "盈峰环境：“雪龙”系列冰雪装备可满足从城市道路到高速干线全场景除冰雪需求",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:41:34.718507Z",
-   "id": "739dc0af080f94d2",
-   "title": "Richard Handler Gets 1.9M+ Share Grant at Jefferies",
-   "source": "kalkine.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:41:34.750869Z",
-   "id": "a9d88b227dc59e41",
-   "title": "Corton Rosenberg Global Macro Class Units ETF (ROSY.TO) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:41:34.759850Z",
-   "id": "4682b489cf463475",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:51:24.247140Z",
-   "id": "ccef596ea281af10",
-   "title": "Thai Rice Farmers Face Planting Cuts Despite Surging Prices",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:51:24.255651Z",
-   "id": "9653dc7c2289cce6",
-   "title": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-24T04:51:24.267335Z",
    "id": "8ba8d3449b467eae",
@@ -24413,6 +24154,230 @@
    "tickers": [
     "GOOGL",
     "SOGP"
+   ]
+  },
+  {
+   "utc": "2026-12-24T11:06:25.584487Z",
+   "id": "7a6975bcd2fc3383",
+   "title": "The CEO Trying to Change an Industry He Seems to Despise",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:25.588294Z",
+   "id": "06620cbe58b660f1",
+   "title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.921811Z",
+   "id": "12f36d515e4263f3",
+   "title": "SREIl.ED",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.922355Z",
+   "id": "00802b317baa82a2",
+   "title": "2910.tw - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.923634Z",
+   "id": "c6fff59892eccea3",
+   "title": "CYTOD.PK",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.924503Z",
+   "id": "f6d0e37820816a7b",
+   "title": "ARLSF.PK",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.925088Z",
+   "id": "4448ae41e12b8ea3",
+   "title": "8350.HK - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.925529Z",
+   "id": "4eba8b2f214f18f8",
+   "title": "GSDHO.IS",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.934016Z",
+   "id": "3e88b6583c707819",
+   "title": "Oil market adapts to end 2026 in bearish mood as Middle East tensions ease",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.947977Z",
+   "id": "e84c3fd0a5443535",
+   "title": "Breakingviews - COMMENTARY: Tobacco deal is a drag for both sides",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.949248Z",
+   "id": "e6bbb82630f5d48a",
+   "title": "Reuters",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.968304Z",
+   "id": "7d49358273959904",
+   "title": "Datang International Power Generation Company Ld - Announcement on resolutions of the board of directors",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.993831Z",
+   "id": "62406e71d1e09dad",
+   "title": "Retired UFC fighter Dustin Poirier says he suffered ‘irreversible damage’ to his brain",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.997156Z",
+   "id": "0a2440670d669e49",
+   "title": "A Chiefs offensive shortcoming sneaks up again. Why they need to address it ASAP",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:26.999164Z",
+   "id": "dd9774e665534770",
+   "title": "Bills-Broncos preview: Why James Cook could be the key to avenging Buffalo’s playoff loss",
+   "source": "The New York Times",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:27.000157Z",
+   "id": "a6558dd4eb1676a5",
+   "title": "AFC North Whiparound: What was the most jarring development from Week 15?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:27.001054Z",
+   "id": "27c400c72c55c378",
+   "title": "A Start-Up Brought Prehistoric Wolves Back to Life. Or Did It?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:27.004511Z",
+   "id": "8b03252ec741ed00",
+   "title": "LaMelo Ball and the Timberwolves’ 30-year arduous search for ‘the 1’",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:27.010743Z",
+   "id": "5e285368aa77110c",
+   "title": "The Lives They Lived",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:27.011183Z",
+   "id": "b93d78845a34256e",
+   "title": "Times Insider",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:06:27.049468Z",
+   "id": "d25980b708a695c3",
+   "title": "NLS Homes Marks 10 Years as A Cash Home Buyer in Las Vegas",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "SO"
+   ]
+  },
+  {
+   "utc": "2026-12-24T11:06:27.097182Z",
+   "id": "817ec1a3e438d551",
+   "title": "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir",
+   "source": "numerama.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
    ]
   }
  ]
