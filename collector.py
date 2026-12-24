@@ -134,7 +134,7 @@ GOOGLE_NEWS_QUERIES = [
     ("gn-t1-mna", f'{_T1_SITES} ("in talks to" OR "weighing a bid" OR takeover OR "to acquire")', "en"),
     ("gn-wires", '(site:businesswire.com) (acquire OR merger OR FDA OR contract OR "Chief Executive")', "en"),
     ("gn-short", '"short report" (Hindenburg OR Hunterbrook OR "Muddy Waters" OR Citron OR Kerrisdale)', "en"),
-    ("gn-clinical", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("topline" OR "Phase 1" OR "Phase 2" OR "Phase 3" OR "primary endpoint" OR "ASH" OR "presented at") (results OR data OR endpoint)', "en"),
+    ("gn-clinical", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("topline" OR "Phase 1" OR "Phase 2" OR "Phase 3" OR "primary endpoint" OR "ASH" OR "presented at" OR "submits IND" OR "IND clearance") (results OR data OR endpoint OR IND)', "en"),
     ("gn-fda", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("complete response letter" OR "FDA approves" OR "FDA approval" OR "clinical hold" OR "PDUFA")', "en"),
     ("gn-atm", '("at-the-market" OR "ATM offering" OR "secondary offering" OR "public offering of" OR "shares of common stock") (million OR billion)', "en"),
     ("gn-reuters", 'site:reuters.com (business OR markets OR technology)', "en"),
@@ -162,7 +162,7 @@ TIER_DOMAINS = {
     9: ["fool.com", "zacks.com", "marketbeat.com", "simplywall.st",
         "investorplace.com", "247wallst.com", "insidermonkey.com",
         "wallstreetobserver.com", "decodenewsai.us", "narrowit.com",
-        "khelja.in", "gsmglobalnews.com",
+        "khelja.in", "gsmglobalnews.com", "clinicaltrialvanguard.com",
         "seekingalpha.com", "gurufocus.com", "tipranks.com"],
 }
 TIER_NAMES = {
@@ -222,6 +222,8 @@ BUCKETS = {
                 r"(cancels?|terminates?) .{0,30}(contract|agreement|deal)|"
                 r"(wins?|secures?|lands?) .{0,30}(contract|order|deal)", "", r"大单|订单|合同|\d+亿美元"),
     "clinical": (4, r"topline (results|data)|phase (1|2|3|i{1,3}) (results|data|trial)|"
+                    r"(submits?|files?|filed|submission of).{0,40}\bIND\b|\bIND\b.{0,30}(submission|clearance|accepted)|"
+                    r"(initiat|launch|start)\w*.{0,30}phase (1|2|3)|phase (1|2|3).{0,30}(initiat|enroll)|"
                     r"(positive|primary endpoint|statistically significant)|"
                     r"complete response letter|clinical hold|pdufa|fda (approv|reject|clear)",
                  r"\b(CRL|PDUFA)\b", r"临床数据|一期|二期|三期|获批"),
@@ -1433,8 +1435,11 @@ def gate(dec, item, pushed, judged=None):
     # 2026-12-23 用户批准：低层级源/X的官方政策、FDA安全类 imp4
     # 不硬拦（$HIMS/$SN教训）——标题含官方出处关键词时按 imp4 放行；
     # Keenable兜底源已在源层提供二源覆盖，判定层按内容判。
-    if importance < need and importance >= 4 and re.search(
-            r"\b(fda|white house|treasury|commerce department|sec|doj|ftc|cms)\b|"
+    # 2026-12-24 $RLMD 教训：未分级聚合站标题带 FDA 就把 imp4 放行，
+    # 实为昨晚 GNW 官宣的隔夜转述。豁免只给已分级低层级源（tier 2/3），
+    # 未分级源 imp4 一律不推；裸 FDA/SEC 字样也不再触发豁免。
+    if importance < need and importance >= 4 and item["tier"] in (2, 3) and re.search(
+            r"\b(white house|treasury|commerce department|doj|ftc|cms)\b|"
             r"安全通告|官方|白宫|财政部|商务部", item["title"] + " " + item.get("summary", ""), re.I):
         need = 4
     if importance < need:
