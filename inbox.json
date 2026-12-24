@@ -1,16 +1,137 @@
 {
- "updated_utc": "2026-12-24T02:41:24.855778Z",
+ "updated_utc": "2026-12-24T02:51:42.643678Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1705,
-  "new": 4,
-  "candidates": 97,
-  "judged": 0,
+  "fetched": 1692,
+  "new": 11,
+  "candidates": 95,
+  "judged": 4,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "330d5472ac2054c5",
+   "title": "Claude Code 创建者：95% 的工作已改在 Projects 中完成",
+   "summary": "深潮 TechFlow 消息，12 月 24 日，Claude Code 创建者 Boris Cherny 发帖分享自己现在使用 Claude Code 的方式。他说，95% 的工作在 Projects 中完成，另外 5% 在 Slack 的 Tag 中完成，已经很少使用命令行。过去他会在多个终端标签页之间来回切换，现在则同时推进几个 Projects，把较大的任务交给 Claude，由它调度子代理，需要帮助时再找他。 他表示，大约六个月前把工作全部转到云端，此后 Claude 可以连续运行数小时、数天甚至数周，不必一直开着笔记本电脑。本地会话只留给调试网络、清理硬盘这类只能在本地做的事。他所有任务都使用自动模式，由另一个 Claude 判断命令是否可以执行。 其余做法包括：给 Claude 提供端到端检查结果的方式，并准备名为 verify 的技能；用定时任务每周处理删除无用代码、修复不稳定测试、优化 CI 速度等工作；像对同事一样只说明目标，不再逐步规定步骤；把 GitHub、Datadog、Slack、BigQuery、Google Docs 等工具接入 Claude；在仓库的 docs 目录写下产品原则、设计原则和威胁模型；让 Claude 承担 Anthropic 大部分代码审查、修复和批准；结合端到端测试，让 Claude 持续优化 CI 速度、包体积和产品性能；请 Claude 生成讲解视频和交互式说明；以及提出自己认为过难的任务。他说，如果暂时做不到，过一两个月再试。",
+   "link": "https://www.techflowpost.com/newsletter/151068/claude-code-creator-95-of-work-in-projects",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-24T02:50:52Z",
+   "tickers": [
+    "ANT",
+    "DDOG",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cdb59c9d3cad7d00",
+   "title": "Strathcona Resources and Greenfire Resources File an Amendment to Schedule 13E-3 and Announce Date of Final Order Application Hearing",
+   "summary": "CALGARY, AB, Dec. 23, 2026 /PRNewswire/ -- Strathcona Resources Ltd. (\"Strathcona\") (TSX: SCR) and Greenfire Resources Ltd. (\"Greenfire\") (TSX: GFR) (NYSE: GFR) today announce that, in connection with the proposed arrangement of Strathcona and Greenfire under the Business Corporations Act...",
+   "link": "https://www.prnewswire.com/news-releases/strathcona-resources-and-greenfire-resources-file-an-amendment-to-schedule-13e-3-and-announce-date-of-final-order-application-hearing-302974652.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-24T02:49:00Z",
+   "tickers": [
+    "GFR",
+    "STHRF"
+   ],
+   "title_tickers": [
+    "GFR",
+    "STHRF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "feaed6c16a545bfe",
+   "title": "Strathcona Resources and Greenfire Resources File an Amendment to Schedule 13E-3 and Announce Date of Final Order Application Hearing | GFR Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/GFR/strathcona-resources-and-greenfire-resources-file-an-amendment-to-ya7efmvtvwhm.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-24T02:49:00Z",
+   "tickers": [
+    "GFR",
+    "STHRF"
+   ],
+   "title_tickers": [
+    "GFR",
+    "STHRF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "近30年合作告一段落 本田与通用汽车将结束所有现有合作项目",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224104932a4492b45&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T02:48:30Z",
+   "tickers": [
+    "GM"
+   ],
+   "title_tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cbfd03ed99ab907c",
+   "title": "American billionaire Larry Ellison has lost $86 billion of his fortune this year",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFo4TmswbjFRMkxVRWIwd3AwYjJGUGwxaGhCMEQtZ0g0WjNzWDZHT3BpOVhRbktmVmJiSWx6T2pOVUpNU1NhUDdMSHRGRDdHbEtPb190UUVubmI5cXg1MTF0b2FWVXV0azA4YkZaNHBKV0NzeTV6Smszb25qZzd3RFp2RXFKZm52YU5LdjhWWTNkamphOG1FUE1lWmlKMXZweGV0cndkN0J0TzdpOUd5eFNPWjhoQldMMXlfRmdPdWc?oc=5",
+   "source": "Billionaires.Africa",
+   "tier": null,
+   "published_utc": "2026-12-24T02:46:13Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bdd2a868a5f04382",
+   "title": "Claude Opus 5.6 and Sonnet 5.6: Same Token Price, Big Coding Jumps, and the Hidden Effort-Level Math",
+   "summary": "# Claude Opus 5.6 and Sonnet 5.6: Same Token Price, Big Coding Jumps, and the Hidden Effort-Level Math *Holding token prices flat while jumping double digits on agentic coding benchmarks sounds like a clean win—until you check how many tool calls the new default effort setting actually burns inside a real repository.* On December 21, 2026, [Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) at unchanged per-token API rates: **$4 input / $20 output per million tokens** for Opus 5.6, and **$2 input / $10 output per million tokens** for Sonnet 5.6—both carrying a **1-million-token context window**. Sonnet 5.6 also became the new default model on Free `claude.ai`, and eligible paid plans received up to **2× usage limits** through",
+   "link": "https://dev.to/muhammad_rauf_94e46dca55a/claude-opus-56-and-sonnet-56-same-token-price-big-coding-jumps-and-the-hidden-effort-level-math-2377",
+   "source": "dev.to",
+   "tier": null,
+   "published_utc": "2026-12-24T02:37:02Z",
+   "tickers": [
+    "ANT",
+    "CNTX"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "e2d5019c91eaa815",
    "title": "Linkind Wraps \"Upgrade Your Holiday Lights\" Nextdoor Giveaway, Bringing Permanent Smart Lighting to 10 Homes",
@@ -65,6 +186,29 @@
    "title_tickers": [],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2b94b59448b9d61e",
+   "title": "Seven & I scoping out multiple U.S. acquisition targets, CEO says",
+   "summary": "# Seven & I scoping out multiple U.S. acquisition targets, CEO says Seven & I Holdings is in talks with several potential acquisition targets in the U.S. as the Japanese convenience-store operator looks to expand its North American footprint, CEO Stephen Dacus said. “We have a team in the U.S. that is always on the hunt for acquisitions and I can guarantee that they are involved in multiple discussions right now,” he said in an interview. A deal could come as early as next year, he added, while cautioning that the timing remains uncertain and would depend on finding the right opportunity. The acquisition push comes as Seven & I seeks to revive its U.S. business ahead of a potential listing of the unit. Past deals to buy Sunoco and Speedway retail chains made the company bigger but not much",
+   "link": "https://japantimes.co.jp/business/2026/12/24/companies/seven-i-ceo-us-acquisition",
+   "source": "japantimes.co.jp",
+   "tier": null,
+   "published_utc": "2026-12-24T02:32:29Z",
+   "tickers": [
+    "EXE",
+    "SUN",
+    "SVNDF"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "mgmt"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -265,6 +409,29 @@
     "deal"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f15e5721b5c0b1d8",
+   "title": "Mergers and Acquisitions",
+   "summary": "### [Tesla, SpaceX end talks to combine companies over core disagreement](https://foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement) Tesla and SpaceX have terminated discussions regarding a potential business combination after special committees failed to reach an agreement on valuation and deal terms. ### [Fox completes acquisition of streaming giant Roku](https://foxbusiness.com/markets/fox-completes-acquisition-streaming-giant-roku) Fox announced the completion of its deal to acquire streaming platform Roku, which the company expects will expand opportunities to serve audiences and partners. November 2, 2026 ### [Marvell, Lumentum tout historic $115B deal to create ‘category leader’ in AI connectivity](https://foxbusiness.com/media/marvell-lumentum-",
+   "link": "https://foxbusiness.com/foxbusiness.com/tag/mergers-and-acquisitions",
+   "source": "foxbusiness.com",
+   "tier": null,
+   "published_utc": "2026-12-24T02:08:22Z",
+   "tickers": [
+    "EXE",
+    "LITE",
+    "MRVL",
+    "TSLA"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -560,6 +727,26 @@
    "updated_article": false
   },
   {
+   "id": "329bbd1b9650d025",
+   "title": "U.S. and Japanese Firms Bid 51 Trillion Won for Imperial, Davidoff Owner",
+   "summary": "# U.S. and Japanese Firms Bid 51 Trillion Won for Imperial, Davidoff Owner - **Input** 2026-12-24 10:53:33 - **Updated** 2026-12-24 10:53:33 ![](https://image.fnnews.com/resource/media/image/2026/12/17/202612171719463350_l.jpg) Products of Davidoff and Boss, brands under British tobacco company Imperial Brands. Reuters-Yonhap News Agency [Financial News] U.S. and Japanese tobacco companies have offered £30.06 billion (about 51.3 trillion won) to jointly acquire British tobacco company Imperial Brands, known for the Davidoff brand. The bidders said the offer was their final one. British media, including the Financial Times, reported on the 23rd local time that Altria, the largest U.S. cigarette maker, and Japan Tobacco, Japan’s largest tobacco company, had offered that amount to acquire Imp",
+   "link": "https://en.fnnews.com/news/202612240957399848",
+   "source": "en.fnnews.com",
+   "tier": null,
+   "published_utc": "2026-12-24T01:53:33Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "ba67ed795a4bf296",
    "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
    "summary": "",
@@ -791,6 +978,26 @@
    "updated_article": false
   },
   {
+   "id": "b8e78bb4e832123a",
+   "title": "帮好技术找到好市场 京东工业(07618)助力睿创燧石实现中高端突破",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008201701?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T01:36:40Z",
+   "tickers": [
+    "JD"
+   ],
+   "title_tickers": [
+    "JD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "f37255b86afa71ab",
    "title": "ETF异动 | 南方两倍做多 英伟达 (07788)早盘涨超6% 据报SpaceX已成 英伟达 最大客户",
    "summary": "",
@@ -957,22 +1164,22 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 出单电机了！李斌为用户做了个「违背祖训」的决定",
+   "id": "999cb6995fdf0d9b",
+   "title": "Leverage Shares 2X Long Anthropic Daily ETF (ANUU.N) | Stock Price & Latest News",
    "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224092856a69e6b2b&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-24T01:26:38Z",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wQVVDX2U3c2pydS1SOVk4SnRmRmN1c2xGUWlKN0hUZG1XNWJIMjVjTDBJcUctdFpGMVJvdlAtSDlGMW54NmdOLXlIYmpMYmxOdXlTNEZQTVBLMUw2ZnFSc2NyMEVqa0d5N3laWg?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-24T01:26:06Z",
    "tickers": [
-    "NIO"
+    "ANT"
    ],
    "title_tickers": [
-    "NIO"
+    "ANT"
    ],
    "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1138,6 +1345,24 @@
     "scoop"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1987ad0273d80fdf",
+   "title": "LLM News Today (December 2026) – AI Model Releases",
+   "summary": "## Claude Opus 5.6 and Sonnet 5.6: Anthropic Holds Prices, Leans on Vision and 3D, and Reports a Few Regressions Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec 21, 2026 at $4/$20 and $2/$10 per million tokens. Terminal-Bench-Science reaches 79.3% for Opus 5.6, while ProgramBench and PhysicianBench fall. Self-reported.",
+   "link": "https://llm-stats.com/ai-news",
+   "source": "llm-stats.com",
+   "tier": null,
+   "published_utc": "2026-12-24T01:20:01Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1438,6 +1663,26 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a48274b5d2e8a3c9",
+   "title": "China’s robot takeover",
+   "summary": "Beijing is betting heavily on the technology but concerns of a bubble are emerging",
+   "link": "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T01:00:07Z",
+   "tickers": [
+    "EMRH"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2213,7 +2458,7 @@
   },
   {
    "id": "9b4b6e4c0d2e3c07",
-   "title": "减重药下一战打到2027：礼来(LLY.US)、 辉瑞 ( PFE .US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
+   "title": "减重药下一战打到2027： 礼来 ( LLY .US)、辉瑞(PFE.US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
    "summary": "",
    "link": "https://news.futunn.com/post/1008190350?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12645,6 +12890,24 @@
    "updated_article": false
   },
   {
+   "id": "6b4704f6d59405da",
+   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-23T19:48:50Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1785365af37ae953",
    "title": "India court sets aside order for Franklin Templeton to refund 5 billion rupees to investors",
    "summary": "",
@@ -12818,24 +13081,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6b4704f6d59405da",
-   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:38:51Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16191,384 +16436,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "ebbbfa36b79c6f6e",
-   "title": "Fitch Ratings: Benign 2027 global credit outlook belies deep uncertainties.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906416/Fitch-Ratings-Benign-2027-global-credit-outlook-belies-deep-uncertainties.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T17:44:35Z",
-   "tickers": [
-    "OTLK"
-   ],
-   "title_tickers": [
-    "OTLK"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "03a1019c060c6861",
-   "title": "Fitch Ratings: Benign 2027 global credit outlook belies deep uncertainties.",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906416/Fitch-Ratings-Benign-2027-global-credit-outlook-belies-deep-uncertainties.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T17:44:35Z",
-   "tickers": [
-    "OTLK"
-   ],
-   "title_tickers": [
-    "OTLK"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5221f5ab12135908",
-   "title": "San Diego Wave transfer French midfielder Kenza Dali to Denver Summit - The Athletic",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWtWNDFhLW5hV3p2Qk4yU184NDlIU2VPZnFMaHVPYzViUUwtVjFySTdMMGRCLXBwVXJaNXA2LTVLVlpXZGhIS0ZSLVJvQVpPcm9OMHVqc3F0ZVFJbVU2QXNIWVladklHUy12RDU5Y1VDNW9maWNxbTMzX0xHSmxpaG9YUnE1dGNRYmF5RzB4WG1IVTV5YWlr?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T17:43:00Z",
-   "tickers": [
-    "SMMT"
-   ],
-   "title_tickers": [
-    "SMMT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "afd5a2b26213f410",
-   "title": "Lula Taps Ally as Energy Minister Amid Rare Earth Ambitions",
-   "summary": "Brazil President Luiz Inácio Lula da Silva chose his former chief of staff as mines and energy minister, putting a close ally in charge of Brazil’s push to develop its critical minerals industry.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/lula-taps-ally-as-energy-minister-amid-rare-earth-ambitions",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-23T17:40:56Z",
-   "tickers": [
-    "MTX"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a382dfe5f165d016",
-   "title": "TopFive: AI news today, the five stories that matter",
-   "summary": "## [METR's test attacks beat Anthropic's agent monitors 85% of the time](https://topfive.ai/2026/12/23/metr-anthropic-agent-monitors-85-percent-attacks/) METR, embedded at Anthropic, says 735 of 861 planted attacks slipped past the classifiers guarding its internal AI agents, and human reviewers flagged none of the 17 they saw. The lab that let an outsider look is now the lab with the most visible holes, and that is the point. 4. ## [Anthropic posts Claude's crypto notes, and Bitcoin jumps 8%](https://topfive.ai/2026/12/23/anthropic-crypto-notes-claude-bitcoin-upgrade/) Anthropic published a GitHub repo of rough cryptography notes, including a Claude-written review of a post-quantum Bitcoin upgrade, and Bitcoin rose 8% to $48,411 the same day, CNBC reports. The note gives no quantum timeli",
-   "link": "https://topfive.ai",
-   "source": "topfive.ai",
-   "tier": null,
-   "published_utc": "2026-12-23T17:40:43Z",
-   "tickers": [
-    "ANT",
-    "CRCW",
-    "QMCO"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a974ed524dc83435",
-   "title": "Brad Gerstner: We added back positions like Nvidia and CoreWeave that we had previously taken off",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRm5HRmJKel8wSGV2VTcxRzlpemxQSkppTlNpWnRUbFNBbDh1c21jTXhJNGtmN2VkMGpkLThOcUxyUFRPcXNubVF6cnFCY2JlZjBuUzBjZnpVLWFJMEstZjBZMkVpajk4dzJmQXRTRm5KQWtmMnViU2tYeXI0bVVJZl9uR0owOWRCU1gzV09YWUQyOHY3aXJaYW5BODNlcnVKVE1aVld3MWZNRE40cEpYa0dzcWw3cFk0VHp0MnFjeGpkVV92OVRwYTRmNVQ3UV9nQ3JFd1ZB?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T17:40:11Z",
-   "tickers": [
-    "CRWV",
-    "NVDA"
-   ],
-   "title_tickers": [
-    "CRWV",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3322236bc744ca3a",
-   "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-   "summary": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage.",
-   "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T17:38:57Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f1595afea35f8efd",
-   "title": "Epsilon Energy Ltd. Announces Borrowing Base Redetermination",
-   "summary": "HOUSTON, Dec. 23, 2026 (GLOBE NEWSWIRE) -- Epsilon Energy Ltd. (“ Epsilon ” or the “ Company ”) (NASDAQ: EPSN) today announced the results of a borrowing base redetermination under the Company’s senior secured revolving credit facility (the “ Credit Facility ”), dated October 10, 2025, with Frost Bank and Texas Capital Bank (“ Lenders ”). Effective on December 23, 2026, the Lenders redetermined the borrowing base at $100 million and increased commitments to $100 million. The next redetermination is scheduled for the second quarter of 2027. There is currently $47.5 million outstanding on the Credit Facility.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427065/0/en/epsilon-energy-ltd-announces-borrowing-base-redetermination.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T17:38:00Z",
-   "tickers": [
-    "EPSN",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "EPSN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "91399edf4c6e99dc",
-   "title": "Epsilon Energy Ltd. Announces Borrowing Base Redetermination | EPSN Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/EPSN/epsilon-energy-ltd-announces-borrowing-base-xscg3eeexth0.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T17:38:00Z",
-   "tickers": [
-    "EPSN"
-   ],
-   "title_tickers": [
-    "EPSN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "845a99623b2aff4e",
-   "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
-   "summary": "A large foreign investment in US President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-23T17:37:48Z",
-   "tickers": [
-    "CRCW"
-   ],
-   "title_tickers": [
-    "CRCW"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "557651ad14dcb018",
-   "title": "32 American and British Military Veterans in Public Office Issue Joint Declaration on Ukraine, Transatlantic Alliances, and Peace",
-   "summary": "Incoming bipartisan For Country Caucus co-chairs Reps. Don Davis and Pat Harrigan join U.S. and British lawmakers in signing declaration, The Peace We Owe WASHINGTON, Dec. 23, 2026 /PRNewswire/ -- Thirty-two American and British military veterans serving or preparing to serve in public...",
-   "link": "https://www.prnewswire.com/news-releases/32-american-and-british-military-veterans-in-public-office-issue-joint-declaration-on-ukraine-transatlantic-alliances-and-peace-302974489.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T17:37:00Z",
-   "tickers": [
-    "JYNT"
-   ],
-   "title_tickers": [
-    "JYNT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f3961a62416e29b0",
-   "title": "32 American and British Military Veterans in Public Office Issue Joint Declaration on Ukraine, Transatlantic Alliances, and Peace",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSk9wLUlTS0oyNFJ1WS1VT0lrZTVYUlJwd0VWcGdqLTExYmVrb3F1Y2ltdTIweTBRd0xkR3JxV1ZkdGpmT29kbFlGaDZpV3dLaHdnN0RsUmtqNjUzMUl3V3pfMi1IUjhiTXJNd0lMbmZtOGtuOUNlckhsMExZeldDUXhTWnNQWElwNnltd1RzNU5CSEUxM3c4NTNWQkgwOGNaZTRXSDhtQjZFaGZaV3RsT09JV0xZdVdwOE85R193cmYwOGR6eHlLNml3clJZcW40WWFYQlB1YTNKR2xLbXZlb3ZqRFFSOC1mbGJUZWI0TEU5WDVNclVydUxlQVJ3alZJY3Y5X2VMbGxIZEhVQWM1bg?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T17:37:00Z",
-   "tickers": [
-    "JYNT"
-   ],
-   "title_tickers": [
-    "JYNT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T21:06:27.641979Z",
-   "id": "f58eefb5338e5eda",
-   "title": "US plans for possible Cuba strikes - NYT.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.656594Z",
-   "id": "03e58df5f7e008bb",
-   "title": "UKMTO: Received a report of an incident south of Basra, Iraq. CSO reports that the tanker has been struck by an unknown projectile.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.658202Z",
-   "id": "9b4e11f23b463ba2",
-   "title": "Canada Foreign Ministry: A drone strike launched on Tuesday by Russia damaged a building housing Government of Canada accommodations in Kyiv.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.675128Z",
-   "id": "c0fdcbf998c198e9",
-   "title": "US to sell $70 bln 5-Year Notes on December 28, to settle on December 31; 5-Year Notes auction on Dec 28 could lead to unscheduled reopening of 7-Year Notes if high yield at auction is between 4.500%-",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.677798Z",
-   "id": "39ecdd7783c064e0",
-   "title": "US Treasury Auction Schedule",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.735960Z",
-   "id": "042fae8f4cb5980b",
-   "title": "Kuwait: Thwarted planned attack on vital institutions - KUNA",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.736755Z",
-   "id": "edaebe926a48efd9",
-   "title": "Fear & Greed Index: 52/100 - Neutral",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.751280Z",
-   "id": "b9a118a8d5808348",
-   "title": "French presidential election first round set for April 11 - Elysee",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.759378Z",
-   "id": "656fb7669f1ea3e4",
-   "title": "US New Home Sales - Units Actual 0.562M (Forecast 0.65M, Previous 0.701M)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.760737Z",
-   "id": "132b82da692a2758",
-   "title": "US New Home Sales Change MoM Actual -11.1% (Forecast -7.3%, Previous 14.2%)",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.803542Z",
-   "id": "bc50bf43095d3fa7",
-   "title": "Iran army claims vessel carrying gas hit mine in Hormuz - Tasnim",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.805534Z",
-   "id": "4352588f53060b65",
-   "title": "Finland Air Force: Declines to comment on country of origin of object shot down in Finnish airspace.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:06:27.827045Z",
-   "id": "529ac515b88539a2",
-   "title": "Effective Fed Funds Rate 4.14% Dec. 22 vs 4.14% Dec. 21",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T21:06:27.867471Z",
    "id": "b15b22bcb919ad23",
@@ -24642,6 +24512,145 @@
    "cats": [],
    "tickers": [
     "NXDR"
+   ]
+  },
+  {
+   "utc": "2026-12-24T02:51:42.686802Z",
+   "id": "3b286a94fb73b5fe",
+   "title": "Malaysia King Blocks UMNO Ministers From Quitting Anwar’s Cabinet",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:42.857236Z",
+   "id": "a1f128c62cf31abf",
+   "title": "Tokyo’s dying nightlife",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.638297Z",
+   "id": "6069d7e7803de283",
+   "title": "OpenAI plans ‘OpenAI-owned experiences’ for delayed Jony Ive hardware device",
+   "source": "Crypto Briefing",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.678274Z",
+   "id": "19a5e418bd58d0bf",
+   "title": "How Interdesk Is Reshaping Customisable Home Office Furniture for Singapore's Compact Living Spaces",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.701953Z",
+   "id": "e2dc5e7a5c70d7c6",
+   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.716186Z",
+   "id": "743a009fd7ee5b3e",
+   "title": "Hartford Hybrid and Credit Opportunities ETF (HCOP.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.724219Z",
+   "id": "3ad3ead5aabb7095",
+   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.727417Z",
+   "id": "6c1762faeeecb946",
+   "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.729244Z",
+   "id": "7793b66a49f6db38",
+   "title": "Malaysia's king orders cabinet ministers who quit to remain in government",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.740229Z",
+   "id": "f8c94ea9c27caf81",
+   "title": "Oregon State RB AJ Newberry carted off, taken to hospital",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T02:51:44.814337Z",
+   "id": "1987ad0273d80fdf",
+   "title": "LLM News Today (December 2026) – AI Model Releases",
+   "source": "llm-stats.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-24T02:51:44.829020Z",
+   "id": "bdd2a868a5f04382",
+   "title": "Claude Opus 5.6 and Sonnet 5.6: Same Token Price, Big Coding Jumps, and the Hidden Effort-Level Math",
+   "source": "dev.to",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "CNTX"
+   ]
+  },
+  {
+   "utc": "2026-12-24T02:51:44.836931Z",
+   "id": "330d5472ac2054c5",
+   "title": "Claude Code 创建者：95% 的工作已改在 Projects 中完成",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "DDOG",
+    "GOOGL"
    ]
   }
  ]
