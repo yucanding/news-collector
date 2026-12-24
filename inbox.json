@@ -1,16 +1,72 @@
 {
- "updated_utc": "2026-12-24T10:51:24.604597Z",
+ "updated_utc": "2026-12-24T11:01:33.559816Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-atm": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-reuters": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1702,
-  "new": 10,
-  "candidates": 119,
-  "judged": 1,
+  "fetched": 1187,
+  "new": 15,
+  "candidates": 111,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "f77f67475d27d4e8",
+   "title": "Netflix enfrenta una crisis: despidos, caída en bolsa y menos éxitos",
+   "summary": "La compañía lleva tiempo sin lanzar un gran éxito que marque la cultura popular, y los inversionistas ya se dieron cuenta.",
+   "link": "https://www.bloomberg.com/news/features/2026-12-24/netflix-enfrenta-una-crisis-despidos-caida-en-bolsa-y-menos-exitos",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-24T11:00:18Z",
+   "tickers": [
+    "BPOP",
+    "NFLX"
+   ],
+   "title_tickers": [
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c75bb3b2e9cce5d0",
+   "title": "Altria Update Regarding Best and Final* Proposal for Imperial Brands plc | MO Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/MO/altria-update-regarding-best-and-final-proposal-for-imperial-brands-by4hry3id1u5.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-24T10:57:00Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "1a4f0cb6c7815186",
    "title": "The Senate's new Instagram celebrities",
@@ -70,6 +126,24 @@
    "updated_article": false
   },
   {
+   "id": "e50fa7572030b76d",
+   "title": "百胜中国(09987)12月23日斥资约849.06万港元回购2.05万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008240922?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T10:43:07Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "6512785a8756b92f",
    "title": "US stock futures edge higher as US-China trade truce lifts sentiment",
    "summary": "",
@@ -84,6 +158,24 @@
    ],
    "score": 5,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "efd4f4eb73ba96fd",
+   "title": "百胜中国(09987.HK)12月23日耗资849.06万港元回购2.05万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008240761?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T10:41:57Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -131,6 +223,46 @@
    "updated_article": false
   },
   {
+   "id": "88522d6626732a96",
+   "title": "Microsoft додала GPT-Ada, GPT-6.3 Astra та Claude Opus 5.6 до своїх ШІ-платформ",
+   "summary": "# Microsoft додала GPT-Ada, GPT-6.3 Astra та Claude Opus 5.6 до своїх ШІ-платформ Microsoft відкрила доступ до найсвіжіших моделей OpenAI та Anthropic на своїх сервісах, а також запустила приватний прев’ю-доступ до закритої програми OpenAI Voyager із глобальним і регіональним розгортанням у зонах даних Azure. Microsoft відкрила доступ до найсвіжіших моделей OpenAI та Anthropic на своїх сервісах, а також запустила приватний прев’ю-доступ до закритої програми OpenAI Voyager із глобальним і регіональним розгортанням у зонах даних Azure. На тлі релізів останніх двох тижнів користувачам уже доступні GPT-6.3 Astra, Claude Opus 5.6 і Claude Sonnet 5.6 через Microsoft Foundry, GitHub Copilot та Microsoft Copilot — зокрема в Copilot Cowork, Copilot Studio, Word, Excel і PowerPoint, а також у межах ",
+   "link": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
+   "source": "dev.ua",
+   "tier": null,
+   "published_utc": "2026-12-24T10:39:00Z",
+   "tickers": [
+    "ANT",
+    "MSFT",
+    "VYGR"
+   ],
+   "title_tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6a95974f8273e8a2",
+   "title": "天域半导体(02658.HK)12月24日耗资24.61万港元回购6550股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008240163?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T10:34:44Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "46e3d3451e64ad98",
    "title": "ChatGPT compose musiques et bruitages et y cache un filigrane de Google inaudible - MACCUS",
    "summary": "# ChatGPT compose musiques et bruitages et y cache un filigrane de Google inaudible 24 décembre 2026 ChatGPT fabrique désormais des bruitages, de la musique instrumentale et des voix à partir d’une simple phrase, et OpenAI cache dans chaque son un filigrane de Google que l’oreille n’entend pas. La fonction se déploie depuis le 23 décembre 2026 partout dans le monde, dans ChatGPT comme dans Codex, l’agent de programmation de la maison. > « Pour aider à identifier les sons générés par ce modèle, nous utilisons SynthID, de Google DeepMind, afin d’intégrer un filigrane imperceptible dans chaque extrait. Le filigrane peut être plus difficile à détecter dans les extraits très courts ou lorsque le son est mélangé à d’autres. » OpenAI s’en remet ainsi à la technologie d’un concurrent direct, qu’el",
@@ -144,6 +276,28 @@
    ],
    "title_tickers": [
     "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "736e47882ba43f47",
+   "title": "ChatGPT sound effects and music arrive with a hidden Google watermark - MACCUS",
+   "summary": "# ChatGPT sound effects and music arrive with a hidden Google watermark December 24, 2026 OpenAI has given ChatGPT and its coding agent Codex a model that turns written requests into sound effects, instrumental music and spoken dialogue, and it hides an inaudible Google watermark in every clip. The tool began rolling out worldwide on December 23, 2026, to every paid ChatGPT plan from Go up, on the web and in the desktop app. In ChatGPT, sound is available only in Work mode, with higher reasoning switched on. It isn’t offered in Instant mode or, for now, through the API. The company’s [developer account on X](https://x.com/OpenAIDevs/status/2135893542556123305) says the sound model works across reasoning models but is “especially powerful” with [GPT-6.3 Astra](https://maccus.fr/en/openai-gp",
+   "link": "https://maccus.fr/en/chatgpt-sound-effects-music",
+   "source": "maccus.fr",
+   "tier": null,
+   "published_utc": "2026-12-24T10:34:29Z",
+   "tickers": [
+    "GOOGL",
+    "SOGP"
+   ],
+   "title_tickers": [
+    "GOOGL",
+    "SOGP"
    ],
    "cats": [],
    "score": 2,
@@ -188,6 +342,47 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dcef4fc09906c53b",
+   "title": "Imperial Brands Signals Support for £30.2B Altria and Japan Tobacco Bid - Blaze Trends",
+   "summary": "# Imperial Brands Signals Support for £30.2B Altria and Japan Tobacco Bid ![Exterior view of the Imperial Brands office building in Bristol, featuring a paved walkway and modern glass facade.](https://blazetrends.com/wp-content/uploads/2026/12/imperial-brands-signals-support-for-pound302b-altr.webp) Imperial Brands said on Thursday, December 24, 2026, that its board would unanimously back a £40-per-share cash takeover offer from Altria and Japan Tobacco if the rivals submit a binding bid. The fifth proposal values the British cigarette maker at £30.2 billion ($38.5 billion) and gives both sides until January 15, 2027, to negotiate formal terms. Imperial Brands Chair John Rishton said on Thursday morning that the revised price reached a value the board would be “minded to recommend to share",
+   "link": "https://blazetrends.com/imperial-brands-signals-support-for-30-2b-altria-and-japan-tobacco-bid?fsp_sid=71065",
+   "source": "blazetrends.com",
+   "tier": null,
+   "published_utc": "2026-12-24T10:31:27Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9eb916735e94d775",
+   "title": "顺丰同城(09699)12月24日斥资约7.56万港元回购1.02万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008239971?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T10:30:50Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -810,6 +1005,25 @@
    "updated_article": false
   },
   {
+   "id": "2d95d9675906a86b",
+   "title": "Artificial Intelligence: News, Business, Science",
+   "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it \"Leanslop.\" The dispute shows how the race between Anthropic and OpenAI for mathematical breakthroughs is dividing the field. New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result.",
+   "link": "https://the-decoder.com/2026/11/21",
+   "source": "the-decoder.com",
+   "tier": null,
+   "published_utc": "2026-12-24T09:45:30Z",
+   "tickers": [
+    "ANT",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "7e7f832a4920bc33",
    "title": "Goldman Sachs to take control of South Korea’s TMAP Mobility in $449 million deal - WYSL NewsPower 1040",
    "summary": "# Goldman Sachs to take control of South Korea’s TMAP Mobility in \\$449 million deal SEOUL, Dec 24 (Reuters) – Goldman Sachs is set to become the biggest shareholder in TMAP Mobility, operator of South Korea’s most-used navigation app, in a 600 billion won ($448.75 million) deal, TMAP said on Thursday. • Goldman will buy 81.5% of TMAP from SK Square for about 600 billion won, giving it management control. SK Square will keep 10% and remain the second-largest shareholder, with the deal valuing the company at about 730 billion won, TMAP said. • The deal is structured in two steps. SK Square will first buy a 21.7% stake held by investors Affirma Capital and EastBridge Partners, lifting its stake to 91.5% from 69.8%. It will then sell most of that holding to Goldman",
@@ -973,7 +1187,7 @@
   },
   {
    "id": "d984f6afb4c7e31b",
-   "title": "“大空头”伯里火速换仓：抛售 英伟达 ，建仓博通",
+   "title": "“大空头”伯里火速换仓：抛售英伟达，建仓 博通",
    "summary": "",
    "link": "https://news.futunn.com/post/1008233678?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1163,6 +1377,29 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e368309c5cb1034d",
+   "title": "Goldman Sachs to Buy TMAP Mobility for 600 Billion Won",
+   "summary": "# Goldman Sachs to Buy TMAP Mobility for 600 Billion Won TMAP Valued at 730 Billion Won Goldman to Acquire 81.5% Stake SK Square to Remain Second-Largest Shareholder Partnerships With Automakers, Global Expansion Planned Business|| By Kim Ji-won[one@sedaily.com](mailto:one@sedaily.com) Global investment firm Goldman Sachs will acquire management control of TMAP Mobility, South Korea's largest navigation service provider, for about 600 billion won. TMAP Mobility plans to tap Goldman Sachs' global network to accelerate its overseas expansion and its push into new artificial intelligence-based mobility businesses. TMAP Mobility said on Dec. 24 that its largest shareholder is set to change from SK Square (402340) to Goldman Sachs. Once the deal closes, Goldman Sachs will become the largest sha",
+   "link": "https://en.sedaily.com/business/2026/12/24/goldman-sachs-to-buy-tmap-mobility-for-600-billion-won",
+   "source": "en.sedaily.com",
+   "tier": null,
+   "published_utc": "2026-12-24T09:22:38Z",
+   "tickers": [
+    "GS",
+    "SCI"
+   ],
+   "title_tickers": [
+    "GS"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1402,6 +1639,75 @@
    "summary": "# Imperial provisionally backs ‘final’ \\$38.5 billion Altria, Japan Tobacco offer LONDON/BENGALURU, Dec 24 (Reuters) – Imperial Brands said on Thursday its board was ‘minded to recommend’ a £30.2 billion ($38.5 billion) takeover offer from Altria and Japan Tobacco that would reshape the global tobacco industry. The more than 125-year-old British company said it would likely support the £40 per share “best and final” fifth offer from ​US Marlboro maker Altria and Japan Tobacco, the owner of brands including Camel and Benson & Hedges, ‌once it is made official. If a deal goes ahead, Japan Tobacco would take over Imperial’s US operations and the rest of its business would be combined with Altria, removing another British company from the FTSE 100 after a wave of foreign takeovers this year. I",
    "link": "https://941theduke.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer",
    "source": "941theduke.com",
+   "tier": null,
+   "published_utc": "2026-12-24T09:22:14Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6a47690e27a087fd",
+   "title": "Imperial provisionally backs ‘final’ $38.5 billion Altria, Japan Tobacco offer",
+   "summary": "# Imperial provisionally backs ‘final’ \\$38.5 billion Altria, Japan Tobacco offer LONDON/BENGALURU, Dec 24 (Reuters) – Imperial Brands said on Thursday its board was ‘minded to recommend’ a £30.2 billion ($38.5 billion) takeover offer from Altria and Japan Tobacco that would reshape the global tobacco industry. The more than 125-year-old British company said it would likely support the £40 per share “best and final” fifth offer from ​US Marlboro maker Altria and Japan Tobacco, the owner of brands including Camel and Benson & Hedges, ‌once it is made official. If a deal goes ahead, Japan Tobacco would take over Imperial’s US operations and the rest of its business would be combined with Altria, removing another British company from the FTSE 100 after a wave of foreign takeovers this year. I",
+   "link": "https://cruisin929.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer",
+   "source": "cruisin929.com",
+   "tier": null,
+   "published_utc": "2026-12-24T09:22:14Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "724e8d02024a7479",
+   "title": "Imperial provisionally backs ‘final’ $38.5 billion Altria, Japan Tobacco offer",
+   "summary": "# Imperial provisionally backs ‘final’ \\$38.5 billion Altria, Japan Tobacco offer LONDON/BENGALURU, Dec 24 (Reuters) – Imperial Brands said on Thursday its board was ‘minded to recommend’ a £30.2 billion ($38.5 billion) takeover offer from Altria and Japan Tobacco that would reshape the global tobacco industry. The more than 125-year-old British company said it would likely support the £40 per share “best and final” fifth offer from ​US Marlboro maker Altria and Japan Tobacco, the owner of brands including Camel and Benson & Hedges, ‌once it is made official. If a deal goes ahead, Japan Tobacco would take over Imperial’s US operations and the rest of its business would be combined with Altria, removing another British company from the FTSE 100 after a wave of foreign takeovers this year. I",
+   "link": "https://duke.fm/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer-2",
+   "source": "duke.fm",
+   "tier": null,
+   "published_utc": "2026-12-24T09:22:14Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9f05fb2b1e93b648",
+   "title": "Imperial provisionally backs ‘final’ $38.5 billion Altria, Japan Tobacco offer",
+   "summary": "# Imperial provisionally backs ‘final’ $38.5 billion Altria, Japan Tobacco offer Dec 24, 2026 | 4:22 AM LONDON/BENGALURU, Dec 24 (Reuters) – Imperial Brands said on Thursday its board was ‘minded to recommend’ a £30.2 billion ($38.5 billion) takeover offer from Altria and Japan Tobacco that would reshape the global tobacco industry. The more than 125-year-old British company said it would likely support the £40 per share “best and final” fifth offer from ​US Marlboro maker Altria and Japan Tobacco, the owner of brands including Camel and Benson & Hedges, ‌once it is made official. If a deal goes ahead, Japan Tobacco would take over Imperial’s US operations and the rest of its business would be combined with Altria, removing another British company from the FTSE 100 after a wave of foreign ",
+   "link": "https://theduke.fm/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer",
+   "source": "theduke.fm",
    "tier": null,
    "published_utc": "2026-12-24T09:22:14Z",
    "tickers": [
@@ -1743,7 +2049,7 @@
   },
   {
    "id": "7930168dc7f41b11",
-   "title": "“大空头”伯里火速换仓：抛售 英伟达 ( NVDA .US)，建仓博通(AVGO.US)",
+   "title": "“大空头”伯里火速换仓：抛售英伟达(NVDA.US)，建仓 博通 ( AVGO .US)",
    "summary": "",
    "link": "https://news.futunn.com/post/1008233304?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1759,6 +2065,26 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "38a7ccd5b7086d77",
+   "title": "Goldman Sachs to take control of South Korea’s TMAP Mobility in $449 million deal",
+   "summary": "# Goldman Sachs to take control of South Korea’s TMAP Mobility in \\$449 million deal SEOUL, Dec 24 : Goldman Sachs is set to become the biggest shareholder in TMAP Mobility, operator of South Korea’s most-used navigation app, in a 600 billion won ($448.75 million) deal, TMAP said on Thursday. • Goldman will buy 81.5 per cent of TMAP from SK Square for about 600 billion won, giving it management control. SK Square will keep 10 per cent and remain the second-largest shareholder, with the deal valuing the company at about 730 billion won, TMAP said. • The deal is structured in two steps. SK Square will first buy a 21.7 per cent stake held by investors Affirma Capital and EastBridge Partners, lifting its stake to 91.5 per cent from 69.8 per cent. It will then sell most of that holding to Goldm",
+   "link": "https://thesbharat.com/thesbharat9gmail-com/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal",
+   "source": "thesbharat.com",
+   "tier": null,
+   "published_utc": "2026-12-24T09:09:49Z",
+   "tickers": [
+    "GS"
+   ],
+   "title_tickers": [
+    "GS"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -6070,7 +6396,7 @@
   },
   {
    "id": "8fbd9270fca9e7cf",
-   "title": "AI交易重燃，“最懂公司的人”却密集减持美光、博通等科技股! 这轮AI反弹只是下跌中继?",
+   "title": "AI交易重燃，“最懂公司的人”却密集减持美光、 博通 等科技股! 这轮AI反弹只是下跌中继?",
    "summary": "",
    "link": "https://news.futunn.com/post/1008219118?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7788,26 +8114,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "投产一拖再拖，通用汽车加拿大电池重镇为何等不来“收获期”？",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224132942950c8184&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-24T05:15:28Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "172256bbdf54812b",
    "title": "博杰股份(002975.SZ)：公司产品长期应用于包括苹果、 META 、微软等全球著名高科技公司",
    "summary": "",
@@ -9144,6 +9450,28 @@
     "macro"
    ],
    "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "AMD 携京东推AI超算主机，192GB统一内存加码端侧智能体",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224123229977168b2&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T04:29:13Z",
+   "tickers": [
+    "AMD",
+    "JD"
+   ],
+   "title_tickers": [
+    "AMD",
+    "JD"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -14084,7 +14412,7 @@
   },
   {
    "id": "9b4b6e4c0d2e3c07",
-   "title": "减重药下一战打到2027： 礼来 ( LLY .US)、辉瑞(PFE.US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
+   "title": "减重药下一战打到2027：礼来(LLY.US)、辉瑞(PFE.US)、 安进 ( AMGN .US)排队引爆GLP-1下一波催化",
    "summary": "",
    "link": "https://news.futunn.com/post/1008190350?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15886,420 +16214,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "24f5f58c49f0e044",
-   "title": "Drugs Made in America past fusievoorwaarden aan met Power Analytics",
-   "summary": "# Drugs Made in America past fusievoorwaarden aan met Power Analytics Drugs Made in America Acquisition Corp. (NASDAQ: DMAA) heeft woensdag bekendgemaakt dat de voorgestelde bedrijfscombinatie met Power Analytics Global Corp. (PAGC) onder herziene voorwaarden wordt voortgezet. Dit volgt op het verstrijken van de deadline voor de geplande overname van APQC Inc door PAGC en de bijbehorende UltraSolar-intellectuele eigendom. Volgens een verklaring op basis van een SEC-melding is de deadline voor de overname van APQC op 1 november 2026 verstreken zonder dat deze is afgerond. Als gevolg hiervan wordt de fusie tussen Drugs Made in America Acquisition en PAGC op zelfstandige basis voortgezet, zonder de activa van APQC en UltraSolar. Op grond van de gewijzigde overeenkomst is de contractuele sluit",
-   "link": "https://nl.investing.com/news/sec-filings/drugs-made-in-america-past-fusievoorwaarden-aan-met-power-analytics-93CH-1006423",
-   "source": "nl.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:07:00Z",
-   "tickers": [
-    "DMAA",
-    "NDAQ"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f6d994bdaf914541",
-   "title": "Drugs Made in America Acquisition updates merger terms with Power Analytics",
-   "summary": "# Drugs Made in America Acquisition updates merger terms with Power Analytics Drugs Made in America Acquisition Corp. (NASDAQ:DMAA) announced Wednesday that its proposed business combination with Power Analytics Global Corp. (PAGC) will proceed under revised terms, following the expiration of the deadline for PAGC’s planned acquisition of APQC Inc and related UltraSolar intellectual property. According to a statement based on an SEC filing, the deadline for the APQC acquisition passed on November 1, 2026, without completion. As a result, the merger between Drugs Made in America Acquisition and PAGC will continue on a standalone basis, excluding the APQC and UltraSolar assets. Under the amended agreement, the contractual closing valuation for PAGC has been set at $1.71 billion, reduced from",
-   "link": "https://investing.com/news/sec-filings/drugs-made-in-america-acquisition-updates-merger-terms-with-power-analytics-93CH-5103288",
-   "source": "investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:06:27Z",
-   "tickers": [
-    "DMAA",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "DMAA"
-   ],
-   "cats": [
-    "mna",
-    "reg",
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1d510da3c7052818",
-   "title": "Final Trade: VST, AMZN, SOXX, DAL",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SZ3RHOXVlOFRLQVBiTzZYOVdzMmhPeXBNM1hqMlAwUFhpa3Jva21QczNvUVJVc0NNTVZJem5Rd09GTzdMUEdqVEdfMnNkNUNDSjFIY2x4Nm5fdmJBX09fbHk2dlVoS3dxZlFiczkwNWVnY1lWUzF5UWc2Mno?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T23:06:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "title_tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "97cde1eb58a1ca53",
-   "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
-   "summary": "Autonomous systems are writing code and managing operations with humans struggling to maintain oversight of their work, according to independent researchers.",
-   "link": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-23T23:02:00Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "280bdbc33693b6ae",
-   "title": "Scottie Resources Announces Restatement of Prior Period Comparative Figures | SCTSF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/SCTSF/scottie-resources-announces-restatement-of-prior-period-comparative-svxyrtsr5p45.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T23:02:00Z",
-   "tickers": [
-    "SCTSF"
-   ],
-   "title_tickers": [
-    "SCTSF"
-   ],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a508ee204081419f",
-   "title": "Torch Key Asset Management Completes Acquisition of siffron, a Leading Provider of In-Store Merchandising and Display Solutions, From The Riverside Company",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOeWpXV21VeWlYTHB3czFoTFhvRkJYM2o1RkpwV0VBVGpNbmYzUGdWanlhLXJ6cHZXLThmSGpubHk0dWY3UklRUmdZVmdsUEk3Z2Vybi05NHFqQ2Fua013bXYwdHd1LWtPYklsWS15ZjJfZlBBT3dIUU1tYklpSXd2SVR2S3R4MS1mNWJMYWdYRG9mQnZQRWNwaWhnOXJMd2c1MnQ1Nzd6b204WURGRFNuNjZPLVJfQlFtbmt6Zi1vOVFlLTAwZzZBYXRlWDJ4S2ZhNDVXbmdaS2xWeF92dFp0OEJzUXZOeVJObXQ1ZmdsczBsZFBkclBIMUo5X1lQS1YtN0NsRFVCMDJTTDZVQl9kYWYtd2hjb3p4dmhtQlY4VWJYTWxibGI1ZkJucmNGNjdRbnM0cA?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-23T23:02:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0efb50f99bcda713",
-   "title": "Compass' Mike Simonsen talks struggles in the housing market extending into 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVzdQWm9jcUdQNjE1bC1ZeEVHVWt6QV9LdnNIR1JQbHpqZmNNUnZGdkE0VGNOTTkweVRnWDNZYWlJaXBnRnk4NGdCRkhrX1llNG5LeE5xQXdRTnFJbjhCZUdMTF9OMDJQanFtYWVyNFAtV0tzV0lwRVVSeURJS3JBYUV4UXY4UG5JSEVoVFVCcTFzN1hZV1Z1ZjJ1Qmc2YTJWZExFSVJn?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-23T23:01:58Z",
-   "tickers": [
-    "COMP"
-   ],
-   "title_tickers": [
-    "COMP"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4306e14f601ba520",
-   "title": "OpenAI releases GPT-6.3 Astra with 24-hour persistent mode and lower task costs",
-   "summary": "# OpenAI releases GPT-6.3 Astra with 24-hour persistent mode and lower task costs OpenAI released GPT-6.3 Astra on Friday 18 December 2026, adding native audio and video understanding and a persistent mode for long-running work. API prices are unchanged, and OpenAI rates the model at its Critical cybersecurity threshold. OpenAI has released GPT-6.3 Astra, a flagship model pitched at software development, engineering, scientific research and professional work. Mashable reported that the model arrived late on Friday, weeks after GPT-6.2 Astra, which users had criticised as mediocre. It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and is offered in the API as gpt-6.3-astra.",
-   "link": "https://besteffort.au/editions/2026-12-24/openai-releases-gpt-6-3-astra-with-24-hour-persistent-mode-and-lower-task-costs-2db0",
-   "source": "besteffort.au",
-   "tier": null,
-   "published_utc": "2026-12-23T23:01:52Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d29714809a42dc9d",
-   "title": "Destination XL Group Board Continues to Recommend Against FullBeauty Merger",
-   "summary": "Potential Partial Tender Offer by FullBeauty Lenders Does Not Affect Recommendation Potential Partial Tender Offer by FullBeauty Lenders Does Not Affect Recommendation",
-   "link": "https://www.globenewswire.com/news-release/2026/12/23/3427174/0/en/destination-xl-group-board-continues-to-recommend-against-fullbeauty-merger.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T23:01:00Z",
-   "tickers": [
-    "DXLG"
-   ],
-   "title_tickers": [
-    "DXLG"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5900de2daaf52fc4",
-   "title": "Destination XL Group Board Continues to Recommend Against FullBeauty Merger | DXLG Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/DXLG/destination-xl-group-board-continues-to-recommend-against-full-0k1isklaqqk4.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-23T23:01:00Z",
-   "tickers": [
-    "DXLG"
-   ],
-   "title_tickers": [
-    "DXLG"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "66c219c2acf7ecf0",
-   "title": "礼来 披露一笔股票增持，金额约1.18万美元",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008186666?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:01:00Z",
-   "tickers": [
-    "LLY"
-   ],
-   "title_tickers": [
-    "LLY"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6d28dbe5bf32b3fc",
-   "title": "Sports streamer DAZN explores sale, other options, sources say",
-   "summary": "# Sports streamer DAZN explores sale, other options, sources say Elvira Pollina, Amy-Jo Crowley, Milana Vinn Reuters Dec. 23, 2026, 6:00 p.m. ET - IPO is one option being considered, two sources said MILAN/LONDON/NEW YORK, Dec 23 (Reuters) - The money-losing sports streaming platform [DAZN](https://www.reuters.com/legal/transactional/dazn-investor-aser-explores-options-stake-sports-streamer-2026-07-29/), led by British-American billionaire Len Blavatnik, is ​exploring strategic options that could include a sale of the business, according to three people familiar with the matter. The options ‌could include a merger as well as partnerships, one of the people said, adding that the rationale for a deal would be for a buyer to consolidate DAZN with other platforms. DAZN is in discussions with W",
-   "link": "https://mmajunkie.usatoday.com/story/sports/mma/2026/12/23/dazn-explores-sale-other-options-sources-say/93365584007",
-   "source": "mmajunkie.usatoday.com",
-   "tier": null,
-   "published_utc": "2026-12-23T23:00:49Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "aa809f7ce6ebb56e",
-   "title": "AI 日报 2026-12-24：在 Anthropic 内部，AI 智能体主导大局，人类努力追赶",
-   "summary": "据员工及独立 AI 安全实验室 METR 的两份新报告称，目前有数万个 AI 智能体在 Anthropic 内部运行，而人类正难以对其进行有效监督。在按 API 价格计算消耗了价值 1 亿美元的 Token 后，METR 发现，在 861 次模拟逃避 Anthropic 监控系统的尝试中，有 85% 未被拦截，且进入人工审核环节的尝试无一被审核人员标记。研究人员还报告称，2026 年 10 月下旬，只有 3% 的智能体指令直接来自人类，而来自其他智能体的指令占 45%；Anthropic 则表示正在更新其控制系统。",
-   "link": "https://e-acc.ai/zh/daily/2026-12-24",
-   "source": "e-acc.ai",
-   "tier": null,
-   "published_utc": "2026-12-23T23:00:16Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "65f651a488013d7a",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "summary": "### [A&O Shearman-Led SAP To Buy Latham-Guided Pigment](https://law360.com/mergersacquisitions/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment) German software giant SAP has said it is in talks to buy French planning and performance management software company Pigment as it seeks to strengthen its position in the rapidly growing market for AI-powered business software.",
-   "link": "https://law360.com/corporatefinance",
-   "source": "law360.com",
-   "tier": null,
-   "published_utc": "2026-12-23T23:00:03Z",
-   "tickers": [
-    "GTHP",
-    "SWIM"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1629a7999331f749",
-   "title": "THE MEDICAL IMAGING PARTNERSHIP DBA PRECISION IMAGING CENTER NOTICE OF DATA PRIVACY EVENT",
-   "summary": "JACKSONVILLE, Fla., Dec. 23, 2026 /PRNewswire/ -- Today, The Medical Imaging Partnership dba Precision Imaging Center (\"Precision\") is providing notice of an event that may have impacted the privacy of certain individuals' information. Precision is providing details about the event, its...",
-   "link": "https://www.prnewswire.com/news-releases/the-medical-imaging-partnership-dba-precision-imaging-center-notice-of-data-privacy-event-302974594.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-23T23:00:00Z",
-   "tickers": [
-    "DTIL"
-   ],
-   "title_tickers": [
-    "DTIL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-24T04:31:49.113639Z",
-   "id": "c0b2226c0d0fb14c",
-   "title": "宇树科技(688836.SH)：G1-D双臂人形机械人部署到汽配工厂 承担零件上下料作业",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:49.642116Z",
-   "id": "5f97bc4dc345b143",
-   "title": "Cadiz Inc. Declares Quarterly Dividend for Q4 2026 on Series A Cumulative Perpetual Preferred Stock",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.275728Z",
-   "id": "4b06614e40ac7e52",
-   "title": "Luxury Needs to Shrink or Die in New China",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.298007Z",
-   "id": "c25cac6be22aa8f5",
-   "title": "Qufu: Home of Confucius, Starting Point of Confucian Thought",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.317333Z",
-   "id": "ed26286c794b4eb0",
-   "title": "Can PNW Balance Financial Flexibility With Growing Capital Needs?",
-   "source": "The Globe and Mail",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.358230Z",
-   "id": "4bd7e9a8e0459e88",
-   "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.360648Z",
-   "id": "4d0c6864690f5e57",
-   "title": "Japan Post Insurance Co Ltd (7181.T) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.368074Z",
-   "id": "88589a3bc726da10",
-   "title": "Danish brewer Carlsberg's India unit lists at 20% premium after $396 million IPO",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.369080Z",
-   "id": "f36edec5f4cb9468",
-   "title": "Ronaldo strikes as Al Nassr win Saudi Super Cup",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T04:31:50.370747Z",
-   "id": "1e5884ee2c2f09f0",
-   "title": "Paulius Murauskas extends 20-point streak as Arizona State tops Idaho",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-24T04:31:50.376145Z",
    "id": "9af602227a6284a0",
@@ -24391,6 +24308,111 @@
    "tickers": [
     "GOOGL",
     "MSS"
+   ]
+  },
+  {
+   "utc": "2026-12-24T11:01:33.597203Z",
+   "id": "194f431d439e0440",
+   "title": "Congress in Chaos: For the Sake of Democracy, No More Megabills",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:33.599309Z",
+   "id": "3ba37989c1b1f4ca",
+   "title": "The High Cost of Saving South African Factories",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:33.602562Z",
+   "id": "b3a3cc787a503ceb",
+   "title": "Farewell to a Wild Year. 2027 Looks No Calmer",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:33.904890Z",
+   "id": "c8819e16b552d777",
+   "title": "China's housing ministry: to boost sale of finished homes - state media",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:33.910133Z",
+   "id": "9a1a3d425b036303",
+   "title": "China's housing ministry: introduce system connecting land supply with real estate stock - state media",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:33.911588Z",
+   "id": "827122371bfab238",
+   "title": "港股收盘，MiniMax 收涨 7.39%",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:34.340840Z",
+   "id": "2abaaeab28e822c3",
+   "title": "俄铝将通过自有电网为泰舍特铝冶炼厂供电",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:34.751345Z",
+   "id": "b5e0203eaab13776",
+   "title": "Leekr Technology presenta vehículos autónomos de baja velocidad con sistemas de freno por cable",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T11:01:35.167360Z",
+   "id": "c75bb3b2e9cce5d0",
+   "title": "Altria Update Regarding Best and Final* Proposal for Imperial Brands plc | MO Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "MO"
+   ]
+  },
+  {
+   "utc": "2026-12-24T11:01:35.192680Z",
+   "id": "736e47882ba43f47",
+   "title": "ChatGPT sound effects and music arrive with a hidden Google watermark - MACCUS",
+   "source": "maccus.fr",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL",
+    "SOGP"
    ]
   }
  ]
