@@ -1,16 +1,54 @@
 {
- "updated_utc": "2026-12-24T03:21:28.922126Z",
+ "updated_utc": "2026-12-24T03:31:31.281314Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1681,
-  "new": 5,
-  "candidates": 93,
-  "judged": 4,
-  "pushed": 1
+  "fetched": 1668,
+  "new": 7,
+  "candidates": 92,
+  "judged": 2,
+  "pushed": 0
  },
  "items": [
+  {
+   "id": "0b12bfd9853c02f1",
+   "title": "Акціонери Varonis схвалили продаж компанії Proofpoint за $6,3 млрд",
+   "summary": "# Акціонери Varonis схвалили продаж компанії Proofpoint за $6,3 млрд Акціонери Varonis майже одностайно схвалили продаж компанії Proofpoint за $6,3 млрд, хоча великий інвестор наполягав, що через бум ШІ вона коштує дорожче. 86,48 млн акцій підтримали угоду; проти проголосували лише 547 970. Акціонери Varonis схвалили її продаж Proofpoint за $6,3 млрд. За угоду проголосували власники 86,48 млн акцій, проти — 547 970; ще 327 706 утрималися. За умовами придбання акціонери мають отримати по $49,75 за акцію готівкою, повідомляє CTech. На спеціальних зборах були представлені приблизно 75,8% акцій компанії. Схвалення знімає одну з перешкод для завершення угоди: Varonis, заснована в Ізраїлі, має перейти до Proofpoint, що належить інвестиційній компанії Thoma Bravo.",
+   "link": "https://proshcho.com/article/aktsioneri-varonis-skhvalili-prodazh-kompanii-proofpoint-za-63-mlrd",
+   "source": "proshcho.com",
+   "tier": null,
+   "published_utc": "2026-12-24T03:17:53Z",
+   "tickers": [
+    "VRNS"
+   ],
+   "title_tickers": [
+    "VRNS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4b163cfa0f00b84c",
+   "title": "港股异动 | 手机产业链股集体走高 存储涨价趋缓缓解终端成本压力 端侧硬件新周期预期强化",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008205448?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T03:14:57Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "supply"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "706aa2c0c738b303",
    "title": "Story Cannabis Brings Ohio Communities Together to Support Local Families Ahead of Christmas",
@@ -186,6 +224,26 @@
    "updated_article": false
   },
   {
+   "id": "0b405a0c098aa3cc",
+   "title": "Goosehead Insurance, Inc. Announces Third Quarter 2026 Results",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVQ2TERoSHJNd0NMQ2hOVkhCSnlEOVFrNl9RUTQ4a0drOU10U3VYOHoxNE9JVzFyUFRCMEM5WUNqSXZUSnBwNkpNM1hPbGxLNDAtRDBsMFBfamNvc0ZtOTA0OWo5TkNuUHg3ZlEySldxQVktZmdrWWdmcmhaaFlLNm9MWGFWdWF4MGotMVZQbEtUeWJEcWZN?oc=5",
+   "source": "Nasdaq",
+   "tier": null,
+   "published_utc": "2026-12-24T02:58:00Z",
+   "tickers": [
+    "GSHD"
+   ],
+   "title_tickers": [
+    "GSHD"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "330d5472ac2054c5",
    "title": "Claude Code 创建者：95% 的工作已改在 Projects 中完成",
    "summary": "深潮 TechFlow 消息，12 月 24 日，Claude Code 创建者 Boris Cherny 发帖分享自己现在使用 Claude Code 的方式。他说，95% 的工作在 Projects 中完成，另外 5% 在 Slack 的 Tag 中完成，已经很少使用命令行。过去他会在多个终端标签页之间来回切换，现在则同时推进几个 Projects，把较大的任务交给 Claude，由它调度子代理，需要帮助时再找他。 他表示，大约六个月前把工作全部转到云端，此后 Claude 可以连续运行数小时、数天甚至数周，不必一直开着笔记本电脑。本地会话只留给调试网络、清理硬盘这类只能在本地做的事。他所有任务都使用自动模式，由另一个 Claude 判断命令是否可以执行。 其余做法包括：给 Claude 提供端到端检查结果的方式，并准备名为 verify 的技能；用定时任务每周处理删除无用代码、修复不稳定测试、优化 CI 速度等工作；像对同事一样只说明目标，不再逐步规定步骤；把 GitHub、Datadog、Slack、BigQuery、Google Docs 等工具接入 Claude；在仓库的 docs 目录写下产品原则、设计原则和威胁模型；让 Claude 承担 Anthropic 大部分代码审查、修复和批准；结合端到端测试，让 Claude 持续优化 CI 速度、包体积和产品性能；请 Claude 生成讲解视频和交互式说明；以及提出自己认为过难的任务。他说，如果暂时做不到，过一两个月再试。",
@@ -201,6 +259,30 @@
    "title_tickers": [],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "70bb2722a2a225da",
+   "title": "Boundless Bio (BOLD): Qiming entities report 5.9% stake in Serapha Bio",
+   "summary": "# Boundless Bio (BOLD): Qiming entities report 5.9% stake in Serapha Bio By[Quantisnow](https://quantisnow.com/)· Dec 23, 2026 · 21:50:09 ET · 25m ago·Wall Street's wire, on your screen. - [![Boundless Bio Inc. logo](https://quantisnow.com/api/company-logo?domain=boundlessbio.com&size=128) BOLDNASDAQBoundless Bio Inc. · Health Care](/company/BOLD)$0.4424 at news time QM312 Limited, a Qiming Venture Partners entity, reports a 5.9% stake (642,709 shares) in Serapha Bio as of 12/18/2026. A Qiming-linked holder, QM312 Limited, reports owning 642,709 shares of Serapha Bio common stock, or 5.9% of the class, as of 12/18/2026. The filing is a Schedule 13G, which is a passive ownership disclosure, and it does not state any plan to influence the company. For a shareholder, it shows a sizable ventur",
+   "link": "https://quantisnow.com/insight/sec-form-schedule-13g-filed-by-boundless-bio-inc-6840555",
+   "source": "quantisnow.com",
+   "tier": null,
+   "published_utc": "2026-12-24T02:50:09Z",
+   "tickers": [
+    "AATD",
+    "BLTG"
+   ],
+   "title_tickers": [
+    "AATD",
+    "BLTG"
+   ],
+   "cats": [
+    "activist"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -314,21 +396,19 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "近30年合作告一段落 本田与通用汽车将结束所有现有合作项目",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224104932a4492b45&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-24T02:48:30Z",
-   "tickers": [
-    "GM"
+   "id": "c8ed76fa4ee67ef2",
+   "title": "Flō Networks quits Axtel takeover battle",
+   "summary": "# Flō Networks quits Axtel takeover battle Texas-based firm pulls its bid for the Mexican telco, saying it lacked the support of Axtel’s board and “certain key insiders” The battle to acquire Mexican telecommunications company Axtel took a new turn after Texas-based Flō Networks said it would withdraw its bid, arguing that it lacked the backing of the board of Axtel’s and its parent company. “After meeting with multiple shareholders and board members of Axtel and Controladora Axtel, it was made exceedingly clear to us through our conversations with insiders that, even with a nearly 10% superior economic proposal and a willingness to lower the tender closing condition threshold to 80%, the Boards of each of Controladora Axtel and Axtel are unwilling to provide us with the required corporate",
+   "link": "https://latinfinance.com/daily-brief/2026/12/23/flo-networks-quits-axtel-takeover-battle",
+   "source": "latinfinance.com",
+   "tier": null,
+   "published_utc": "2026-12-24T02:46:19Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
    ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -496,6 +576,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "亚马逊 订下28次未首飞火箭发射，卫星上天卡在哪？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224104541b62b4710&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T02:38:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "bdd2a868a5f04382",
    "title": "Claude Opus 5.6 and Sonnet 5.6: Same Token Price, Big Coding Jumps, and the Hidden Effort-Level Math",
    "summary": "# Claude Opus 5.6 and Sonnet 5.6: Same Token Price, Big Coding Jumps, and the Hidden Effort-Level Math *Holding token prices flat while jumping double digits on agentic coding benchmarks sounds like a clean win—until you check how many tool calls the new default effort setting actually burns inside a real repository.* On December 21, 2026, [Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) at unchanged per-token API rates: **$4 input / $20 output per million tokens** for Opus 5.6, and **$2 input / $10 output per million tokens** for Sonnet 5.6—both carrying a **1-million-token context window**. Sonnet 5.6 also became the new default model on Free `claude.ai`, and eligible paid plans received up to **2× usage limits** through",
@@ -614,6 +714,26 @@
    "updated_article": false
   },
   {
+   "id": "d77bbcb17b6aaf4d",
+   "title": "Football Manager SPAC Inc. Class A ordinary shares (FBLL) News Headlines",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QSGxwdlNlZjZOVTh1N1BiX2FoVElXdkZndGN2NXl5Y3lmRE9pMGdHMHp6ZXhFa1puZmVhcXJodURCRXVqQWRyRVotQmowVlZORkw5WGRZQW5GWGJ5QTBidDFCYlFjWEFNX3pKdG90bm10YUNsNDBz?oc=5",
+   "source": "Nasdaq",
+   "tier": null,
+   "published_utc": "2026-12-24T02:31:30Z",
+   "tickers": [
+    "FBLL"
+   ],
+   "title_tickers": [
+    "FBLL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3efc539326a90610",
    "title": "Organigram, Aurora Cannabis shareholders approve $400 million deal",
    "summary": "# Organigram, Aurora Cannabis shareholders approve \\$400 million deal Organigram shareholders approved the Aurora deal with 95.48% of votes cast on Wednesday. Organigram Global is on track to [complete its $400 million acquisition of Aurora Cannabis](https://mjbizdaily.com/news/organigram-to-acquire-aurora-cannabis-in-400-million-deal-topping-curaleaf-bid/619023/) in January 2027 after shareholders of both companies approved the transaction Wednesday. Organigram’s shareholders [approved issuing the shares required to complete the purchase](https://www.businesswire.com/news/home/20261223810040/en/Organigram-Announces-Shareholder-Approval-of-its-Acquisition-of-Aurora-Cannabis), according to a company news release. The share issuance received 95.48% of votes cast. Organigram is acquiring all ",
@@ -635,6 +755,24 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6d48036d3fd75769",
+   "title": "US, China to extend trade truce for six months despite chip tensions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-24T02:29:16Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -799,6 +937,46 @@
    "updated_article": false
   },
   {
+   "id": "435cb39918ea273b",
+   "title": "All AI News — AI Chat Daily",
+   "summary": "### [Google DeepMind rolls out a security oversight agent to vet AI agent actions before they run](https://aichatdaily.com/ai-security/google-deepmind-rolls-out-security-oversight-agent-vet) The hybrid checker already screens tens of millions of internal developer actions and is reaching Antigravity Auto mode and Gemini app code execution. Jaeden Schafer 2026-12-23 00:03 UTC 5 min read",
+   "link": "https://aichatdaily.com/ai-news",
+   "source": "aichatdaily.com",
+   "tier": null,
+   "published_utc": "2026-12-24T02:16:00Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cd2894d64ff223ea",
+   "title": "圣诞前夕，一批 亚马逊 卖家的订单腰斩",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008205437?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-24T02:14:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "067f56987e2255ff",
    "title": "US, China trade truce lends Christmas lift to stocks",
    "summary": "",
@@ -918,6 +1096,26 @@
    ],
    "score": -1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3c81475c8db4e95f",
+   "title": "State Street SPDR Bloomberg U.S. Corporate Scored UCITS ETF (Acc) (SPPU.DE) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wLVZrVk51WWd3U2g4a3JTaWtRNnJGTU9CeHEtaC11eVQ5UG81RHdPYlVhYUMyNFFQVUFUQlcwdHZHcWY2cGpBUnpQRm1zUEVkQ0tHUFZGTEpSQWNtQ21hNU9LcC1rTDNaWDFfWVlB?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-24T02:05:52Z",
+   "tickers": [
+    "STT"
+   ],
+   "title_tickers": [
+    "STT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3108,7 +3306,7 @@
   },
   {
    "id": "9b4b6e4c0d2e3c07",
-   "title": "减重药下一战打到2027： 礼来 ( LLY .US)、辉瑞(PFE.US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
+   "title": "减重药下一战打到2027：礼来(LLY.US)、辉瑞(PFE.US)、 安进 ( AMGN .US)排队引爆GLP-1下一波催化",
    "summary": "",
    "link": "https://news.futunn.com/post/1008190350?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3486,24 +3684,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6d48036d3fd75769",
-   "title": "US, China to extend trade truce for six months despite chip tensions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-24T00:17:14Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -13170,25 +13350,6 @@
    "updated_article": false
   },
   {
-   "id": "435cb39918ea273b",
-   "title": "All AI News — AI Chat Daily",
-   "summary": "### [Google DeepMind rolls out a security oversight agent to vet AI agent actions before they run](https://aichatdaily.com/ai-security/google-deepmind-rolls-out-security-oversight-agent-vet) The hybrid checker already screens tens of millions of internal developer actions and is reaching Antigravity Auto mode and Gemini app code execution. ### [Anthropic expects self-improving AI as soon as next summer, FT reports](https://aichatdaily.com/ai-models/anthropic-expects-self-improving-ai-soon-next-summer-ft) Internal estimates put AI that builds and upgrades models without human help about six months out, as CEO Dario Amodei pushes a speed limit.",
-   "link": "https://aichatdaily.com/ai-news",
-   "source": "aichatdaily.com",
-   "tier": null,
-   "published_utc": "2026-12-23T20:04:40Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "534f271a55216373",
    "title": "Altria and Japan Tobacco Raise Imperial Brands Offer to £40 Per Share | Gate News",
    "summary": "# Altria and Japan Tobacco Raise Imperial Brands Offer to £40 Per Share 2026-12-23 20:02:41 ## Key Takeaways - Altria and Japan Tobacco raised Imperial Brands takeover offer to £40 per share on December 23, 2026, valuing the deal at £30 billion cash. - According to City AM, the revised bid represents a 47.5% premium, adding £150 per share above the previous £38.50-per-share proposal rejected December 21. - Japan Tobacco would acquire Imperial's US operations while Altria purchases remaining business, ending Imperial's 30-year London Stock Exchange listing. City AM reported December 23, 2026, that Altria and Japan Tobacco raised their Imperial Brands takeover offer to £40 per share. Imperial rejected the bidders' fourth proposal at £38.50 per share on December 21, with chair John Rishton st",
@@ -13913,6 +14074,24 @@
    "updated_article": false
   },
   {
+   "id": "6b4704f6d59405da",
+   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-23T19:29:06Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "0845e98c72557966",
    "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
    "summary": "### [A&O Shearman-Led SAP To Buy Latham-Guided Pigment](https://law360.com/mergersacquisitions/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment) German software giant SAP has said it is in talks to buy French planning and performance management software company Pigment as it seeks to strengthen its position in the rapidly growing market for AI-powered business software. - December 23, 2026 ### [CMA Accepts Fixes In Brink's $6.6B Deal For NCR](https://law360.com/mergersacquisitions/articles/2570851/cma-accepts-fixes-in-brink-s-6-6b-deal-for-ncr) The Competition and Markets Authority said Wednesday that U.S. cash management company The Brink's Co.'s proposed sale of its U.K. ATM arm will alleviate antitrust concerns over its approximately $6.6 billion deal for NCR Atleos Co",
@@ -14238,24 +14417,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6b4704f6d59405da",
-   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:17:02Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16254,291 +16415,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "d5eb587e15d73b69",
-   "title": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906434/US-Baker-Hughes-Oil-Rig-Count-Actual-477-Forecast---Previous-476.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:53Z",
-   "tickers": [
-    "BKR"
-   ],
-   "title_tickers": [
-    "BKR"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "07c58cfd45e0150e",
-   "title": "US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 612)",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906433/US-Baker-Hughes-Total-Rig-Count-Actual-614-Forecast---Previous-612.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:53Z",
-   "tickers": [
-    "BKR"
-   ],
-   "title_tickers": [
-    "BKR"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "147a4bc0ce7e44f3",
-   "title": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906434/US-Baker-Hughes-Oil-Rig-Count-Actual-477-Forecast---Previous-476.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:53Z",
-   "tickers": [
-    "BKR"
-   ],
-   "title_tickers": [
-    "BKR"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1d3818e43a68e6e9",
-   "title": "US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 612)",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906433/US-Baker-Hughes-Total-Rig-Count-Actual-614-Forecast---Previous-612.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:53Z",
-   "tickers": [
-    "BKR"
-   ],
-   "title_tickers": [
-    "BKR"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7d5f762c7b0334a8",
-   "title": "US Baker Hughes Oil Rig Count Actual 477 (Forecast -, Previous 476)",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906434/US-Baker-Hughes-Oil-Rig-Count-Actual-477-Forecast---Previous-476.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:53Z",
-   "tickers": [
-    "BKR"
-   ],
-   "title_tickers": [
-    "BKR"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b4b359a8dabd6a85",
-   "title": "US Baker Hughes Total Rig Count Actual 614 (Forecast -, Previous 612)",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906433/US-Baker-Hughes-Total-Rig-Count-Actual-614-Forecast---Previous-612.aspx?xy=1",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:53Z",
-   "tickers": [
-    "BKR"
-   ],
-   "title_tickers": [
-    "BKR"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b93264640f96ca97",
-   "title": "WI 5 Yr tips yield about 2.725% before $24 billion auction",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906432/WI-5-Yr-tips-yield-about-2725-before-24-billion-auction.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:39Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "da5833487ad0ae06",
-   "title": "WI 5 Yr tips yield about 2.725% before $24 billion auction",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9906432/WI-5-Yr-tips-yield-about-2725-before-24-billion-auction.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-23T18:00:39Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T21:11:30.839054Z",
-   "id": "86c2c43d488c7f42",
-   "title": "特朗普：限制对华芯片出口法案可能引发贸易战",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:30.864663Z",
-   "id": "5509f90d1be5de5d",
-   "title": "Tata Building Cyber Defense Platform as AI Threats Increase",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.140857Z",
-   "id": "2be9bcd75df24062",
-   "title": "5 Warm Weather Hotels Where You Can Escape the Cold",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.142530Z",
-   "id": "ddcc3b65f1970d2e",
-   "title": "Inside Elon Musk’s Relationship With Jensen Huang",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.171655Z",
-   "id": "60c80cf91bd8cd3a",
-   "title": "Stock Market Today: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
-   "source": "WSJ",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.213967Z",
-   "id": "edbd79bc46c051e9",
-   "title": "It Pays to Book Your Spring-break Flight Now - Yes, During the Holidays - If You Use This Travel Hack",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.236935Z",
-   "id": "2b20814f5a1824bb",
-   "title": "Argus下调 辉瑞 目标价至34美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.505828Z",
-   "id": "4212960d617adf17",
-   "title": "Play Connections: DealBook Edition",
-   "source": "New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.507184Z",
-   "id": "230288b5edf8d3b7",
-   "title": "Sign up for DealBook",
-   "source": "New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.587198Z",
-   "id": "346ed5bc23cd3f8b",
-   "title": "Deadline Alert: O-I Glass, Inc. Investors Have Until December 28, 2026 to Seek Lead Plaintiff Role in Securities Fraud Class Action, Glancy Prongay Wolke & Rotter LLP Reminds Investors",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:31.679095Z",
-   "id": "1183034b74c33cf2",
-   "title": "Counselor CE Hub Expands Access to Continuing Education for Addiction and Behavioral Health Professionals Nationwide",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T21:11:32.221937Z",
-   "id": "c2be55bd6a798f88",
-   "title": "Torrent Capital Provides Preliminary November Portfolio and Net Asset Value (NAV) Update | TRRPF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T21:11:32.223281Z",
    "id": "2450f9b72e4a72ad",
@@ -24642,6 +24521,132 @@
    "tickers": [
     "SOGP",
     "XYZ"
+   ]
+  },
+  {
+   "utc": "2026-12-24T03:31:31.334183Z",
+   "id": "36468bd82ebc4768",
+   "title": "OpenAI Resumes Use of Experimental AI Under Stronger Controls",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:32.631441Z",
+   "id": "2abaaeab28e822c3",
+   "title": "俄铝将通过自有电网为泰舍特铝冶炼厂供电",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.428100Z",
+   "id": "051102efd036f65e",
+   "title": "Sungrow Demonstrates Seamless Switching to Ensure Uninterrupted Power in Thailand",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.463571Z",
+   "id": "d3f852abb46ed038",
+   "title": "Toyota and Nissan in talks on engine cooperation, source says",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.500619Z",
+   "id": "b60489b12fabdc38",
+   "title": "Alpha Architect US Equity 2 ETF (AAEQ.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.504616Z",
+   "id": "84df13471ad0d93a",
+   "title": "VictoryShares Short-Duration Municipal ETF (VMSD.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.534049Z",
+   "id": "fd1fc2832a2a907b",
+   "title": "Reserves combine for 93 points as Bulls overpower Heat",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.542676Z",
+   "id": "a68333a8b7f9f4b0",
+   "title": "Reuters",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.554257Z",
+   "id": "e13571848847037a",
+   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T03:31:34.642379Z",
+   "id": "435cb39918ea273b",
+   "title": "All AI News — AI Chat Daily",
+   "source": "aichatdaily.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-24T03:31:34.644311Z",
+   "id": "d77bbcb17b6aaf4d",
+   "title": "Football Manager SPAC Inc. Class A ordinary shares (FBLL) News Headlines",
+   "source": "Nasdaq",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "FBLL"
+   ]
+  },
+  {
+   "utc": "2026-12-24T03:31:34.670342Z",
+   "id": "0b12bfd9853c02f1",
+   "title": "Акціонери Varonis схвалили продаж компанії Proofpoint за $6,3 млрд",
+   "source": "proshcho.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "VRNS"
    ]
   }
  ]
