@@ -114,6 +114,9 @@ RSS_FEEDS = [
     ("nyt-business", "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", "New York Times"),
     ("nyt-dealbook", "https://rss.nytimes.com/services/xml/rss/nyt/DealBook.xml", "New York Times"),
     ("cnbc-top", "https://www.cnbc.com/id/100003114/device/rss/rss.html", "CNBC"),
+    # NBC politics（2026-12-25 加）：特朗普对 NBC 表态签署出口管制法案
+    # 官网 12:38:30 ET 首发，collector 无此源只能靠 X 转发标题晚抓
+    ("nbc-politics", "https://feeds.nbcnews.com/nbcnews/public/politics", "NBC News"),
     # bw-wire 已下线（2026-12-19 用户批准）：403 连续三天，BW 稿靠 gn-wires 兜底
     ("gnw-wire", "https://rss.globenewswire.com/RssFeed/country/United%20States/feedTitle/GlobeNewswire%20-%20News%20from%20United%20States", "GlobeNewswire"),
     ("prn-wire", "https://www.prnewswire.com/rss/news-releases-list.rss", "PR Newswire"),
@@ -156,7 +159,8 @@ TIER_DOMAINS = {
         "asia.nikkei.com", "theinformation.com"],
     2: ["cnbc.com", "axios.com", "semafor.com", "barrons.com", "theverge.com",
         "techcrunch.com", "digitimes.com", "trendforce.com", "statnews.com",
-        "fiercebiotech.com", "politico.com", "apnews.com", "stocktitan.net"],
+        "fiercebiotech.com", "politico.com", "apnews.com", "stocktitan.net",
+        "nbcnews.com"],
     3: ["futunn.com", "moomoo.com", "yahoo.com", "investing.com", "benzinga.com",
         "financialjuice.com", "marketwatch.com", "msn.com", "bbrw.com"],
     9: ["fool.com", "zacks.com", "marketbeat.com", "simplywall.st",
@@ -170,7 +174,7 @@ TIER_NAMES = {
     1: r"reuters|bloomberg|wall street journal|\bwsj\b|financial times|^ft$|"
        r"new york times|nikkei asia|the information|路透|彭博",
     2: r"cnbc|axios|semafor|barron|the verge|techcrunch|digitimes|trendforce|"
-       r"stat news|politico|associated press",
+       r"stat news|politico|associated press|nbc news",
     3: r"futu|富途|financialjuice|yahoo|investing\.com|benzinga|marketwatch",
     9: r"motley fool|zacks|marketbeat|simply wall|investorplace|24/7 wall|"
        r"insider monkey|seeking alpha|gurufocus|tipranks",
