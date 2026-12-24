@@ -1,16 +1,76 @@
 {
- "updated_utc": "2026-12-24T00:41:27.252798Z",
+ "updated_utc": "2026-12-24T00:51:25.942931Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1698,
-  "new": 8,
-  "candidates": 101,
-  "judged": 3,
+  "fetched": 1648,
+  "new": 2,
+  "candidates": 99,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "fb1c1216beb1c29b",
+   "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
+   "summary": "Carmaker explores technology alliance with Toyota while reviving merger talks with Honda as large debt repayments loom",
+   "link": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-24T00:50:47Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "624e2f5a29f50de1",
+   "title": "Aspen Aerogels stock clears $87.5 million debt facility",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2hRblVselYtSk5paW9YM3ZmdmVKMnBTT3hCUWRHeThNXzZaTUdIY1phMmh4dk10TkdTRDQ1UHZZdld1azBlZVFHbVhMc3Rmd3UzSmNRV3poVTJOQUNDdDFvUE9MX1BNVnVKODZNLTdabWJDd2hhWjItNF9Jb2p0REc4eGlaUXZTZEE0M0EtOFluTGRrdkFPYWVkTThBS0txaVlxSWZseGR5akJTdVFScjdiUQ?oc=5",
+   "source": "AD HOC NEWS",
+   "tier": null,
+   "published_utc": "2026-12-24T00:45:45Z",
+   "tickers": [
+    "ASPN"
+   ],
+   "title_tickers": [
+    "ASPN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "71f030c95295b794",
+   "title": "Saudi civil defence: danger has passed in eastern province",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9906801/Saudi-civil-defence-danger-has-passed-in-eastern-province.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-24T00:43:23Z",
+   "tickers": [
+    "EML"
+   ],
+   "title_tickers": [
+    "EML"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "3ecc10b4828b7240",
    "title": "Cloudflare称AI网络攻击激增，安全求助请求量暴涨30倍",
@@ -133,7 +193,7 @@
   },
   {
    "id": "9b4b6e4c0d2e3c07",
-   "title": "减重药下一战打到2027：礼来(LLY.US)、 辉瑞 ( PFE .US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
+   "title": "减重药下一战打到2027： 礼来 ( LLY .US)、辉瑞(PFE.US)、安进(AMGN.US)排队引爆GLP-1下一波催化",
    "summary": "",
    "link": "https://news.futunn.com/post/1008190350?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -792,26 +852,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "汽车早咖啡｜丰田2027年计划生产1000万辆汽车； 蔚来 与宁德时代联手布局大圆柱电池",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224081531977113c6&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-23T23:53:29Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "baf953f460947f0b",
    "title": "SAP in Talks to Acquire Pigment",
    "summary": "# SAP in Talks to Acquire Pigment ## Estimated $3 billion deal to reshape SAP's AI-powered business planning portfolio Character Size Settings The body content of the article will be changed to this letter size. 이 기사를 공유합니다 ![SAP said it is in exclusive negotiations to acquire Pigment, an AI-powered business planning software provider.](https://cdn.thelec.net/news/photo/202612/16731_17109_3149.jpg) Global enterprise software provider SAP is in talks to acquire Pigment, a business planning software startup. The move appears aimed at strengthening its autonomous artificial intelligence (AI) business. CNBC reported that the acquisition could be valued at $3 billion (4.013 trillion won), while the Financial Times estimated a higher price of 3 billion euros. The transaction would be SAP's large",
@@ -868,6 +908,24 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8c54eaa20a5bd506",
+   "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-23T23:42:10Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1207,6 +1265,26 @@
    ],
    "score": 5,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "特朗普喊话芯片美国造， 英特尔 的机会来了？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261224073837985c5b4f&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-23T23:24:23Z",
+   "tickers": [
+    "INTC"
+   ],
+   "title_tickers": [
+    "INTC"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2730,7 +2808,7 @@
   {
    "id": "fb7b3cd58c323802",
    "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
-   "summary": "Asian stocks opened higher as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs.",
+   "summary": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
    "source": "BBG",
    "tier": 1,
@@ -9870,6 +9948,24 @@
    "updated_article": false
   },
   {
+   "id": "6b4704f6d59405da",
+   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2026-12-23T19:48:34Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1785365af37ae953",
    "title": "India court sets aside order for Franklin Templeton to refund 5 billion rupees to investors",
    "summary": "",
@@ -10156,24 +10252,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6b4704f6d59405da",
-   "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2026-12-23T19:34:39Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -11284,24 +11362,6 @@
    "cats": [],
    "score": 0,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8c54eaa20a5bd506",
-   "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcC13YjVmR256UDBvYWh6T0dKbW1fQ1NpQzRnaFk2djU0eVVPUXRGVGdIZkxyVDFzRkF5R2JCVW1tQnd0eG5PWWNTRGdXWHNWd1BFUy10VG5nMGs5QlVNREprS1VyaHNSV05yYTN5XzNXNTAxVU90bmdkZ3hUVWhjWWlpRU90akR6bGhn?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-23T18:30:48Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -14322,24 +14382,6 @@
    "updated_article": false
   },
   {
-   "id": "fb1c1216beb1c29b",
-   "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
-   "summary": "Carmaker explores technology alliance with Toyota while reviving merger talks with Honda, as it faces large debt repayments next year",
-   "link": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-23T17:17:07Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "3a711c4311e96cb3",
    "title": "Europe bets on factory know-how in AI robot race against US, China",
    "summary": "",
@@ -16417,179 +16459,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "a960e0fc9fbdc380",
-   "title": "authID (AUID) Registered Direct Offering: 4.14 Million Shares at $0.38",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQWx5ekh2S3BTTjZwMDduZXpCZTFoQkxLNVMzV0lIQ0toUDk5T0YyMDROcmlORncycmVGNm5MM2owVk1nUmRIOEhwZzBkcnZYUm5kalRQMHNiUEU2MTJPY1FZbFFBQml2bkt1OWRWTlJVWm42Mkd2QVdOREZFMnhvQmxBQWlSWjlMMHoyZllSLV81YldjWTAxV01tTlpqb3haUGxtb0dxTEdnSlJSZ25CZDR5VDZCaWNURlA3dUU1S1Bjcmg4RVIzVnd5QmNuWTZ1Y3RLNTc0UmNvYW52Y1RyRTZB?oc=5",
-   "source": "Minichart",
-   "tier": null,
-   "published_utc": "2026-12-23T16:12:00Z",
-   "tickers": [
-    "AUID"
-   ],
-   "title_tickers": [
-    "AUID"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9ef5bd365974886d",
-   "title": "Santa Lucía in Talks to Acquire Medvida From Elliott, Sources Say",
-   "summary": "# Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida Spanish insurer Santa Lucía is in talks to acquire smaller rival Medvida Partners from [Elliott Investment Management LP](https://www.bloomberg.com/quote/1802835D:US), according to people familiar with the matter. Santa Lucía and Elliott are working with advisers on the potential deal, the people said, asking to not to be identified because the information isn’t public. No deal has been reached.",
-   "link": "https://bloomberg.com/news/articles/2026-12-23/insurer-santa-lucia-is-said-in-talks-to-buy-elliott-s-medvida",
-   "source": "bloomberg.com",
-   "tier": 1,
-   "published_utc": "2026-12-23T16:11:46Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "scoop"
-   ],
-   "score": 8,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-23T19:31:31.879937Z",
-   "id": "96dc907ff30d4a0f",
-   "title": "Wilentz Attorneys Samantha Stillo and Edward A. Malanda Admitted to Practice Before the U.S. Supreme Court",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:31:31.890155Z",
-   "id": "dd9c0b11d48f16f9",
-   "title": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:31:31.891404Z",
-   "id": "15cf87d38994e8f5",
-   "title": "The Inner Circle acknowledges Jessica R. Page, MSW, as a Pinnacle Professional Member Inner Circle of Excellence",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:31:32.003021Z",
-   "id": "0f8d59a70d3bf714",
-   "title": "EQS-DD: Vulcan Energy Resources Limited: Angus Barker, buy – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:31:32.137838Z",
-   "id": "f8de76cd34ea8ad2",
-   "title": "State Street Corporation (STT) Launches Four Actively Managed ETFs",
-   "source": "TradingView",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "STT"
-   ]
-  },
-  {
-   "utc": "2026-12-23T19:31:32.142734Z",
-   "id": "605831ccdf0ee456",
-   "title": "Archive - SumoGrowth AI Insights",
-   "source": "sumogrowth.substack.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "XYZ"
-   ]
-  },
-  {
-   "utc": "2026-12-23T19:31:32.144895Z",
-   "id": "3c1e4737ae81690a",
-   "title": "$FORM demand from SKHY slashing by 80% SK HYNIX REPORTEDLY ACCELERATES HBM PROBE CARD LOCALIZATION, TARGETING 80% REDUCTION IN RELIANCE ON U.S. SUPPLIERS — SOURCES - DIGITIMES",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "RS",
-    "SKHY"
-   ]
-  },
-  {
-   "utc": "2026-12-23T19:36:28.053070Z",
-   "id": "fb69afd0fe27de5b",
-   "title": "NYMEX Nat Gas Jan. futures settle at $3.5430/MMBTU",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:36:28.054613Z",
-   "id": "bde921b4762e2029",
-   "title": "NYMEX diesel Jan. futures settle at $3.2865 a gallon",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:36:28.055689Z",
-   "id": "74ff733cce1ae366",
-   "title": "NYMEX gasoline Jan. futures settle at $2.4771 a gallon",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:36:31.558879Z",
-   "id": "b848d8fa615a91f9",
-   "title": "Hezbollah condemns burning of Beirut Christmas tree",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-23T19:36:31.608889Z",
-   "id": "59e8e22994381966",
-   "title": "FT Edit",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-23T19:36:31.612216Z",
    "id": "d6e18279c4a5c2ed",
@@ -24663,6 +24535,128 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:26.027020Z",
+   "id": "2428acf00add83d7",
+   "title": "Anime goes from local hit to global licensing machine",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:27.099671Z",
+   "id": "5f31ea79df85c4db",
+   "title": "Shareholders approve Organigram's acquisition of Aurora Cannabis",
+   "source": "seekingalpha.com",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:27.400045Z",
+   "id": "5a0ae3b0c6b25642",
+   "title": "Montgomery County Announces 10-Year Care Access and Navigation Partnership",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:27.897104Z",
+   "id": "c2f5e90ea3c016db",
+   "title": "The Inner Circle acknowledges Jessica R. Page, MSW, as a Pinnacle Professional Member Inner Circle of Excellence",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.178480Z",
+   "id": "d97990441ec9d750",
+   "title": "North Atlantic Titanium Corp. Closes $542,020 Non-Brokered Private Placement | NATQF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.297811Z",
+   "id": "1a72532dfc815fac",
+   "title": "Yorkville America Space Index ETF (YASX.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.298371Z",
+   "id": "9fc5e7d3288c6512",
+   "title": "0OK9.L",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.324990Z",
+   "id": "4d40ff1dd3af6734",
+   "title": "ロシアとウクライナがクリスマス停戦、2027年の和平・戦況に何をもたらすか",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.350407Z",
+   "id": "4a5f23f22b5207ba",
+   "title": "Katie Martin",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.361774Z",
+   "id": "4ae2189efd310ece",
+   "title": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.375406Z",
+   "id": "2a3dd5aa64bf89c1",
+   "title": "Samsung unveils Exynos 2700 with side-by-side packaging to cut heat resistance",
+   "source": "digitimes",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-24T00:51:28.444780Z",
+   "id": "624e2f5a29f50de1",
+   "title": "Aspen Aerogels stock clears $87.5 million debt facility",
+   "source": "AD HOC NEWS",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ASPN"
+   ]
   }
  ]
 }
