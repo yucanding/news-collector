@@ -2031,6 +2031,19 @@ def main():
     if not watchlist:
         print("[watchlist] 为空或读取失败")
     raw, status = collect(watchlist)
+    # 一次性探针（2026-12-25）：Actions 机房 IP 能否直爬彭博列表页，结果进 inbox.json errors
+    if now_utc().date().isoformat() == "2026-12-25":
+        try:
+            import urllib.request as _u
+            _req = _u.Request("https://www.bloomberg.com/latest", headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                              "AppleWebKit/537.36 (KHTML, like Gecko) "
+                              "Chrome/131.0 Safari/537.36"})
+            with _u.urlopen(_req, timeout=10) as _r:
+                _body = _r.read(200000).decode("utf-8", "ignore")
+            status["bbg_probe"] = f"HTTP {_r.status} len={len(_body)} robot={'Are you a robot' in _body}"
+        except Exception as _e:
+            status["bbg_probe"] = f"ERR {_e}"
     company_names = load_company_names()
     now = now_utc()
 
