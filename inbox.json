@@ -1,15 +1,14 @@
 {
- "updated_utc": "2026-12-25T14:01:27.293766Z",
+ "updated_utc": "2026-12-25T14:06:24.322314Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
   "bbg_probe": "ERR HTTP Error 403: Forbidden"
  },
  "counts": {
-  "fetched": 1399,
-  "new": 5,
-  "candidates": 47,
+  "fetched": 1500,
+  "new": 0,
+  "candidates": 42,
   "judged": 0,
   "pushed": 0
  },
@@ -142,14 +141,15 @@
   {
    "id": "aabba69be838a535",
    "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "summary": "### [AI Content Platform Lumina To Go Public In $500M SPAC Deal](https://law360.com/mergersacquisitions/articles/2570324/ai-content-platform-lumina-to-go-public-in-500m-spac-deal) Artificial intelligence platform Lumina AI Group Inc., led by Torres & Zheng at Law PC, has unveiled plans to go public by merging with Womble Bond Dickinson US LLP-advised special-purpose acquisition company Future Money Acquisition Corp. in a deal that provides for a company net value of $500 million. ### [Churchill Downs To Sell 2 Casinos For $940M](https://law360.com/mergersacquisitions/articles/2570839/churchill-downs-to-sell-2-casinos-for-940m) Churchill Downs Inc. announced Wednesday that it has entered into definitive agreements to sell two casino resorts to private equity funds managed by Clairvest Group",
+   "summary": "### [AI Content Platform Lumina To Go Public In $500M SPAC Deal](https://law360.com/mergersacquisitions/articles/2570324/ai-content-platform-lumina-to-go-public-in-500m-spac-deal) Artificial intelligence platform Lumina AI Group Inc., led by Torres & Zheng at Law PC, has unveiled plans to go public by merging with Womble Bond Dickinson US LLP-advised special-purpose acquisition company Future Money Acquisition Corp. in a deal that provides for a company net value of $500 million. ### [Don't Miss It: Fenwick, Latham Steer Latest Hot Deals](https://law360.com/mergersacquisitions/articles/2570954/don-t-miss-it-fenwick-latham-steer-latest-hot-deals) A lot can happen in the world of mergers and acquisitions and equity fundraising over the course of a couple of weeks, and it's difficult to keep ",
    "link": "https://law360.com/mergersacquisitions/news?page=5&t=282",
    "source": "law360.com",
    "tier": null,
    "published_utc": "2026-12-25T13:23:25Z",
    "tickers": [
-    "CHDN",
-    "FMAC"
+    "FMAC",
+    "HAPN",
+    "SWIM"
    ],
    "title_tickers": [],
    "cats": [
@@ -733,6 +733,26 @@
    ],
    "title_tickers": [
     "COIN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车申请用于结构粘合剂材料润湿力测定的电芯和侧板模拟器专利，能够在模拟真实世界组装操作的条件下全面评估和优化结构粘合剂润湿性能",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026122520242897739e4d&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-25T12:19:18Z",
+   "tickers": [
+    "GM"
+   ],
+   "title_tickers": [
+    "GM"
    ],
    "cats": [],
    "score": 1,
@@ -1716,7 +1736,7 @@
   },
   {
    "id": "de6d718959117a9e",
-   "title": "亚马逊 正洽谈接入Meta与OpenAI的AI智能代理",
+   "title": "亚马逊正洽谈接入 Meta 与OpenAI的AI智能代理",
    "summary": "",
    "link": "https://news.futunn.com/post/1008310701?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1780,7 +1800,7 @@
   },
   {
    "id": "38722c8705592567",
-   "title": "亚马逊 首次允许第三方AI智能体接入平台，正考虑与Meta和OpenAI洽谈合作",
+   "title": "亚马逊首次允许第三方AI智能体接入平台，正考虑与 Meta 和OpenAI洽谈合作",
    "summary": "",
    "link": "https://news.futunn.com/flash/1008310354?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7673,26 +7693,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "阿里云发布基于 AMD 第六代 EPYC 处理器的第十代 ECS 企业级实例",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261225115525985e4ad6&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-25T03:52:37Z",
-   "tickers": [
-    "AMD"
-   ],
-   "title_tickers": [
-    "AMD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "b27ecb634a6c7ff4",
    "title": "Meta 智能眼镜遭遇最严禁令之一！荷兰法院要求立即停售",
    "summary": "",
@@ -9192,165 +9192,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "f0b90b99d1a685cc",
-   "title": "ERG S.p.A. (ERG.MU) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aZ1BjZkNESHBueW5zbFY2dndJWDFkY0twSlZIN3lFMDFoSTJiQUxNRF9UX3RFN0VBRDFpdy1kZzFDYTJ2TS1XTVFjTThjRUxNaU5qaVNoNVA4TnhISE9hZnA1MnVtb2VyVVAw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-25T02:04:08Z",
-   "tickers": [
-    "MU"
-   ],
-   "title_tickers": [
-    "MU"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0179607ebe7f741a",
-   "title": "Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause",
-   "summary": "Stalled SB Energy listing complicates bankrolling of Ohio data center project.",
-   "link": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-25T02:03:37Z",
-   "tickers": [
-    "SBE"
-   ],
-   "title_tickers": [
-    "SBE"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e7eebf043010dd8a",
-   "title": "SOFTBANK'S DATACENTER UNIT SB ENERGY IS SAID TO PUT IPO ON HOLD",
-   "summary": "*SOFTBANK'S DATACENTER UNIT SB ENERGY IS SAID TO PUT IPO ON HOLD @trad_fin",
-   "link": "https://t.me/trad_fin/5094",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-25T02:02:47Z",
-   "tickers": [
-    "SBE",
-    "SFTBF"
-   ],
-   "title_tickers": [
-    "SBE",
-    "SFTBF"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-25T00:51:28.483117Z",
-   "id": "c3c0b21b57758143",
-   "title": "Google desarrolla una IA capaz de bloquear ciberataques antes de que logren afectar a otros agentes inteligentes",
-   "source": "semana.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-25T01:01:32.311855Z",
-   "id": "edc1dc3ede5b840d",
-   "title": "马斯克称Cybercab有望达到每加仑等效200英里，进一步扩大成本优势",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T01:01:32.680094Z",
-   "id": "879d132823b9d05e",
-   "title": "KGC FINAL DEADLINE: ROSEN, A TOP-RANKED LAW FIRM, Encourages Kinross Gold Corporation Investors to Secure Counsel Before Important January 5 Deadline in Securities Class Action - KGC",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T01:01:32.680171Z",
-   "id": "479853cfaaaa94ce",
-   "title": "LEN DEADLINE: ROSEN, HIGHLY REGARDED INVESTOR RIGHTS COUNSEL, Encourages Lennar Corporation Investors to Secure Counsel Before Important Deadline in Securities Class Action - LEN",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T01:01:33.573312Z",
-   "id": "69f8dbda4739bef5",
-   "title": "Corgi US Equities 10% Strctrd Bffr ETF - Aug S (AUGC.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T01:01:33.576990Z",
-   "id": "a38f35dfbfc6d1fc",
-   "title": "ProShares Ultra Yen (YCL.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T01:01:33.585156Z",
-   "id": "3d72edffc30446b5",
-   "title": "7412.JNU - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T01:01:33.588998Z",
-   "id": "92378a775576983e",
-   "title": "Sanko Pazarlama Ithalat Ihracat A.S.",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T01:01:33.595015Z",
-   "id": "421156e41bd10a1f",
-   "title": "Franklin FTSE Japan UCITS ETF (FLXJ.DE) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-25T01:01:33.601432Z",
    "id": "bcb25520511d189a",
@@ -17555,6 +17399,96 @@
    "tickers": [
     "DASH"
    ]
+  },
+  {
+   "utc": "2026-12-25T14:06:24.350719Z",
+   "id": "3a8db39e5043edeb",
+   "title": "MERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
+   "source": "TRUMP-TS",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.625575Z",
+   "id": "7ebaf6a458502482",
+   "title": "传李林家办旗下多家公司启动裁员，部分团队裁员比例达50%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.931501Z",
+   "id": "e11f91d0f000ad6f",
+   "title": "iPhone 18 Expected Early 2027 Launch with Price Around Rs 1 Lakh",
+   "source": "The CSR Journal",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.953904Z",
+   "id": "d6bdb8f2b9cde237",
+   "title": "DOW JONES US BASIC RCS NDX (.DJUSBS) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.959724Z",
+   "id": "f83fe0ca5014348c",
+   "title": "RockCreek Global Equality ETF (RCGE.O) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.960127Z",
+   "id": "e199ef5d8cdf0f21",
+   "title": "SAEN.OQ",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.963945Z",
+   "id": "8991b7263c1f062a",
+   "title": "First Trust Flexible Municipal High Income ETF (MFLX.O) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.968313Z",
+   "id": "4ad826bc16d66151",
+   "title": "Unicredit, SpA (CRDI.MI) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T14:06:24.976935Z",
+   "id": "1a10ff6c2a6de110",
+   "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
