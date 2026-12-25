@@ -1205,6 +1205,22 @@ Politico/NBC/Axios/Semafor/CNBC 等 tier1/2 媒体的独家或首发报道，
 适用；无新时间表、无新内容的例行进展跟进仍按旧闻封顶 3。
 - 主体为非美股主上市/OTC ADR（如 SAABY 类粉单代码）的合同/订单：
 importance 不得超过 3。
+- IDIQ/框架合同/政府授标上限须量化相对市值（2026-12-25 用户批准）：
+  上限金额达到公司市值约 15% 以上且已下首单/任务单的，按 imp4
+  评估，不得仅以“上限非确定订单”封顶 3；正文同时写明首单实际
+  金额（$ONDS 陆军 IDIQ 上限 5 亿美元约占市值 18%、首单仅约
+  86.6 万美元被判 imp3 漏推教训）。无首单的纯上限授标仍封顶 3。
+- 标题—事件一致性（2026-12-25 用户批准）：专栏/回顾/分析稿把数周
+  前已官宣事件当新事件重述（finews 把 11 月并购官宣写成新交易
+  判 imp5、FT 欧盟禁俄 LNG 分析稿无当日新事实判 imp4），无当日
+  新事实/新金额/新裁决的 importance 不得超过 3，event_type 填
+  commentary；标题主体与事件主体不一致时以事件实际主体为准判分。
+- 并购进展中的董事会转态是新事实（2026-12-25 用户批准）：目标公司
+  董事会由拒绝/观望转为倾向推荐或支持要约（minded to recommend）、
+  put-up-or-shut-up 截止日延期，属交易确定性跃迁，大型交易
+  （约 100 亿美元以上）按 imp4-5 评估，不得以“报价未变/核心数字
+  无变化”封顶（$MO 收购帝国品牌董事会转态 BBG imp5 被拦、
+  13 小时后聚合站迟推教训）；无态度变化的例行跟进仍封顶 3。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。
 
 判定示例（只学分界，不要套用内容）：
@@ -1464,6 +1480,24 @@ def gate(dec, item, pushed, judged=None):
         need = 4
     if importance < need:
         return f"重要度 {importance} < {need}"
+    # 2026-12-25 用户批准（12-24 复盘）：未分级聚合源 imp5 也不得直推
+    # （finews 旧并购回顾、antigua.news $MO 迟推均判 imp5 推出）。
+    # 须有分级源（tier<=2）同事件 imp>=4 判定佐证，否则拦下；
+    # 真首发通常分级源同轮或数分钟内跟上，佐证窗口查判定历史。
+    if item["tier"] is None and importance >= 5:
+        corroborated = False
+        for j in (judged or {}).values():
+            if not isinstance(j, dict):
+                continue
+            if j.get("rank", 9) > 2 or (j.get("importance") or 0) < 4:
+                continue
+            shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
+            if shared and (j.get("event_key") == str(dec.get("event_key", "")).lower()
+                           or similarity(item["title"], j.get("title", "")) >= 0.35):
+                corroborated = True
+                break
+        if not corroborated:
+            return "未分级源 imp5 无分级源佐证"
     if dec.get("direction") not in ("利好", "利空"):
         # 2026-12-23 用户批准：法院量化判决（$GLXY 判付1亿美元被
         # 「影响有限」硬闸拦）豁免——标题/事件含法院判付+金额时不拦，
@@ -1530,6 +1564,18 @@ def gate(dec, item, pushed, judged=None):
             and re.search(r"complete response letter|\bCRL\b|完整回复函|临床暂停|clinical hold",
                           item["title"] + " " + str(dec.get("event") or ""), re.I)))
     _imp5_exempt = _imp5_exempt or _clinical_exempt
+    # 2026-12-25 用户批准：imp>=4 FDA 里程碑豁免市值门，不分
+    # clinical/regulatory 标签（$ABVX NDA 提交 imp4 被市值门拦、
+    # $VERA 优先审评官宣版 regulatory 被拦而聚合版 clinical 放行，
+    # 同事件因标签不同结果相反）。里程碑=NDA/BLA 提交或受理、
+    # 优先审评、PDUFA 日期、批准/拒绝、突破性疗法认定。
+    if importance >= 4 and dec.get("event_type") in ("clinical", "regulatory") and re.search(
+            r"\b(NDA|BLA|sNDA)\b|new drug application|biologics license|"
+            r"priority review|PDUFA|breakthrough therapy|fast track|"
+            r"FDA (approv|accept|grant|clear)|提交.{0,6}(NDA|上市申请)|"
+            r"优先审评|突破性疗法|获批|批准上市",
+            item["title"] + " " + item.get("summary", "") + " " + str(dec.get("event") or ""), re.I):
+        _imp5_exempt = True
     # 2026-12-24 用户批准：现金收购上市公司目标（私有化/明确每股现金价/
     # 溢价）imp4 豁免市值门槛，不因目标市值小压分（$CMRC GNW 原稿
     # 17:21 抓到却判 imp3、隔夜小站转述 imp5 才推教训）。
@@ -1562,7 +1608,11 @@ def gate(dec, item, pushed, judged=None):
             return {n.replace(",", "") for n in
                     re.findall(r"\d[\d,]*\.?\d*", str(text or "")) if len(n) >= 2}
         _state_words = ("确认", "否认", "终止", "批准", "完成", "敲定", "签署",
-                        "落地", "撤销", "叫停", "起诉", "处罚")
+                        "落地", "撤销", "叫停", "起诉", "处罚",
+                        # 2026-12-25 用户批准：董事会倾向推荐/支持要约与
+                        # put-up-or-shut-up 截止延期是确定性跃迁（$MO
+                        # 收购帝国品牌 BBG imp5 被核心数字无变化拦教训）
+                        "倾向推荐", "支持要约", "推荐接受", "截止延期", "延期至")
         new_event = str(dec.get("event") or "")
         new_nums = _nums(new_event)
         for p in pushed:
