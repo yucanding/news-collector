@@ -1,16 +1,54 @@
 {
- "updated_utc": "2026-12-25T04:21:24.140609Z",
+ "updated_utc": "2026-12-25T04:31:25.754104Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "bbg_probe": "ERR HTTP Error 403: Forbidden"
+ },
  "counts": {
-  "fetched": 1566,
-  "new": 9,
-  "candidates": 49,
-  "judged": 0,
+  "fetched": 1546,
+  "new": 4,
+  "candidates": 45,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "889a1d1438b226c3",
+   "title": "人民日报：美国的出口管制，中国的突破阶梯",
+   "summary": "深潮 TechFlow 消息，12 月 25 日，《人民日报》发表评论称，美国国会参众两院近日相继通过出口管制法案，进一步限制中国获取先进芯片及芯片制造设备，但法案能否最终成为法律仍存在变数。 荷兰首相耶滕称相关举措「没有必要，也不明智」，欧盟委员会主席冯德莱恩表示遗憾，日本则对自身主权受到影响表达担忧。评论指出，美国滥用域外管辖权正促使各国企业寻求技术自主，并考虑将美国零部件剔除出供应链，其「小院高墙」政策的遏制效果正在减弱。 文章还提及，近年来中国在国产芯片、人工智能大模型及量子科技等领域持续推进技术突破，并指出外部技术限制正在进一步推动中国半导体产业加强自主研发与协同发展。",
+   "link": "https://www.techflowpost.com/newsletter/151174/us-export-controls-chinas-breakthrough-ladder",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-25T04:26:24Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d990e70d97e678ab",
+   "title": "日本经济产业省 2027 财年预算创新高，拨款 7.06 万亿日元重点投资 AI 与半导体产业",
+   "summary": "深潮 TechFlow 消息，12 月 25 日，日本经济产业省在年度预算中争取到创纪录的 7.06 万亿日元（约合 440 亿美元），用于支持包括人工智能和半导体在内的领域新增投资。这些产业是日本首相高市早苗经济增长战略的重要支柱。 根据经济产业省的消息，在 2027年 4 月开始的 2027 财年预算中，拨付给该部门的资金有 5.76 万亿日元被指定用于政府所称的“强大而繁荣的日本”投资框架。该框架是高市早苗一项长期目标的组成部分，即在未来 14 年内，动员公共和私人部门在重点产业投入 370 万亿日元。 这笔 5.76 万亿日元的资金包括：约 2 万亿日元用于人工智能、半导体和机器人产业；4000 亿日元用于保障包括稀土在内的关键矿产供应；1700 亿日元用于与防卫省合作提升国防及军民两用能力；110 亿日元用于增强石脑油供应保障能力。",
+   "link": "https://www.techflowpost.com/newsletter/151173/japan-meti-2027-budget-record-7-06-trillion-yen-ai-semiconductor",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-25T04:22:25Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "4a32b3ffb8a14c27",
    "title": "Leekr Technology fait progresser le déploiement commercial des véhicules autonomes à basse vitesse grâce au freinage à commande électrique de qualité automobile",
@@ -75,6 +113,27 @@
    "updated_article": false
   },
   {
+   "id": "da25dc71774bf4d2",
+   "title": "Agility Robotics rally could unlock 161 million shares in January",
+   "summary": "# Agility Robotics rally could unlock 161 million shares in January If Agility Robotics stock averages $12 or more on 15 trading days, 161 million locked shares can be sold months early. See the count and who holds them. A rally in Agility Robotics, the humanoid robot maker, could let its founders and early investors start selling as soon as Jan. 8, almost four months ahead of schedule. About [161 million shares](https://www.sec.gov/Archives/edgar/data/2074973/000121390026120832/ea0312345-s1a1_agility.htm) are waiting, 4.5 times the number trading now. Agility went public in November by merging with a blank-check company, a listed shell set up to buy a private business. Its earlier shareholders are barred from selling until May 3. But [the company's bylaws](https://www.sec.gov/Archives/edg",
+   "link": "https://techi.com/agility-robotics-stock-lock-up-early-release",
+   "source": "techi.com",
+   "tier": null,
+   "published_utc": "2026-12-25T03:54:12Z",
+   "tickers": [
+    "AGLT",
+    "SHEL"
+   ],
+   "title_tickers": [
+    "AGLT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3015daccd9d50a15",
    "title": "Cummins, Hazlewood return to bolster Australia for Boxing Day test against New Zealand",
    "summary": "",
@@ -97,6 +156,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "阿里云发布基于 AMD 第六代 EPYC 处理器的第十代 ECS 企业级实例",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261225115525985e4ad6&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-25T03:52:37Z",
+   "tickers": [
+    "AMD"
+   ],
+   "title_tickers": [
+    "AMD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b27ecb634a6c7ff4",
    "title": "Meta 智能眼镜遭遇最严禁令之一！荷兰法院要求立即停售",
    "summary": "",
@@ -112,6 +191,26 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c080f735366060f",
+   "title": "AI Researchers Warn Race to Superintelligence Outpaces Safety Safeguards Following Sydney Conference – Archyde",
+   "summary": "# AI Researchers Warn Race to Superintelligence Outpaces Safety Safeguards Following Sydney Conference Artificial intelligence researchers warn the race toward superintelligence is outpacing the safeguards meant to control it, following a Sydney conference and a series of departures from Google. John Jumper, who shared the Nobel with Hassabis, moved to Anthropic. Noam Shazeer joined OpenAI. Jeff Dean and three colleagues founded Discovery Loop to automate scientific research. Neel Nanda, who led Google DeepMind’s mechanistic interpretability team for three years, left for METR, an independent American organization that evaluates AI systems. Nanda studies how to recognize when advanced models lie to humans or fabricate false data to reach goals more efficiently. The report cites an Anthropi",
+   "link": "https://archyde.com/researchers-warn-race-superintelligence-outpaces-safety-safeguards-following-sydney",
+   "source": "archyde.com",
+   "tier": null,
+   "published_utc": "2026-12-25T03:50:28Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1488,7 +1587,7 @@
   },
   {
    "id": "3a1e8d70b70bf305",
-   "title": "年内涨170%后回调逾40%：戴尔(DELL.US)的AI订单能否穿过库存与 英伟达 新规两道关",
+   "title": "年内涨170%后回调逾40%：戴尔( DELL .US)的AI订单能否穿过库存与英伟达新规两道关",
    "summary": "",
    "link": "https://news.futunn.com/post/1008272993?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2073,26 +2172,6 @@
    ],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "麻醉机：2026年11月共中标995台，迈瑞、德尔格医疗、 GE 医疗排前三",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261225092816985e153b&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-25T01:19:00Z",
-   "tickers": [
-    "GE"
-   ],
-   "title_tickers": [
-    "GE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3247,7 +3326,7 @@
   },
   {
    "id": "01cba9414e2eaaf2",
-   "title": "取代 英伟达 成华尔街半导体首选! 博通(AVGO.US)欲携手三星先进封装破局，2027年AI牛市剑指600美元?",
+   "title": "取代英伟达成华尔街半导体首选! 博通 ( AVGO .US)欲携手三星先进封装破局，2027年AI牛市剑指600美元?",
    "summary": "",
    "link": "https://news.futunn.com/post/1008269001?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7531,7 +7610,7 @@
   },
   {
    "id": "4293bb55424382ee",
-   "title": "Coinbase在英伟达代币化交易方面超越Robin hood",
+   "title": "Coin base在英伟达代币化交易方面超越Robinhood",
    "summary": "",
    "link": "https://news.futunn.com/post/1008264264?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7540,14 +7619,12 @@
    "tickers": [
     "COIN",
     "HOOD",
-    "NVDA",
-    "RBNE"
+    "NVDA"
    ],
    "title_tickers": [
     "COIN",
     "HOOD",
-    "NVDA",
-    "RBNE"
+    "NVDA"
    ],
    "cats": [],
    "score": 1,
@@ -11759,350 +11836,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "7d77a780920a0171",
-   "title": "XPLR Stock Nearly Doubles as Ares Buys It for $11 a Unit in $1.04 Billion Cash Deal",
-   "summary": "# XPLR Stock Nearly Doubles as Ares Buys It for $11 a Unit in $1.04 Billion Cash Deal ![Market Catalyst card: XPLR stock nearly doubles as Ares buys it for $11, wind turbines and solar farm, XIFR chart $5.51 to $11.00, +93% premarket](https://lh3.googleusercontent.com/d/1TLJ-Np1HdDpJ3qKBvoIgIJFjyVEEny6X=w1200) One of the biggest stock-market moves of the Christmas Eve session belonged to a renewable energy company most retail investors rarely watch. XPLR Infrastructure, the New York Stock Exchange-listed owner of wind, solar and battery storage projects, saw its units surge about 93% in premarket trading on Thursday after Ares Management agreed to buy all of its publicly traded common units for $11.00 each in cash. That price is roughly double where the units closed just one day earlier, i",
-   "link": "https://marketcatalystus.blogspot.com/2026/12/xplr-stock-nearly-doubles-as-ares-buys.html",
-   "source": "marketcatalystus.blogspot.com",
-   "tier": null,
-   "published_utc": "2026-12-24T16:31:00Z",
-   "tickers": [
-    "ARES",
-    "XIFR"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "92ed3eabda74c7cd",
-   "title": "强生 与礼来公司和默克的对比",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008259876?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-24T16:30:31Z",
-   "tickers": [
-    "JNJ",
-    "LLY",
-    "MRK"
-   ],
-   "title_tickers": [
-    "JNJ",
-    "LLY",
-    "MRK"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2e37ea6d9d89f442",
-   "title": "CHROME HORSE SOCIETY TEQUILA TAKES CENTER STAGE IN NETFLIX'S EMILY IN PARIS SEASON 6",
-   "summary": "The luxury tequila brand makes a notable appearance in the first two episodes of the series, bringing its established Mykonos presence, signature brand elements and founder Jack Morgan into the global spotlight. NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Chrome Horse Society Tequila makes...",
-   "link": "https://www.prnewswire.com/news-releases/chrome-horse-society-tequila-takes-center-stage-in-netflixs-emily-in-paris-season-6-302974891.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-24T16:28:00Z",
-   "tickers": [
-    "FGL",
-    "NFLX"
-   ],
-   "title_tickers": [
-    "NFLX"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d71632519ac05ea8",
-   "title": "CHROME HORSE SOCIETY TEQUILA TAKES CENTER STAGE IN NETFLIX'S EMILY IN PARIS SEASON 6",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVFNSVFN3MzRFcEVwNnltVWRGTzVmSDYzbmtwdmRMa0djWU9RTGg1Q0RPbU9WSklhZjVONDU5WTRtdkdTQ3ZISGNtMXpKS0hjNmV1LVUwdDduT2FfU055T0JvWkJxZ3A2RFNYalhMckoyZU9WUTBPcUs3akliV1pSV0xOOTBfMm1mRWY0RXZaWkhkbzhXX3JyTzdfcGhsWU9KMllINzlZb01RaTQ4TGNodnM1RnROY19uTS1OcTRITGdGSXBXOXpXOE9iYlJQa1hSWG1FMXZ3?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-24T16:28:00Z",
-   "tickers": [
-    "NFLX"
-   ],
-   "title_tickers": [
-    "NFLX"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a890acdcbfef155c",
-   "title": "Imperial Brands Backs £30.2bn Altria Takeover Offer",
-   "summary": "### Imperial Brands Backs £30.2bn Altria Takeover Offer [![Illustration of a London stock exchange building with rising share price chart and cigarette pack silhouettes, symbolising the Imperial Brands takeover offer](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSs2M1iWRZNGaEuL-M7USZk9NUvvxM-bOqvY4enCc0BWCGPw6g8z2lC4wAJ6hs66RcggACSYYWJE0FmyW8jCiLAGXvRLm5V2VDqwaQWVlOfqEDmONQk_vsgG-VWI6b0eILqd5ie9wEcyhFbeZxRbGNDi07eVqmd_hqsnO78jekLQhX6m7Fc24tWsJvyDg/s400-rw/imperial-brands-takeover.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSs2M1iWRZNGaEuL-M7USZk9NUvvxM-bOqvY4enCc0BWCGPw6g8z2lC4wAJ6hs66RcggACSYYWJE0FmyW8jCiLAGXvRLm5V2VDqwaQWVlOfqEDmONQk_vsgG-VWI6b0eILqd5ie9wEcyhFbeZxRbGNDi07eVqmd_hqsnO78jekLQhX6m7Fc24tWsJvyDg/s2048/imperial-brands-takeover.webp) Imperia",
-   "link": "https://atlantictrendingdailynews.blogspot.com/2026/12/imperial-brands-backs-302bn-altria.html",
-   "source": "atlantictrendingdailynews.blogspot.com",
-   "tier": null,
-   "published_utc": "2026-12-24T16:28:00Z",
-   "tickers": [
-    "LSEGY",
-    "MO"
-   ],
-   "title_tickers": [
-    "MO"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "90a8205f59ebdaba",
-   "title": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-24T16:27:56Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e6cb684ab906b32b",
-   "title": "WisdomTree India Hedged Equity Fund (INDH.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HMHJ1dUZtWC1vQjNNa1pwNWkwWEZYOUhRMUZ5OTRRdGg4NHFoWDBDT2I2cnEwMnMzZlFuY1hGMVU4Y0NZLXJMY2lsa1ZNQ0hMaG9uN05YVWE?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-24T16:27:31Z",
-   "tickers": [
-    "WT"
-   ],
-   "title_tickers": [
-    "WT"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "994db1766e04264e",
-   "title": "Former BP boss lined up as chair of trading house Mercuria",
-   "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
-   "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-24T16:27:17Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "61794edf15646e7d",
-   "title": "Ares Management to Acquire XPLR Infrastructure for $11.00 Per Unit in All-Cash Deal",
-   "summary": "# Ares Management to Acquire XPLR Infrastructure for $11.00 Per Unit in All-Cash Deal TAT December 24, 2026|4 min read ![Solar panels and wind turbines under a dusk sky, with transmission towers leading to two overlapping abstract glass-and-steel structures symbolizing an infrastructure acquisition.](https://tradersagency.com/_images/6f2a872d0a70df5a-1200.webp) Follow Traders Agency on Google. Add us as a preferred source so our market analysis shows up more in your Search and AI results. [Add to Preferred Sources](https://google.com/preferences/source?q=tradersagency.com) **Ares Management**, through affiliates of an Ares Infrastructure Equity fund, has agreed to acquire all outstanding publicly traded common units of **XPLR Infrastructure** for $11.00 per unit in cash, according to a def",
-   "link": "https://tradersagency.com/blog/ares-management-to-acquire-xplr-infrastructure-for-dollar1100-per-unit-in-all-cash-deal",
-   "source": "tradersagency.com",
-   "tier": null,
-   "published_utc": "2026-12-24T16:26:22Z",
-   "tickers": [
-    "ARES",
-    "GOOGL",
-    "XIFR"
-   ],
-   "title_tickers": [
-    "ARES",
-    "XIFR"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0fe2684e5352a11d",
-   "title": "Maywood Acquisition Corp 2 (MYX.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DRkRsQWpYbG5Qc285UEFPVkdDVkkwcTQ0dGpXdDV4WGQ4ZVJMTVRLbG0ta0NBcHY2UmQzeVBqZXR6V1JkQmx2OFhoNkFtOF9fM0kzLUtXU0RTbWVXZnUtR09tNHVhTDhUZVE?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-24T16:25:27Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "267355e951b46774",
-   "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
-   "summary": "# Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High Source: Stocktwits By Harshita Tyagi · Thu, December 24, 2026 at 4:24 PM UTC - On complex accounting tasks, Claude Opus 5.6 scored 89.3% versus 71.4% for OpenAI's GPT-6.3 Astra. - The model gained 9.9 percentage points over its predecessor and scored perfectly in three of eight categories. - Jefferies sees compounding compute multipliers as key to Anthropic's long-term moat. Anthropic (ANT) shares climbed to a new record high on Thursday amid broader market strength. The artificial intelligence (AI) company's latest Claude model overtook Google's (GOOGL, GOOG) Gemini models on the DualEntry Accounting AI Benchmark. Claude Opus 5.6 scored 92.1%, successfully completing 93 of 10",
-   "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-claude-opus-5-6-162441973.html",
-   "source": "finance.yahoo.com",
-   "tier": 3,
-   "published_utc": "2026-12-24T16:24:41Z",
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "VS"
-   ],
-   "title_tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e52249676474450c",
-   "title": "马斯克售价29990美元的 特斯拉 Cybercab，或将给投资者敲响警钟",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008259702?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-24T16:24:40Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "title_tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d3a1e45492491f7a",
-   "title": "$UMAC $ONDS drone executive order WHITE HOUSE COULD ISSUE NEW DRONE EXECUTIVE ORDER AS SOON AS NEXT WEEK, ALONGSIDE LANDMARK FAA RULE EXPANDING BEYOND-VISUAL-LINE-OF-SIGHT FLIGHTS — POLITICO",
-   "summary": "$UMAC $ONDS drone executive order WHITE HOUSE COULD ISSUE NEW DRONE EXECUTIVE ORDER AS SOON AS NEXT WEEK, ALONGSIDE LANDMARK FAA RULE EXPANDING BEYOND-VISUAL-LINE-OF-SIGHT FLIGHTS — POLITICO",
-   "link": "http://nitter.mizuki.st/OracleNYSE/status/2136135716367389072#m",
-   "source": "X",
-   "tier": null,
-   "published_utc": "2026-12-24T16:23:36Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-24T19:06:32.405633Z",
-   "id": "509c2ac5d9606453",
-   "title": "600800.SH - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T19:06:32.408270Z",
-   "id": "200867567b07abe1",
-   "title": "Tuttle Capital AI Bottleneck ETF (DLAY.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T19:06:32.459013Z",
-   "id": "74e944d895ec471a",
-   "title": "Cyber Security",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T19:06:32.532636Z",
-   "id": "30eec821d2df2086",
-   "title": "Sable Offshore Corp. (SOC) Closes $101.9M Placement, Activates 15% Debt Terms",
-   "source": "TradingView",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "SOC"
-   ]
-  },
-  {
-   "utc": "2026-12-24T19:11:31.015927Z",
-   "id": "5f315a1b3c096e55",
-   "title": "What I got wrong in 2026",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T19:11:31.590708Z",
-   "id": "f773fd2d45971bf2",
-   "title": "RTX 旗下普惠公司赢得美国空军$1,380万的F-15和F-16涡轮叶片订单",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T19:11:31.612604Z",
-   "id": "0265611346f65172",
-   "title": "天图投资：须予披露交易－出售上市证券及年度报告补充资料",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-24T19:11:31.809695Z",
    "id": "feeb34875f3b1730",
@@ -20219,6 +19955,83 @@
    "tickers": [
     "PANW",
     "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-25T04:31:26.092306Z",
+   "id": "af96a1653a5040d7",
+   "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:31:26.100600Z",
+   "id": "55fea2c29955eb12",
+   "title": "Diesel Prices Dip Below $5 for First Time in Months",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:31:26.272663Z",
+   "id": "d0cc367367bd5c49",
+   "title": "日本邮政削减寿险子公司持股",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:31:26.291820Z",
+   "id": "9b5e3d4a1d2e0a9d",
+   "title": "三井住友银行据悉寻求将印度Yes Bank持股比例提升至51",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:31:26.840854Z",
+   "id": "aef90fa38023b4c2",
+   "title": "Mesa Medical Health & Wellness Highlights GLP-1 Weight Management Services With Competitive Pricing and Personalized Clinical Support",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:31:27.475159Z",
+   "id": "5c080f735366060f",
+   "title": "AI Researchers Warn Race to Superintelligence Outpaces Safety Safeguards Following Sydney Conference – Archyde",
+   "source": "archyde.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-25T04:31:27.476222Z",
+   "id": "da25dc71774bf4d2",
+   "title": "Agility Robotics rally could unlock 161 million shares in January",
+   "source": "techi.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "AGLT",
+    "SHEL"
    ]
   }
  ]
