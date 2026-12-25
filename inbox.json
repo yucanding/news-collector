@@ -1,15 +1,17 @@
 {
- "updated_utc": "2026-12-25T16:51:28.131492Z",
+ "updated_utc": "2026-12-25T17:01:30.035358Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
+  "gn-kuo-zh": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests",
   "bbg_probe": "ERR HTTP Error 403: Forbidden"
  },
  "counts": {
-  "fetched": 1474,
-  "new": 3,
-  "candidates": 51,
-  "judged": 1,
+  "fetched": 1463,
+  "new": 0,
+  "candidates": 44,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
@@ -85,7 +87,7 @@
   },
   {
    "id": "3123bdc609f65165",
-   "title": "苹果与戴尔科技和希捷科技的对比",
+   "title": "苹果 与戴尔科技和希捷科技的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008324710?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -310,7 +312,7 @@
   },
   {
    "id": "e5209bb0acfbe04a",
-   "title": "独家：“半导体股先回调，随后涨幅超一倍”：顶级分析师预计芯片股将迎来110%的飙升，青睐AMD、 MRVL 和ANET，而非英伟达",
+   "title": "独家：“半导体股先回调，随后涨幅超一倍”：顶级分析师预计芯片股将迎来110%的飙升，青睐 AMD 、MRVL和ANET，而非英伟达",
    "summary": "",
    "link": "https://news.futunn.com/post/1008324381?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1551,6 +1553,28 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "亚马逊 新增120次火箭发射订单，接下来要过产能关",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612252209139773bd39&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-25T14:07:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "6de050fa53e9085f",
    "title": "TCL智家(002668.SZ)：泰国生产基地一期30万台冷柜产线已于2026年年初建成投产，经试产及产能爬坡后已基本满产运行",
    "summary": "",
@@ -2784,26 +2808,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请用于结构粘合剂材料润湿力测定的电芯和侧板模拟器专利，能够在模拟真实世界组装操作的条件下全面评估和优化结构粘合剂润湿性能",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026122520242897739e4d&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-25T12:19:18Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "c202c93b2b53482e",
    "title": "Invesco BulletShares 2028 Corporate Bond ETF (BSCS.O) | Stock Price & Latest News",
    "summary": "",
@@ -3833,7 +3837,7 @@
   },
   {
    "id": "de6d718959117a9e",
-   "title": "亚马逊正洽谈接入 Meta 与OpenAI的AI智能代理",
+   "title": "亚马逊 正洽谈接入Meta与OpenAI的AI智能代理",
    "summary": "",
    "link": "https://news.futunn.com/post/1008310701?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3897,7 +3901,7 @@
   },
   {
    "id": "38722c8705592567",
-   "title": "亚马逊首次允许第三方AI智能体接入平台，正考虑与 Meta 和OpenAI洽谈合作",
+   "title": "亚马逊 首次允许第三方AI智能体接入平台，正考虑与Meta和OpenAI洽谈合作",
    "summary": "",
    "link": "https://news.futunn.com/flash/1008310354?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8966,300 +8970,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "097c06bba4bcc440",
-   "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXExaHRoc245STdTLUhlZl9HeUZaZXIzY3FUOFFDNnlqUGp3Yktza1NIQVZjY19fZ2RCVUlLVlJ3cWl6RmZucFFycTMtbFI2blVVUW9qSUh5VzUwOFNnTWttLXJ5LTRuYi1lOGQyU2VQc1RzUHZPbm1oZEVfb0FOZjdjSlZXR2pNMG16bG5xOWJWeW5ndzJR?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-25T05:01:20Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "df0467570212a1d2",
-   "title": "京东救追觅，不只为了国内生意？",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008283958?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-25T05:01:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5ebe4ca7f14f1daf",
-   "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
-   "summary": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
-   "link": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-25T05:00:18Z",
-   "tickers": [
-    "FISI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ee289b6deff99cab",
-   "title": "Wine investors toast gains after three years in the red",
-   "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
-   "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-25T05:00:18Z",
-   "tickers": [
-    "TOST"
-   ],
-   "title_tickers": [
-    "TOST"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "555b21de5cbaba7e",
-   "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
-   "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
-   "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-25T05:00:18Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7d94faf3379cedd5",
-   "title": "Can Oxford’s great library adapt to the AI era?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1F2dmtNc21uVldpWUNSWElneFNCS09iXzk4a09qbmh3TzNkdzZpZ0lBdmdEZ1B5X2taWWtGeVhIMmpxaXRYZG5qMWNZeklMcmgxSTRRWk1KdTBVTWV2cVdFTFdqRnNsSFQxdGNkNi1fNVd6TGtKZUVxd2wxMnA3MHE1RjU?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-25T05:00:09Z",
-   "tickers": [
-    "AERA"
-   ],
-   "title_tickers": [
-    "AERA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "30fce445ba19c7b0",
-   "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-   "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
-   "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-25T05:00:09Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2065f4f137b8f13e",
-   "title": "Hong Kong’s IPO wave spreads the wealth as donations to HKEX charity foundation surge",
-   "summary": "Hong Kong’s strong initial public offering (IPO) market in 2026 has not only brought bigger bonuses for bankers but also generated more money for charity, according to stock exchange data. The charitable foundation of bourse operator Hong Kong Exchanges and Clearing (HKEX) raised HK$188.5 million (US$24 million) in the first nine months of 2026, up 64 per cent from HK$114.8 million in the same period last year, data showed. The growth was driven by a surge in new listings, which boosted...",
-   "link": "https://www.scmp.com/business/markets/article/3379092/hong-kongs-ipo-wave-spreads-wealth-donations-hkex-charity-foundation-surge",
-   "source": "SCMP",
-   "tier": null,
-   "published_utc": "2026-12-25T05:00:08Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "36cd931f0bf98745",
-   "title": "Japan plans $2.3 billion rare earth push at remote Pacific island",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-25T04:58:28Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal",
-    "macro"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b6daac67c31c89b0",
-   "title": "Nintendo Increases Stake in Image Recognition Firm PUX to Establish Solid Foundation for Software Development - World Today News",
-   "summary": "# Nintendo Increases Stake in Image Recognition Firm PUX to Establish Solid Foundation for Software Development ![Nintendo Increases Stake in Image Recognition Firm PUX to Establish Solid Foundation for Software Development](https://www.unite.ai/wp-content/uploads/2026/12/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux.webp) The purchase marks Nintendo’s move from minority investor to controlling shareholder in a company that has supported its game-development infrastructure for more than a decade. Panasonic Holdings will keep the remaining 30 percent, [so PUX](https://unite.ai/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux/) will not become wholly owned by Nintendo. Nintendo expects only a minor effect on its results, calling the acquisition ",
-   "link": "https://world-today-news.com/nintendo-increases-stake-image-recognition-firm-pux-establish-solid",
-   "source": "world-today-news.com",
-   "tier": null,
-   "published_utc": "2026-12-25T04:58:07Z",
-   "tickers": [
-    "SLDB"
-   ],
-   "title_tickers": [
-    "SLDB"
-   ],
-   "cats": [
-    "mna",
-    "activist"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f92ce165385b6fb0",
-   "title": "SoftBank Pauses SB Energy IPO Behind $500B Ohio Buildout",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUVo5RHRXbHppdFVIVzItWmRQaVJGUGlnNHpHYVlneDhUek1adXRLcmxUdEJFVm1hcXN4b29vdjJ1ajM1dmVqTTM0Z0VaVGJiQjQzSXdlX29SVFVVTW15M3N6bzdLVkEybzhDOXVYcTctN2x4MVh6b0l2cElxdE8zRUkycVIxQ3RxUFE?oc=5",
-   "source": "AI Weekly",
-   "tier": null,
-   "published_utc": "2026-12-25T04:56:49Z",
-   "tickers": [
-    "SBE",
-    "SFTBF"
-   ],
-   "title_tickers": [
-    "SBE",
-    "SFTBF"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "481188016c092cdb",
-   "title": "Transactions UK : Law360 : Legal News & Analysis",
-   "summary": "### [A&O Shearman-Led SAP To Buy Latham-Guided Pigment](https://law360.com/transactions-uk/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment) German software giant SAP has said it is in talks to buy French planning and performance management software company Pigment as it seeks to strengthen its position in the rapidly growing market for AI-powered business software.",
-   "link": "https://law360.com/transactions-uk/news?article_sidebar=response.write(9848005*9986286)&page=7",
-   "source": "law360.com",
-   "tier": null,
-   "published_utc": "2026-12-25T04:55:00Z",
-   "tickers": [
-    "GTHP",
-    "SWIM"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "615917239d4f533e",
-   "title": "Japan Will Pay 50% More to Host American Troops Through 2032",
-   "summary": "Japan is set to pay up to about ¥1.66 trillion ($10.3 billion) to host American troops for the five years through March 2032, the government said, as Washington pressures its allies to shoulder more of the costs of defense and regional security.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-will-pay-50-more-to-host-american-troops-through-2032",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-25T04:53:20Z",
-   "tickers": [
-    "TROO"
-   ],
-   "title_tickers": [
-    "TROO"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-25T02:06:28.140949Z",
-   "id": "e7eebf043010dd8a",
-   "title": "SOFTBANK'S DATACENTER UNIT SB ENERGY IS SAID TO PUT IPO ON HOLD",
-   "source": "X",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "SBE",
-    "SFTBF"
-   ]
-  },
-  {
-   "utc": "2026-12-25T02:11:27.007434Z",
-   "id": "8079b30d165a6eec",
-   "title": "Japan finmin Katayama: uncertain if government will maintain new debt issuance near 40 trillion yen in FY2028",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T02:11:27.603644Z",
-   "id": "5a79aa23d1b9ac94",
-   "title": "Shop ify股价周四走势如何？",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-25T02:11:28.876883Z",
    "id": "4e306bd17c828bbe",
@@ -17500,6 +17213,36 @@
    "id": "29438025fe4b9dae",
    "title": "Real Estate",
    "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T17:01:30.528096Z",
+   "id": "8bbd5c53cb902b47",
+   "title": "内部人士交易：美光、博通、 CrowdStrike 等公司备受关注",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T17:01:30.909995Z",
+   "id": "0c1b1c0f7eafba97",
+   "title": "Innovator Equity Dual Drctnl 10 Buffer ETF - Aug (DDTG.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T17:01:30.916591Z",
+   "id": "d0c5b48005aeb09e",
+   "title": "Ligao Foods Co Ltd (300973.SZ) | Stock Price & Latest News",
+   "source": "Reuters",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
