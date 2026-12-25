@@ -1,12 +1,14 @@
 {
- "updated_utc": "2026-12-25T04:06:30.328792Z",
+ "updated_utc": "2026-12-25T04:11:29.091650Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1567,
-  "new": 2,
-  "candidates": 50,
+  "fetched": 1461,
+  "new": 1,
+  "candidates": 47,
   "judged": 0,
   "pushed": 0
  },
@@ -306,7 +308,7 @@
   },
   {
    "id": "2bcecee1b5096b77",
-   "title": "国家计算机病毒应急处理中心发布关于 微软 .NET Framework远程代码执行漏洞已被蠕虫病毒利用的预警报告",
+   "title": "国家计算机病毒应急处理中心发布关于微软. NET Framework远程代码执行漏洞已被蠕虫病毒利用的预警报告",
    "summary": "",
    "link": "https://news.futunn.com/post/1008278991?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -609,6 +611,30 @@
     "deal"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d42bacff042af962",
+   "title": "Altria Just Made a ‘Best and Final’ $40 Billion Offer for a British Rival. A 70-Year-Old Bought 2,000 Shares the Day Before the FDA’s 2017 Nicotine Shock, and It Took Almost Nine Years to Get His Price Back",
+   "summary": "# Altria Just Made a ‘Best and Final’ $40 Billion Offer for a British Rival. A 70-Year-Old Bought 2,000 Shares the Day Before the FDA’s 2017 Nicotine Shock, and It Took Almost Nine Years to Get His Price Back Source: 24/7 Wall St. By Danielle Liverance · Fri, December 25, 2026 at 2:47 AM UTC - Altria (NYSE: MO) and Japan Tobacco raised their cash proposal for Imperial Brands for the fourth time in 11 days on Dec. 23 and called 40 pounds a share, about $40 billion with dividends, their \"Best and Final.\" Under British takeover rules that word stops them from paying more unless a rival bidder appears. - A retiree who bought 2,000 shares the day before the FDA's 2017 nicotine plan waited almost nine years to see that price again. Of the $72,600 made since, 92% came from dividends. He is an exa",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/altria-just-made-best-final-024700388.html",
+   "source": "finance.yahoo.com",
+   "tier": 3,
+   "published_utc": "2026-12-25T02:47:00Z",
+   "tickers": [
+    "MO"
+   ],
+   "title_tickers": [
+    "MO"
+   ],
+   "cats": [
+    "mna",
+    "reg",
+    "deal"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1043,6 +1069,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "年终策划 | 2026，那些有故事的车： 蔚来 ES8",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261225101906950de144&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-25T02:06:00Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "f0b90b99d1a685cc",
    "title": "ERG S.p.A. (ERG.MU) | Stock Price & Latest News",
    "summary": "",
@@ -1262,7 +1308,7 @@
   },
   {
    "id": "3a1e8d70b70bf305",
-   "title": "年内涨170%后回调逾40%：戴尔( DELL .US)的AI订单能否穿过库存与英伟达新规两道关",
+   "title": "年内涨170%后回调逾40%：戴尔(DELL.US)的AI订单能否穿过库存与 英伟达 新规两道关",
    "summary": "",
    "link": "https://news.futunn.com/post/1008272993?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1847,26 +1893,6 @@
    ],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "麻醉机：2026年11月共中标995台，迈瑞、德尔格医疗、 GE 医疗排前三",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261225092816985e153b&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-25T01:19:00Z",
-   "tickers": [
-    "GE"
-   ],
-   "title_tickers": [
-    "GE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3021,7 +3047,7 @@
   },
   {
    "id": "01cba9414e2eaaf2",
-   "title": "取代英伟达成华尔街半导体首选! 博通 ( AVGO .US)欲携手三星先进封装破局，2027年AI牛市剑指600美元?",
+   "title": "取代 英伟达 成华尔街半导体首选! 博通(AVGO.US)欲携手三星先进封装破局，2027年AI牛市剑指600美元?",
    "summary": "",
    "link": "https://news.futunn.com/post/1008269001?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12132,138 +12158,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "5dbe4c5512b148a7",
-   "title": "£30.2B Altria, Japan Tobacco bid",
-   "summary": "# Imperial Brands Minded To Back £30.2B Altria-JT Bid | £40 A Share Dec 24, 2026 Imperial Brands' board says it would be minded to recommend a £30.2 billion, £40-a-share cash proposal from Altria and Japan Tobacco, its fifth, if a firm offer arrives by the extended January 15 deadline. Imperial Brands' board said on December 24, 2026 that it would be minded to recommend a £30.2 billion ($38.5 billion) takeover proposal from Altria and Japan Tobacco, [Nikkei Asia reported](https://asia.nikkei.com/business/business-deals/imperial-brands-board-backs-38bn-takeover-bid-from-japan-tobacco-altria), after rejecting four earlier approaches. The fifth proposal, submitted jointly on Wednesday, December 23, is £40 a share in cash, which the bidders called their \"best and final\" proposal, [per Investin",
-   "link": "https://valueaddvc.com/pulse/imperial-brands-30-2b-altria-japan-tobacco-takeover-40-share-2026",
-   "source": "valueaddvc.com",
-   "tier": null,
-   "published_utc": "2026-12-24T16:09:15Z",
-   "tickers": [
-    "MO"
-   ],
-   "title_tickers": [
-    "MO"
-   ],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1c4382f820a1bfed",
-   "title": "Lion Group Holding Ltd (LGHL.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01Q0dzYUMxOGdNaFV2MzF2MEhyR05rTEFpQlVabk9yMnVWcFhCYnRoa2FVVEZ0RUlta2hRMDgzdjg1NHB6dkFWbTRWR2FjdWtPQlpaUTVJNzBnN0NZN1h1ZHlXc0dKM0ExMFN0U2hR?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-24T16:08:03Z",
-   "tickers": [
-    "LGHL"
-   ],
-   "title_tickers": [
-    "LGHL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "158133245139f7da",
-   "title": "Canadian Imperial Bank of Commerce (CM.P) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QQkxiZlNYMUVHc3NGWjJzaHZ3V2E4U0ZUVG9QT2N2VmVyV1huRkNDb1JsaVFSTDJoUlN2MlVNLWNjd1d3WW5FUkRHd05LNk56SmhkM2JvbXFYeEUzUENCMWZSZXphZXZyOU8w?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-24T16:07:09Z",
-   "tickers": [
-    "CM"
-   ],
-   "title_tickers": [
-    "CM"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "758a9d72f404f0a8",
-   "title": "David Beckham and 'wealthy friends' tipped for Man Utd takeover as expert explains 'feasible' move",
-   "summary": "# David Beckham and ‘wealthy friends’ tipped for Man Utd takeover as expert explains ‘feasible’ move ![Man Utd legend David Beckham](https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2025/10/19124014/F365-David-Beckham-with-Man-UTD-badge-1-1320x742.jpg) Football finance expert Stefan Borson has explained the feasibility of former star David Beckham spearheading a takeover of [Manchester United](https://www.football365.com/manchester-united). There has been speculation of late that the Glazers could sell [**United**](https://www.football365.com/manchester-united) in 2027. With the club 20th in the Premier League, there’s a chance they could wipe their hands of their ownership spell and depart. With former Red Devil [**Beckham**](https://www.football365.com/tag/david-beckham) already in ",
-   "link": "https://football365.com/news/david-beckham-wealthy-friends-man-utd-takeover",
-   "source": "football365.com",
-   "tier": null,
-   "published_utc": "2026-12-24T16:06:53Z",
-   "tickers": [
-    "LEGN",
-    "MANU"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-24T19:01:30.093960Z",
-   "id": "1ddc2b2de00c4870",
-   "title": "Cowboys WR CeeDee Lamb lashes out about NFL fines",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T19:01:30.102238Z",
-   "id": "07207c6c236fe1a9",
-   "title": "Celtics and Heat meet for heavyweight holiday showdown",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-24T19:01:30.198007Z",
-   "id": "5e3150d03e9a52af",
-   "title": "Sable Offshore Corp. Announces Closing of Approximately $102 Million Private Placement and Effectiveness of Credit Facilities Amendments | SOC Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "SOC"
-   ]
-  },
-  {
-   "utc": "2026-12-24T19:01:30.199730Z",
-   "id": "17af2b6d2fde9133",
-   "title": "Bragg Gaming Group Common Shares Begin Trading on OTCQB Following Voluntary Nasdaq Delisting | BRGGF Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "BRAG",
-    "NDAQ"
-   ]
-  },
   {
    "utc": "2026-12-24T19:01:30.227389Z",
    "id": "6c195fe68f04892f",
@@ -20399,6 +20296,46 @@
    "id": "3ee6354b6dfded40",
    "title": "Traton SE (8TRA.DE) | Stock Price & Latest News",
    "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:11:30.363568Z",
+   "id": "e26ec230e4b5ad6a",
+   "title": "0316.F Stock Analysis: Prediction, Earnings, Dividend",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:11:30.365752Z",
+   "id": "be07d511fbb6861c",
+   "title": "Allianzim International Equity Buffer15 ETF (QBIF.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:11:30.387682Z",
+   "id": "5ed9e22d76648be8",
+   "title": "VinFast and the New Premium in EV Ownership – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-25T04:11:30.388716Z",
+   "id": "a95fb76e76230bb3",
+   "title": "Abanca Objetivo 18 Meses II FI, ES0140076003:EUR performance",
+   "source": "Financial Times",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
