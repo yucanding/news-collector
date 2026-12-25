@@ -39,8 +39,8 @@
   "error": null
  },
  "gn-kuo-zh": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-t1-exclusive": {
   "fails": 0,
@@ -163,7 +163,7 @@
   "error": null
  },
  "bbg_probe": {
-  "fails": 112,
+  "fails": 113,
   "error": "ERR HTTP Error 403: Forbidden"
  }
 }
