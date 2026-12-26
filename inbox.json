@@ -1,30 +1,13 @@
 {
- "updated_utc": "2026-12-26T02:22:49.386493Z",
+ "updated_utc": "2026-12-26T02:31:37.502280Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1076,
-  "new": 2,
+  "fetched": 1529,
+  "new": 7,
   "candidates": 33,
-  "judged": 1,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
@@ -129,6 +112,26 @@
    "updated_article": false
   },
   {
+   "id": "90021549b36f8e57",
+   "title": "Coin base( COIN .US) 遭窃 8000 万美元，BTC 回撤至 4.9 万美元",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008329114?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-26T01:57:18Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "89e71be6f1e0df70",
    "title": "Ayala Sells 51.92% IMI Stake to India's Motherson for P8.5B-P9.23B on December 16 | Gate News",
    "summary": "# Ayala Sells 51.92% IMI Stake to India's Motherson for P8.5B-P9.23B on December 16 According to Ayala's December 16 announcement, Ayala Corporation sold its 51.92% controlling stake in Integrated Micro-Electronics Inc. (IMI) to Motherson Global Investments B.V., a subsidiary of India's Samvardhana Motherson International Limited, for P8.5 billion to P9.23 billion. The transaction, valued at $269 million to $291 million, is priced at P7.74 to P8.37 per share and expected to close in Q2 2027. Including other major shareholders, the deal covers approximately 74.8% of IMI's shares, with Motherson planning a mandatory tender offer to acquire 100% and delist the company from the Philippine Stock Exchange.",
@@ -148,6 +151,44 @@
    "updated_article": false
   },
   {
+   "id": "039c8cd308fb7646",
+   "title": "OpenAI leva geração de áudio ao ChatGPT e Codex com efeitos, ambientes e fala",
+   "summary": "> - **Novo modelo de áudio:** a tecnologia produz sons em estéreo, com controle sobre características sonoras e o momento em que cada efeito acontece. > - **Geração com filtros de segurança:** cada solicitação e o áudio final passam por classificadores, enquanto os clipes recebem marca d’água SynthID, do Google DeepMind. A novidade foi anunciada nas notas de lançamento de 23 de dezembro de 2026 e começou a ser disponibilizada globalmente na web e no desktop. Os clipes gerados recebem uma marca d’água imperceptível baseada no SynthID, tecnologia desenvolvida pelo Google DeepMind para identificar conteúdo produzido por inteligência artificial.",
+   "link": "http://eurisko.com.br/openai-leva-geracao-de-audio-ao-chatgpt-e-codex-com-efeitos-ambientes-e-fala",
+   "source": "eurisko.com.br",
+   "tier": null,
+   "published_utc": "2026-12-26T01:50:24Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d8c9d0684b679c6c",
+   "title": "Will AI develop its own successor models? Industry emphasizes human oversight",
+   "summary": "Google DeepMind unveiled 'Alpha-Evolve,' a coding agent based on Gemini, last year. Alpha-Evolve creates new algorithms, automatically evaluates their performance, and then carries out improvement tasks based on the algorithms with favorable results. ## Anthropic, a 14-day wait for capability enhancement research On December 21, Anthropic released the first results of a pilot policy that requires a 14-day waiting period before a new state-of-the-art AI model can be used to research the performance improvement of successor models. While the model can still be used for AI safety research during this waiting period, research directly aimed at boosting the model's capabilities is restricted. During the first 14 days, the proportion of new model usage dedicated to direct capability enhancement ",
+   "link": "https://news.jkn.co.kr/editions/english/post/1197584",
+   "source": "news.jkn.co.kr",
+   "tier": null,
+   "published_utc": "2026-12-26T01:50:07Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "07fb429249ac01d2",
    "title": "Private Equity : Law360 : Legal News & Analysis",
    "summary": "### [AI Content Platform Lumina To Go Public In $500M SPAC Deal](https://law360.com/privateequity/articles/2570324/ai-content-platform-lumina-to-go-public-in-500m-spac-deal) Artificial intelligence platform Lumina AI Group Inc., led by Torres & Zheng at Law PC, has unveiled plans to go public by merging with Womble Bond Dickinson US LLP-advised special-purpose acquisition company Future Money Acquisition Corp. in a deal that provides for a company net value of $500 million. - December 23, 2026 ### [Don't Miss It: Fenwick, Latham Steer Latest Hot Deals](https://law360.com/privateequity/articles/2570954/don-t-miss-it-fenwick-latham-steer-latest-hot-deals) A lot can happen in the world of mergers and acquisitions and equity fundraising over the course of a couple of weeks, and it's difficult ",
@@ -161,6 +202,28 @@
     "SWIM"
    ],
    "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3bb7d19b088aef79",
+   "title": "The Wise Group states, \"There is no issue securing acquisition funds\"",
+   "summary": "# The Wise Group states, \"There is no issue securing acquisition funds\" ![The Wise Group “No issues with securing acquisition funds”](https://images.jkn.co.kr/data/images/full/118/18/1181883.jpg?v=1798244100&width=1200) The Wise Group, a candidate for the acquisition of Homeplus, is pushing to raise approximately 1 trillion won by conducting investment discussions with financial firms including construction companies and securities firms. Amidst the ongoing legal and management risks surrounding the current major shareholder, MBK Partners, uncertainty regarding the sale and management normalization continues. ## The Wise Group to submit revised letter of intent The Wise Group believes it can secure approximately 1 trillion won by combining its own capital with external resources, and it pl",
+   "link": "https://news.jkn.co.kr/editions/english/post/1197513",
+   "source": "news.jkn.co.kr",
+   "tier": null,
+   "published_utc": "2026-12-26T01:30:05Z",
+   "tickers": [
+    "WSE"
+   ],
+   "title_tickers": [
+    "WSE"
+   ],
    "cats": [
     "mna"
    ],
@@ -477,6 +540,44 @@
    "updated_article": false
   },
   {
+   "id": "84bda681e8762637",
+   "title": "حرب ديسمبر بين عمالقة الذكاء الاصطناعي.. OpenAI تستعد لإعلانات ChatGPT بالشرق الأوسط وجوجل ترد بـ Gemini Helium",
+   "summary": "# حرب ديسمبر بين عمالقة الذكاء الاصطناعي.. OpenAI تستعد لإعلانات ChatGPT بالشرق الأوسط وجوجل ترد بـ Gemini Helium يُختتم عام 2026 بأكثر شهر ازدحاماً بالإطلاقات في تاريخ صناعة الذكاء الاصطناعي، حيث انتقلت المنافسة بين **OpenAI** و**Google** و**Anthropic** من مجرد سباق في كتابة النصوص إلى منظومات متكاملة متعددة الوسائط تشمل الصوت والفيديو الفوري ووكلاء التنفيذ المستقلين، بالتوازي مع خطوات تجارية غير مسبوقة في أسواق الشرق الأوسط. - **Gemini 4 Live وLive Translate:** محادثات صوتية فورية وترجمة حية بأكثر من **70 لغة** بزمن استجابة منخفض للغاية. - **Gemini Helium (أُطلق في 18 ديسمبر):** نموذج خفيف وعالي الكفاءة مخصص للأحمال الضخمة والبرمجة السريعة وسير عمل الوكلاء، ويحتفظ بنافذة سياق تبلغ **مليون رمز** لتقليل التكلفة على المؤسسات. - **Gemini Titanium:** نسخة متخصصة للأمن السيبراني متاحة حصراً لش",
+   "link": "https://ar.elbadil.com/884874/openai-gpt63-astra-aleph-google-gemini-helium-dec2026",
+   "source": "ar.elbadil.com",
+   "tier": null,
+   "published_utc": "2026-12-26T00:43:00Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d29aeff768438f06",
+   "title": "A blockbuster $12.5B deal as Josh Kushner and Bob Iger agree to buy the Lakers, AP source says — NBA News | StatMuse",
+   "summary": "# A blockbuster $12.5B deal as Josh Kushner and Bob Iger agree to buy the [Lakers](https://statmuse.com/nba/team/lakers-15), AP source says GREG BEACHAM, AP Sports Writer Aug 12, 2026 --- LOS ANGELES (AP) — The [Los Angeles Lakers](https://statmuse.com/nba/team/los-angeles-lakers-15) are being sold for the second time in a year, going to businessmen Josh Kushner and Bob Iger for a record-breaking price. This sale agreement is $12.5 billion, according to a person familiar with the terms who spoke to The Associated Press on condition of anonymity Wednesday because neither side revealed specific details of the latest stunning development with one of North America's marquee sports teams. Josh Kushner currently owns a minority stake in the Miami Heat, and he previously owned a stake in the Memp",
+   "link": "https://statmuse.com/nba/news/blockbuster-125b-deal-josh-kushner-bob-iger-buy-897ebf43-fcde-4835-91f9-077f1c746609",
+   "source": "statmuse.com",
+   "tier": null,
+   "published_utc": "2026-12-26T00:41:44Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal",
+    "activist"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "11b328c542e8162b",
    "title": "Relmada Therapeutics files FDA application to advance NDV-01 into pivotal",
    "summary": "# Relmada Therapeutics files FDA application to advance NDV-01 into pivotal bladder cancer trials in 2027 Relmada Therapeutics has submitted an investigational new drug application for NDV-01, targeting the initiation of its Phase 3 SPECTRUM programme in two distinct bladder cancer settings. ![](https://business-news-today.com/wp-content/uploads/2025/10/BNT-dark-blue-newsy.webp) Relmada Therapeutics Inc. (NASDAQ: RLMD) has submitted an investigational new drug application to the United States Food and Drug Administration for NDV-01, advancing its plans to initiate pivotal clinical development in non-muscle-invasive bladder cancer. The application, announced on 23 December 2026, supports the company’s proposed Phase 3 SPECTRUM programme, which is expected to begin during the first quarter o",
@@ -590,26 +691,6 @@
     "reg"
    ],
    "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请动态拖挂期间自动挂车制动控制的方法和系统专利，相对于彼此控制挂车和车辆动态",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261226084804a6a1566e&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-26T00:31:11Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1077,6 +1158,26 @@
     "mna"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "亚马逊 AWS自研SST！招聘岗位透露10MW、800V供电布局",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261226075420985f8086&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-25T23:47:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3437,6 +3538,26 @@
    "updated_article": false
   },
   {
+   "id": "2da0eab3c148b1d4",
+   "title": "The 10 Most-Hyped Crypto Projects of 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LanExZDJUSGJZQU1pYzl3bTdQOWhBaU5CZThRNFJ5NHFqQWt0b2tfaGE2Q3h3YzRwQVltckl2NG9qZEFjMDk5Qjg3YkVyRzJGWWhWSmRzd1pPTmhJNjZMb2FFeFVmVS1INndVNw?oc=5",
+   "source": "Decrypt",
+   "tier": null,
+   "published_utc": "2026-12-25T18:01:02Z",
+   "tickers": [
+    "CRCW"
+   ],
+   "title_tickers": [
+    "CRCW"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "92f7503fc49b90bb",
    "title": "SpaceX's $74 Billion AI Bet Is Only Phase One. Musk's Next Phase Is Even Bigger.",
    "summary": "Two massive supercomputer campuses are planned for Arizona and Texas. James Altucher's recently released free presentation explains what comes next. Two massive supercomputer campuses are planned for Arizona and Texas. James Altucher's recently released free presentation explains what comes next.",
@@ -4357,7 +4478,7 @@
   },
   {
    "id": "e5209bb0acfbe04a",
-   "title": "独家：“半导体股先回调，随后涨幅超一倍”：顶级分析师预计芯片股将迎来110%的飙升，青睐AMD、 MRVL 和ANET，而非英伟达",
+   "title": "独家：“半导体股先回调，随后涨幅超一倍”：顶级分析师预计芯片股将迎来110%的飙升，青睐 AMD 、MRVL和ANET，而非英伟达",
    "summary": "",
    "link": "https://news.futunn.com/post/1008324381?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5365,188 +5486,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "557b463702ffa450",
-   "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
-   "source": "CoinDesk",
-   "tier": null,
-   "published_utc": "2026-12-25T14:30:48Z",
-   "tickers": [
-    "COIN"
-   ],
-   "title_tickers": [
-    "COIN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3b07e70c1a165f51",
-   "title": "Imperial Brands vor Übernahme: Altria und Japan Tobacco bieten 36 Milliarden",
-   "summary": "# Imperial Brands vor Übernahme: Altria und Japan Tobacco bieten 36 Milliarden Der britische Tabakkonzern Imperial Brands steht kurz vor der Übernahme durch Altria und Japan Tobacco; der Verwaltungsrat will 40 Pfund je Aktie empfehlen. In der Tabakbranche zeichnet sich eine wegweisende Konsolidierung ab: Der britische Konzern Imperial Brands steht kurz vor einer Übernahme durch die Konkurrenten [Altria](https://aktien.news/aktie/altria) und Japan Tobacco. Wie das Unternehmen am Donnerstag mitteilte, ist der Verwaltungsrat geneigt, das fünfte und laut den Bietern „beste und endgültige\" Barangebot von 40 Pfund je Aktie zu empfehlen, sobald dieses offiziell unterbreitet wird. Das Transaktionsvolumen beläuft sich auf umgerechnet rund 36 Milliarden Euro, was 38,46 Milliarden US-Dollar entsprich",
-   "link": "https://aktien.news/imperial-brands-vor-ubernahme-altria-und-japan-tobacco-bieten-36-milliarden",
-   "source": "aktien.news",
-   "tier": null,
-   "published_utc": "2026-12-25T14:28:14Z",
-   "tickers": [
-    "MO"
-   ],
-   "title_tickers": [
-    "MO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9eedfbb3505b0c2a",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "summary": "### [AI Content Platform Lumina To Go Public In $500M SPAC Deal](https://law360.com/mergersacquisitions/articles/2570324/ai-content-platform-lumina-to-go-public-in-500m-spac-deal) Artificial intelligence platform Lumina AI Group Inc., led by Torres & Zheng at Law PC, has unveiled plans to go public by merging with Womble Bond Dickinson US LLP-advised special-purpose acquisition company Future Money Acquisition Corp. in a deal that provides for a company net value of $500 million. ### [Don't Miss It: Fenwick, Latham Steer Latest Hot Deals](https://law360.com/mergersacquisitions/articles/2570954/don-t-miss-it-fenwick-latham-steer-latest-hot-deals) A lot can happen in the world of mergers and acquisitions and equity fundraising over the course of a couple of weeks, and it's difficult to keep ",
-   "link": "https://law360.com/mergersacquisitions?about=mergersacquisitions",
-   "source": "law360.com",
-   "tier": null,
-   "published_utc": "2026-12-25T14:27:53Z",
-   "tickers": [
-    "FMAC",
-    "HAPN",
-    "SWIM"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2742c9ffcb7589a5",
-   "title": "Global X China Semiconductor ETF (CCHP.OQ) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oWmpTTnhiSjhwbjZMNUptWnlJeHNIX3AwVDNxcjFiS1I0b19CNmNUcUpQa2FVRGFMbmdpbFdScnpEMzdMYkFyY0pFVGttS0xEUXlTT3ZTVXFVUQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-25T14:25:56Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3a18e21fd31d38f6",
-   "title": "摩根士丹利研报解读： 甲骨文 日本 11 月季度业绩符合预期，云收入劲增 30.4%贡献超八成增量，维持持股观望",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008321108?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-25T14:24:40Z",
-   "tickers": [
-    "MS",
-    "ORCL"
-   ],
-   "title_tickers": [
-    "MS",
-    "ORCL"
-   ],
-   "cats": [],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-25T07:06:26.851172Z",
-   "id": "c66baca2b73bc1c6",
-   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T07:06:26.854620Z",
-   "id": "1e7a85bac41a6025",
-   "title": "VanEck Utilities TruSector ETF (TRUU.OQ) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T07:06:26.855362Z",
-   "id": "0e5bec5b2469d777",
-   "title": "FJFGF.PQ - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T07:06:26.874447Z",
-   "id": "59b09f7082c231e4",
-   "title": "トナカイはいないけれど… サンタに扮したゾウが子どもたちにプレゼント配る タイ",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-25T07:06:26.899848Z",
-   "id": "1716b40357107733",
-   "title": "Anant National University Opens Doors to Design Education in 10 Languages",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "DSGN"
-   ]
-  },
-  {
-   "utc": "2026-12-25T07:06:26.910262Z",
-   "id": "93ffbbcafc8e5860",
-   "title": "Parallel | Web Search and Research APIs for AI Agents",
-   "source": "Parallel Web Systems",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "RSSS"
-   ]
-  },
-  {
-   "utc": "2026-12-25T07:06:26.915516Z",
-   "id": "8ce4ff93133b7656",
-   "title": "PME allemandes rachetées par les Américains : ebm-papst cédé pour près de 5 milliards d'euros",
-   "source": "upday.com",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "MAIR",
-    "MDEX"
-   ]
-  },
   {
    "utc": "2026-12-25T07:06:26.916373Z",
    "id": "6d29fa445fd022ef",
@@ -13749,6 +13691,85 @@
    "cats": [],
    "tickers": [
     "SYK"
+   ]
+  },
+  {
+   "utc": "2026-12-26T02:31:37.536979Z",
+   "id": "a1e2c5f88d15408b",
+   "title": "AI硬件公司Plaud回应计划撤离中国市场：消息与事实不符",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-26T02:31:38.385384Z",
+   "id": "3fd3c2a01453fbc5",
+   "title": "Meey Global files Form F-1/A and selects BNY as depositary bank",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-26T02:31:38.398807Z",
+   "id": "e1ac2aa401c4b8ed",
+   "title": "Sankyo Co Ltd (6417.D) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-26T02:31:38.399797Z",
+   "id": "6f6ce12d40f365de",
+   "title": "Myanmar's military-backed leader to visit China ahead of peace conference",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-26T02:31:38.425081Z",
+   "id": "84bda681e8762637",
+   "title": "حرب ديسمبر بين عمالقة الذكاء الاصطناعي.. OpenAI تستعد لإعلانات ChatGPT بالشرق الأوسط وجوجل ترد بـ Gemini Helium",
+   "source": "ar.elbadil.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-26T02:31:38.430662Z",
+   "id": "d8c9d0684b679c6c",
+   "title": "Will AI develop its own successor models? Industry emphasizes human oversight",
+   "source": "news.jkn.co.kr",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-26T02:31:38.431182Z",
+   "id": "039c8cd308fb7646",
+   "title": "OpenAI leva geração de áudio ao ChatGPT e Codex com efeitos, ambientes e fala",
+   "source": "eurisko.com.br",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
    ]
   }
  ]
