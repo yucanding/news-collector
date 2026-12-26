@@ -145,6 +145,10 @@ GOOGLE_NEWS_QUERIES = [
     ("gn-t1-scoop2", '(site:theinformation.com OR site:axios.com OR site:semafor.com OR site:cnbc.com) (exclusive OR "sources say" OR "people familiar" OR "in talks")', "en"),
     ("gn-nyt-deals", 'site:nytimes.com (acquire OR merger OR takeover OR "in talks" OR deal)', "en"),
     ("gn-supply", '(site:digitimes.com OR site:trendforce.com OR site:asia.nikkei.com) (orders OR "price hike" OR shortage)', "en"),
+    # 加密上市公司事件（2026-12-26 用户批准）：$COIN 资金被盗官宣 07:10 ET，
+    # collector 无加密源、14:41 ET 才推 The Information 版，事件级迟约 7.5 小时。
+    # CoinDesk RSS 直连被 Vercel 429 拦，走 GN 窄口径：只查事件词防币价噪音。
+    ("gn-crypto-event", '(site:coindesk.com OR site:theblock.co OR site:decrypt.co) (Coinbase OR Robinhood OR Circle OR MicroStrategy OR Strategy) (hack OR hacked OR exploit OR breach OR stolen OR outage OR "SEC" OR investigation OR lawsuit OR settlement)', "en"),
 ]
 
 # ---------------- 信源分级：0 一手  1 顶级媒体  2 专业媒体  3 聚合/转述  9 屏蔽
@@ -160,7 +164,7 @@ TIER_DOMAINS = {
     2: ["cnbc.com", "axios.com", "semafor.com", "barrons.com", "theverge.com",
         "techcrunch.com", "digitimes.com", "trendforce.com", "statnews.com",
         "fiercebiotech.com", "politico.com", "apnews.com", "stocktitan.net",
-        "nbcnews.com"],
+        "nbcnews.com", "coindesk.com", "theblock.co", "decrypt.co"],
     3: ["futunn.com", "moomoo.com", "yahoo.com", "investing.com", "benzinga.com",
         "financialjuice.com", "marketwatch.com", "msn.com", "bbrw.com"],
     9: ["fool.com", "zacks.com", "marketbeat.com", "simplywall.st",
