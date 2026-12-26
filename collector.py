@@ -148,6 +148,9 @@ GOOGLE_NEWS_QUERIES = [
     # 加密上市公司事件（2026-12-26 用户批准）：$COIN 资金被盗官宣 07:10 ET，
     # collector 无加密源、14:41 ET 才推 The Information 版，事件级迟约 7.5 小时。
     # CoinDesk RSS 直连被 Vercel 429 拦，走 GN 窄口径：只查事件词防币价噪音。
+    # Newsfile 通稿（2026-12-26 用户批准）：RSS 直连 202 被拦，走 GN
+    # 定向查询带事件词（$SA Newsfile 官宣 +14.5% 零记录教训）
+    ("gn-newsfile", 'site:newsfilecorp.com (acquire OR merger OR FDA OR "Phase" OR contract OR offering OR "topline" OR approval)', "en"),
     ("gn-crypto-event", '(site:coindesk.com OR site:theblock.co OR site:decrypt.co) (Coinbase OR Robinhood OR Circle OR MicroStrategy OR Strategy) (hack OR hacked OR exploit OR breach OR stolen OR outage OR "SEC" OR investigation OR lawsuit OR settlement)', "en"),
 ]
 
@@ -158,7 +161,7 @@ TIER_DOMAINS = {
         "cms.gov", "bis.gov", "defense.gov", "war.gov", "businesswire.com",
         "prnewswire.com", "globenewswire.com", "hindenburgresearch.com",
         "hntrbrk.com", "muddywatersresearch.com", "citronresearch.com",
-        "kerrisdalecap.com"],
+        "kerrisdalecap.com", "newsfilecorp.com"],
     1: ["reuters.com", "bloomberg.com", "wsj.com", "ft.com", "nytimes.com",
         "asia.nikkei.com", "theinformation.com"],
     2: ["cnbc.com", "axios.com", "semafor.com", "barrons.com", "theverge.com",
@@ -199,6 +202,8 @@ HARD_NOISE_RE = re.compile(
     r"目标价|期权大单|董事(售出|买入)|高管(售出|买入)|一图速览|受到投资者关注|"
     r"options flow|unusual options|insider (sells|buys)|director (sells|buys)|"
     r"delayed (10-[qk]|annual report|quarterly report)|files? (its )?delayed|"
+    r"^(m&a|mergers? (and|&) acquisitions?|deals?|transactions?|litigation|"
+    r"bankruptcy|restructuring)\s*[|\-–—:]|"
     r"retention (bonus|award|grant|package)|留任(奖金|薪酬)|延迟(提交|归档).{0,20}(10-[qk]|财报)",
     re.I)
 # 软噪音：扣分，若同时有强事件词仍可进入模型
@@ -263,14 +268,17 @@ BUCKETS = {
                       r"jobless claims|unemployment rate|cpi|ppi|pce|gdp|retail sales|"
                       r"ism (manufacturing|services)|housing starts|durable goods)"
                       r".{0,60}(vs|versus|expected|forecast|estimate|consensus|below|above|miss|beat)|"
+                      r"(actual|comes in at|printed at).{0,40}(vs|versus|expected|forecast|consensus)|"
                       r"(strait of hormuz|red sea|suez canal|panama canal|oil tanker|"
-                      r"tanker (attack|fire|seized|hit)|shipping (lane|route|attack))",
+                      r"tanker (attack|fire|seized|hit)|shipping (lane|route|attack)|"
+                      r"attack on .{0,30}(oil|energy|pipeline|refinery|terminal)|"
+                      r"(pipeline|refinery) (explosion|attack|fire))",
                    "", r"消费者信心|非农|失业率|霍尔木兹|油轮|航运"),
 }
 
 SEC_ITEMS = {"1.01": "重大协议", "1.02": "重大协议终止", "1.03": "破产/接管",
              "1.05": "重大网络安全事件", "2.01": "完成收购/处置资产",
-             "4.02": "既往财报不可依赖", "5.01": "控制权变更", "5.02": "高管/董事变动"}
+             "4.01": "审计师变更", "4.02": "既往财报不可依赖", "5.01": "控制权变更", "5.02": "高管/董事变动"}
 
 CASE_SENSITIVE_TICKERS = {"NOW", "ARM", "SHOP", "SNOW", "GAP", "BILL",
                           "COST", "NET", "DASH", "LITE", "ANT"}
@@ -1151,6 +1159,25 @@ volrustomig 终止）不是同一事件，不得 duplicate；event_key 须含
 药物名/事件实体。原事件未曾推送时，本条 imp≥4 不得因同主题
 已判定过而降级。
 
+2026-12-26 用户批准新增规则（周复盘 7 条）：
+- 审计师变更（8-K Item 4.01）：审计师因治理/调查拒绝连任或辞任、且公司
+有财报重述/逾期申报的，按 imp4 评估（$HUBG -12% 零记录教训）；
+例行轮换、正常到期更换 imp≤3。
+- 实体映射补全：SpaceX 已上市代码 $SPCX、Anthropic 代码 $ANT，
+不得称非上市公司；竞品 FDA 批准补同靶点竞品，稀土反制补
+$MP/$USAR/$CRML/$ALM 主题链（最多补 2 只、event 写清传导）；
+macro/监管 imp≥4 tickers 为空必须映射板块龙头，不得丢弃。
+- 激进投资者：首次披露持仓≥3%、目标市值≥约 100 亿美元且表示与
+董事会沟通的 imp4；市值小或仅公开信敦促出售仍 imp≤3。
+- 私募信贷赎回：大型另类资管旗舰私募信贷基金赎回请求≥10% 份额
+或连续触及上限/限制赎回，imp4（regulatory/macro）。
+- 要约收购/溢价回购强制归类 mna，不得落 other 排除；信用评级机构
+因治理/监管下调巨头按 regulatory，不落分析师评级封顶；法院量化
+判决豁免「影响有限」封顶（同 12-23 规则，再次明确）。
+- 噪音封顶：已知交易交割/股东批准/法院命令/通函等程序步骤 imp
+封顶 3；同事件同日已判 imp≤3 的后续版本 imp≥4 须有新事实；
+巨头资产出售按相对市值封顶 3（不足市值约 0.5% 不推）。
+
 去重：<recent_pushed> 是过去 24 小时已推事件。同一事件（不论媒体、语言、链接）
 填 duplicate_of=其编号并 push=false；只有实质性新进展（金额/价格/范围变化、
 官方确认或否认此前传闻、交易终止、监管批复落地）时 is_update=true 且
@@ -1484,6 +1511,21 @@ def gate(dec, item, pushed, judged=None):
         need = 4
     if importance < need:
         return f"重要度 {importance} < {need}"
+    # 2026-12-26 用户批准：要约收购/溢价回购强制 mna，不落 other 排除
+    if dec.get("event_type") == "other" and re.search(
+            r"tender offer|要约收购|溢价回购|premium (buyback|repurchase)",
+            item["title"] + " " + str(dec.get("event") or ""), re.I):
+        dec["event_type"] = "mna"
+    # 2026-12-26 用户批准：已知交易程序步骤封顶 3（交割/股东批准/
+    # 法院命令/通函），董事会转态与条款变更除外
+    if importance >= 4 and dec.get("is_update") is not True and re.search(
+            r"shareholders? (approve|back|vote)|completes? (the )?(acquisition|merger)|"
+            r"closes? (the )?(merger|acquisition|deal)|court (approves|orders)|"
+            r"files? (definitive )?proxy|股东批准|完成收购|完成合并|交割完成|法院批准",
+            item["title"], re.I) and not re.search(
+            r"minded to recommend|倾向推荐|支持要约|increas|rais|amend|terminat|"
+            r"提高报价|修订|终止", item["title"] + str(dec.get("event") or ""), re.I):
+        return "已知交易程序步骤封顶 3"
     # 2026-12-25 用户批准（12-24 复盘）：未分级聚合源 imp5 也不得直推
     # （finews 旧并购回顾、antigua.news $MO 迟推均判 imp5 推出）。
     # 须有分级源（tier<=2）同事件 imp>=4 判定佐证，否则拦下；
@@ -1548,6 +1590,11 @@ def gate(dec, item, pushed, judged=None):
                 continue
             if tier_rank(item) < j.get("rank", 9):
                 continue  # 本条信源更好，允许重新判定推送
+            # 2026-12-26：原条目未推（imp<=3）且本条为分级源 imp>=4，
+            # 放行重判（未分级转述仍拦，保 $CMRC 规则）
+            if (j.get("importance") or 9) <= 3 and not j.get("pushed") \
+                    and item["tier"] is not None and importance >= 4:
+                continue
             shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
             if not shared:
                 continue
@@ -1588,10 +1635,26 @@ def gate(dec, item, pushed, judged=None):
             r"私有化|每股.{0,12}现金|溢价",
             item["title"] + " " + item.get("summary", "") + " " + str(dec.get("event") or ""), re.I):
         _imp5_exempt = True
+    # 2026-12-26 用户批准：市值门对 imp>=4 经营危机豁免（CEO 离职/
+    # 业务收缩/停产），增发类不豁免
+    if importance >= 4 and dec.get("event_type") in ("mgmt", "regulatory", "scoop_other") and re.search(
+            r"ceo.{0,30}(resign|depart|oust|step down|离职|辞任)|"
+            r"(shut|wind) down|halt(s|ed)? production|停产|业务收缩|裁员",
+            item["title"] + " " + str(dec.get("event") or ""), re.I):
+        _imp5_exempt = True
     if dec.get("large_cap") is not True and dec.get("gov_exception") is not True and not _imp5_exempt:
         return "市值门槛"
     if not str(dec.get("event") or "").strip():
         return "缺少事件描述"
+    # 2026-12-26 用户批准：event 核心数字须能在标题+摘要找到；
+    # 两个以上特征数字（小数/百分比/三位以上）全对不上才拦，
+    # 避免货币换算误杀
+    _src = item["title"] + " " + item.get("summary", "")
+    _nums_ev = [n for n in re.findall(r"\d[\d,]*\.?\d*%?", str(dec.get("event") or ""))
+                if "." in n or "%" in n or len(n.replace(",", "").rstrip("%")) >= 3]
+    if len(_nums_ev) >= 2 and not any(
+            n.rstrip("%").replace(",", "") in _src.replace(",", "") for n in _nums_ev):
+        return "事件核心数字不在原文（疑似幻觉）"
     ev = squash(dec.get("evidence"))
     if len(ev) < 6 or ev not in squash(item["title"] + " " + item["summary"]):
         return "原文证据对不上（疑似幻觉）"
@@ -1672,7 +1735,7 @@ def gate(dec, item, pushed, judged=None):
                 if same_key and (similarity(item["title"], p.get("title", "")) >= 0.45 or
                                  similarity(str(dec.get("event")), p.get("event", "")) >= 0.35):
                     return f"代码去重命中 {p['ref']}"
-            elif same_key or (shared and (
+            elif (same_key and similarity(str(dec.get("event")), p.get("event", "")) >= 0.35) or (shared and (
                     similarity(item["title"], p.get("title", "")) >= 0.45 or
                     similarity(str(dec.get("event")), p.get("event", "")) >= 0.5)):
                 return f"代码去重命中 {p['ref']}"
@@ -1711,7 +1774,7 @@ _SECTOR_LEADERS = [
     (r"\b(crypto|bitcoin|stablecoin|sec.*digital asset)\b", ["COIN", "MSTR"]),
     # 2026-12-23: 反制/稀土、航运地缘、经济数据映射
     (r"\b(rare earth|rare-earth|export controls? on.*(mineral|magnet)|countermeasure)",
-     ["MP", "UUUU"]),
+     ["MP", "USAR", "CRML", "ALM"]),
     (r"\b(hormuz|red sea|suez|oil tanker|tanker attack|shipping lane)",
      ["XOM", "CVX", "FRO"]),
     (r"\b(consumer confidence|consumer sentiment|nonfarm|jobless claims|"
@@ -1993,6 +2056,8 @@ def process(candidates, older, now, deadline, status):
             judged[member] = {"utc": iso(now), "rank": tier_rank(it),
                               "title": it["title"], "tickers": clean_tickers(dec, it),
                               "event_type": dec.get("event_type"),
+                              "importance": dec.get("importance"),
+                              "pushed": refusal is None,
                               "event_key": str(dec.get("event_key", "")).lower()}
         if refusal:
             print(f"[不推] {it['title'][:60]} <- {refusal}")
@@ -2019,6 +2084,18 @@ def check_health(status, now):
     # 只把各源失败次数记到 health.json（仓库内可查），绝不发 Telegram。
     # Telegram 只收新闻推送，任何报错/告警都不发。
     health = load_json("health.json", {})
+    # 2026-12-26 用户批准：记 last_judged，candidates>0 且连续 30 分钟
+    # judged=0 时内部标记 stall_alert（只写 health，不发 Telegram）
+    _cand = status.pop("_judge_candidates", 0)
+    _judged_n = status.pop("_judged", 0)
+    _j = health.get("_judge", {})
+    if _judged_n:
+        _j["last_judged_utc"] = iso(now)
+    _last = to_dt(_j.get("last_judged_utc"))
+    _j.update({"candidates": _cand, "judged": _judged_n,
+               "stall_alert": bool(_cand and not _judged_n and _last
+                                   and (now - _last).total_seconds() > 1800)})
+    health["_judge"] = _j
     for name, err in status.items():
         h = health.get(name, {"fails": 0})
         h["fails"] = 0 if err is None else h["fails"] + 1
@@ -2110,6 +2187,8 @@ def main():
         "prescreen_sample": prescreen_sample(
             load_json("inbox.json", {}).get("prescreen_sample", [])),
     })
+    status["_judge_candidates"] = len(candidates)
+    status["_judged"] = n_judged
     check_health(status, now)
 
     print(f"[完成] 拉取 {len(raw)}，候选 {len(candidates)}，判断 {n_judged}，"
