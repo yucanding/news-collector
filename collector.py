@@ -226,8 +226,10 @@ BUCKETS = {
     "reg": (3, r"proposed rule|final rule|executive order|export control|chip (ban|export)|tariff|"
                r"antitrust|subpoena|lawsuit against|complete response letter|"
                r"recall|clinical hold|(sec|doj|ftc|fda) (investigat|probe|charges?|sues?)|"
-               r"entity list|sanctions? (on|against)",
-            r"\b(FDA|FTC|DOJ|SEC|CMS|BIS|PDUFA)\b", r"拟议规则|芯片管制|反垄断|召回|调查"),
+               r"entity list|sanctions? (on|against)|1260h|"
+               r"(removes?|removed|adds?|added|delists?|blacklists?).{0,60}\blist\b|"
+               r"\blist\b.{0,40}(removal|addition)",
+            r"\b(FDA|FTC|DOJ|SEC|CMS|BIS|PDUFA)\b", r"拟议规则|芯片管制|反垄断|召回|调查|移出名单|列入名单"),
     "mgmt": (3, r"(ceo|cfo|chief executive|chief financial officer).{0,50}(resign|step|depart|appoint|replace|oust|fired|retire)|"
                 r"(resign|appoint|oust|replace)\w*.{0,50}(ceo|cfo|chief executive)", "",
              r"辞任|辞职|卸任|任命.{0,10}CEO"),
@@ -1253,6 +1255,7 @@ importance 不得超过 3。
   无变化”封顶（$MO 收购帝国品牌董事会转态 BBG imp5 被拦、
   13 小时后聚合站迟推教训）；无态度变化的例行跟进仍封顶 3。
 - 重大地缘政治事件首发 imp 至少 4（2026-12-28 用户批准）：一国对另一国发动军事打击/空袭/导弹袭击、宣战、重大制裁或封锁等由官方或权威媒体首发的重大地缘事件，importance 至少 4，不得以“无具体上市公司主体/影响难量化”封顶 3；tickers 填 SPY、QQQ（可再加直接受影响板块龙头，如油气 XOM、军工 LMT），不要把标题里的普通英文词当代码（2026-12-28 特朗普宣布打击古巴原帖被判 imp3 且代码误配 DTIL/PPLI/SO、两小时后 WSJ 油价总结与 Bloomberg 期货总结反而 imp4 推出教训）。后续市场反应总结/综述打包稿（油价上扬、期货下跌类）不是首发，importance 不得超过 3，event_type 填 commentary。
+- 非美股上市超级大公司/热门公司的同业传导（2026-12-28 用户批准）：新闻主体是没有美股上市的超级大公司或热门公司（如长鑫存储、长江存储、华为、字节跳动、DeepSeek、SpaceX、OpenAI 等未在美股上市的行业巨头），其重要新闻（被移出/加入制裁或管制名单、重大产能/技术突破、大客户订单得失、重大融资或 IPO 进展、被调查处罚等）可能显著影响美股上市同业、尤其同业也是超级大公司时，必须进行判定，不得以“主体未上市/matched_tickers 为空”封顶 3 或不推；tickers 填受影响的美股同业龙头（最多 4 个），reason 写清传导路径（竞争格局/份额/定价/供应链），对同业方向明确且影响大时 importance 至少 4（2026-12-28 长鑫存储被移出 1260H 名单首发 FinancialJuice 08:48 ET、Reuters 09:11 ET，标题无美股代码被预筛丢弃未判定，SKHY 当日下跌教训）。主体是小公司或影响传导牵强的仍按旧规封顶。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。
 
 判定示例（只学分界，不要套用内容）：
