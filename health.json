@@ -167,13 +167,13 @@
   "error": "ERR HTTP Error 403: Forbidden"
  },
  "gn-crypto-event": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "_judge": {
-  "last_judged_utc": "2026-12-28T14:21:43.728765Z",
-  "candidates": 273,
-  "judged": 5,
+  "last_judged_utc": "2026-12-28T14:31:32.270056Z",
+  "candidates": 279,
+  "judged": 7,
   "stall_alert": false
  },
  "gn-newsfile": {
