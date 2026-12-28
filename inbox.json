@@ -1,16 +1,446 @@
 {
- "updated_utc": "2026-12-28T11:51:50.282674Z",
+ "updated_utc": "2026-12-28T12:02:41.128097Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1584,
-  "new": 11,
-  "candidates": 139,
-  "judged": 4,
-  "pushed": 0
+  "fetched": 949,
+  "new": 28,
+  "candidates": 147,
+  "judged": 7,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "62502493217a5801",
+   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+   "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:22Z",
+   "tickers": [
+    "DTIL"
+   ],
+   "title_tickers": [
+    "DTIL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cd07f2f908055533",
+   "title": "Amazon Looks Like a Deal-Even With $220 Billion in AI Spending -- Barrons.com",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008390703?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1cf8506ac1cc1a77",
+   "title": "Tonix Pharmaceuticals Announces Another Major Payer Coverage Agreement with a Leading Pharmacy Benefit Manager (PBM) for TONMYA®",
+   "summary": "New agreement, effective immediately, adds approximately 16 million commercial and government lives (5% of approximately 314 million total covered lives in the U.S.)",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427652/28908/en/tonix-pharmaceuticals-announces-another-major-payer-coverage-agreement-with-a-leading-pharmacy-benefit-manager-pbm-for-tonmya.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "TNXP"
+   ],
+   "title_tickers": [
+    "TNXP"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3a09bd9537f2ddb2",
+   "title": "RISE Dispensary Opens First Nassau County Location in Yulee, Bringing Green Thumb’s Retail Footprint to 30 Stores Across Florida",
+   "summary": "CHICAGO and VANCOUVER, British Columbia, Dec. 28, 2026 (GLOBE NEWSWIRE) -- RISE Dispensaries, an industry-leading cannabis retail chain owned by Green Thumb Industries Inc. (“Green Thumb” or the “Company”) (CSE: GTII) (OTCQX: GTBIF), today announced that RISE Dispensary Yulee will open on Wednesday, Dec. 30, as the Company’s first location in Nassau County and 30th in Florida.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427653/0/en/rise-dispensary-opens-first-nassau-county-location-in-yulee-bringing-green-thumb-s-retail-footprint-to-30-stores-across-florida.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "CLBK",
+    "GTBIF"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7dc7afeaa33f7724",
+   "title": "Lumexa Imaging Announces Participation in J.P. Morgan 2027 Healthcare Conference",
+   "summary": "RALEIGH, N.C., Dec. 28, 2026 (GLOBE NEWSWIRE) -- Lumexa Imaging Holdings, Inc. (Nasdaq: LMRI), one of the nation’s largest providers of outpatient imaging services, announced today that Caitlin Zulla, CEO, and Tony Martin, CFO, will participate in the J.P. Morgan 2027 Healthcare Conference, being held in San Francisco, California, including a presentation at 1:30 pm PST on Wednesday, January 13, 2027. The live audio webcast will be available in the Investor Relations section of the Company’s website at ir.lumexaimaging.com where a replay of the webcast will also be available.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427654/0/en/lumexa-imaging-announces-participation-in-j-p-morgan-2027-healthcare-conference.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "LMRI",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "LMRI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3453746b45d6fd7b",
+   "title": "NRx Pharmaceuticals Announces Cooperative Research and Development Agreement to Advance Rapid Depression Trial for Active-Duty Military",
+   "summary": "MIAMI, Dec. 28, 2026 (GLOBE NEWSWIRE) -- NRx Pharmaceuticals, Inc. (Nasdaq: NRXP) (“NRx” or the “Company”), a commercial-stage biopharmaceutical company, today announced that its defense-focused subsidiary, NRx Defense Systems, Inc. (NRXD), has signed a Cooperative Research and Development Agreement (CRADA) with the United States government to extend its work on its One Day (ONE-D) treatment evaluated in the SPARC-TMS trial to leading military treatment facilities.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427655/0/en/nrx-pharmaceuticals-announces-cooperative-research-and-development-agreement-to-advance-rapid-depression-trial-for-active-duty-military.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "NDAQ",
+    "NRXP",
+    "RSSS"
+   ],
+   "title_tickers": [
+    "NRXP",
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "39fc6cf758683302",
+   "title": "Rafael Holdings Announces FDA Acceptance for Filing and Granted Priority Review of New Drug Application for Remibetadex for the Treatment of Niemann-Pick Disease Type C",
+   "summary": "FDA assigns a Prescription Drug User Fee Act (PDUFA) goal date of June 28, 2027 FDA assigns a Prescription Drug User Fee Act (PDUFA) goal date of June 28, 2027",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427660/0/en/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-priority-review-of-new-drug-application-for-remibetadex-for-the-treatment-of-niemann-pick-disease-type-c.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "RFL"
+   ],
+   "title_tickers": [
+    "RFL"
+   ],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3c68ffedb226b964",
+   "title": "Alpha Modus Holdings, Inc. Unveils Digital Financial Infrastructure Strategy, Positioning Security Tokenization as Core RWA Initiative",
+   "summary": "CORNELIUS, N.C., Dec. 28, 2026 (GLOBE NEWSWIRE) -- Alpha Modus Holdings, Inc. (NASDAQ: AMOD) (\"Alpha Modus\" or the \"Company\"), a technology company focused on artificial intelligence, retail innovation, and intellectual property monetization, today announced its strategic plan for digital financial infrastructure, under which the Company intends to position security tokenization as the core direction of its RWA (Real Word Assets) strategy. The initiative will focus on the digital issuance, trading connectivity, liquidity management, custody verification and on-chain settlement of listed company equities, funds and other financial assets.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427661/0/en/alpha-modus-holdings-inc-unveils-digital-financial-infrastructure-strategy-positioning-security-tokenization-as-core-rwa-initiative.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "AMOD",
+    "MSTR",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "AMOD",
+    "MSTR"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "56713cd9bef03338",
+   "title": "DOJO Earns Multiple International Industry Awards, Led by PUREX 60K, BLAST10K FRESH and INSTA-JUICED™ Innovation",
+   "summary": "SHENZHEN, China, Dec. 28, 2026 /PRNewswire/ -- DOJO, a leading brand dedicated to developing high-quality, innovative vaping products for adult smokers, with a focus on diverse flavours, stylish design and user-friendly convenience, has announced multiple awards and nominations across...",
+   "link": "https://www.prnewswire.com/news-releases/dojo-earns-multiple-international-industry-awards-led-by-purex-60k-blast10k-fresh-and-insta-juiced-innovation-302975250.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "DSGN"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ecdf99e51435ae33",
+   "title": "DOJO Earns Multiple International Industry Awards, Led by PUREX 60K, BLAST10K FRESH and INSTA-JUICED™ Innovation",
+   "summary": "SHENZHEN, China, Dec. 28, 2026 /PRNewswire/ -- DOJO, a leading brand dedicated to developing high-quality, innovative vaping products for adult smokers, with a focus on diverse flavours, stylish design and user-friendly convenience, has announced multiple awards and nominations across...",
+   "link": "https://www.prnewswire.com/news-releases/dojo-earns-multiple-international-industry-awards-led-by-purex-60k-blast10k-fresh-and-insta-juiced-innovation-302975254.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "DSGN"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ccced0ae0a1fad87",
+   "title": "Ironwood Pharmaceuticals Appoints Ted Myles as Chief Operating Officer and Chief Financial Officer | IRWD Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/IRWD/ironwood-pharmaceuticals-appoints-ted-myles-as-chief-operating-hi0wpiztoc4w.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "IRWD"
+   ],
+   "title_tickers": [
+    "IRWD"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "fcab452d75b962c9",
+   "title": "Redwire Selected to Provide Onboard Computer for ESA’s First Commercial In-Orbit Servicing Mission | RDW Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/RDW/redwire-selected-to-provide-onboard-computer-for-esa-s-first-dlhh0w035duq.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "ORBT",
+    "RDW"
+   ],
+   "title_tickers": [
+    "ORBT",
+    "RDW"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "eabbbbbad62135b4",
+   "title": "Alpha Modus Holdings, Inc. Unveils Digital Financial Infrastructure Strategy, Positioning Security Tokenization as Core RWA Initiative | AMOD Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/AMOD/alpha-modus-holdings-inc-unveils-digital-financial-infrastructure-9jpslkq8u6ov.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "AMOD",
+    "MSTR"
+   ],
+   "title_tickers": [
+    "AMOD",
+    "MSTR"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a2ccbd9db07f897c",
+   "title": "Rafael Holdings Announces FDA Acceptance for Filing and Granted Priority Review of New Drug Application for Remibetadex for the Treatment of Niemann-Pick Disease Type C | RFL Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/RFL/rafael-holdings-announces-fda-acceptance-for-filing-and-granted-os2037crcuif.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "RFL"
+   ],
+   "title_tickers": [
+    "RFL"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6dfa843ec810a264",
+   "title": "Aurora Mobile and Exabytes’ AI Competition Yields Practical Solutions for Southeast Asian Businesses | JG Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/JG/aurora-mobile-and-exabytes-ai-competition-yields-practical-solutions-49iudsqefuq5.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "JG"
+   ],
+   "title_tickers": [
+    "JG"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dbaeaff0dceb1f9a",
+   "title": "Tonix Pharmaceuticals Announces Another Major Payer Coverage Agreement with a Leading Pharmacy Benefit Manager (PBM) for TONMYA® | TNXP Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/TNXP/tonix-pharmaceuticals-announces-another-major-payer-coverage-f7hsbtkm6w4g.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "TNXP"
+   ],
+   "title_tickers": [
+    "TNXP"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "421ab3f82c93406f",
+   "title": "NRx Pharmaceuticals Announces Cooperative Research and Development Agreement to Advance Rapid Depression Trial for Active-Duty Military | NRXP Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/NRXP/n-rx-pharmaceuticals-announces-cooperative-research-and-development-yta9sbh6wmex.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "NRXP",
+    "RSSS"
+   ],
+   "title_tickers": [
+    "NRXP",
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0d67a1b773c49be0",
+   "title": "Lumexa Imaging Announces Participation in J.P. Morgan 2027 Healthcare Conference | LMRI Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/LMRI/lumexa-imaging-announces-participation-in-j-p-morgan-2027-healthcare-zro4cxdi5nc0.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T12:00:00Z",
+   "tickers": [
+    "LMRI"
+   ],
+   "title_tickers": [
+    "LMRI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2445157e00c2aeda",
+   "title": "The GEO Group Appoints David Meehan as President and Chief Operating Officer | GEO Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/GEO/the-geo-group-appoints-david-meehan-as-president-and-chief-operating-kss8a3sx92jz.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-28T11:55:00Z",
+   "tickers": [
+    "GEO"
+   ],
+   "title_tickers": [
+    "GEO"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dc3617fea86f6717",
+   "title": "翰思艾泰-B(03378.HK)12月28日耗资255.84万港元回购10.27万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008390158?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:50:15Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "bb870e8b342f8675",
    "title": "路透：工农建三大国有行拟将 2027 年网安预算提高 10% 至 15%，应对 AI 攻击与量子加密",
@@ -24,6 +454,46 @@
    "cats": [
     "scoop"
    ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "09579a3cb695ad7c",
+   "title": "Leo欲追赶星链却深陷“火箭荒”！ 亚马逊 反成SpaceX商业航天护城河助推器",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008390284?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:50:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "50b1512ebf5a41c9",
+   "title": "University of Chicago Student Shares Educational and Career Updates After Receiving SBB Research Group Foundation STEM Scholarship",
+   "summary": "The SBB Research Group Foundation celebrates the success of Rishi Sharma after receiving STEM Scholarship The SBB Research Group Foundation celebrates the success of Rishi Sharma after receiving STEM Scholarship",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427649/0/en/university-of-chicago-student-shares-educational-and-career-updates-after-receiving-sbb-research-group-foundation-stem-scholarship.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T11:50:00Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "title_tickers": [
+    "RSSS"
+   ],
+   "cats": [],
    "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
@@ -46,6 +516,66 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "380cf7426a4f842a",
+   "title": "Donald Trump says US has launched ‘precision strike’ on Cuba",
+   "summary": "Havana denounces ‘limited but completely unjustified attack’ Donald Trump",
+   "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-28T11:47:48Z",
+   "tickers": [
+    "DTIL"
+   ],
+   "title_tickers": [
+    "DTIL"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2624f8cc9e5c461a",
+   "title": "H.C. Wainwright подтвердил «Покупать» по Brainsway после FDA",
+   "summary": "# H.C. Wainwright подтвердил «Покупать» по Brainsway после FDA Investing.com — H.C. Wainwright подтвердила рейтинг «Покупать» и целевую цену $19,00 по акциям Brainsway () после того, как FDA одобрило расширенное показание для системы глубокой транскраниальной магнитной стимуляции компании (Deep TMS).",
+   "link": "https://ru.investing.com/news/analyst-ratings/article-93CH-3513743",
+   "source": "ru.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:42:08Z",
+   "tickers": [
+    "BWAY"
+   ],
+   "title_tickers": [
+    "BWAY"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ed63b795cfbfa41d",
+   "title": "融创服务(01516.HK)12月28日耗资26.2万港元回购40万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008389626?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:40:47Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -151,6 +681,42 @@
    "updated_article": false
   },
   {
+   "id": "d2f0f2e0d4c0c167",
+   "title": "中国东方航空股份(00670.HK)12月28日耗资9271.85万元回购2640万股A股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008389040?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:33:39Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "430c9001284633e0",
+   "title": "云知声（09678.HK）回购5万股 耗资225.35万港元",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008389582?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:33:36Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "922a996c565d8a41",
    "title": "BIRK Shareholder Notification: Birkenstock Faces Securities Fraud Investigation After 23% Drop -- Investors Notified to Contact BFA Law",
    "summary": "Birkenstock Faces Securities Fraud Investigation After 23% Drop -- Investors Notified to Contact BFA Law",
@@ -184,26 +750,6 @@
     "macro"
    ],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "380cf7426a4f842a",
-   "title": "Donald Trump says US has launched ‘precision strike’ on Cuba",
-   "summary": "Cuban government says attack ‘violates international law’ Donald Trump",
-   "link": "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-28T11:32:27Z",
-   "tickers": [
-    "DTIL"
-   ],
-   "title_tickers": [
-    "DTIL"
-   ],
-   "cats": [],
-   "score": 3,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -436,6 +982,25 @@
    "updated_article": false
   },
   {
+   "id": "5c8e7a7bbe0d73d6",
+   "title": "Stock News & Analysis",
+   "summary": "[## Dr. Reddy’s Abatacept Biosimilar Receives FDA Complete Response Letter. The FDA issued a Complete Response Letter on Dec. 18 for Dr. Reddy’s DRL_AB abatacept biosimilar application, delaying potential U.S. entry. A Dec. 22 Post-Application Action Letter concerns the company’s response to inspection observations at its Bachupally biologics facility.](/news/dr-reddy-s-abatacept-biosimilar-receives-fda-complete-response-letter)",
+   "link": "https://panabee.com",
+   "source": "panabee.com",
+   "tier": null,
+   "published_utc": "2026-12-28T11:16:26Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "cc5508fa2cf2b314",
    "title": "CKX Lands Seeks Stockholder Vote on $1B Jacobs Investment",
    "summary": "# CKX Lands Seeks Stockholder Vote on \\$1B Jacobs Investment CKX Lands, Inc. filed a preliminary amended proxy statement (PRER14A, Amendment No. 1) on December 28, 2026, seeking stockholder approval for a $1,000,000,000 equity investment by Jacobs Private Equity II, LLC and related transactions, including a holding company reorganization and a reverse stock split. ### Key Highlights - **$1 billion equity investment:** On November 8, 2026, the company entered into an Investment Agreement with Jacobs Private Equity II, LLC (JPE) and other investors for an aggregate cash investment of $1,000,000,000. - **Post-closing control:** Following the closing, JPE will become the controlling stockholder and Brad Jacobs, who controls JPE, will become Chairman and Chief Executive Officer, according to th",
@@ -580,6 +1145,29 @@
    ],
    "cats": [],
    "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2e88ec625845dd49",
+   "title": "Destination XL Faces Proposed $0.85-a-Share Tender Offer",
+   "summary": "# Destination XL Faces Proposed $0.85-a-Share Tender Offer Rhea-AI ImpactNeutral SentimentNeutral **DESTINATION XL GROUP, INC.** (symbol: DXLG) is the issuer of record for a Form DFAN14A filing submitted to the SEC. FullBeauty Brands said on December 24, 2026, that participating senior lenders had committed **up to $20 million of lender capital** to purchase **up to 23.5 million DXL shares at $0.85 per share** through a proposed post-merger cash tender offer. The offer has not commenced; it would follow the merger only if the combined-company board approves it and no law, order or injunction prohibits it. FullBeauty says launch is expected within ten business days after closing. FullBeauty urges DXLG shareholders to vote FOR the merger-related share issuance at the reconvened special meeti",
+   "link": "https://stocktitan.net/sec-filings/DXLG/dfan14a-destination-xl-group-inc-sec-filing-41eb7bdef3fc.html",
+   "source": "stocktitan.net",
+   "tier": 2,
+   "published_utc": "2026-12-28T11:09:08Z",
+   "tickers": [
+    "DXLG"
+   ],
+   "title_tickers": [
+    "DXLG"
+   ],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1418,26 +2006,6 @@
    "updated_article": false
   },
   {
-   "id": "62502493217a5801",
-   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "summary": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-28T10:52:09Z",
-   "tickers": [
-    "DTIL"
-   ],
-   "title_tickers": [
-    "DTIL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "eda6926895921d15",
    "title": "市场传闻：与 英伟达 及其他科技巨头发行债券挂钩的信用违约互换价格创出新高",
    "summary": "",
@@ -1695,6 +2263,26 @@
    "updated_article": false
   },
   {
+   "id": "e23de44508335e02",
+   "title": "Google bloquea el uso de Gemini para romper cifrado de uso extendido",
+   "summary": "# Google bloquea el uso de Gemini para romper cifrado de uso extendido Google DeepMind empieza a bloquear el uso de Gemini Carbon y Neon para debilitar la criptografía de uso extendido, mientras mantiene el trabajo defensivo y académico. ## Cómo quieres leerla ## Qué ha pasado Google DeepMind ha empezado a desplegar salvaguardas en sus modelos más recientes, Gemini Carbon y Gemini Neon, para impedir que se usen en ataques contra la criptografía de uso extendido. Así lo anunció el domingo 27 de diciembre en su propio blog. La medida cubre tres tipos de uso: romper sistemas criptográficos de uso general, debilitar las bases matemáticas en las que se apoya el cifrado y reducir la distancia entre problemas fáciles y difíciles cuando eso afecte a la criptografía. La empresa dice que actualizará",
+   "link": "https://es.jumpdaily.news/modelos-y-chips/google-gemini-bloquea-romper-cifrado-carbon-neon",
+   "source": "es.jumpdaily.news",
+   "tier": null,
+   "published_utc": "2026-12-28T10:35:32Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "a69cdb9677d99a04",
    "title": "CDNL Shareholder Notification: Cardinal Infrastructure Faces Securities Investigation After 62% Drop -- Investors Notified to Contact BFA Law",
    "summary": "Cardinal Infrastructure Faces Securities Investigation After 62% Drop -- Investors Notified to Contact BFA Law",
@@ -1777,7 +2365,7 @@
   {
    "id": "b35c0f74c750822e",
    "title": "LIND Shareholder Notification: Lindblad Expeditions Faces Investigation into $41.00 per Share Merger -- Shareholders Notified to Contact BFA Law about Board’s Fiduciary Duties",
-   "summary": "# LIND Shareholder Notification: Lindblad Expeditions Faces Investigation into \\$41.00 per Share Merger -- Shareholders Notified to Contact BFA Law about Board’s Fiduciary Duties NEW YORK, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Leading securities law firm [**Bleichmar Fonti & Auld LLP**](https://www.globenewswire.com/Tracker?data=CwulYbNFZuyQC1wkJSjn0P-LDv9hzJDXpx127T7bDbzbVSjFEawxGLErM2aNuV8wH1B3zsQpxKMJpTnD7A0qIQVz-CiHMFyIaAbDvPY_vrYqhpIKAEBoXr4PwCm11e5yAL1wseFFGoGcp77RWJ6segg3DsBhOGkhBvuudKEriU4=) announces that it is investigating the going-private merger whereby Lindblad Expeditions (NASDAQ: LIND) is being taken private by Advance Publications. Lindblad Expeditions is incorporated in Delaware. In the November 30, 2026 announcement of the merger, Lindblad Expeditions disclosed that it was b",
+   "summary": "# LIND Shareholder Notification: Lindblad Expeditions Faces Investigation into \\$41.00 per Share Merger -- Shareholders Notified to Contact BFA Law about Board’s Fiduciary Duties NEW YORK, Dec. 28, 2026 (GLOBE NEWSWIRE) -- Leading securities law firm [**Bleichmar Fonti & Auld LLP**](https://www.globenewswire.com/Tracker?data=CwulYbNFZuyQC1wkJSjn0P-LDv9hzJDXpx127T7bDbzbVSjFEawxGLErM2aNuV8wH1B3zsQpxKMJpTnD7A0qIQVz-CiHMFyIaAbDvPY_vrYqhpIKAEBoXr4PwCm11e5yAL1wseFFGoGcp77RWJ6segg3DsBhOGkhBvuudKEriU4=) announces that it is investigating the going-private merger whereby Lindblad Expeditions (NASDAQ: LIND) is being taken private by Advance Publications. Lindblad Expeditions is incorporated in Delaware. - **Investigation Overview:** Breaches of Fiduciary Duty in connection with the merger in which L",
    "link": "https://globenewswire.com/news-release/2026/12/28/3427613/0/en/lind-shareholder-notification-lindblad-expeditions-faces-investigation-into-41-00-per-share-merger-shareholders-notified-to-contact-bfa-law-about-board-s-fiduciary-duties.html",
    "source": "globenewswire.com",
    "tier": 0,
@@ -2076,17 +2664,19 @@
   },
   {
    "id": "f15c26cc2b4335b5",
-   "title": "2027年展望｜华尔街四大行精选股出炉！博通获一致力撑， Shop ify亦获三家青睐",
+   "title": "2027年展望｜华尔街四大行精选股出炉！ 博通 获一致力撑，Shopify亦获三家青睐",
    "summary": "",
    "link": "https://q.futunn.com/feed/117863435796484?futusource=news_search_searchnews",
    "source": "futu",
    "tier": 3,
    "published_utc": "2026-12-28T10:21:45Z",
    "tickers": [
-    "AVGO"
+    "AVGO",
+    "SHOP"
    ],
    "title_tickers": [
-    "AVGO"
+    "AVGO",
+    "SHOP"
    ],
    "cats": [],
    "score": 1,
@@ -11041,26 +11631,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车环球科技申请使用群组通知机制指示多个数据接收专利，实现向中央计算指示多个数据的接收",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612281234319511bf6c&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T04:25:55Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "916bf924ad844c82",
    "title": "破解常用加密成 AI 新禁區：繼 Anthropic、OpenAI 後，Google 也為 Gemini 設防 | TechOrange 科技報橘",
    "summary": "# 破解常用加密成 AI 新禁區：繼 Anthropic、OpenAI 後，Google 也為 Gemini 設防 - [ ![Picture of 張哲瑋](https://techorange.com/app/uploads/2026/10/avatar_user_870_1791794821-96x96.jpg) ](https://techorange.com/author/jacky/) - 2026-12-28 ![](https://techorange.com/app/uploads/2026/12/96a702b13e79ef7b.webp) Google DeepMind 在美國時間 12/27 宣布，將在《生成式 AI 禁止使用政策》中更清楚地禁止用其模型削弱常用加密技術，並已開始在最新的 Gemini 模型部署防護，避免 Gemini 被拿來破解這類技術。距離 Anthropic 在美國時間 12/8 更新使用政策僅 19 天，期間 OpenAI 的新版使用政策在美國時間 12/17 生效，三家前沿 AI 業者都已宣布類似限制。 美國時間 12/5，OpenAI 與 Anthropic 發表聯合聲明，說明兩家公司的研究人員在測試未發布的模型時，各自發現保護網際網路的部分加密技術存在弱點，已迅速通報美國政府。OpenAI 與 Anthropic 表示，這些發現不影響美國國家標準暨技術研究院（NIST）的後量子密碼標準，對公眾也不是立即的威脅，並正加強商用與內部模型的防護，防止模型協助開發針對常用加密技術的新攻擊。 OpenAI 與 Anthropic 預告的防護，之後陸續寫進使用政策。Anthropic 在美國時間 12/8 發布更新紀錄，宣布使用政策即日起禁止用 Claude 開發新的或改良的方法破解常用加密技術，或解開其安全性所依賴的數學問題；連原",
@@ -11847,6 +12417,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "华星联合 应用材料 ，在8.6代线上实现IGZO/IZO‑X混合型背板基14寸IJP OLED制备",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261228113847b6306b75&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T03:20:35Z",
+   "tickers": [
+    "AMAT"
+   ],
+   "title_tickers": [
+    "AMAT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "f77351b65afbf566",
    "title": "蔚来 ：2026年12月28日， 蔚来 世界模型 NIO Worl",
    "summary": "",
@@ -12226,7 +12816,7 @@
   },
   {
    "id": "31641e75929bc5e2",
-   "title": "vercore ISI：2027年服务器市场看至1.13万亿美元，对戴尔(DELL.US)/ HPE 构成利好",
+   "title": "vercore ISI：2027年服务器市场看至1.13万亿美元，对戴尔( DELL .US)/HPE构成利好",
    "summary": "",
    "link": "https://news.futunn.com/post/1008356624?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12386,7 +12976,7 @@
   },
   {
    "id": "38674904ff8084d6",
-   "title": "亚马逊正洽谈向 Meta 、OpenAI 开放商城入口：当 AI 代理替人下单，电商平台怎么收“过路费”？",
+   "title": "亚马逊 正洽谈向 Meta、OpenAI 开放商城入口：当 AI 代理替人下单，电商平台怎么收“过路费”？",
    "summary": "",
    "link": "https://news.futunn.com/post/1008353462?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12833,324 +13423,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "69746122f51b4dc0",
-   "title": "SK hynix 开始量产 8 层 HBM4E 内存",
-   "summary": "深潮 TechFlow 消息，12 月 28 日，SK hynix 宣布完成新一代 AI 高带宽内存 HBM4E 的开发，并已开始量产 8 层产品。该产品容量为 32GB，由 8 层 32Gb DRAM 芯片堆叠而成。公司称，其数据处理速度超过每引脚 16Gbps，能效较上一代 HBM4 提升超过 20%。SK hynix 表示，将向多家全球客户供应量产级产品以供验证，并计划根据客户需求扩大产量。",
-   "link": "https://www.techflowpost.com/newsletter/151402/sk-hynix-starts-mass-production-of-8-layer-hbm4e-memory",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-28T00:01:42Z",
-   "tickers": [
-    "SKHY"
-   ],
-   "title_tickers": [
-    "SKHY"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f0e4182b83996900",
-   "title": "奈飞 下一个猎物是康卡斯特？“大空头”伯里：有机增长见顶后，恐做“又贵又蠢”的收购",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008347127?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-27T23:58:00Z",
-   "tickers": [
-    "NFLX"
-   ],
-   "title_tickers": [
-    "NFLX"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bc10601838d25f28",
-   "title": "Maybank Singapore Cyberhack Triggers Unauthorized Transfers",
-   "summary": "Malayan Banking Bhd’s web banking platform in Singapore suffered a cybersecurity incident that saw unauthorized transfers from customer accounts, the latest in a wave of cyber attacks targeting Asian lenders.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-27T23:54:14Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-26T04:41:30.887813Z",
-   "id": "7d7b288e9260adf8",
-   "title": "Older adults on Wegovy or Zepbound were less likely to develop sleep apnea, study finds",
-   "source": "larkpointnews.com",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "PPLI"
-   ]
-  },
-  {
-   "utc": "2026-12-26T04:51:31.874808Z",
-   "id": "451b2955df4c1d7e",
-   "title": "Ultrasonic Motor Market Size to Hit USD 69.39 Billion by 2033, Expanding at 21.3% CAGR as Demand for Precision Motion and Miniaturized Actuation Accelerates – Verified Market Research",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "DTIL",
-    "RSSS"
-   ]
-  },
-  {
-   "utc": "2026-12-28T05:01:29.207480Z",
-   "id": "39fd4ca6f4f05f65",
-   "title": "开发者称 Claude Desktop 设备检测模块可查询系统信息",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.208657Z",
-   "id": "759eb5c704b1ab5d",
-   "title": "Why sleep is a leadership superpower",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.213724Z",
-   "id": "1ab3a6cab3b13705",
-   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.264316Z",
-   "id": "97f50d41dee686bc",
-   "title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.266213Z",
-   "id": "aad51d51c977056c",
-   "title": "Gold Falls Amid Expectations for More Rate Hikes",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.268119Z",
-   "id": "2e5d9697def2f62a",
-   "title": "日本央行意见摘要：日元贬值加剧通胀担忧，支持继续加息",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.273342Z",
-   "id": "73be96168b4c14bc",
-   "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.274543Z",
-   "id": "0885165058640066",
-   "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.278504Z",
-   "id": "60f03e5fa3ebe15e",
-   "title": "What media industry leaders got wrong in 2026",
-   "source": "Semafor",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.284858Z",
-   "id": "6d96937b1d2c5dbd",
-   "title": "Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.326357Z",
-   "id": "edc173f1a10b005b",
-   "title": "欧盟与欧洲企业加速自研前沿 AI 模型",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.329045Z",
-   "id": "214ffcfda209e77f",
-   "title": "特朗普称将允许先进芯片出口限制提案成为法律",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.337673Z",
-   "id": "aa39a1b09a4710d0",
-   "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.345936Z",
-   "id": "72368bed4d2c8594",
-   "title": "人工智能法草案提请全国人大常委会会议初次审议",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.346832Z",
-   "id": "b7ca58d4d1866a36",
-   "title": "现货白银日内下跌 1.00%，现报 42.13 美元/盎司",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.349366Z",
-   "id": "8c7ca92dc58a41e2",
-   "title": "The Kennedy Center Honors is now airing on CBS. Watch it, it’s really a great Show! President DONALD J. TRUMP",
-   "source": "TRUMP-TS",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.352682Z",
-   "id": "d4c18708ddfa7af4",
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.352696Z",
-   "id": "1fef972dd639bfdf",
-   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-   "source": "CNBC",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.354535Z",
-   "id": "640cf9f7f58d2e05",
-   "title": "数据：股票占美国 401(k) 退休金总资产比例升至 76%，创至少十年新高",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.356131Z",
-   "id": "846148dc7339d5dc",
-   "title": "美参议员桑德斯：Sam Altman 豪掷 140 万美元升级住宅应急设施，富豪为何为末日做准备",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.358033Z",
-   "id": "5faf77e266a44708",
-   "title": "HSBC cracks down on property loans in Hong Kong",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.361753Z",
-   "id": "d9f8bcbcf092c31a",
-   "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T05:01:29.378378Z",
-   "id": "f3e292b331474dbd",
-   "title": "Philippines’ Vista Land Extends Debt Maturity Amid Strains",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-28T05:01:29.384046Z",
    "id": "4a1d07a9e3748e21",
@@ -21145,6 +21420,274 @@
     "scoop"
    ],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:41.166727Z",
+   "id": "7f7f2c92c6e3aed4",
+   "title": "BYD-Land Rover Feud Heralds Fiercely Competitive 2027 For Europe Cars",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:41.168944Z",
+   "id": "61429c355d15217f",
+   "title": "Competition for weapons makes owning production life or death",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.214884Z",
+   "id": "cab9e27f3dce994b",
+   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
+   "source": "law360.com",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.477186Z",
+   "id": "c7c8cbcc9f6b210f",
+   "title": "Frank’s Kraut and SnowFloss Kraut Bring 120 Years of Family-Crafted Flavor to a New Year’s Tradition of Good Luck",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.516193Z",
+   "id": "582d80c7781c6e1f",
+   "title": "Helium Leak Standards From Any Manufacturer Are Recalibrated by Spectro Physics Inc.",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.535453Z",
+   "id": "3a1a6616eedd22ed",
+   "title": "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.553869Z",
+   "id": "7714ed35cb9253a2",
+   "title": "Homrest's U.S. Winter Sauna Promotion Is Underway, Featuring a Two-Person Indoor Model",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.558185Z",
+   "id": "6ba80121e09cdc7f",
+   "title": "New ezPaycheck 2027, the ultimate payroll solution for small businesses and accountants",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.562218Z",
+   "id": "6b1780ad382a8379",
+   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.763042Z",
+   "id": "dea7b1682060a945",
+   "title": "United Therapeutics Corporation to Present at the 45th Annual J.P. Morgan Healthcare Conference | UTHR Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.771079Z",
+   "id": "5524f61bf0a81b89",
+   "title": "VERAXA Biotech Completes Full Repayment of High Trail Senior Secured Note | VRXA Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.772680Z",
+   "id": "6c5127be75c457c2",
+   "title": "Psyence BioMed Signs Definitive Agreement Securing U.S. Ibogaine License, Supply and Distribution Rights | PBM Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.772719Z",
+   "id": "54863c723a731233",
+   "title": "Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release and Webcast | BKR Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.772738Z",
+   "id": "064fbe5696a44e50",
+   "title": "Climb Bio to Present at 45th Annual J.P. Morgan Healthcare Conference | CLYM Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.793116Z",
+   "id": "5c15dfb3dc678a4e",
+   "title": "RISE Dispensary Opens First Nassau County Location in Yulee, Bringing Green Thumb’s Retail Footprint to 30 Stores Across Florida | GTBIF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.795167Z",
+   "id": "e0b7ec457ae034fa",
+   "title": "MEGL Enters into Strategic Cooperation with Texas-Based MUSTARD SEED FOREST INC Targeting USD 100 Million Timber Trade | MEGL Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.802786Z",
+   "id": "d3ab8df7ff5b43ea",
+   "title": "AMC Theatres Celebrates a Record-Breaking Christmas, Setting All-Time Revenue Records for Christmas Eve, Christmas Day, and the Day After Christmas | AMC Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T12:02:42.908509Z",
+   "id": "50b1512ebf5a41c9",
+   "title": "University of Chicago Student Shares Educational and Career Updates After Receiving SBB Research Group Foundation STEM Scholarship",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-28T12:02:42.910073Z",
+   "id": "3a09bd9537f2ddb2",
+   "title": "RISE Dispensary Opens First Nassau County Location in Yulee, Bringing Green Thumb’s Retail Footprint to 30 Stores Across Florida",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CLBK",
+    "GTBIF"
+   ]
+  },
+  {
+   "utc": "2026-12-28T12:02:42.916579Z",
+   "id": "56713cd9bef03338",
+   "title": "DOJO Earns Multiple International Industry Awards, Led by PUREX 60K, BLAST10K FRESH and INSTA-JUICED™ Innovation",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "DSGN"
+   ]
+  },
+  {
+   "utc": "2026-12-28T12:02:42.929096Z",
+   "id": "2445157e00c2aeda",
+   "title": "The GEO Group Appoints David Meehan as President and Chief Operating Officer | GEO Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GEO"
+   ]
+  },
+  {
+   "utc": "2026-12-28T12:02:42.930493Z",
+   "id": "ccced0ae0a1fad87",
+   "title": "Ironwood Pharmaceuticals Appoints Ted Myles as Chief Operating Officer and Chief Financial Officer | IRWD Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "IRWD"
+   ]
+  },
+  {
+   "utc": "2026-12-28T12:02:42.931988Z",
+   "id": "fcab452d75b962c9",
+   "title": "Redwire Selected to Provide Onboard Computer for ESA’s First Commercial In-Orbit Servicing Mission | RDW Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ORBT",
+    "RDW"
+   ]
+  },
+  {
+   "utc": "2026-12-28T12:02:42.933451Z",
+   "id": "6dfa843ec810a264",
+   "title": "Aurora Mobile and Exabytes’ AI Competition Yields Practical Solutions for Southeast Asian Businesses | JG Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "JG"
+   ]
+  },
+  {
+   "utc": "2026-12-28T12:02:42.943636Z",
+   "id": "e23de44508335e02",
+   "title": "Google bloquea el uso de Gemini para romper cifrado de uso extendido",
+   "source": "es.jumpdaily.news",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
+   ]
   }
  ]
 }
