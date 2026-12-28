@@ -1252,6 +1252,7 @@ importance 不得超过 3。
   （约 100 亿美元以上）按 imp4-5 评估，不得以“报价未变/核心数字
   无变化”封顶（$MO 收购帝国品牌董事会转态 BBG imp5 被拦、
   13 小时后聚合站迟推教训）；无态度变化的例行跟进仍封顶 3。
+- 重大地缘政治事件首发 imp 至少 4（2026-12-28 用户批准）：一国对另一国发动军事打击/空袭/导弹袭击、宣战、重大制裁或封锁等由官方或权威媒体首发的重大地缘事件，importance 至少 4，不得以“无具体上市公司主体/影响难量化”封顶 3；tickers 填 SPY、QQQ（可再加直接受影响板块龙头，如油气 XOM、军工 LMT），不要把标题里的普通英文词当代码（2026-12-28 特朗普宣布打击古巴原帖被判 imp3 且代码误配 DTIL/PPLI/SO、两小时后 WSJ 油价总结与 Bloomberg 期货总结反而 imp4 推出教训）。后续市场反应总结/综述打包稿（油价上扬、期货下跌类）不是首发，importance 不得超过 3，event_type 填 commentary。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。
 
 判定示例（只学分界，不要套用内容）：
@@ -1595,11 +1596,19 @@ def gate(dec, item, pushed, judged=None):
             if (j.get("importance") or 9) <= 3 and not j.get("pushed") \
                     and item["tier"] is not None and importance >= 4:
                 continue
+            # 2026-12-28 用户批准：event_key 关键词段相同也算同事件，
+            # 不要求共同代码（古巴打击原帖代码误配、油价总结换 XOM 等
+            # 代码后首发校验失效教训）。关键词段取 event_key 第三段，
+            # 长度>=4 且非通用词才算，避免 macro 等泛词误配。
+            _kw = str(dec.get("event_key", "")).lower().split("|")[-1]
+            _jkw = str(j.get("event_key", "")).lower().split("|")[-1]
+            _generic = {"macro", "news", "update", "general", "market", "stock"}
+            kw_match = len(_kw) >= 4 and _kw not in _generic and _kw == _jkw
             shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
-            if not shared:
+            if not shared and not kw_match:
                 continue
             same_key = j.get("event_key") and j["event_key"] == str(dec.get("event_key", "")).lower()
-            same_event = same_key or (
+            same_event = same_key or kw_match or (
                 j.get("event_type") == dec.get("event_type")
                 and similarity(item["title"], j["title"]) >= 0.35)
             if same_event:
