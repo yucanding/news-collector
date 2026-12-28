@@ -1,16 +1,86 @@
 {
- "updated_utc": "2026-12-28T14:36:28.433268Z",
+ "updated_utc": "2026-12-28T14:42:46.273176Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1632,
+  "fetched": 986,
   "new": 13,
-  "candidates": 283,
-  "judged": 2,
+  "candidates": 288,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "45a92511ee8c06e1",
+   "title": "美股开盘三大股指集体低开，加密概念股走低，Critical Metals 高开 9.53%",
+   "summary": "深潮 TechFlow 消息，12 月 28 日，据 Bitget 数据，美股开盘三大股指集体低开：道琼斯工业指数低开 0.15%，标普 500 指数低开 0.32%，纳斯达克 100 指数低开 0.44%。 七巨头涨跌不一，其中苹果高开 0.38%，微软高开 0.27%，亚马逊低开 0.55%，谷歌低开 0.83%，特斯拉低开 0.84%，Meta 低开 1.22%，英伟达低开 1.44%。 加密概念股方面，Coinbase（COIN）低开 3.41%，Circle（CRCL）低开 2.96%，Strategy（MSTR）低开 2.97%。 板块方面，公用事业板块高开 0.84%，表现领先；科技板块低开 0.92%，表现最弱。个股方面，稀土股高开，Critical Metals（CRML）高开 9.53%，USA Rare Earth（USAR）高开 6.01%；Galaxy Digital（GLXY）低开 5.61%，IREN（IREN）低开 5.09%。整体看，三大股指集体低开，加密概念股走低，稀土股逆势高开。",
+   "link": "https://www.techflowpost.com/newsletter/151503/us-stocks-open-lower-crypto-stocks-20261228",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-28T14:36:57Z",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "COIN",
+    "CRML",
+    "GLXY",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "MSTR",
+    "NVDA",
+    "TSLA",
+    "USAR"
+   ],
+   "title_tickers": [
+    "CRML"
+   ],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0d7049e80dbe2c79",
+   "title": "LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit with SBS Law",
+   "summary": "LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit with SBS Law",
+   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427732/0/en/lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-with-sbs-law.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T14:36:00Z",
+   "tickers": [
+    "LULU"
+   ],
+   "title_tickers": [
+    "LULU"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "50c322df117711fe",
    "title": "High-Trend International Group Announces Ticker Symbol Change to \"HTI\"",
@@ -132,6 +202,26 @@
    "updated_article": false
   },
   {
+   "id": "4b0e4b0e0a13fdef",
+   "title": "坎托·菲茨杰拉德维持 NEBIUS ( NBIS .US)持有评级",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008400657?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T14:32:00Z",
+   "tickers": [
+    "NBIS"
+   ],
+   "title_tickers": [
+    "NBIS"
+   ],
+   "cats": [],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "711cff5cafd8d071",
    "title": "坎托·菲茨杰拉德下调 MARA Holdings( MARA .US)至持有评级",
    "summary": "",
@@ -210,6 +300,26 @@
    "title_tickers": [],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "66ee40488619762a",
+   "title": "美股开市：三大指数齐跌， 英伟达 跌超2%",
+   "summary": "",
+   "link": "https://news.futunn.com/flash/1008400519?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T14:30:00Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1812,6 +1922,26 @@
    "updated_article": false
   },
   {
+   "id": "fd5276ec2dddcbcf",
+   "title": "美股异动 | 芯片股盘前普跌 闪迪 ( SNDK .US)跌近5%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008400374?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T13:59:05Z",
+   "tickers": [
+    "SNDK"
+   ],
+   "title_tickers": [
+    "SNDK"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "afc54ff9643babe6",
    "title": "Algorhythm Signs Up to $3.1M At-the-Market Offering Deal",
    "summary": "",
@@ -2909,6 +3039,131 @@
    "updated_article": false
   },
   {
+   "id": "ccd4558426a6d32c",
+   "title": "Surgery Partners says UnitedHealth bid could lead to superior offer",
+   "summary": "# Surgery Partners says UnitedHealth bid could lead to superior offer Dec 28, 2026 | 8:31 AM Dec 28 (Reuters) – Surgery Partners said on Monday a special committee of its board had determined that an unsolicited takeover proposal ​from UnitedHealth Group was reasonably likely to ‌result in an offer superior to its existing deal with HealthSpan Partners. The surgical facility operator said the determination allows it to hold talks with UnitedHealth but ‌does ​not mean the proposal ⁠has been deemed superior ⁠or that it can terminate its existing agreement. • UnitedHealth’s proposal, received on December 22, offers $28 per share in cash, along with additional ​payments of up to $2 per share, bringing the maximum potential consideration to $30 per share • ⁠The proposal compares with ⁠HealthSpa",
+   "link": "https://whtc.com/2026/12/28/surgery-partners-says-unitedhealth-bid-could-lead-to-superior-offer",
+   "source": "whtc.com",
+   "tier": null,
+   "published_utc": "2026-12-28T13:31:37Z",
+   "tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "title_tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "405471dd50b0fd34",
+   "title": "Surgery Partners says UnitedHealth bid could lead to superior offer",
+   "summary": "# Surgery Partners says UnitedHealth bid could lead to superior offer Dec 28, 2026 | 7:31 AM Dec 28 (Reuters) – Surgery Partners said on Monday a special committee of its board had determined that an unsolicited takeover proposal ​from UnitedHealth Group was reasonably likely to ‌result in an offer superior to its existing deal with HealthSpan Partners. The surgical facility operator said the determination allows it to hold talks with UnitedHealth but ‌does ​not mean the proposal ⁠has been deemed superior ⁠or that it can terminate its existing agreement. • UnitedHealth’s proposal, received on December 22, offers $28 per share in cash, along with additional ​payments of up to $2 per share, bringing the maximum potential consideration to $30 per share • ⁠The proposal compares with ⁠HealthSpa",
+   "link": "https://wncy.com/2026/12/28/surgery-partners-says-unitedhealth-bid-could-lead-to-superior-offer",
+   "source": "wncy.com",
+   "tier": null,
+   "published_utc": "2026-12-28T13:31:37Z",
+   "tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "title_tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d964152dbad01444",
+   "title": "Surgery Partners says UnitedHealth bid could lead to superior offer",
+   "summary": "# Surgery Partners says UnitedHealth bid could lead to superior offer Dec 28 (Reuters) – Surgery Partners said on Monday a special committee of its board had determined that an unsolicited takeover proposal ​from UnitedHealth Group was reasonably likely to ‌result in an offer superior to its existing deal with HealthSpan Partners. The surgical facility operator said the determination allows it to hold talks with UnitedHealth but ‌does ​not mean the proposal ⁠has been deemed superior ⁠or that it can terminate its existing agreement. • UnitedHealth’s proposal, received on December 22, offers $28 per share in cash, along with additional ​payments of up to $2 per share, bringing the maximum potential consideration to $30 per share • ⁠The proposal compares with ⁠HealthSpan Partners’ $25-per-sha",
+   "link": "https://wtaq.com/2026/12/28/surgery-partners-says-unitedhealth-bid-could-lead-to-superior-offer",
+   "source": "wtaq.com",
+   "tier": null,
+   "published_utc": "2026-12-28T13:31:37Z",
+   "tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "title_tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cd194f69bc57f343",
+   "title": "Surgery Partners says UnitedHealth bid could lead to superior offer",
+   "summary": "# Surgery Partners says UnitedHealth bid could lead to superior offer Dec 28, 2026 | 7:31 AM Dec 28 (Reuters) – Surgery Partners said on Monday a special committee of its board had determined that an unsolicited takeover proposal ​from UnitedHealth Group was reasonably likely to ‌result in an offer superior to its existing deal with HealthSpan Partners. The surgical facility operator said the determination allows it to hold talks with UnitedHealth but ‌does ​not mean the proposal ⁠has been deemed superior ⁠or that it can terminate its existing agreement. • UnitedHealth’s proposal, received on December 22, offers $28 per share in cash, along with additional ​payments of up to $2 per share, bringing the maximum potential consideration to $30 per share • ⁠The proposal compares with ⁠HealthSpa",
+   "link": "https://kelofm.com/2026/12/28/surgery-partners-says-unitedhealth-bid-could-lead-to-superior-offer",
+   "source": "kelofm.com",
+   "tier": null,
+   "published_utc": "2026-12-28T13:31:37Z",
+   "tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "title_tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "61e389b6f5c934a4",
+   "title": "Surgery Partners says UnitedHealth bid could lead to superior offer",
+   "summary": "# Surgery Partners says UnitedHealth bid could lead to superior offer Dec 28 (Reuters) – Surgery Partners said on Monday a special committee of its board had determined that an unsolicited takeover proposal ​from UnitedHealth Group was reasonably likely to ‌result in an offer superior to its existing deal with HealthSpan Partners. The surgical facility operator said the determination allows it to hold talks with UnitedHealth but ‌does ​not mean the proposal ⁠has been deemed superior ⁠or that it can terminate its existing agreement. • UnitedHealth’s proposal, received on December 22, offers $28 per share in cash, along with additional ​payments of up to $2 per share, bringing the maximum potential consideration to $30 per share • ⁠The proposal compares with ⁠HealthSpan Partners’ $25-per-sha",
+   "link": "https://1049thewolf.com/2026/12/28/surgery-partners-says-unitedhealth-bid-could-lead-to-superior-offer",
+   "source": "1049thewolf.com",
+   "tier": null,
+   "published_utc": "2026-12-28T13:31:37Z",
+   "tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "title_tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "835c2f1ae315fa18",
    "title": "US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)",
    "summary": "",
@@ -3446,6 +3701,30 @@
    "updated_article": false
   },
   {
+   "id": "cc64a96468431e60",
+   "title": "CorMedix: HSR-Wartefrist für Erwerb von Heron-Vermögenswerten abgelaufen",
+   "summary": "# CorMedix: HSR-Wartefrist für Erwerb von Heron-Vermögenswerten abgelaufen CorMedix Inc. () gab am Montag bekannt, dass die Wartefrist gemäß dem Hart-Scott-Rodino Antitrust Improvements Act von 1976 (HSR Act) für die geplante Übernahme im Wesentlichen aller Vermögenswerte von abgelaufen ist. Die Aktie von CRMD, die derzeit bei rund $5,96 notiert und auf eine Marktkapitalisierung von etwa $474 Millionen kommt, hat seit Jahresbeginn rund 49 % verloren. Laut dem Fair-Value-Modell von [InvestingPro](https://de.investing.com/pro/CRMD) erscheint der Titel derzeit jedoch unterbewertet und zählt damit zu den [am stärksten unterbewerteten](https://de.investing.com/equities/most-undervalued) Aktien am Markt. Zudem weist das Unternehmen einen hervorragenden Gesamtwert („EXCELLENT“) für die finanziell",
+   "link": "https://de.investing.com/news/sec-filings/cormedix-hsrwartefrist-fur-erwerb-von-heronvermogenswerten-abgelaufen-93CH-3823477",
+   "source": "de.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-28T13:26:43Z",
+   "tickers": [
+    "CRMD",
+    "HRTX"
+   ],
+   "title_tickers": [
+    "CRMD",
+    "HRTX"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4ee1ae3a5d4f1be6",
    "title": "CorMedix meldt afloop HSR-wachtperiode voor Heron-overname",
    "summary": "# CorMedix meldt afloop HSR-wachtperiode voor Heron-overname CorMedix Inc. () heeft maandag bekendgemaakt dat de wachtperiode op grond van de Hart-Scott-Rodino Antitrust Improvements Act van 1976 (HSR Act) voor de geplande overname van vrijwel alle activa van is verstreken. Het aandeel CRMD noteert rond $ 5,96 met een marktkapitalisatie van ongeveer $ 474 mln. en is dit jaar tot nu toe met circa 49% gedaald. Toch lijkt het aandeel momenteel ondergewaardeerd volgens het reële waarde-model van [InvestingPro](https:/l.investing.com/pro/CRMD), waarmee het behoort tot de [meest ondergewaardeerde](https:/l.investing.com/equities/most-undervalued) aandelen op de markt. Het bedrijf heeft bovendien een UITSTEKENDE algehele financiële gezondheidsscore en een indrukwekkende brutowinstmarge van circa ",
@@ -3470,8 +3749,32 @@
    "updated_article": false
   },
   {
+   "id": "da70d18f13214a03",
+   "title": "CorMedix: wygaśnięcie okresu oczekiwania HSR na zakup aktywów Heron",
+   "summary": "# CorMedix: wygaśnięcie okresu oczekiwania HSR na zakup aktywów Heron CorMedix Inc. () poinformowała w poniedziałek, że upłynął okres oczekiwania wynikający z ustawy Hart-Scott-Rodino Antitrust Improvements Act z 1976 roku (ustawa HSR) w związku z planowanym przejęciem zasadniczo wszystkich aktywów Akcje CRMD, notowane w okolicach 5,96 $, przy kapitalizacji rynkowej wynoszącej około 474 mln $, straciły od początku roku około 49% — jednak zgodnie z modelem [InvestingPro](https://pl.investing.com/pro/CRMD) opartym na Wartości godziwej akcje wydają się obecnie niedowartościowane, co plasuje je wśród [najbardziej niedowartościowanych](https://pl.investing.com/equities/most-undervalued) spółek na rynku. Spółka posiada również DOSKONAŁY ogólny wynik kondycji finansowej i może pochwalić się impon",
+   "link": "https://pl.investing.com/news/sec-filings/cormedix-wygasniecie-okresu-oczekiwania-hsr-na-zakup-aktywow-heron-93CH-1697517",
+   "source": "pl.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-28T13:25:46Z",
+   "tickers": [
+    "CRMD",
+    "HRTX"
+   ],
+   "title_tickers": [
+    "CRMD",
+    "HRTX"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1e0357f07153c039",
-   "title": "“每个市场标签都有半衰期”：顶级策略师表示，随着英伟达、特斯拉、Alphabet和微软下滑，仅3只股票收涨，“七巨头”行情或已“走到尽头”",
+   "title": "“每个市场标签都有半衰期”：顶级策略师表示，随着 英伟达 、特斯拉、Alphabet和微软下滑，仅3只股票收涨，“七巨头”行情或已“走到尽头”",
    "summary": "",
    "link": "https://news.futunn.com/post/1008395828?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3612,6 +3915,30 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "26d56a98e863b03d",
+   "title": "Surgery Partners committee calls UnitedHealth's $28/share bid likely a superior proposal to HealthSpan's $25",
+   "summary": "# Surgery Partners committee calls UnitedHealth's $28/share bid likely a superior proposal to HealthSpan's $25 Surgery Partners, Inc. - UnitedHealth Group's unsolicited Dec 22, 2026 proposal: $28.00/share cash plus ticking fee up to $2.00/share ($0.20/month from March 1, 2027), max $30.00 per share. - Special Committee, advised by Centerview and Moelis, found the United Proposal reasonably likely to lead to a \"Superior Proposal\"; talks may proceed but the HealthSpan deal cannot yet be terminated. - HealthSpan Partners (Bon Secours Mercy Health affiliate) amended deal pays $25.00/share cash; stockholder vote still set for Jan 25, 2027, closing expected by end of January 2027. - Board reaffirmed its recommendation for the HealthSpan merger; that deal's 10% annual ticking fee would total $1.6",
+   "link": "https://secwatch.observer/filing/0001104659-26-140804",
+   "source": "secwatch.observer",
+   "tier": null,
+   "published_utc": "2026-12-28T13:15:02Z",
+   "tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "title_tickers": [
+    "SGRY",
+    "UNH"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -8837,6 +9164,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 高管点名怒斥“差评”，博主回应“属于健康营销”",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261228191920a44ee0e9&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:09:22Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "2e88ec625845dd49",
    "title": "Destination XL Faces Proposed $0.85-a-Share Tender Offer",
    "summary": "# Destination XL Faces Proposed $0.85-a-Share Tender Offer Rhea-AI ImpactNeutral SentimentNeutral **DESTINATION XL GROUP, INC.** (symbol: DXLG) is the issuer of record for a Form DFAN14A filing submitted to the SEC. FullBeauty Brands said on December 24, 2026, that participating senior lenders had committed **up to $20 million of lender capital** to purchase **up to 23.5 million DXL shares at $0.85 per share** through a proposed post-merger cash tender offer. The offer has not commenced; it would follow the merger only if the combined-company board approves it and no law, order or injunction prohibits it. FullBeauty says launch is expected within ten business days after closing. FullBeauty urges DXLG shareholders to vote FOR the merger-related share issuance at the reconvened special meeti",
@@ -10396,19 +10743,17 @@
   },
   {
    "id": "f15c26cc2b4335b5",
-   "title": "2027年展望｜华尔街四大行精选股出炉！ 博通 获一致力撑，Shopify亦获三家青睐",
+   "title": "2027年展望｜华尔街四大行精选股出炉！博通获一致力撑， Shop ify亦获三家青睐",
    "summary": "",
    "link": "https://q.futunn.com/feed/117863435796484?futusource=news_search_searchnews",
    "source": "futu",
    "tier": 3,
    "published_utc": "2026-12-28T10:21:45Z",
    "tickers": [
-    "AVGO",
-    "SHOP"
+    "AVGO"
    ],
    "title_tickers": [
-    "AVGO",
-    "SHOP"
+    "AVGO"
    ],
    "cats": [],
    "score": 1,
@@ -16133,403 +16478,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "6b54bbb5dab28793",
-   "title": "Intel Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - INTC",
-   "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Intel Corporation (\"Intel\" or \"the Company\") (NASDAQ: INTC) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by the...",
-   "link": "https://www.prnewswire.com/news-releases/intel-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--intc-302975118.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T07:13:00Z",
-   "tickers": [
-    "INTC",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3f00fe80db96d908",
-   "title": "Moderna, Merck Say mRNA Vaccine Cut Melanoma Recurrence or Death Risk 42% - Memesita",
-   "summary": "# Moderna, Merck Say mRNA Vaccine Cut Melanoma Recurrence or Death Risk 42% December 28, 2026 A Phase 3 trial found that Moderna and Merck’s personalized mRNA vaccine, intismeran autogene, combined with Keytruda, reduced the risk of melanoma recurrence or death by 42 percent. The companies are evaluating the vaccine in lung, bladder and kidney cancers. Moderna shares rose as much as 24 percent after encouraging preliminary Phase 2 bladder cancer data were released on Dec. 17, Axios reported. Moderna and Merck plan to seek regulatory approval for the melanoma vaccine in 2027, according to Axios citing the Financial Times. Moderna’s earlier Phase 2 melanoma trial of mRNA-4157 with Merck’s Keytruda won FDA breakthrough status in early 2023.",
-   "link": "https://memesita.com/moderna-merck-mrna-vaccine-cut-melanoma-recurrence-death-risk",
-   "source": "memesita.com",
-   "tier": null,
-   "published_utc": "2026-12-28T07:12:00Z",
-   "tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "title_tickers": [
-    "MRK",
-    "MRNA"
-   ],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c691ef22d2f22c99",
-   "title": "DALm.BA",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45WU55cy1oZDVjclo3V05oYlNWVzJ1ZG1USmVrYmRGZ0xIQ1ktVXZqcnJqVnIyNnFhUHJnTThxd1M4S043cVJfME1fdEJ5eEN0ZG5ZR0RNMi1VS3A5aG5wZnhwRXR4TEU5Qkt4M1hnc1k?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-28T07:11:53Z",
-   "tickers": [
-    "BA"
-   ],
-   "title_tickers": [
-    "BA"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "19805f0695b81bf7",
-   "title": "China's foreign ministry, on US export control legislation: This act will deal a blow to relations",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9908921/Chinas-foreign-ministry-on-US-export-control-legislation-This-act-will-deal-a-blow-to-relations.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-28T07:11:48Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3ccb604a0860766d",
-   "title": "China's foreign ministry, on US export control legislation: This act will deal a blow to relations",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9908921/Chinas-foreign-ministry-on-US-export-control-legislation-This-act-will-deal-a-blow-to-relations.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-28T07:11:48Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0d6b43c3098c9fe0",
-   "title": "NuScale Power Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - SMR",
-   "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against NuScale Power Corporation (\"NuScale\" or \"the Company\") (NYSE: SMR) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder...",
-   "link": "https://www.prnewswire.com/news-releases/nuscale-power-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--smr-302975117.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T07:10:00Z",
-   "tickers": [
-    "SMR"
-   ],
-   "title_tickers": [
-    "SMR"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b7d3f6637b579332",
-   "title": "Tenax Therapeutics, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - TENX",
-   "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Tenax Therapeutics, Inc. (\"Tenax\" or \"the Company\") (NASDAQ: TENX) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder...",
-   "link": "https://www.prnewswire.com/news-releases/tenax-therapeutics-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--tenx-302975093.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T07:10:00Z",
-   "tickers": [
-    "NDAQ",
-    "TENX"
-   ],
-   "title_tickers": [
-    "TENX"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "67831962811a456a",
-   "title": "TENX Investors Have Opportunity to Join Tenax Therapeutics, Inc. Fraud Investigation with SBS Law",
-   "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, announces that it is investigating claims on behalf of investors of Tenax Therapeutics, Inc. (\"Tenax\" or \"the Company\") (NASDAQ: TENX) for violations of the...",
-   "link": "https://www.prnewswire.com/news-releases/tenx-investors-have-opportunity-to-join-tenax-therapeutics-inc-fraud-investigation-with-sbs-law-302975090.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T07:09:00Z",
-   "tickers": [
-    "NDAQ",
-    "TENX"
-   ],
-   "title_tickers": [
-    "TENX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ca1efe4863657681",
-   "title": "TENX Investors Have Opportunity to Join Tenax Therapeutics, Inc. Fraud Investigation with SBS Law",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQVR4U291dXRpUXVzMkRtbjVRSmwyZUlqRFdFd2lRNnJhS3VtVWNFZHVLWC1Td1RNaHktdFNkTldhRVpLc2VtYkNMbmJZWEFHNnJnMFFVdjRPQUNCeGs3Z1dBX054dkVXQ2Q2Y29DUGJFMU0wLVphR2oyRHBMSDBVVGdpY0Etdy03RGVEUTN4bG5CaFIwU2pCTUtEUDMtUTc4VUlQeHRsR3poeTh1b0IwU012OTNJRW8yQktlQnpObGQ4elltU1NkZjRuREc3ekhmZDFCVEhuUHZ3N2twSndWampud2NLdw?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T07:09:00Z",
-   "tickers": [
-    "TENX"
-   ],
-   "title_tickers": [
-    "TENX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0049a6389872ee6f",
-   "title": "Trump: US military has launched a precision strike against Cuba",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9908924/Trump-US-military-has-launched-a-precision-strike-against-Cuba.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-28T07:08:07Z",
-   "tickers": [
-    "DTIL"
-   ],
-   "title_tickers": [
-    "DTIL"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1a39ed6c057bd696",
-   "title": "Trump: US military has launched a precision strike against Cuba",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9908924/Trump-US-military-has-launched-a-precision-strike-against-Cuba.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-28T07:08:07Z",
-   "tickers": [
-    "DTIL"
-   ],
-   "title_tickers": [
-    "DTIL"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ff41908e0bd82f3b",
-   "title": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is",
-   "summary": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapo",
-   "link": "https://www.trumpstruth.org/statuses/44108",
-   "source": "TRUMP-TS",
-   "tier": null,
-   "published_utc": "2026-12-28T07:08:03Z",
-   "tickers": [
-    "DTIL",
-    "PPLI",
-    "SO"
-   ],
-   "title_tickers": [
-    "DTIL",
-    "PPLI",
-    "SO"
-   ],
-   "cats": [
-    "macro_data"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "151feb98ebbc37ce",
-   "title": "O-I Glass, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - OI",
-   "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against O-I Glass, Inc. (\"O-I Glass\" or \"the Company\") (NYSE: OI) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by the U....",
-   "link": "https://www.prnewswire.com/news-releases/o-i-glass-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--oi-302975096.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T07:08:00Z",
-   "tickers": [
-    "OI"
-   ],
-   "title_tickers": [
-    "OI"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "45de2e4295af9054",
-   "title": "OI Investors Have Opportunity to Lead O-I Glass, Inc. Securities Fraud Lawsuit with SBS Law",
-   "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against O-I Glass, Inc. (\"O-I Glass\" or \"the Company\") (NYSE: OI) for violations of §§10(b) and 20(a) of the...",
-   "link": "https://www.prnewswire.com/news-releases/oi-investors-have-opportunity-to-lead-o-i-glass-inc-securities-fraud-lawsuit-with-sbs-law-302975089.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T07:08:00Z",
-   "tickers": [
-    "OI"
-   ],
-   "title_tickers": [
-    "OI"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-28T10:06:31.259312Z",
-   "id": "d431ca6935c8b0ca",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T10:06:31.269310Z",
-   "id": "ed08f0b12613b536",
-   "title": "Cuban envoy to Spain condemns US strike, says Cuba will defend itself",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T10:06:31.284125Z",
-   "id": "d2827b33cc94ca73",
-   "title": "ASRock Defines Tomorrow with Next-Generation Motherboards and Innovative PC Solutions at CES 2027",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T10:06:31.320647Z",
-   "id": "ca13d3fbe20319a1",
-   "title": "This Singular Composer Gets Her Flowers at the Vienna Philharmonic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T10:06:31.409940Z",
-   "id": "c56519cadcfa0695",
-   "title": "A Year with KuCoin: Celebrating a Year of Trading and Nine Years of Shared Growth",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CRCW"
-   ]
-  },
-  {
-   "utc": "2026-12-28T10:11:31.234538Z",
-   "id": "2e3262321c0939b3",
-   "title": "国产人形机器人产量创新高，机器人ETF易方达（159530）今日获9100万份净申购",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T10:11:31.235706Z",
-   "id": "454c23b8df46d280",
-   "title": "工信部部署锂电池产能调控，行业盈利改善预期升温，电池ETF易方达（159175）连续获资金增持",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T10:11:31.236727Z",
-   "id": "6c0eecbe2563822b",
-   "title": "“红利+”策略指数集体收红，红利ETF易方达（515180）连续8日获资金净流入",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T10:11:31.239966Z",
-   "id": "dc01b0fa2ee2d431",
-   "title": "中证A500指数窄幅震荡，A500ETF易方达（159361）连续4日获资金净流入",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-28T10:11:31.253774Z",
    "id": "5f7c466535a9feda",
@@ -24731,6 +24682,96 @@
     "LGHL",
     "NDAQ"
    ]
+  },
+  {
+   "utc": "2026-12-28T14:42:46.818121Z",
+   "id": "f7417f3cc6e70d56",
+   "title": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
+   "source": "SCMP",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:46.819352Z",
+   "id": "0848718bd8a461cf",
+   "title": "Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:46.820343Z",
+   "id": "ca4cc195268ca819",
+   "title": "Russia: US wants EU in Ukraine talks, stalling next round - IFX",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:46.821671Z",
+   "id": "b4ed4718eb8ebca3",
+   "title": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:46.823596Z",
+   "id": "d65f979e243ee126",
+   "title": "Russian Foreign Ministry: US strike on Cuba violated international law",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:46.962929Z",
+   "id": "2cd8f20868494a34",
+   "title": "Dollar Advances as US Strike on Cuba Triggers Haven Demand",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:47.299548Z",
+   "id": "c4c053c75f2770a3",
+   "title": "华亿金控(08123)拟折让约22.2%按“4供1”基准供股 净筹约1080万港元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:47.507519Z",
+   "id": "a37f0a27f9543f7e",
+   "title": "Surgery Partners' Special Committee of the Board of Directors Determines Unsolicited Proposal from UnitedHealth Group Reasonably Likely to Result in a “Superior Proposal”",
+   "source": "gurufocus.com",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T14:42:47.635481Z",
+   "id": "630f80e42106ef8f",
+   "title": "Trades That Defined 2026",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
