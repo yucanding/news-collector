@@ -1,16 +1,73 @@
 {
- "updated_utc": "2026-12-28T11:36:27.716576Z",
+ "updated_utc": "2026-12-28T11:42:38.778488Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1572,
-  "new": 3,
-  "candidates": 136,
-  "judged": 1,
+  "fetched": 954,
+  "new": 9,
+  "candidates": 133,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "bb61118180f2a5d6",
+   "title": "根据美国证券交易委员会（SEC）近期文件， 腾讯音乐 娱乐集团内部人士出售价值$1,048,459的股份",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008389418?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:37:33Z",
+   "tickers": [
+    "TME"
+   ],
+   "title_tickers": [
+    "TME"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "41c72931aaa8ca2e",
+   "title": "Micropos Medical: Positive clinical experiences with Raypilot highlighted in Italian media",
+   "summary": "GOTHENBURG, Sweden, Dec. 28, 2026 /PRNewswire/ -- Micropos Medical AB (publ) and its Raypilot® technology were featured in the Italian newspaper L'Eco di Bergamo on 27 December 2026. The article highlights encouraging initial clinical experiences at Papa Giovanni XXIII Hospital in...",
+   "link": "https://www.prnewswire.com/news-releases/micropos-medical-positive-clinical-experiences-with-raypilot-highlighted-in-italian-media-302975264.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-28T11:35:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "922a996c565d8a41",
    "title": "BIRK Shareholder Notification: Birkenstock Faces Securities Fraud Investigation After 23% Drop -- Investors Notified to Contact BFA Law",
@@ -88,6 +145,33 @@
    "updated_article": false
   },
   {
+   "id": "8ef7e22fc963b430",
+   "title": "FDA Decision Watch: All Eyes On Amgen, Cogent Heading Into 2027",
+   "summary": "Meanwhile, Praxis Precision Medicines (PRAX) received a Complete Response Letter (CRL) for its experimental epilepsy treatment Relutrigine ahead of its December 27 deadline.",
+   "link": "https://newsable.asianetnews.com/markets/fda-decision-watch-all-eyes-on-amgen-cogent-heading-into-2027-articleshow-equwg00",
+   "source": "newsable.asianetnews.com",
+   "tier": null,
+   "published_utc": "2026-12-28T11:30:07Z",
+   "tickers": [
+    "AMGN",
+    "COGT",
+    "DTIL",
+    "PRAX"
+   ],
+   "title_tickers": [
+    "AMGN",
+    "COGT"
+   ],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "d94bc3463b970df5",
    "title": "Affordable Vision Insurance (2027): Exploring VSP's Individual Vision Plans and Coverage Options by Expert Consumers",
    "summary": "NEW YORK, Dec. 28, 2026 /PRNewswire/ -- For adults aged 65 and older, managing routine vision care costs can become an important consideration, particularly after retirement or the loss of employer-sponsored benefits. While Original Medicare1 generally does not cover routine eye exams for...",
@@ -139,6 +223,31 @@
    "title_tickers": [],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b61af24e80f82a86",
+   "title": "FDA Decision Watch: All Eyes On Amgen, Cogent Heading Into 2027",
+   "summary": "# FDA Decision Watch: All Eyes On Amgen, Cogent Heading Into 2027 The final week of 2026 could bring key regulatory updates for Cogent Biosciences and Amgen, following earlier-than-expected FDA decisions on Praxis and Viatris.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-all-eyes-on-amgen-cogent-heading-into-2027/cNdMk9GRa9o",
+   "source": "stocktwits.com",
+   "tier": null,
+   "published_utc": "2026-12-28T11:21:14Z",
+   "tickers": [
+    "AMGN",
+    "COGT",
+    "VTRS"
+   ],
+   "title_tickers": [
+    "AMGN",
+    "COGT"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -202,6 +311,50 @@
     "financing"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cea36ad8744d03b4",
+   "title": "ผู้ถือหุ้น Graf Global อนุมัติขยายกําหนดเวลาการควบรวมธุรกิจ",
+   "summary": "# ผู้ถือหุ้น Graf Global อนุมัติขยายกําหนดเวลาการควบรวมธุรกิจ ผู้ถือหุ้นของ Graf Global Corp. (นิวยอร์ก:TONT) ลงมติเมื่อสัปดาห์ที่แล้วเพื่ออนุมัติการขยายกําหนดเวลาในการดําเนินการควบรวมธุรกิจครั้งแรกของบริษัทให้แล้วเสร็จ ตามแถลงการณ์ข่าวประชาสัมพันธ์ที่อ้างอิงจากเอกสารที่ยื่นต่อ SEC ล่าสุด ในการประชุมสามัญวิสามัญที่จัดขึ้นเมื่อวันที่ 24 ธ.ค. 2026 ผู้ถือหุ้นได้อนุมัติข้อเสนอในการแก้ไขหนังสือบริคณห์สนธิและข้อบังคับของบริษัทที่ปรับงบแล้ว โดยขยายกําหนดเวลาในการดําเนินการควบรวมธุรกิจจากวันที่ 27 ธ.ค. 2026 ออกไปเป็นวันที่ 27 มี.ค. 2027 ข้อเสนอการแก้ไขเพื่อขยายเวลาได้รับคะแนนเสียงเห็นชอบ 12,454,101 เสียง ไม่เห็นชอบ 151 เสียง และงดออกเสียง 110 เสียง นอกจากนี้ ข้อเสนอการเลื่อนการประชุมที่เกี่ยวข้องก็ได้รับการอนุมัติเช่นกัน ด้วยคะแนนเสียงเห็นชอบ 11,179,135 เสียง ไม่เห็นชอบ 1,274,195 เสียง และงดออกเสี",
+   "link": "https://th.investing.com/news/sec-filings/article-93CH-864703",
+   "source": "th.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:15:04Z",
+   "tickers": [
+    "TONT"
+   ],
+   "title_tickers": [
+    "TONT"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "37c27555581d3a26",
+   "title": "Акционеры Graf Global одобрили продление срока сделки",
+   "summary": "# Акционеры Graf Global одобрили продление срока сделки Акционеры Graf Global Corp. () на прошлой неделе проголосовали за продление срока завершения первоначального бизнес-объединения компании, говорится в пресс-релизе, основанном на недавнем документе, поданном в SEC. На внеочередном общем собрании, состоявшемся 24 декабря 2026 года, акционеры одобрили предложение о внесении изменений в исправленный и переработанный меморандум и устав компании, продлив срок завершения сделки по бизнес-объединению с 27 декабря 2026 года до 27 марта 2027 года. За предложение о продлении было подано 12 454 101 голос, против — 151 голос, воздержались — 110 акционеров. Также было одобрено связанное с этим предложение об отсрочке собрания: 11 179 135 голосов «за», 1 274 195 «против» и 1 212 воздержавшихся. В св",
+   "link": "https://ru.investing.com/news/sec-filings/article-93CH-3513723",
+   "source": "ru.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:14:45Z",
+   "tickers": [
+    "TONT"
+   ],
+   "title_tickers": [
+    "TONT"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -282,6 +435,26 @@
    ],
    "cats": [],
    "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 高管点名怒斥“差评”，博主回应“属于健康营销”",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261228191920a44ee0e9&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:09:22Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -485,6 +658,28 @@
    "title": "AI股2027年初或再经历一轮预期重置！丹·奈尔斯看好 苹果 胜过英伟达",
    "summary": "",
    "link": "https://news.futunn.com/post/1008387877?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T11:00:09Z",
+   "tickers": [
+    "AAPL",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "AAPL",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cd355966a8591234",
+   "title": "AI股2027年初或再经历一轮预期重置！丹·奈尔斯看好苹果胜过 英伟达",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008387820?futusource=news_search_searchnews&src=39",
    "source": "futu",
    "tier": 3,
    "published_utc": "2026-12-28T11:00:09Z",
@@ -759,6 +954,28 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d269967d5de444e9",
+   "title": "Weekly Recap: DARE FDA approves Phase 3 amendment and expects enrollment completion by 2026",
+   "summary": "# Weekly Recap: DARE FDA approves Phase 3 amendment and expects enrollment completion by 2026 Dare Bioscience, Inc. (NASDAQ:DARE) received FDA approval for a Phase 3 amendment removing the 250-participant, 13-cycle expectation while retaining 2,500 menstrual cycles of exposure. It expects to complete enrollment in its pivotal Ovaprene study by December 31, 2026, with topline results anticipated in summer 2027. **Previous Week Recap** - **FDA Approves Phase 3 Amendment**: FDA approved a Phase 3 amendment removing the 250-participant, 13-cycle expectation but retaining 2,500 menstrual cycles of exposure; it said 250 women may be needed for safety. - **Ovaprene Enrollment Expected By 2026**: Expects to complete enrollment in its pivotal Phase 3 Ovaprene study by December 31, 2026, with toplin",
+   "link": "https://tradingview.com/news/tradingview:b5fa9f45dfd41:0-weekly-recap-dare-fda-approves-phase-3-amendment-and-expects-enrollment-completion-by-2026",
+   "source": "tradingview.com",
+   "tier": null,
+   "published_utc": "2026-12-28T11:00:00Z",
+   "tickers": [
+    "DARE",
+    "NDAQ"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1108,6 +1325,29 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "346618bf7ef390cc",
+   "title": "台积电 被曝敲定2027年涨价方案：先进制程涨幅5%-10%，2纳米订单排到2028年，连续四年涨价预期升温",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008369375?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T10:45:00Z",
+   "tickers": [
+    "TSM"
+   ],
+   "title_tickers": [
+    "TSM"
+   ],
+   "cats": [
+    "supply",
+    "deal"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1610,19 +1850,17 @@
   },
   {
    "id": "f15c26cc2b4335b5",
-   "title": "2027年展望｜华尔街四大行精选股出炉！ 博通 获一致力撑，Shopify亦获三家青睐",
+   "title": "2027年展望｜华尔街四大行精选股出炉！博通获一致力撑， Shop ify亦获三家青睐",
    "summary": "",
    "link": "https://q.futunn.com/feed/117863435796484?futusource=news_search_searchnews",
    "source": "futu",
    "tier": 3,
    "published_utc": "2026-12-28T10:21:45Z",
    "tickers": [
-    "AVGO",
-    "SHOP"
+    "AVGO"
    ],
    "title_tickers": [
-    "AVGO",
-    "SHOP"
+    "AVGO"
    ],
    "cats": [],
    "score": 1,
@@ -10597,26 +10835,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车环球科技申请使用群组通知机制指示多个数据接收专利，实现向中央计算指示多个数据的接收",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612281234319511bf6c&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T04:25:55Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "916bf924ad844c82",
    "title": "破解常用加密成 AI 新禁區：繼 Anthropic、OpenAI 後，Google 也為 Gemini 設防 | TechOrange 科技報橘",
    "summary": "# 破解常用加密成 AI 新禁區：繼 Anthropic、OpenAI 後，Google 也為 Gemini 設防 - [ ![Picture of 張哲瑋](https://techorange.com/app/uploads/2026/10/avatar_user_870_1791794821-96x96.jpg) ](https://techorange.com/author/jacky/) - 2026-12-28 ![](https://techorange.com/app/uploads/2026/12/96a702b13e79ef7b.webp) Google DeepMind 在美國時間 12/27 宣布，將在《生成式 AI 禁止使用政策》中更清楚地禁止用其模型削弱常用加密技術，並已開始在最新的 Gemini 模型部署防護，避免 Gemini 被拿來破解這類技術。距離 Anthropic 在美國時間 12/8 更新使用政策僅 19 天，期間 OpenAI 的新版使用政策在美國時間 12/17 生效，三家前沿 AI 業者都已宣布類似限制。 美國時間 12/5，OpenAI 與 Anthropic 發表聯合聲明，說明兩家公司的研究人員在測試未發布的模型時，各自發現保護網際網路的部分加密技術存在弱點，已迅速通報美國政府。OpenAI 與 Anthropic 表示，這些發現不影響美國國家標準暨技術研究院（NIST）的後量子密碼標準，對公眾也不是立即的威脅，並正加強商用與內部模型的防護，防止模型協助開發針對常用加密技術的新攻擊。 OpenAI 與 Anthropic 預告的防護，之後陸續寫進使用政策。Anthropic 在美國時間 12/8 發布更新紀錄，宣布使用政策即日起禁止用 Claude 開發新的或改良的方法破解常用加密技術，或解開其安全性所依賴的數學問題；連原",
@@ -12449,81 +12667,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "c85e67a8e1bba797",
-   "title": "Three israeli attacks hit beirut's southern suburbs: two lebanese security sources",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9908661/Three-israeli-attacks-hit-beiruts-southern-suburbs-two-lebanese-security-sources.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-27T23:36:50Z",
-   "tickers": [
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8008d609cec089e7",
-   "title": "Three israeli attacks hit beirut's southern suburbs: two lebanese security sources",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9908661/Three-israeli-attacks-hit-beiruts-southern-suburbs-two-lebanese-security-sources.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-27T23:36:50Z",
-   "tickers": [
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-26T03:21:29.859286Z",
-   "id": "adff0fe153bf1d53",
-   "title": "Claude Opus 5.6 выходит в лидеры Artificial Analysis: максимум интеллекта при десятой доле затрат",
-   "source": "kripta.biz",
-   "reason": "below_min_score",
-   "score": -1,
-   "cats": [],
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "utc": "2026-12-26T03:31:24.885318Z",
-   "id": "7e2ba0599955d52f",
-   "title": "希拉里：“异类智能”可能支配人类，呼吁各阶段设置紧急关闭机制",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-26T03:31:24.890421Z",
-   "id": "a65bcbe2a51241ef",
-   "title": "新论文建模验证 AI 时代“睡大觉理论”：绑定型长周期任务宜先观望，数据与评测应立刻开工",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-26T03:31:25.944274Z",
    "id": "c1e9e58458e98140",
@@ -20778,6 +20924,36 @@
    "tickers": [
     "BIRK"
    ]
+  },
+  {
+   "utc": "2026-12-28T11:42:38.812878Z",
+   "id": "afa35a0cd50cdbea",
+   "title": "古巴宣布将予以军事回应",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T11:42:39.761748Z",
+   "id": "99f29179e35341fc",
+   "title": "南下资金净买入小米集团、中海油和腾讯",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T11:42:40.177498Z",
+   "id": "c3264c293b94ebda",
+   "title": "Momcozy Launches DeepClean D8 Bottle Washer in the UAE, Taking Feeding Hygiene Beyond the Bottle",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
