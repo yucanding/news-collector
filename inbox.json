@@ -1,16 +1,79 @@
 {
- "updated_utc": "2026-12-28T15:51:29.119974Z",
+ "updated_utc": "2026-12-28T16:01:29.355582Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-crypto-event": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1637,
-  "new": 7,
-  "candidates": 203,
-  "judged": 1,
+  "fetched": 1431,
+  "new": 11,
+  "candidates": 155,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "0400ead064b5dff6",
+   "title": "From family businesses to AI start-ups, Hong Kong’s women entrepreneurs forge new paths",
+   "summary": "[The content of this article has been produced by our advertising partner.] From fourth-generation family businesses to innovative start-ups, 24 women entrepreneurs were honoured at the sixth Golden Bauhinia Women Entrepreneur Awards, a celebration that looked as much to the future as the present, with a focus on passing on hard-won business knowledge to the next generation of women founders. Organised by the Golden Bauhinia Women Entrepreneur Association (GBWEA), the biennial ceremony at...",
+   "link": "https://www.scmp.com/presented/business/topics/golden-bauhinia-women-entrepreneurs/article/3377677/family-businesses-ai-start-ups-hong-kongs-women-entrepreneurs-forge-new-paths",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-28T16:00:06Z",
+   "tickers": [
+    "FIGP"
+   ],
+   "title_tickers": [
+    "FIGP"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "111e05524945a051",
+   "title": "Tigress Financial称，在定制AI芯片需求上升的背景下， 博通 的增长潜力具有“变革性”",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008405840?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T15:51:15Z",
+   "tickers": [
+    "AVGO"
+   ],
+   "title_tickers": [
+    "AVGO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "93ffbbcafc8e5860",
+   "title": "Parallel | Web Search and Research APIs for AI Agents",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZWV0oyQXFSdnJGQWNtWjZfOFh5akdYNUNsR3c0dkx5S0M5TlNBUzllU0c5bG5WMUtWcVdxUXQ0NTN1OHpia1UtbW5XTl9oUnF4UEdlSXVNMnctbERtejBDZmNVOFBOa1BhUi13ancwall4QW9XbDJtdWIxUWs2NmlQQmdNMldWLU13T25Ra1ZpRFVyS0l5bF8xbElScjJBdFoyY2ZaTWNhVTBNNUJEQjlaWQ?oc=5",
+   "source": "Parallel Web Systems",
+   "tier": null,
+   "published_utc": "2026-12-28T15:48:21Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "title_tickers": [
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "4981900c7ab27654",
    "title": "New Year, New Ears: Why Hearing Health Deserves a Resolution",
@@ -23,6 +86,28 @@
     "PPLI"
    ],
    "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6fd277b8167e8068",
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "summary": "# [Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic](https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html) Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. \"We have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography,\" Google DeepMind [said](https://deepmind.google/blog/dedicated-cryptanalysis-safe",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "thehackernews.com",
+   "tier": null,
+   "published_utc": "2026-12-28T15:47:00Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "ANT",
+    "GOOGL"
+   ],
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
@@ -70,6 +155,26 @@
    "updated_article": false
   },
   {
+   "id": "0d769ba9159c0faa",
+   "title": "10年前投资于 Arista Networks 的$1,000如今价值几何",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008405385?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T15:41:19Z",
+   "tickers": [
+    "ANET"
+   ],
+   "title_tickers": [
+    "ANET"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "95082436778a9196",
    "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
    "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
@@ -88,6 +193,28 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cf3115fc18d9af52",
+   "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmt5RFNMaGg1cndKVG15dGlzdkJwTG1Ydno3eUVjSUJad2tkR3FIb2VwX1ZFZjRST2hBZ1Bra3BXQV9sdmhhUTRlY1RfRkw0UEpDSzRmYWtzMG5RSjJoaVhYb0FKR2NTekxMbnpHa1FHUkowcVNCY3V1Q084cHF1Y0tpUHRGM09XcEhvR2cxVTRnNXhMdVpuOWdTMzhfdEk?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-28T15:40:34Z",
+   "tickers": [
+    "SCI"
+   ],
+   "title_tickers": [
+    "SCI"
+   ],
+   "cats": [
+    "incident"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -594,6 +721,28 @@
    "updated_article": false
   },
   {
+   "id": "cd8d2b90ab46d9ca",
+   "title": "Tras Anthropic y OpenAI, Google restringe las capacidades criptoanalíticas de su IA",
+   "summary": "# Tras Anthropic y OpenAI, Google restringe las capacidades criptoanalíticas de su IA 16:10 ▪ 5 min de lectura ▪ por [Informarse](https://www.cointribune.com/es/tag/informarse-es/) ▪ [Inteligencia artificial](https://www.cointribune.com/es/tag/inteligencia-artificial/) Resumir este artículo con: Después de OpenAI y Anthropic, Google impone a su vez restricciones a su inteligencia artificial en materia de criptanálisis. El 27 de diciembre, DeepMind anunció nuevas medidas para Gemini, mientras que los avances de la IA suscitan crecientes inquietudes sobre la seguridad de los sistemas de cifrado, especialmente los utilizados por Bitcoin. En su anuncio sobre Gemini, Google DeepMind establece una distinción entre dos prácticas en el centro del debate sobre [la seguridad de Bitcoin](https://www.",
+   "link": "https://cointribune.com/es/tras-anthropic-y-openai-google-restringe-las-capacidades-criptoanaliticas-de-su-ia",
+   "source": "cointribune.com",
+   "tier": null,
+   "published_utc": "2026-12-28T15:10:00Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5d7adc396620d558",
    "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
    "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
@@ -714,6 +863,26 @@
    "updated_article": false
   },
   {
+   "id": "d29c88040ae8286f",
+   "title": "Product and Service Breaking News and Press Releases",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TYXJGVEFJRWRMVDNiU3ZhcjdyWG5xamlsX0lrcEprYkVJS3BHVng1UlhSLTV4RXdjbVlnbjNZTUZFVXRIalFuc0FONHIyU241OG9ZcXBuTF9GdkZsaTFRVUpRRGJMQ2IzRWtZUVpCUElaa0U?oc=5",
+   "source": "Business Wire",
+   "tier": 0,
+   "published_utc": "2026-12-28T15:05:00Z",
+   "tickers": [
+    "SCI"
+   ],
+   "title_tickers": [
+    "SCI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "66671116b915e650",
    "title": "Anthropic 最新模型限制引发部分安全研究人员不满",
    "summary": "深潮 TechFlow 消息，12 月 28 日，据 The Information 报道，Anthropic 表示出于安全原因对其最新模型施加限制，这一决定引发了部分关注安全的研究人员不满。",
@@ -816,6 +985,26 @@
    "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmRsUndQU1hMTUpzSXpVcDlJbXBUT2VmSVdVTXZXcEpTTHBSRTlUcEV4V19jWUFlWkRySDd1T0EyZzd0ZjRIUHFsd0Fub0lsX25QNUl1VkRBSGpvQkJTUmc5Q2RkS2F1Mi1hcVRibWU4cGt4Y1MtYXEwMkFzMUw1MXI5YlpvOE9yaExGVGJMLWg5OUt4RW00T3ZOb0dHNmYwUFRVNi13WEY?oc=5",
+   "source": "The Information",
+   "tier": 1,
+   "published_utc": "2026-12-28T15:01:00Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7d043260667234a7",
+   "title": "Anthropic Alienates Safety Researchers with Latest Blocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT3ItNGtzNFdDTzNQaHA2aGFBRVNUNWNzdWozUUNaX3ZyZ0Zkel8yMEhCaUhVRHFiMEQzN2V3X09jdTk2VDdOTGpNa2RaMXdzQVdsTW9GMnVzaW9xcHU2a1U1U2EzWkhHN2FjVDNjMXVpbjdyMzNkZkp1bWY2NXR5bV9FcmQ1R3JXWFM2eDdPZHExVnpUUjVV?oc=5",
    "source": "The Information",
    "tier": 1,
    "published_utc": "2026-12-28T15:01:00Z",
@@ -1044,6 +1233,47 @@
    "title_tickers": [],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "416ecd6f642a3d51",
+   "title": "Après Anthropic et OpenAI, Google bride son IA face au chiffrement",
+   "summary": "# Après Anthropic et OpenAI, Google bride son IA face au chiffrement 16h00 ▪ 5 min de lecture ▪ par [S'informer](https://www.cointribune.com/tag/sinformer/) ▪ [Intelligence Artificielle](https://www.cointribune.com/tag/intelligence-artificielle/) Résumer cet article avec : Après OpenAI et Anthropic, Google impose à son tour des restrictions à son intelligence artificielle en matière de cryptanalyse. Le 27 décembre, DeepMind a annoncé de nouvelles mesures pour Gemini, alors que les progrès de l’IA suscitent des inquiétudes croissantes quant à la sécurité des systèmes de chiffrement, notamment ceux utilisés par Bitcoin. Dans son annonce sur Gemini, Google DeepMind établit une distinction entre deux pratiques au cœur du débat sur [la sécurité de Bitcoin](https://www.cointribune.com/lia-menace",
+   "link": "https://cointribune.com/apres-anthropic-et-openai-google-bride-son-ia-face-au-chiffrement",
+   "source": "cointribune.com",
+   "tier": null,
+   "published_utc": "2026-12-28T15:00:00Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4b4ba5b4495f7bfe",
+   "title": "The Top Gastrointestinal Cancer Stories of 2026",
+   "summary": "On July 22, 2026, the FDA accepted for review the new drug application (NDA) for daraxonrasib in patients with previously treated metastatic PDAC.1 The application was supported by the phase 3 RASolute 302 trial (NCT06625320), which was presented during the plenary session at the 2026 American Society of Clinical Oncology (ASCO) Annual Meeting and simultaneously published in the *New England Journal of Medicine*.2,3 On August 26, the FDA approved daraxonrasib for patients with metastatic PDAC who have received at least 1 prior systemic therapy or who are not candidates for multiagent systemic therapy.9 The approval came about 1 month after the NDA was accepted, and 6.5 months before the user fee deadline.",
+   "link": "https://cancernetwork.com/view/the-top-gastrointestinal-cancer-stories-of-2026",
+   "source": "cancernetwork.com",
+   "tier": null,
+   "published_utc": "2026-12-28T15:00:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1527,7 +1757,7 @@
   },
   {
    "id": "3adcb7c3c574d47a",
-   "title": "赛富时、 微软 和ServiceNow正押注AI智能体。哪只股票更具优势？",
+   "title": "赛富时 、微软和ServiceNow正押注AI智能体。哪只股票更具优势？",
    "summary": "",
    "link": "https://news.futunn.com/post/1008401445?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1856,26 +2086,6 @@
    ],
    "cats": [],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "【本田宣布终止与通用汽车所有合作项目】",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261228223224951291e2&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T14:31:01Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2672,6 +2882,26 @@
    "updated_article": false
   },
   {
+   "id": "f261d34c404628f3",
+   "title": "VAYHIT1: Ianalumab Misses Primary Endpoint in First-Line ITP - Hematology Advisor",
+   "summary": "# VAYHIT1: Ianalumab Misses Primary Endpoint in First-Line ITP ![](https://www.hematologyadvisor.com/wp-content/themes/hm-advisor-child/assets/svg/key-point_icon.svg) Ianalumab added to corticosteroids did not achieve statistical significance for stable response off treatment at 12 months in first-line primary immune thrombocytopenia. The phase 3 VAYHIT1 trial evaluating ianalumab added to corticosteroids as a first-line treatment for immune thrombocytopenia (ITP) did not meet its primary endpoint, according to Novartis. The primary endpoint was the rate of stable response off treatment at 12 months, defined by a platelet count of at least 50 x 109/L in at least 75% of the measurements between week 53, day 1 and week 65, day 1. Results showed a numerically higher stable response rate with ",
+   "link": "https://hematologyadvisor.com/news/vayhit1-ianalumab-misses-primary-endpoint-first-line-itp",
+   "source": "hematologyadvisor.com",
+   "tier": null,
+   "published_utc": "2026-12-28T14:10:00Z",
+   "tickers": [
+    "NVS"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b9794b436ed0f766",
    "title": "6 People Are Injured in Attack at Sikh Temple in California",
    "summary": "",
@@ -2854,26 +3084,6 @@
    "updated_article": false
   },
   {
-   "id": "d29c88040ae8286f",
-   "title": "Product and Service Breaking News and Press Releases",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TYXJGVEFJRWRMVDNiU3ZhcjdyWG5xamlsX0lrcEprYkVJS3BHVng1UlhSLTV4RXdjbVlnbjNZTUZFVXRIalFuc0FONHIyU241OG9ZcXBuTF9GdkZsaTFRVUpRRGJMQ2IzRWtZUVpCUElaa0U?oc=5",
-   "source": "Business Wire",
-   "tier": 0,
-   "published_utc": "2026-12-28T14:05:00Z",
-   "tickers": [
-    "SCI"
-   ],
-   "title_tickers": [
-    "SCI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "19cb7ba2397dbf88",
    "title": "US urges its citizens in Cuba to shelter in place, remain out of sight",
    "summary": "",
@@ -2951,6 +3161,26 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8a5e0150057c200c",
+   "title": "Form 8.3 - The Vanguard Group, Inc.: Prologis, Inc. – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeXMwT2JyRzNHVmVuQUhpdEltdlMzcjBfdnAxbWRYdkVQUWduVjBCSVlBLUs1RTYtQUthRWM3amstLURzcFRoX0ZZZHBBNTRuLUhJVEFJN3o4VzFzcVg0VVlnRTZaUVVIeU5naFdmXzZlc0pLYnhjbUxVSUUyWWdUSndNQWZ2YlBCQjVEVWJfZ3hsNkFPVmlwLUVIZTJobklkdUduSWFWOGlMMnM?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-28T14:02:00Z",
+   "tickers": [
+    "PLD"
+   ],
+   "title_tickers": [
+    "PLD"
+   ],
+   "cats": [],
+   "score": 3,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -7955,26 +8185,6 @@
    "updated_article": false
   },
   {
-   "id": "93ffbbcafc8e5860",
-   "title": "Parallel | Web Search and Research APIs for AI Agents",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZWV0oyQXFSdnJGQWNtWjZfOFh5akdYNUNsR3c0dkx5S0M5TlNBUzllU0c5bG5WMUtWcVdxUXQ0NTN1OHpia1UtbW5XTl9oUnF4UEdlSXVNMnctbERtejBDZmNVOFBOa1BhUi13ancwall4QW9XbDJtdWIxUWs2NmlQQmdNMldWLU13T25Ra1ZpRFVyS0l5bF8xbElScjJBdFoyY2ZaTWNhVTBNNUJEQjlaWQ?oc=5",
-   "source": "Parallel Web Systems",
-   "tier": null,
-   "published_utc": "2026-12-28T12:44:11Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "bb32e5bf0e1915f4",
    "title": "Apollo backs Kaefer as founding family regains majority of €2B services firm",
    "summary": "# Apollo backs Kaefer as founding family regains majority of €2B services firm ![](https://sg-imgs.dealroom.co/17dc87662b2dfc7e444b1fc1ba192fbc.jpeg?auto=compress&cs=origin) **What's the deal?** Altor Fund V and SMS group have agreed to sell their jointly held 50% stake in Kaefer, the Bremen-based industrial services provider, to the company's shareholder family and funds managed by [Apollo](https://dealroom.co/investors/apollo-global-management/). Once completed, the Koch family regains majority control while Apollo Funds takes a minority interest as strategic partner. Financial terms were not disclosed. **What's the context?** The deal unwinds a 2021 arrangement in which Altor and SMS jointly acquired 50% of Kaefer. Altor describes the transaction as its largest in Germany. **Why now?** ",
@@ -12431,6 +12641,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "亚马逊 下架了上千个AI玩具，华强北还在卖",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026122820224895126940&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T10:30:00Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4f3c54abd7ed03af",
    "title": "MetaOptics Partners with The University of Texas at Austin to Advance Glass-Based Metalenses for Co-Packaged Optics | MOTLY Stock News",
    "summary": "",
@@ -12657,17 +12887,19 @@
   },
   {
    "id": "f15c26cc2b4335b5",
-   "title": "2027年展望｜华尔街四大行精选股出炉！博通获一致力撑， Shop ify亦获三家青睐",
+   "title": "2027年展望｜华尔街四大行精选股出炉！ 博通 获一致力撑，Shopify亦获三家青睐",
    "summary": "",
    "link": "https://q.futunn.com/feed/117863435796484?futusource=news_search_searchnews",
    "source": "futu",
    "tier": 3,
    "published_utc": "2026-12-28T10:21:45Z",
    "tickers": [
-    "AVGO"
+    "AVGO",
+    "SHOP"
    ],
    "title_tickers": [
-    "AVGO"
+    "AVGO",
+    "SHOP"
    ],
    "cats": [],
    "score": 1,
@@ -16271,549 +16503,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "6d47478b88c2bf7f",
-   "title": "英伟达 （ NVDA ）技术分析丨2026年12月28日",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008368765?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T08:18:20Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7c7ddc6b71c55a3f",
-   "title": "美光科技（ MU ）技术分析丨2026年12月28日",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008368819?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T08:17:57Z",
-   "tickers": [
-    "MU"
-   ],
-   "title_tickers": [
-    "MU"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d155af3e5005191a",
-   "title": "台积电 （ TSM ）技术分析丨2026年12月28日",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008369044?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T08:16:03Z",
-   "tickers": [
-    "TSM"
-   ],
-   "title_tickers": [
-    "TSM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "dd4b05e0ea4644a5",
-   "title": "闪迪 （ SNDK ）技术分析丨2026年12月28日",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008369133?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T08:15:46Z",
-   "tickers": [
-    "SNDK"
-   ],
-   "title_tickers": [
-    "SNDK"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "98c35aac0a8e8fe7",
-   "title": "特斯拉 （ TSLA ）技术分析丨2026年12月28日",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008369184?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T08:15:28Z",
-   "tickers": [
-    "TSLA"
-   ],
-   "title_tickers": [
-    "TSLA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "cade1d03fa3ce559",
-   "title": "博通 （ AVGO ）技术分析丨2026年12月28日",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008369221?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T08:15:04Z",
-   "tickers": [
-    "AVGO"
-   ],
-   "title_tickers": [
-    "AVGO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2d8cde70351d1faa",
-   "title": "Google joins AI firms in restricting cryptanalysis research",
-   "summary": "# Google joins AI firms in restricting cryptanalysis research As artificial intelligence (AI) becomes more adept at mathematical reasoning, concerns are growing about the security of existing internet encryption systems. Google has joined Anthropic and OpenAI in restricting the use of AI for cryptanalysis research. Efforts to adopt post-quantum cryptography (PQC) to replace existing encryption systems are also accelerating. Google DeepMind said on the 27th, local time, that it had begun applying safeguards to its latest AI models, Gemini Carbon and Gemini Neon, to restrict cryptanalysis research. The measures are intended to prevent AI from being used to develop new mathematical solutions that could defeat or weaken widely used encryption systems. In a joint statement on the 5th, Anthropic",
-   "link": "https://biz.chosun.com/en/en-it/2026/12/28/Q3VJX5MYZBBCPE7J5JKWHJEHAA",
-   "source": "biz.chosun.com",
-   "tier": null,
-   "published_utc": "2026-12-28T08:13:30Z",
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "JYNT",
-    "QMCO",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "GOOGL",
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d94217471a0d7242",
-   "title": "Multiple people injured in traffic accident in Hangzhou, China, police say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNelUzUmlzbWFMWkY1eF91R1R5TlVFQXlQOFFyM3JpdlhnMjhUM1A3N3BzZU9zM2F4ZEl0SnlaaGdMQ2ZqUDZqVjg0VkdqMUNmOWVxWEI2aVJpc3FTeUt3X19paWZEOHVNNG1rM25rMngtVHdUZGJMalJlWnFCT05PN2NoLW1hZUhOYWN3REhMNjJ6VFpaYzBYbzF5OTdxWHFlc0NlcXpRRmxIV2c0?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-28T08:11:48Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [
-    "PPLI"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4b148482556f549c",
-   "title": "出口管制法案压制芯片股，瑞银称影响有限，WTS看好 英伟达 ( NVDA .US)等迎来估值重估",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008371852?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T08:10:22Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "48995a36111bf145",
-   "title": "LS 5X Long Nasdaq 100 ETP (QQQ5.DE) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzSl9lc3l3aGdFbFg1dmN1cHdFbnVkWnVHeXA4UlI2NVZ2WHBZUHNseTdfclNmNi1tUjRFcW9OZGdMdndaRnpFNVQxN1Rqby1OQ0k1emJEcE5Ldw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-28T08:09:03Z",
-   "tickers": [
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "NDAQ"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fe437b2b46817afb",
-   "title": "INTC Investors Have Opportunity to Lead Intel Corporation Securities Fraud Lawsuit with SBS Law",
-   "summary": "LOS ANGELES, Dec. 28, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Intel Corporation (\"Intel\" or \"the Company\") (NASDAQ: INTC) for violations of §§10(b) and 20(a) of the...",
-   "link": "https://www.prnewswire.com/news-releases/intc-investors-have-opportunity-to-lead-intel-corporation-securities-fraud-lawsuit-with-sbs-law-302975122.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T08:07:00Z",
-   "tickers": [
-    "INTC",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-28T12:06:27.149939Z",
-   "id": "846148dc7339d5dc",
-   "title": "美参议员桑德斯：Sam Altman 豪掷 140 万美元升级住宅应急设施，富豪为何为末日做准备",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.152326Z",
-   "id": "5faf77e266a44708",
-   "title": "HSBC cracks down on property loans in Hong Kong",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.156182Z",
-   "id": "d9f8bcbcf092c31a",
-   "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.172372Z",
-   "id": "f3e292b331474dbd",
-   "title": "Philippines’ Vista Land Extends Debt Maturity Amid Strains",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.633810Z",
-   "id": "3f0146d218231345",
-   "title": "Employee Tuition Benefits for Online Degrees Are Offered Through National University",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.633825Z",
-   "id": "fa0d2085e5e6a80b",
-   "title": "Climb Bio to Present at 45th Annual J.P. Morgan Healthcare Conference",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.633857Z",
-   "id": "81397fa1a0e51991",
-   "title": "Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release and Webcast",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.633890Z",
-   "id": "033ae18552a9b651",
-   "title": "INVESTOR DEADLINE: RGRD Law Announces that ServiceNow, Inc. (NOW) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit - February 11, 2027 Deadline",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.949018Z",
-   "id": "dc4eadae58b35d53",
-   "title": "OceanBase and Noematrix Partner to Build Multimodal Data Foundation for Embodied Intelligence",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:27.967859Z",
-   "id": "0ea5aa690d7e627e",
-   "title": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.079973Z",
-   "id": "927182872790439c",
-   "title": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.083947Z",
-   "id": "c70bd35442ec4d3a",
-   "title": "Lufthansa cabin crew reject proposed labour deal, union says",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.098124Z",
-   "id": "c608867929990f5e",
-   "title": "AMC Theatres Celebrates a Record-Breaking Christmas, Setting All-Time Revenue Records for Christmas Eve, Christmas Day, and the Day After Christmas – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.101057Z",
-   "id": "b80e8f5a360f24e4",
-   "title": "United Therapeutics Corporation to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-   "source": "Financial Times",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.115375Z",
-   "id": "5bf38fae608ffa2a",
-   "title": "Genesco Inc. to Present at 2027 ICR Conference on January 11, 2027 – Company Announcement",
-   "source": "Financial Times",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.119224Z",
-   "id": "d474aaaec5dff485",
-   "title": "What the UK’s gin distillers can learn from Scotch",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.127310Z",
-   "id": "2d9c61714857ae77",
-   "title": "Opinion",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.138928Z",
-   "id": "8e86bd6519889f9e",
-   "title": "Cuba Strikes",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:06:28.249282Z",
-   "id": "89ecd254e14c0ff6",
-   "title": "Google Will Not Let Gemini Help Break Encryption, and Anthropic Drew the Same Line First - Tech Featured",
-   "source": "techfeatured.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "RSSS"
-   ]
-  },
-  {
-   "utc": "2026-12-28T12:11:30.491160Z",
-   "id": "48b260447e95ef98",
-   "title": "Japan education minister Seki submits resignation to PM Takaichi",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:30.494026Z",
-   "id": "714425946e555f16",
-   "title": "China PBOC to set yuan midpoint at 6.6841 per dollar: estimate",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:30.502684Z",
-   "id": "3d08e54c0ef95bd5",
-   "title": "南向资金追踪｜净卖出超4亿港元 抛售智谱及阿里回流小米集团",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:31.052383Z",
-   "id": "d2a7775b4eb7d123",
-   "title": "RSSS Shareholder Alert: Ademi LLP Continues Investigation of Whether Buyout Fairly Values Research Solutions, Inc.",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:31.433087Z",
-   "id": "a0a384bc4d79ad0e",
-   "title": "NeoGenomics to Participate in the 45th Annual J.P. Morgan Healthcare Conference | NEO Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:31.626598Z",
-   "id": "63e945381cf87aef",
-   "title": "Psyence BioMed Signs Definitive Agreement Securing U.S. Ibogaine License, Supply and Distribution Rights",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:31.855229Z",
-   "id": "a7c982786d5495ec",
-   "title": "NeoGenomics to Participate in the 45th Annual J.P. Morgan Healthcare Conference – Company Announcement",
-   "source": "Financial Times",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:31.923503Z",
-   "id": "be52621212336c15",
-   "title": "North America Home Finance Announces Appointment of Director",
-   "source": "TMX Newsfile",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:11:32.030589Z",
-   "id": "8ec35cfd6e8429eb",
-   "title": "Attention Long-Term Shareholders of Coastal Financial Corporation (NASDAQ: CCB); Erasca, Inc. (NASDAQ: ERAS); Millrose Properties, Inc. (NYSE: MRP); and Unicycive Therapeutics, Inc. (NASDAQ: UNCY): Gr",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CCB",
-    "ERAS",
-    "MRP",
-    "NDAQ",
-    "UNCY"
-   ]
-  },
-  {
-   "utc": "2026-12-28T12:21:38.179110Z",
-   "id": "6d96937b1d2c5dbd",
-   "title": "Dollar Strengthens After U.S. Announces Attack on Cuba",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T12:21:38.232523Z",
-   "id": "46c1457be7a19ca9",
-   "title": "Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecuador",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-28T12:21:39.601148Z",
    "id": "4212960d617adf17",
@@ -24782,6 +24474,319 @@
    "tickers": [
     "SGRY",
     "UNH"
+   ]
+  },
+  {
+   "utc": "2026-12-28T16:01:29.535713Z",
+   "id": "aad51d51c977056c",
+   "title": "Gold, Silver Prices Fall in Post-Holiday Trading",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:29.857687Z",
+   "id": "7a8a5a7c3455cdb8",
+   "title": "Oil Rises After U.S. Strike on Cuba",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:29.874490Z",
+   "id": "b366eb606ca463de",
+   "title": "US Strikes Cuba: Live Updates as Trump Threatens More Attacks",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:30.892032Z",
+   "id": "39fd4ca6f4f05f65",
+   "title": "开发者称 Claude Desktop 设备检测模块可查询系统信息",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:30.933747Z",
+   "id": "a9870c6b1b46d3be",
+   "title": "资金动向 | 北水扫货小米、中海油，连续三日抛售阿里",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:31.341281Z",
+   "id": "b056b2281d5bcd97",
+   "title": "Trump Calls Cuba Strike A Success, Warns Against Retaliation",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:31.608930Z",
+   "id": "fd7f3b6ebb7c2d94",
+   "title": "Run Finance launches the first dedicated finance operations platform for e-commerce and retail brands, without replacing their existing ERP",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:31.608964Z",
+   "id": "c2a1e326f823dae4",
+   "title": "ABR DEADLINE: Levi & Korsinsky Reminds Arbor Realty Trust, Inc. Investors of Upcoming Securities Class Action Deadline",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:31.608988Z",
+   "id": "bc21f72c27016a82",
+   "title": "Levi & Korsinsky Reminds Shareholders of a Lead Plaintiff Deadline of January 12, 2027 in Intel Corporation Lawsuit - INTC",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:31.609007Z",
+   "id": "9910bf1ee504dcae",
+   "title": "CVRX Shareholder Alert: CVRx, Inc. Securities Class Action Lawsuit - Investors Should Contact Levi & Korsinsky",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:31.609054Z",
+   "id": "a11f24f34a1ce798",
+   "title": "ServiceNow, Inc. (NOW) Investors: February 11, 2027, Deadline in Securities Fraud Class Action Lawsuit - Kessler Topaz Meltzer & Check, LLP",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:31.609070Z",
+   "id": "4e1483d2c060e037",
+   "title": "LEN Shareholder Alert: Lennar Corporation Securities Class Action Lawsuit - Investors With Losses May Contact Levi & Korsinsky",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.811981Z",
+   "id": "5524f61bf0a81b89",
+   "title": "VERAXA Biotech Completes Full Repayment of High Trail Senior Secured Note | VRXA Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.814371Z",
+   "id": "6c5127be75c457c2",
+   "title": "Psyence BioMed Signs Definitive Agreement Securing U.S. Ibogaine License, Supply and Distribution Rights | PBM Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.814429Z",
+   "id": "54863c723a731233",
+   "title": "Baker Hughes Announces Dates for Fourth-quarter and Full-year 2026 Earnings Release and Webcast | BKR Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.814456Z",
+   "id": "064fbe5696a44e50",
+   "title": "Climb Bio to Present at 45th Annual J.P. Morgan Healthcare Conference | CLYM Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.883898Z",
+   "id": "556ffffaffd46f07",
+   "title": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.908800Z",
+   "id": "725a98ab772c645c",
+   "title": "Health Industry Breaking News and Press Releases",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.967666Z",
+   "id": "5898424b85713bc9",
+   "title": "Vanguard Core-Plus Bond Index ETF (BNDP.O) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.968567Z",
+   "id": "b09c75874a02d470",
+   "title": "ANUY.M3",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.969296Z",
+   "id": "3afd06419b1063b5",
+   "title": "TSN.DG",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.984144Z",
+   "id": "2d653572c1980b09",
+   "title": "Trump administration raises bar to make companies liable on contract worker pay",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:32.985134Z",
+   "id": "860e33670aa78c5c",
+   "title": "SOTHF.PQ - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:33.051870Z",
+   "id": "8162da99ea4727bf",
+   "title": "Artificial Intelligence - Page 9",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:33.061118Z",
+   "id": "81606cd1db1136b7",
+   "title": "NVDA EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds NVIDIA (NVDA) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
+   "source": "TMX Newsfile",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-28T16:01:33.145128Z",
+   "id": "dff5e38c9de90ae6",
+   "title": "PTLO Investors Have Opportunity to Lead Portillo's Inc. Securities Fraud Lawsuit with SBS Law",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "PTLO"
+   ]
+  },
+  {
+   "utc": "2026-12-28T16:01:33.226663Z",
+   "id": "416ecd6f642a3d51",
+   "title": "Après Anthropic et OpenAI, Google bride son IA face au chiffrement",
+   "source": "cointribune.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-28T16:01:33.242035Z",
+   "id": "cd8d2b90ab46d9ca",
+   "title": "Tras Anthropic y OpenAI, Google restringe las capacidades criptoanalíticas de su IA",
+   "source": "cointribune.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-28T16:01:33.248821Z",
+   "id": "6fd277b8167e8068",
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "source": "thehackernews.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-28T16:01:33.252917Z",
+   "id": "0400ead064b5dff6",
+   "title": "From family businesses to AI start-ups, Hong Kong’s women entrepreneurs forge new paths",
+   "source": "SCMP",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "FIGP"
    ]
   }
  ]
