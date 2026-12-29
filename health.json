@@ -119,8 +119,8 @@
   "error": null
  },
  "gn-ft": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "wsj-business": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-28T23:41:24.216078Z",
-  "candidates": 72,
-  "judged": 0,
+  "last_judged_utc": "2026-12-29T00:01:30.405781Z",
+  "candidates": 75,
+  "judged": 2,
   "stall_alert": false
  },
  "gn-newsfile": {
