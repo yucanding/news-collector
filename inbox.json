@@ -1,16 +1,78 @@
 {
- "updated_utc": "2026-12-29T00:41:36.178622Z",
+ "updated_utc": "2026-12-29T00:51:28.740970Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1575,
-  "new": 4,
+  "fetched": 1539,
+  "new": 28,
   "candidates": 70,
   "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "be4787f4470ff10c",
+   "title": "Claude 桌面版被指采集用户设备及网络信息，Anthropic 员工称已停止测试",
+   "summary": "深潮 TechFlow 消息，12 月 29 日，Anthropic 被指在 Claude 桌面版中内置了一个名为 Umber Finch 的设备检查模块，引发隐私争议。关注 AI 和科技的博主「野生变量」于 12 月 27 日在 X 上发帖，援引开源 Claude 插件项目 LiteLoaderCC 的公开资料称，在 Windows 版的一次离线测试中，该模块执行了 153 次系统查询，生成了包含 136 个字段的报告。 该帖列出的采集和检查项目包括设备唯一标识符、CPU、显卡和内存等硬件信息、本机 IP 地址、代理设置，以及 Claude 是否以管理员权限运行等。帖子还列出了 5 秒内的键盘和鼠标操作次数。LiteLoaderCC 在 GitHub 上说明，这项计数只统计 Claude 主窗口内的操作次数，不读取输入的文字或鼠标指针坐标。此外，该帖提到 Claude Code 命令行版另有一套数据采集逻辑，涉及 Git 改动文件等信息。 LiteLoaderCC 开发者 WJZ_P 此前在 Linux Do 论坛公开了完整分析。据其 GitHub 上的说明，136 个字段并不代表每位用户实际发送的数据量；在 12 月 25 日的一次实际抓包中，Anthropic 服务器指定了 26 项检查。该开发者称，这项设备检查由服务器远程控制，其在所检查的版本中没有找到供个人用户单独关闭该检查的开关。 Anthropic Claude Code 团队的 Addy Osmani 于 12 月 28 日在上述 X 帖子下回复称，这是针对部分 Claude 桌面版账户进行的测试，目的是识别批量注册账户和转售 Claude 使用权限等违反公司政策的行为。他表示，该测试没有读取用户的聊天内容，公司已经关闭测试；如果未来决定将其纳入防滥用措施，会分享更多运作细节。LiteLoaderCC 开发",
+   "link": "https://www.techflowpost.com/newsletter/151533/claude-desktop-umber-finch-device-check",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-29T00:49:31Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8ac985b8aec59380",
+   "title": "AI Financial Regains Compliance with Nasdaq Minimum Bid Price Requirement | AIFC Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/AIFC/ai-financial-regains-compliance-with-nasdaq-minimum-bid-price-1p3byafgkay2.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-29T00:45:00Z",
+   "tickers": [
+    "AIFC",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "AIFC",
+    "NDAQ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5d7adc396620d558",
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-29T00:43:42Z",
+   "tickers": [
+    "AAL"
+   ],
+   "title_tickers": [
+    "AAL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "9d3fec9343ace0f4",
    "title": "SEC 为废除美股订单保护规则辩护，Citadel Securities 已请求法院叫停",
@@ -382,6 +444,26 @@
    "updated_article": false
   },
   {
+   "id": "0b317895f97c005b",
+   "title": "American Airlines suspends flights to Cuba through January 1 amid US military strikes",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909807/American-Airlines-suspends-flights-to-Cuba-through-January-1-amid-US-military-strikes.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T23:52:48Z",
+   "tickers": [
+    "AAL"
+   ],
+   "title_tickers": [
+    "AAL"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "cbf511da1024b504",
    "title": "美法官下令关闭马斯克和 特斯拉 证券欺诈案和解基金，已赔偿投资者4153万美元",
    "summary": "",
@@ -544,6 +626,24 @@
    "title": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T23:32:31Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8b07b473ab0a8e89",
+   "title": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T23:32:31Z",
@@ -1200,26 +1300,6 @@
    ],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 全新ES6谍照曝光：2027年上半年发布交付，造型看齐ES8",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261229072953a6a4f3ca&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T22:58:00Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2336,6 +2416,26 @@
    "title": "Nvidia CEO Huang gifts 933,000 shares on Dec 22 to his and his wife's foundation. $NVDA",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909726/Nvidia-CEO-Huang-gifts-933000-shares-on-Dec-22-to-his-and-his-wifes-foundation-NVDA.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T21:48:25Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "de06ad7df98fa319",
+   "title": "Nvidia CEO Huang gifts 933,000 shares on Dec 22 to his and his wife's foundation. $NVDA",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909726/Nvidia-CEO-Huang-gifts-933000-shares-on-Dec-22-to-his-and-his-wifes-foundation-NVDA.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T21:48:25Z",
@@ -3989,6 +4089,26 @@
    "title": "Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap",
    "summary": "Escalating geopolitical tensions unsettled markets, with a US airstrike on Cuba and rising trade friction between the world’s two largest economies pushing stocks, emerging-market assets and cryptocurrencies lower while strengthening the dollar. Fears that the bombing of a naval yard in Havana could signal a broader military operation disrupted weeks of relative calm, during which the S&P 500 had recovered from correction territory. Although equities trimmed their losses, most technology giants declined amid concerns that stricter chip export restrictions on China could slow the AI boom. During a thin trading session, a key measure of stock-market volatility rose. Bitcoin dropped below $50,000, while most emerging-market currencies weakened. Caribbean sovereign bonds declined, and a strong",
    "link": "https://www.financialjuice.com/News/9909690/Cuba-Strike-and-China-Trade-Tensions-Rattle-Markets---US-Market-Wrap.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T21:07:54Z",
+   "tickers": [
+    "EMRH"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "76f5f291ad1195fb",
+   "title": "Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap",
+   "summary": "Escalating geopolitical tensions unsettled markets, with a US airstrike on Cuba and rising trade friction between the world’s two largest economies pushing stocks, emerging-market assets and cryptocurrencies lower while strengthening the dollar. Fears that the bombing of a naval yard in Havana could signal a broader military operation disrupted weeks of relative calm, during which the S&P 500 had recovered from correction territory. Although equities trimmed their losses, most technology giants declined amid concerns that stricter chip export restrictions on China could slow the AI boom. During a thin trading session, a key measure of stock-market volatility rose. Bitcoin dropped below $50,000, while most emerging-market currencies weakened. Caribbean sovereign bonds declined, and a strong",
+   "link": "https://www.financialjuice.com/News/9909690/Cuba-Strike-and-China-Trade-Tensions-Rattle-Markets---US-Market-Wrap.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T21:07:54Z",
@@ -6516,6 +6636,26 @@
    "updated_article": false
   },
   {
+   "id": "32b7150ce76f7dd9",
+   "title": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T19:31:33Z",
+   "tickers": [
+    "BRLL"
+   ],
+   "title_tickers": [
+    "BRLL"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "6b298d220649bff2",
    "title": "Food and Drug Administration approves GLEMWAY with randomised evidence against each of its own components",
    "summary": "# Food and Drug Administration approves GLEMWAY with randomised evidence against each of its own components The 17 December 2026 approval of the semaglutide and cagrilintide combination rests on two 68-week randomised controlled trials (RCTs), one of which randomised patients to the combination, to each mono-component and to placebo. By AbangeLabs HTA News Desk · Editor-in-Chief: Paul Mattheneus · 28 Dec 2026 · [HTA News](https://mattheneus.com/editorial/category/hta-news) ## What changed On 17 December 2026 the United States Food and Drug Administration (FDA) approved GLEMWAY, a fixed combination of semaglutide and cagrilintide, under new drug application NDA220573 as an original type 1 submission, that is a new molecular entity rather than a supplement to an existing product. The approve",
@@ -6908,6 +7048,26 @@
     "scoop"
    ],
    "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "717a2498b608a20a",
+   "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmJSR2pab0tiNm5hNUU2ZUNCRTRhRHJNc1dOdXFNVU11TVJFU0NGNFZ1WGJOQlZmb1ljWXdkNk1qTHg5cjRkZkU2QXRTS1Q3M0NOUVVMMEt1bWZBSXRHYTNsTUhqeDQ2Y0N4NWl5eloyTkNZaWR0Z2N0bjNEYXdYZWhRVQ?oc=5",
+   "source": "Decrypt",
+   "tier": null,
+   "published_utc": "2026-12-28T18:56:30Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -8066,6 +8226,24 @@
    "updated_article": false
   },
   {
+   "id": "95c82b4f495675db",
+   "title": "US 5-Year Note Bid-to-Cover Actual 2.26 (Forecast -, Previous 2.370)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909571/US-5-Year-Note-Bid-to-Cover-Actual-226-Forecast---Previous-2370.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T18:02:28Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e41b3da7c213be0a",
    "title": "US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)",
    "summary": "",
@@ -8088,6 +8266,24 @@
    "title": "US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909569/US-5-Year-Note-High-Yield-Actual-4888-Forecast---Previous-4719.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T18:01:48Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6c45bcb7b88051db",
+   "title": "US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909569/US-5-Year-Note-High-Yield-Actual-4888-Forecast---Previous-4719.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T18:01:48Z",
@@ -8174,6 +8370,42 @@
    "updated_article": false
   },
   {
+   "id": "3ad64f0ef5915d1e",
+   "title": "US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909568/US-3-Month-Bill-High-Yield-Actual-4365-Forecast---Previous-4345.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T18:01:47Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "57f6506a93d4d021",
+   "title": "US 3-Month Bill Bid-to-Cover Actual 2.92 (Forecast -, Previous 2.820)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909567/US-3-Month-Bill-Bid-to-Cover-Actual-292-Forecast---Previous-2820.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T18:01:47Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "d46420cd2f7fcf6a",
    "title": "Investigation Announced Following Significant Shares Decline of Praxis Precision Medicines, Inc. (PRAX)",
    "summary": "The recent market response to Praxis Precision Medicines, Inc. (NASDAQ: PRAX) has raised concerns among its investors. Following the FDA's issuance of a Complete Response Letter related to its drug relutrigine, the shares of the company fell sharply by 13%. This decline has attracted the attention of Levi & Korsinsky, a law firm that specializes in securities class actions, and they are now investigating possible violations of securities laws on behalf of affected shareholders. The FDA's Complete Response Letter indicated that substantial evidence supporting the effectiveness of relutrigine for specific developmental and epileptic encephalopathies related to SCN2A and SCN8A was lacking. Importantly, the letter did not highlight any safety or manufacturing concerns, which suggests that the ",
@@ -8222,6 +8454,24 @@
    "title": "Treasury WI 5-year yield 4.880% before $70 billion auction.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909566/Treasury-WI-5-year-yield-4880-before-70-billion-auction.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T18:00:19Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4882e86dcdd6407b",
+   "title": "Treasury WI 5-year yield 4.880% before $70 billion auction.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909566/Treasury-WI-5-year-yield-4880-before-70-billion-auction.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T18:00:19Z",
@@ -9690,24 +9940,6 @@
    "updated_article": false
   },
   {
-   "id": "5d7adc396620d558",
-   "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-   "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-28T16:52:31Z",
-   "tickers": [
-    "AAL"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "18195ddb307f1cbf",
    "title": "Apple's AI Spending Strategy Helped It Win 2026. A Smarter Siri Could Help It Win 2027. -- Barrons.com",
    "summary": "",
@@ -10254,6 +10486,24 @@
    "updated_article": false
   },
   {
+   "id": "582a6ffd338910b7",
+   "title": "US 2-Year Note Bid-to-Cover Actual 2.47 (Forecast -, Previous 2.650)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909498/US-2-Year-Note-Bid-to-Cover-Actual-247-Forecast---Previous-2650.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T16:32:13Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b2a527fde2ecdce7",
    "title": "US 6-Month Bill Bid-to-Cover Actual 3.02 (Forecast -, Previous 2.690)",
    "summary": "",
@@ -10326,6 +10576,42 @@
    "updated_article": false
   },
   {
+   "id": "e862ab8e4338a333",
+   "title": "US 6-Month Bill Bid-to-Cover Actual 3.02 (Forecast -, Previous 2.690)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909497/US-6-Month-Bill-Bid-to-Cover-Actual-302-Forecast---Previous-2690.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T16:31:45Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1dbd77655a6c0c36",
+   "title": "US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909496/US-6-Month-Bill-High-Yield-Actual-451-Forecast---Previous-4500.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T16:31:45Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "58def1ee3015e95a",
    "title": "US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)",
    "summary": "",
@@ -10362,6 +10648,24 @@
    "updated_article": false
   },
   {
+   "id": "dabe68626d06029f",
+   "title": "US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909495/US-2-Year-Note-High-Yield-Actual-4864-Forecast---Previous-4700.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T16:31:44Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "391bea4187184a7b",
    "title": "Treasury WI 2-year yield about 4.86% before $69 billion auction.",
    "summary": "",
@@ -10384,6 +10688,24 @@
    "title": "Treasury WI 2-year yield about 4.86% before $69 billion auction.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909494/Treasury-WI-2-year-yield-about-486-before-69-billion-auction.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T16:30:57Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "615699e09338ee9e",
+   "title": "Treasury WI 2-year yield about 4.86% before $69 billion auction.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909494/Treasury-WI-2-year-yield-about-486-before-69-billion-auction.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T16:30:57Z",
@@ -11421,6 +11743,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "GE 医疗核心高层密集出走，追问权力震荡背后的暗流与变局",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261229000200b6315110&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-28T15:30:23Z",
+   "tickers": [
+    "GE"
+   ],
+   "title_tickers": [
+    "GE"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "fde0ed79bd2f59f4",
    "title": "Trump: Haven't seen activity at Iran's Pickaxe Mountain",
    "summary": "",
@@ -11447,6 +11789,28 @@
    "title": "Trump: Haven't seen activity at Iran's Pickaxe Mountain",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909433/Trump-Havent-seen-activity-at-Irans-Pickaxe-Mountain.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T15:30:02Z",
+   "tickers": [
+    "EQF"
+   ],
+   "title_tickers": [
+    "EQF"
+   ],
+   "cats": [
+    "macro"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "da69019781ffe3c3",
+   "title": "Trump: Haven't seen activity at Iran's Pickaxe Mountain",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909433/Trump-Havent-seen-activity-at-Irans-Pickaxe-Mountain.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T15:30:02Z",
@@ -11684,6 +12048,26 @@
    "title": "Crypto Fear and Greed Index: 13/100 = Extreme Fear",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909431/Crypto-Fear-and-Greed-Index-13100--Extreme-Fear.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T15:23:55Z",
+   "tickers": [
+    "CRCW"
+   ],
+   "title_tickers": [
+    "CRCW"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2570ee39265ca546",
+   "title": "Crypto Fear and Greed Index: 13/100 = Extreme Fear",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909431/Crypto-Fear-and-Greed-Index-13100--Extreme-Fear.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T15:23:55Z",
@@ -12293,6 +12677,24 @@
    "updated_article": false
   },
   {
+   "id": "fec4b59f36037b7a",
+   "title": "Trump: We're not fighting now with Iran, we're just waiting around to see.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909398/Trump-Were-not-fighting-now-with-Iran-were-just-waiting-around-to-see.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T15:00:27Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "0da1830aa20d552f",
    "title": "Trump: Iran is in final period.",
    "summary": "",
@@ -12315,6 +12717,24 @@
    "title": "Trump: Iran is in final period.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909392/Trump-Iran-is-in-final-period.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T15:00:08Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bb79c11fed69646f",
+   "title": "Trump: Iran is in final period.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909392/Trump-Iran-is-in-final-period.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T15:00:08Z",
@@ -12692,6 +13112,24 @@
    "title": "Trump: Shipping lane near Cuba is a powerful one.",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9909385/Trump-Shipping-lane-near-Cuba-is-a-powerful-one.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T14:54:45Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9e17658de7b8b420",
+   "title": "Trump: Shipping lane near Cuba is a powerful one.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909385/Trump-Shipping-lane-near-Cuba-is-a-powerful-one.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T14:54:45Z",
@@ -13507,6 +13945,24 @@
    "title": "MOO Imbalance",
    "summary": "S&P 500: +8 mln Nasdaq 100: -7 mln Dow 30: +8 mln Mag 7: +3 mln",
    "link": "https://www.financialjuice.com/News/9909345/MOO-Imbalance.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T14:30:35Z",
+   "tickers": [
+    "NDAQ"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f65ab8e092bf4d87",
+   "title": "MOO Imbalance",
+   "summary": "S&P 500: +8 mln Nasdaq 100: -7 mln Dow 30: +8 mln Mag 7: +3 mln",
+   "link": "https://www.financialjuice.com/News/9909345/MOO-Imbalance.aspx?xy=1",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-28T14:30:35Z",
@@ -15869,6 +16325,25 @@
    "updated_article": false
   },
   {
+   "id": "88a9d331d8efd026",
+   "title": "US removes Changxin Memory Technologies from China 1260H list.",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9909307/US-removes-Changxin-Memory-Technologies-from-China-1260H-list.aspx?xy=1",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-28T13:48:53Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "380cf7426a4f842a",
    "title": "Donald Trump says US has launched ‘precision strike’ on Cuba",
    "summary": "Havana denounces ‘limited but completely unjustified attack’ Donald Trump",
@@ -15979,1159 +16454,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "a9fa2d4ac0906285",
-   "title": "从拒绝到松口， 联合健康 ( UNH .US)收购手术巨头迎突破! 昔日“防御之王”能否重拾增长?",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008407330?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T13:41:37Z",
-   "tickers": [
-    "UNH"
-   ],
-   "title_tickers": [
-    "UNH"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "da7ef677cfb0a937",
-   "title": "不同集团(06090.HK)12月28日耗资996.5万港元回购36.74万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008396986?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T13:41:09Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ed37ee4484957ac6",
-   "title": "Virax Biolabs Announces 1-for-4 Share Consolidation and Receipt of Nasdaq Staff Delisting Determination",
-   "summary": "LONDON, Dec. 28, 2026 /PRNewswire/ -- Virax Biolabs Group Limited (Nasdaq: VRAX) (\"Virax\" or the \"Company\") today announced that its 1-for-4 share consolidation, approved by shareholders on December 19, 2026, is scheduled to take effect on December 30, 2026. The consolidation is intended...",
-   "link": "https://www.prnewswire.com/news-releases/virax-biolabs-announces-1-for-4-share-consolidation-and-receipt-of-nasdaq-staff-delisting-determination-302975061.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:41:00Z",
-   "tickers": [
-    "NDAQ",
-    "VRAX"
-   ],
-   "title_tickers": [
-    "NDAQ",
-    "VRAX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c1c6c27f538f6b9e",
-   "title": "Virax Biolabs Announces 1-for-4 Share Consolidation and Receipt of Nasdaq Staff Delisting Determination | VRAX Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/VRAX/virax-biolabs-announces-1-for-4-share-consolidation-and-receipt-of-sq0856t05jp2.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-28T13:41:00Z",
-   "tickers": [
-    "NDAQ",
-    "VRAX"
-   ],
-   "title_tickers": [
-    "NDAQ",
-    "VRAX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "97464645b51d0a3e",
-   "title": "Virax Biolabs Announces 1-for-4 Share Consolidation and Receipt of Nasdaq Staff Delisting Determination",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWFl5X055bE9vbFZKVlpzQ0NuYlpmWk80YzFBY3FzOHA5SnhyenpjeVRDa2JNdlJVS2x2azI2TUpGMnk2eDBFWkd2Njc4cDktNW00cmJzV0lONGtDeE5NZFhIdU96dVBDZnZlWmhjbFlOZW02b0Rsd1ZrUHo2Z3dzOWpEYjJSU3NVaHRJdmFxQThkczY0ZExhTm9FaVAycHJNNnM2ODkzdVE1STJhTjF3ZFhseTdKR3MtejVXN1poX1lmZVNadU5oVnM1eE1ObDEtR3gtMERacGMxeWFsOUprekNhNjcwUTRETVhxaEw1dTE?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:41:00Z",
-   "tickers": [
-    "NDAQ",
-    "VRAX"
-   ],
-   "title_tickers": [
-    "NDAQ",
-    "VRAX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7f456826aa8b81fe",
-   "title": "ACR Poker Pro Chris Hunichen Details His Second WSOP Bracelet Win",
-   "summary": "In a new interview, he explains how he rallied from about 13 big blinds to win $1,022,524 at WSOP Paradise. SAN JOSÉ, Costa Rica, Dec. 28, 2026 /PRNewswire/ -- ACR Poker Pro Chris \"Big Huni\" Hunichen won the $26,000 High Roller Turbo No-Limit Hold'em at WSOP Paradise on December 16,...",
-   "link": "https://www.prnewswire.com/news-releases/acr-poker-pro-chris-hunichen-details-his-second-wsop-bracelet-win-302974522.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:40:00Z",
-   "tickers": [
-    "ROLR",
-    "TURB"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6518b1580a9f583b",
-   "title": "Strategy Bitcoin holdings stay at 855,000 BTC after $242.6m STRC buyback",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVp5TDZUX3lUNktaY1BlQXlDRV9qeXZrMEtETWNHZUdnMnFaS3ZDODEwQUtrcUUtY1VYczl4dFhWeHVsTVFNM2YtekYwYkE0eVhFRUVNbDZpTzlOWmRTbm1jeWZGa3ZjaGxxWF9HOGJNaWFWckd0bEVfdW1LMGszY29NbFhKY1Vrdng1S1hERjVpM1VaWGc?oc=5",
-   "source": "Crypto News",
-   "tier": null,
-   "published_utc": "2026-12-28T13:40:00Z",
-   "tickers": [
-    "MSTR"
-   ],
-   "title_tickers": [
-    "MSTR"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4819963836016936",
-   "title": "Weight Watchers将 诺和诺德 的新款减肥药Glemway纳入临床项目",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008396905?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T13:39:56Z",
-   "tickers": [
-    "NVO"
-   ],
-   "title_tickers": [
-    "NVO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b3483fa271d60a8c",
-   "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPTGlqWHBZVHNjWldwLVBxR0JRdU93M2FmVHJCV3RNZVN4Xy1tNGtFeU5sVDRPZzZRZzNJcUFzU2Fya3lBTGZYLWx6eHozck1UZUVYZHNMOVZMQWNDWjltSkNpVG1VTDVVUUo3WktwcUhPSW12TldmT0ZQdHBfZ2NGWEdsZzRlbFBhV0pXOGFGb0poRlIwLVVON1h4Mm12UmQ3anFIRWdoY2hQWVpVZUl1QkdzeUM1YUFQM2d6Z1Y5bUh0NnBJNnBKUUZOcEY5MEZyMWtocU81SHg5YTVndzdIR3VfcmpTVlhmOW5Rak5tczUxQ2FTYnlUOEJlZFZkQy1yZWxiRGo0MUJNQmdSN0otNjJGeDN6aks3ODFlT0REeEJzY3hVZVZwR2Rtang3NVAtdlI3bHlQQThKTzZ5UHAzNjNyWEtlaHl2a3c?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:39:13Z",
-   "tickers": [
-    "BMNR",
-    "CRCW",
-    "IMMR"
-   ],
-   "title_tickers": [
-    "BMNR",
-    "CRCW",
-    "IMMR"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5878665428f5d3c9",
-   "title": "SLS: SELLAS Life Sciences Group Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Ex",
-   "summary": "# SLS: SELLAS Life Sciences Group Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits By[Quantisnow](https://quantisnow.com/)· Dec 28, 2026 · 08:39:01 ET · 22m ago·Wall Street's wire, on your screen. SELLAS year-end letter: REGAL Phase 3 hit OS endpoint, HR 0.59 (p=0.035); $172.5M raise, $134.7M cash; BLA prep planned. SELLAS published a year-end letter from its CEO on its website and furnished it under Item 7.01. The letter recaps 2026, including positive topline results from the Phase 3 REGAL trial of galinpepimut-S (GPS) in AML and a $172.5 million public offering. For shareholders, the trial result is the main development, but the company is still preparing to talk with the FDA, so regulatory approval remains uncertain. - The Phase 3 REGAL trial reporte",
-   "link": "https://quantisnow.com/insight/sellas-life-sciences-group-inc-filed-sec-form-8-k-regulation-6840923",
-   "source": "quantisnow.com",
-   "tier": null,
-   "published_utc": "2026-12-28T13:39:01Z",
-   "tickers": [
-    "SLS"
-   ],
-   "title_tickers": [
-    "SLS"
-   ],
-   "cats": [
-    "reg",
-    "clinical",
-    "financing"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fd89e6816a4aba3c",
-   "title": "SELLAS Reports Phase 3 REGAL Met Its Primary Endpoint",
-   "summary": "# SELLAS Reports Phase 3 REGAL Met Its Primary Endpoint **SELLAS Life Sciences Group, Inc. published President and Chief Executive Officer Angelos Stergiou’s year-end shareholder letter on December 28, 2026.** The letter reports that the Phase 3 REGAL trial met its primary endpoint: **median overall survival was 24.0 months with GPS versus 14.7 months with best available treatment**, alongside a **statistically significant 41% reduction in risk of death** (hazard ratio 0.59; p=0.035). In newly diagnosed TP53-mutated AML, preliminary Phase 2 results for tambiciclib with azacitidine and venetoclax showed an 89% response rate versus 40% with azacitidine and venetoclax alone; longer follow-up is needed to assess survival. In a separate relapsed or refractory TP53-mutated AML subgroup, response",
-   "link": "https://stocktitan.net/sec-filings/SLS/8-k-sellas-life-sciences-group-inc-reports-material-event-d2b55f5d72ca.html",
-   "source": "stocktitan.net",
-   "tier": 2,
-   "published_utc": "2026-12-28T13:39:01Z",
-   "tickers": [
-    "SLS",
-    "VS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2675f2f3a636df8f",
-   "title": "Skanska builds a new STEM facility with repeat client in Cincinnati, Ohio, USA, for USD 70M, about SEK 665M",
-   "summary": "STOCKHOLM, Dec. 28, 2026 /PRNewswire/ -- Skanska has signed a contract with the University of Cincinnati for a new STEM facility on campus in Cincinnati, Ohio, USA. The contract is worth USD 70M, about SEK 665M, which will be included in the U.S. order bookings for the fourth quarter of...",
-   "link": "https://www.prnewswire.com/news-releases/skanska-builds-a-new-stem-facility-with-repeat-client-in-cincinnati-ohio-usa-for-usd-70m-about-sek-665m-302975308.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:39:00Z",
-   "tickers": [
-    "CINF"
-   ],
-   "title_tickers": [
-    "CINF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c93752e09e6a308d",
-   "title": "Skanska builds a new STEM facility with repeat client in Cincinnati, Ohio, USA, for USD 70M, about SEK 665M | SKBSY Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/SKBSY/skanska-builds-a-new-stem-facility-with-repeat-client-in-cincinnati-jwubwkq50z7k.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-28T13:39:00Z",
-   "tickers": [
-    "CINF"
-   ],
-   "title_tickers": [
-    "CINF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "49da58556c06cf96",
-   "title": "Skanska builds a new STEM facility with repeat client in Cincinnati, Ohio, USA, for USD 70M, about SEK 665M",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQndrSldpWTJEb2pOU3JrU1BNU1pXVUVYUU8wQjI2bDFTeUtwdmktdE5HbGpkdXJENk9HOS1QNWt2WmMycEFVLTNwS05HQmdIc2pldWlXYWJ1V3lRZnNiMkJmVmNQcElLcEFidS1LMk5Pd01OOUdHcE5QRkVFRXpWUE5Vejk0ZXFXdDVydW5HX0tfUE1ORnlYX1JzcGIzNEQwWEhPVlRmSEE4bXY1Y0RHMWxyb0hxZHYwMHNhTVEyekJhRnd3RzJCUmVzdElVN1BlZHVES1J0TWpfRENEV2VFZGQyMEFWUm95amFuaVRxYnA?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:39:00Z",
-   "tickers": [
-    "CINF"
-   ],
-   "title_tickers": [
-    "CINF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "01eada7c9d0f5823",
-   "title": "Skanska builds a new STEM facility with repeat client in Cincinnati, Ohio, USA, for USD 70M, about SEK 665M",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGNRbll3MC1jM3ZBeUppNURETkRKajZFbmxaOGFYVjk0ZGwzaFRrMUE4NE4yUGJJcUdSXzlMNjh0N2oxd3Z4ZmczVTBUWFpWQW1laU1LV0V2UnFvc1I5WG1XY3ZKMkpmOUhMQWRpN01FazR6cFBOTnpTRDVUYnlVNno5eFNZbTkzTEI0WUw1Z2RXSG5YbVE2QQ?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-28T13:39:00Z",
-   "tickers": [
-    "CINF"
-   ],
-   "title_tickers": [
-    "CINF"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4881b264184390bf",
-   "title": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-28T13:38:29Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eec4433a9cec059e",
-   "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group -- Update",
-   "summary": "# Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group -- Update Published on 12/28/2026 at 08:38 am EST Dow Jones By Kelly Cloonan Surgery Partners said it expects an unsolicited takeover bid from UnitedHealth Group to result in a better offer than its existing agreement to get acquired by Bon Secours Mercy Health affiliate HealthSpan Partners. Surgery Partners, a Bain Capital-backed surgical care provider, said Monday that UnitedHealth Group proposed to acquire all of its outstanding shares for $28 per share in cash and a ticking fee of up to an additional $2 per share in cash payable to its stockholders at closing, which will accrue starting in March for a maximum per share consideration of $30. Under its existing deal with HealthSpan, Surgery Partners shareholders",
-   "link": "https://marketscreener.com/news/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-update-ce7959dbd188ff20",
-   "source": "marketscreener.com",
-   "tier": null,
-   "published_utc": "2026-12-28T13:38:11Z",
-   "tickers": [
-    "SGRY",
-    "UNH"
-   ],
-   "title_tickers": [
-    "SGRY",
-    "UNH"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c62572ee003f1786",
-   "title": "Cambridge Credit Counseling Announces $1,000 Employer Contribution to Trump Accounts for Employees' Children",
-   "summary": "Nonprofit financial counseling organization Cambridge Credit Counseling will match the federal government's $1,000 contribution, providing eligible children with a $2,000 foundation for long-term savings. AGAWAM, Mass., Dec. 28, 2026 /PRNewswire/ -- Cambridge Credit Counseling Corp., a...",
-   "link": "https://www.prnewswire.com/news-releases/cambridge-credit-counseling-announces-1-000-employer-contribution-to-trump-accounts-for-employees-children-302974481.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:38:00Z",
-   "tickers": [
-    "MTCH"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "33457364286e2c98",
-   "title": "Surgery Partners Opens Talks With UnitedHealth Over Takeover Offer",
-   "summary": "# Surgery Partners Opens Talks With UnitedHealth Over Takeover Offer UnitedHealth offered $28 per share in cash, plus potential additional payments, compared with HealthSpan Partners' $25 offer. **What's going on here?** Surgery Partners, a surgical facility operator, said Monday it can open takeover talks with health care group UnitedHealth, which has offered $28 a share in cash plus potential additional payments. **What does this mean?** A board committee found UnitedHealth's unsolicited proposal was reasonably likely to lead to a better offer than Surgery Partners' existing $25-a-share deal with HealthSpan Partners. The proposal, received December 22nd, includes up to $2 a share in extra payments, bringing the potential total to $30. The $28 cash offer is about 78% above the $15.75 clos",
-   "link": "https://finimize.com/content/surgery-partners-opens-talks-with-unitedhealth-over-takeover-offer",
-   "source": "finimize.com",
-   "tier": null,
-   "published_utc": "2026-12-28T13:37:19Z",
-   "tickers": [
-    "SGRY",
-    "UNH"
-   ],
-   "title_tickers": [
-    "SGRY",
-    "UNH"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "190ea9aa6fba188f",
-   "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group — Update",
-   "summary": "# Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group — Update By Kelly Cloonan ``` ``` Surgery Partners said it expects an unsolicited takeover bid from UnitedHealth Group to result in a better offer than its existing agreement to get acquired by Bon Secours Mercy Health affiliate HealthSpan Partners. Surgery Partners, a Bain Capital-backed surgical care provider, said Monday that UnitedHealth Group proposed to acquire all of its outstanding shares for $28 per share in cash and a ticking fee of up to an additional $2 per share in cash payable to its stockholders at closing, which will accrue starting in March for a maximum per share consideration of $30. Under its existing deal with HealthSpan, Surgery Partners shareholders would receive $25 in cash per share, plus ",
-   "link": "https://morningstar.com/news/dow-jones/202612282092/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-update",
-   "source": "morningstar.com",
-   "tier": null,
-   "published_utc": "2026-12-28T13:37:00Z",
-   "tickers": [
-    "SGRY",
-    "UNH"
-   ],
-   "title_tickers": [
-    "SGRY",
-    "UNH"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fc0f1eadf864d597",
-   "title": "瀚天天成(02726.HK)12月28日耗资9940万港元回购96.92万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008396465?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T13:35:28Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9faf09c7be30d070",
-   "title": "丘钛科技(01478.HK)12月28日耗资499.76万港元回购131.9万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008396414?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-28T13:33:50Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e834da06cc6f1803",
-   "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNbWo0Z1Njd0ctY0w2TVJKOVF0Sm1wVXdFdXEyWmd0c3AwSTNhS2xsSUUyMWlUbHlrY3h2RmVzSFNWVWhaSV9kcUI4M0FNUFpwMDR0eGFsN2ZjOHZXNGFDc05GSXRBMkZONGo2RFB1OFBwQmFqRzN6cU92d1hTcHQwWTJGb09YQUN6MzEwWDdMSlJLOHVIN2RLV0Z5WWJPeWNTRE9BaGtZR3VuaEN6S0owQVJuY2JQSEpaYUZpWlM0QVZsWC01MmhhbE8yT25wV0s3a3IzR3hCOTFnZ2ZKRVA1UHh4VHlGQ05CdXcyMFNNRFVIX0tpMjBYVGlFc0VXZ2dWR1o3cEV3WjZaVE94TlZDQllGclFCbnNhRHgzNUtIbHV2Zm5MUkYzVlZMQldGeTRXcGlMRmJhX2ltSkJpT2Y5SUlVT19RZkU?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:33:11Z",
-   "tickers": [
-    "BMNR",
-    "CRCW",
-    "IMMR"
-   ],
-   "title_tickers": [
-    "BMNR",
-    "CRCW",
-    "IMMR"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "412b2ae96285a4c7",
-   "title": "US Merchandise-Trade Deficit Unexpectedly Widens to Record",
-   "summary": "The US merchandise-trade deficit unexpectedly widened to a record in November as imports of capital goods continued to surge.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-merchandise-trade-deficit-unexpectedly-widens-to-record",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-28T13:32:37Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5f14bc45fa6a35d9",
-   "title": "Quantum X Labs Announces a U.S. Patent Allowance for Its Exclusively Licensed Core AI-Powered Quantum Error Correction Decoder, Following Benchmark Results on Data from Multiple Quantum Hardware Platforms",
-   "summary": "The exclusively licensed patent was granted a U.S. patent allowance strengthen ing Quantum X Labs’ intellectual property position following its decoder’s achievement of the lowest observed logical error rates among the decoders evaluated in the Company’s comparative benchmark using NVIDIA CUDA-Q and experimental data from Google quantum hardware.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/28/3427706/0/en/quantum-x-labs-announces-a-u-s-patent-allowance-for-its-exclusively-licensed-core-ai-powered-quantum-error-correction-decoder-following-benchmark-results-on-data-from-multiple-quan.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-28T13:32:00Z",
-   "tickers": [
-    "CHAI",
-    "GOOGL",
-    "NVDA",
-    "QMCO",
-    "QUTX",
-    "QXL"
-   ],
-   "title_tickers": [
-    "CHAI",
-    "QMCO",
-    "QUTX",
-    "QXL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-28T18:51:29.915907Z",
-   "id": "93e059225ba83a2b",
-   "title": "Nippon Yusen Kabushiki Kaisha (NYKy.D) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.917319Z",
-   "id": "f998c3fae84b7e9e",
-   "title": "Guardian Exploration Inc (GXUSF.PK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.918404Z",
-   "id": "d9c6f43b13edb13f",
-   "title": "Alchemist Ltd (ALCL.BO) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.919631Z",
-   "id": "04892fd221463b41",
-   "title": "THX Pharma SA (ALTHX.PA) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.920540Z",
-   "id": "76c8be3b596eba48",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.931557Z",
-   "id": "34b0aab093a4788a",
-   "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.938671Z",
-   "id": "b2305cb86f5d516b",
-   "title": "Report: Browns DT Maliek Collins done for season with torn Achilles",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.952444Z",
-   "id": "4938bef073feb337",
-   "title": "Rubio says it is 'intolerable' for Cuba to have offensive weapons",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.971315Z",
-   "id": "cd812059e4ffdcab",
-   "title": "EQS-PVR: K+S Aktiengesellschaft: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution – Company Announcement - FT.c",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:29.976669Z",
-   "id": "15699a6a769f3e5f",
-   "title": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T18:51:30.119434Z",
-   "id": "e63fa65f81f69522",
-   "title": "Proofpoint übernimmt Varonis für 6,3 Mrd. Dollar",
-   "source": "drweb.de",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "VRNS"
-   ]
-  },
-  {
-   "utc": "2026-12-28T19:01:30.026195Z",
-   "id": "f7417f3cc6e70d56",
-   "title": "Banks expected to battle for business as Hong Kong mortgage refinancing registrations rise",
-   "source": "SCMP",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.027533Z",
-   "id": "0848718bd8a461cf",
-   "title": "Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.028710Z",
-   "id": "ca4cc195268ca819",
-   "title": "Russia: US wants EU in Ukraine talks, stalling next round - IFX",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.030292Z",
-   "id": "b4ed4718eb8ebca3",
-   "title": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.032308Z",
-   "id": "d65f979e243ee126",
-   "title": "Russian Foreign Ministry: US strike on Cuba violated international law",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.336298Z",
-   "id": "34a40fe95f9d7578",
-   "title": "富国集团维持波音( BA .US)买入评级，维持目标价210美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.354211Z",
-   "id": "ed77c52fab50874b",
-   "title": "Realtor.com称，尽管首付金额减少，但为购房前期成本储蓄所需时间仍在延长",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.361737Z",
-   "id": "0337a3a17cefd9d1",
-   "title": "随着超级碗即将上演，迪士尼的强劲势头有望延续",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.405230Z",
-   "id": "9a5fb643313f1c99",
-   "title": "Eddie Hearn dice que Matchroom vale £2 mil millones ante reportes de venta",
-   "source": "mx.investing.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.615590Z",
-   "id": "630f80e42106ef8f",
-   "title": "Trades That Defined 2026",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.719269Z",
-   "id": "6211a9c2f1137fe9",
-   "title": "Study Shows The Most Competitive Personal Injury Markets in the U.S.",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:30.780487Z",
-   "id": "b2a2062b30b02a31",
-   "title": "MTH Industries Strengthens Leadership and Advances Data Center Work in 2026",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.044339Z",
-   "id": "6cd5dfeff5d377a7",
-   "title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Ionic Digital Inc. (NASDAQ: IOND)",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.259125Z",
-   "id": "3a6919c475273f38",
-   "title": "SOHM, Inc. Highlights 2026 Commercial and Biotechnology Progress and Outlines 2027 Growth Priorities | SHMN Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.497026Z",
-   "id": "92345a0106a1d741",
-   "title": "Thai court suspends 25 senators in vote manipulation case",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.504659Z",
-   "id": "2bde7991452372b8",
-   "title": "Italy set to approve Ukraine aid decree, may hold off military supplies",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.513917Z",
-   "id": "c8e12e22c5697491",
-   "title": "Trump says US struck military targets in Cuba, destroyed weapons",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.517246Z",
-   "id": "5d1583d2d6ee378d",
-   "title": "Rescuers race to find survivors after German building collapse kills at least two",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.551854Z",
-   "id": "0bbea5c8b98830c4",
-   "title": "MTH Industries Strengthens Leadership and Advances Data Center Work in 2026",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.590634Z",
-   "id": "7ccb6e257b75916c",
-   "title": "Britain voices concern over US strikes on Cuba, urges respect for international law",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.596764Z",
-   "id": "721ffe3e8385a2f3",
-   "title": "Trump's Cuba strikes defy voters' midterm rebuke",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.601809Z",
-   "id": "3c2f386a1831d6c7",
-   "title": "European stocks starts final week of year higher as energy, defensives gain",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.606417Z",
-   "id": "237329688c3b9e69",
-   "title": "iShares JP Morgan EM High Yield Bond ETF (EMHY.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.614329Z",
-   "id": "6990db0ae9071b82",
-   "title": "bet at home com AG (ARTG.F) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.644961Z",
-   "id": "562ef29f6e9e1f4e",
-   "title": "Btab Enters 2027 With Global Product Supply Expansion Exceeding 10 Million Units of Supplier Inventory",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.650520Z",
-   "id": "a6a6ed52c2a91fab",
-   "title": "The Information",
-   "source": "The Information",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:01:31.702619Z",
-   "id": "53da5c9db913a0fa",
-   "title": "News from Founder's District Toastmasters",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "FGL"
-   ]
-  },
-  {
-   "utc": "2026-12-28T19:06:29.992405Z",
-   "id": "4ee6c99fdb3f0918",
-   "title": "The Climate News That Made a Bad Year Worse",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:29.997815Z",
-   "id": "ca513d071f399269",
-   "title": "Donald Trump gives Cuba a ‘short’ window to negotiate after US strikes",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.304748Z",
-   "id": "b8a73d808385ad2c",
-   "title": "Trump on Cuba: Willing to talk to them for a short while.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.305391Z",
-   "id": "f6541f2faf0e2724",
-   "title": "Trump: Patience with Cuba is not unlimited.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.307731Z",
-   "id": "f22e7e837005ee3b",
-   "title": "Trump: Rubio outlined our vision for a new, free future for Cuba.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.311073Z",
-   "id": "16bfabb5d6e7d6f7",
-   "title": "Trump on Cuba: Don't think more action would be necessary",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.311899Z",
-   "id": "614302d1dc0aaa26",
-   "title": "Trump: We're ready to go if force is necessary",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.312500Z",
-   "id": "a2e2042431ebf00e",
-   "title": "Trump to Cuba: Would be foolish to retaliate.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.314883Z",
-   "id": "af58262a6e11cadf",
-   "title": "Trump: Will find out where Cuba got its torpedoes from.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.315961Z",
-   "id": "5b01c6620a380b43",
-   "title": "Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.316693Z",
-   "id": "63d0d4971f8009fc",
-   "title": "Trump: The evolving nature of warfare created a deadly threat to the US.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.317366Z",
-   "id": "244c8a54fede1519",
-   "title": "Trump: Cuba allowed its territory to be used as a spy base.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.318042Z",
-   "id": "bc3e0d8110d1e5e6",
-   "title": "Trump: The Cuban regime provided a foothold for our adversaries.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.319049Z",
-   "id": "fd4920e6c42773a2",
-   "title": "Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.333622Z",
-   "id": "05a4a974f1f6aea9",
-   "title": "Cuba Strikes Test Democrats Poised to Take Congress Next Week",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:30.552379Z",
-   "id": "8b16411895b91c04",
-   "title": "Deputy PM Tajani: Italy says the US should cease Cuba attacks",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:31.341021Z",
-   "id": "5c59d8fbd24a9348",
-   "title": "Resolution Economics Highlights Firmwide Growth in 2026",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:31.683620Z",
-   "id": "50c4e9f6754716df",
-   "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:06:31.877579Z",
-   "id": "0cbb274aa746719f",
-   "title": "Strategy Skips Bitcoin Buy for First Week Since October",
-   "source": "CoinMarketCap",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "MSTR"
-   ]
-  },
-  {
-   "utc": "2026-12-28T19:11:33.284176Z",
-   "id": "8462384e1a65ba03",
-   "title": "AI’s Impact on Jobs Is Becoming Clearer",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:11:34.247437Z",
-   "id": "c4c053c75f2770a3",
-   "title": "华亿金控(08123)拟折让约22.2%按“4供1”基准供股 净筹约1080万港元",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:11:34.258095Z",
-   "id": "f4414558f5849fe4",
-   "title": "以太坊抗量子开发测试网 orb-devnet-1 已上线",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-28T19:11:34.346598Z",
-   "id": "667685ec889d7938",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "source": "law360.com",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-28T19:11:35.018948Z",
    "id": "1e1b2470c9f3d481",
@@ -24676,6 +24001,623 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.775128Z",
+   "id": "51e391c1d766f1a9",
+   "title": "Inside the Rapid Fracturing of Dodgers Owner Mark Walter’s Sports Empire",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.790957Z",
+   "id": "179e1e8f6791dda3",
+   "title": "China PBOC likely to set yuan midpoint at 6.6821 per dollar: estimate",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.903667Z",
+   "id": "8ae5b74b0dd60d52",
+   "title": "Tuesday FX Options Expiries",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.920185Z",
+   "id": "6465bf790e03d5f7",
+   "title": "Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.924435Z",
+   "id": "e9f03b0c79e7f977",
+   "title": "US turned bulk carrier away from Cuba before strike - WSJ cites US official, ship tracking data",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.928062Z",
+   "id": "2e86671f995c2a3b",
+   "title": "NYMEX Nat Gas Jan. futures settle at $2.9870/MMBTU",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.928737Z",
+   "id": "340ca0d09627484d",
+   "title": "NYMEX gasoline Jan. futures settle at $2.4168 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:28.929500Z",
+   "id": "928d264b57f5a2fa",
+   "title": "NYMEX diesel Jan. futures settle at $3.1516 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.023330Z",
+   "id": "b87465d30992ab23",
+   "title": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.060944Z",
+   "id": "9f964d6a0b5ace42",
+   "title": "US 3-Month Bill Auction",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.099672Z",
+   "id": "d58e5f63ff77be57",
+   "title": "US 5-Year Note Auction",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.124118Z",
+   "id": "aa22f2690e413ca1",
+   "title": "Fed bids for 3-month bills total $8.9 bln.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.124733Z",
+   "id": "8b764d3a611190c5",
+   "title": "Fed bids for 5-year notes total $6.9 bln.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.163052Z",
+   "id": "5e1b92d18d41296c",
+   "title": "Sen. Coons: Will call Rubio to testify in January before Senate panel",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.172951Z",
+   "id": "34810f6282ecb1c0",
+   "title": "US 6-Month Bill Auction",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.174244Z",
+   "id": "b5e49f8b0d1d8689",
+   "title": "US 2-Year Note Auction",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.190352Z",
+   "id": "61767254a86d9729",
+   "title": "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.191179Z",
+   "id": "c8d4ff59580a08a0",
+   "title": "WATCH LIVE: Trump at signing ceremony",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.211652Z",
+   "id": "b6285cde772ce23a",
+   "title": "Trump ends news conference on Cuba",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.212871Z",
+   "id": "013a75374459371f",
+   "title": "Trump on Cuba: Phase one starts now, but it's not the end",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.218857Z",
+   "id": "64d411b4d044c9de",
+   "title": "Trump: Strategically we didn't have to 'go all the way'.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.219467Z",
+   "id": "28c8d89bcae117f1",
+   "title": "Trump on Cuba: We may go 'all the way'",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.220038Z",
+   "id": "2f7f13f49568800b",
+   "title": "Fear and Greed Index: 51/100 = Neutral",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.227314Z",
+   "id": "960a5597b7394b8b",
+   "title": "Trump on Cuba: Can't be confident we got every last drone.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.228181Z",
+   "id": "33b711805e57cd1f",
+   "title": "Trump: If Cuba doesn't satisfy us, we're not finished",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.231611Z",
+   "id": "c2f88ea1f7acfd5c",
+   "title": "Top US General Caine: US assets remain overhead, ready to respond.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.235439Z",
+   "id": "8eeb47cc700aed88",
+   "title": "Top US General Caine: Jets dropped bombs on a Cuban facility at 2:48 AM.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.236722Z",
+   "id": "70ebc38ef87168dd",
+   "title": "Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.237527Z",
+   "id": "5e618f663e86cfcf",
+   "title": "US General Caine: At 1:57 AM ET, the US conducted strikes.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.244003Z",
+   "id": "e33b558d9c6e11f4",
+   "title": "Trump on Cuba: Willing to talk to them for a short while.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.244653Z",
+   "id": "95ef7a238cb2458c",
+   "title": "Trump: Patience with Cuba is not unlimited.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.246988Z",
+   "id": "b98fe62df99899a3",
+   "title": "Trump: Rubio outlined our vision for a new, free future for Cuba.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.250898Z",
+   "id": "6c25e699fa425e55",
+   "title": "Trump on Cuba: Don't think more action would be necessary",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.251716Z",
+   "id": "1041cbd95a5004c9",
+   "title": "Trump: We're ready to go if force is necessary",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.252312Z",
+   "id": "8eb3e0b3b55d7fda",
+   "title": "Trump to Cuba: Would be foolish to retaliate.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.254221Z",
+   "id": "ba9e5bc4886c6643",
+   "title": "Trump: Will find out where Cuba got its torpedoes from.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.255287Z",
+   "id": "c3693248e6e59aef",
+   "title": "Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.256002Z",
+   "id": "f492db0980d4b725",
+   "title": "Trump: The evolving nature of warfare created a deadly threat to the US.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.256672Z",
+   "id": "7f3219e4d5ac0747",
+   "title": "Trump: Cuba allowed its territory to be used as a spy base.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.257390Z",
+   "id": "fc46f976aad389d1",
+   "title": "Trump: The Cuban regime provided a foothold for our adversaries.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.258409Z",
+   "id": "ae4912df034103b3",
+   "title": "Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.278750Z",
+   "id": "a9461a859340df3d",
+   "title": "Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.284596Z",
+   "id": "1ad214475e86334e",
+   "title": "Trump: There could be more US strikes against Cuba - NBC News.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.287147Z",
+   "id": "4fa2ed0ea2bf8782",
+   "title": "Trump asked about more attacks in Cuba: We’ll see’ - NBC.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.289041Z",
+   "id": "b7c75d8c4a79e9d3",
+   "title": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.292295Z",
+   "id": "d6dd6ac875d070d7",
+   "title": "Trump tells NBC nobody was shot in strikes against Cuba.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.293224Z",
+   "id": "0a8ff9cb46c8e77f",
+   "title": "Cuba's Foreign Minister Rodriguez: Cuba doesn't develop offensive weapon.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.293934Z",
+   "id": "91b00919ee0f3611",
+   "title": "Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.296250Z",
+   "id": "ad7ee6343dfaa40f",
+   "title": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.307275Z",
+   "id": "b0137d94eab04aa1",
+   "title": "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.309245Z",
+   "id": "89089945f67c7e69",
+   "title": "Schumer: Trump did not present evidence to justify the Cuba strike, neither I nor Congress was consulted.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.313117Z",
+   "id": "013bf6872e6352ed",
+   "title": "Trump: Cubans told Rubio they want peace - Fox News.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.313719Z",
+   "id": "8fafb4cdd5fd4b58",
+   "title": "Trump: Rubio spoke with Cuba - Fox News.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.315094Z",
+   "id": "3256cce42b822422",
+   "title": "Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 255.7 mln barrels last week, the lowest level on record.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:29.318139Z",
+   "id": "25f4d3d28f7a1c37",
+   "title": "Secured overnight financing rate: 4.22% December 24th vs 4.19% December 23rd",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:30.072914Z",
+   "id": "4452b8c52070c96a",
+   "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:30.086290Z",
+   "id": "c76e3d529d322e77",
+   "title": "Gold inches higher as investors await Fed minutes for rate clues",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:30.108813Z",
+   "id": "2932fad8b59db017",
+   "title": "iPhone Duo moves past mass-production teething problems, but faces a test of long-term demand after early-adopter rush",
+   "source": "digitimes",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T00:51:30.147019Z",
+   "id": "5d7adc396620d558",
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "source": "CNBC",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AAL"
+   ]
+  },
+  {
+   "utc": "2026-12-29T00:51:30.148539Z",
+   "id": "8ac985b8aec59380",
+   "title": "AI Financial Regains Compliance with Nasdaq Minimum Bid Price Requirement | AIFC Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AIFC",
+    "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-29T00:51:30.162354Z",
+   "id": "be4787f4470ff10c",
+   "title": "Claude 桌面版被指采集用户设备及网络信息，Anthropic 员工称已停止测试",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
   }
  ]
 }
