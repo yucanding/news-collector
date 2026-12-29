@@ -119,8 +119,8 @@
   "error": null
  },
  "gn-ft": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "fails": 0,
+  "error": null
  },
  "wsj-business": {
   "fails": 0,
@@ -139,8 +139,8 @@
   "error": null
  },
  "gn-t1-scoop2": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-nyt-deals": {
   "fails": 0,
@@ -167,13 +167,13 @@
   "error": "ERR HTTP Error 403: Forbidden"
  },
  "gn-crypto-event": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "_judge": {
   "last_judged_utc": "2026-12-29T23:21:27.924209Z",
-  "candidates": 144,
-  "judged": 3,
+  "candidates": 100,
+  "judged": 0,
   "stall_alert": false
  },
  "gn-newsfile": {
