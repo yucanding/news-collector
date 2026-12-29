@@ -151,8 +151,8 @@
   "error": null
  },
  "gn-fda": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "keenable": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-29T20:21:47.752816Z",
-  "candidates": 94,
-  "judged": 3,
+  "last_judged_utc": "2026-12-29T20:31:26.320338Z",
+  "candidates": 83,
+  "judged": 1,
   "stall_alert": false
  },
  "gn-newsfile": {
