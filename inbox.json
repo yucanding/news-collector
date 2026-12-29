@@ -1,16 +1,484 @@
 {
- "updated_utc": "2026-12-29T13:51:40.047255Z",
+ "updated_utc": "2026-12-29T14:01:31.864814Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1746,
-  "new": 36,
-  "candidates": 265,
-  "judged": 11,
-  "pushed": 1
+  "fetched": 1719,
+  "new": 25,
+  "candidates": 243,
+  "judged": 7,
+  "pushed": 0
  },
  "items": [
+  {
+   "id": "4c0808807a38cafe",
+   "title": "US CaseShiller 20 YoY Actual 2.45% (Forecast 2.4%, Previous 2.6%)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9910506/US-CaseShiller-20-YoY-Actual-245-Forecast-24-Previous-26.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-29T14:00:01Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "62cc8fea33536c1a",
+   "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+   "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+   "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-29T14:00:01Z",
+   "tickers": [
+    "SBUX"
+   ],
+   "title_tickers": [
+    "SBUX"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "be85d149fb81bcad",
+   "title": "每日空头追踪：Stellantis NV(STLA.US)卖空量激增1,345.82万，卖空成交比例达15%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008487960?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T14:00:01Z",
+   "tickers": [
+    "STLA"
+   ],
+   "title_tickers": [
+    "STLA"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d697262b1e0fa159",
+   "title": "US House Price Index MoM Actual -0.6% (Forecast 0.1%, Previous 0.0%)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "54286d70c03ba834",
+   "title": "Davis Air Conditioning and Heating Coaches Technicians in Real Time and Scores Every Sales Call with ServiceTitan Max Package",
+   "summary": "Third-Generation, Family-Owned HVAC Contractor Leverages Max AI Agents to Coach Residential Technicians, Save Time and Win More Work Third-Generation, Family-Owned HVAC Contractor Leverages Max AI Agents to Coach Residential Technicians, Save Time and Win More Work",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428036/0/en/davis-air-conditioning-and-heating-coaches-technicians-in-real-time-and-scores-every-sales-call-with-servicetitan-max-package.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "TTAN"
+   ],
+   "title_tickers": [
+    "TTAN"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "41542d8e0b73e527",
+   "title": "Illinois' Leading Multi-Location Cannabis Retailer Brings Drive-Through Convenience to Cannabis Consumers Statewide — More Locations Coming Soon",
+   "summary": "nuEra Cannabis launches drive-through dispensary service in East Dubuque, Illinois, marking new milestone in cannabis retail accessibility and convenience.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428038/0/en/illinois-leading-multi-location-cannabis-retailer-brings-drive-through-convenience-to-cannabis-consumers-statewide-more-locations-coming-soon.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "CMS-PB",
+    "MIST",
+    "SCI"
+   ],
+   "title_tickers": [
+    "CMS-PB"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a8659a21cc599fd9",
+   "title": "Did You Lose Money on Goosehead Insurance, Inc. Stock? The Law Offices of Howard G. Smith Continues Its Securities Fraud Investigation After 15.64% Share Price Decline",
+   "summary": "Investigation continues after a November 9, 2026 report concerning Goosehead Insurance, Inc.; shareholders who suffered losses may have claims to recover them Investigation continues after a November 9, 2026 report concerning Goosehead Insurance, Inc.; shareholders who suffered losses may have claims to recover them",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428039/3448/en/did-you-lose-money-on-goosehead-insurance-inc-stock-the-law-offices-of-howard-g-smith-continues-its-securities-fraud-investigation-after-15-64-share-price-decline.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "GSHD"
+   ],
+   "title_tickers": [
+    "GSHD"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9e5ddfa45fc9049a",
+   "title": "Did You Lose Money on Abacus Global Management, Inc. Stock? The Law Offices of Howard G. Smith Continues Its Securities Fraud Investigation After 23.12% Share Price Decline",
+   "summary": "Investigation continues after a November 17, 2026 report concerning Abacus Global Management, Inc.; shareholders who suffered losses may have claims to recover them Investigation continues after a November 17, 2026 report concerning Abacus Global Management, Inc.; shareholders who suffered losses may have claims to recover them",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428040/3448/en/did-you-lose-money-on-abacus-global-management-inc-stock-the-law-offices-of-howard-g-smith-continues-its-securities-fraud-investigation-after-23-12-share-price-decline.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "ABX"
+   ],
+   "title_tickers": [
+    "ABX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "123f6be22f2c7f7c",
+   "title": "BullFrog AI Releases Updated Corporate Presentation Highlighting Commercial Progress and 2027 Growth Strategy",
+   "summary": "BullFrog AI releases its updated corporate presentation highlighting commercial progress, proprietary AI technology and 2027 growth strategy.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428041/0/en/bullfrog-ai-releases-updated-corporate-presentation-highlighting-commercial-progress-and-2027-growth-strategy.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "BFRG",
+    "MSTR"
+   ],
+   "title_tickers": [
+    "BFRG",
+    "MSTR"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0713020b6e087bbb",
+   "title": "WidePoint Appoints Zeesuon Grace Park as Chief Financial Officer",
+   "summary": "WidePoint WYY Appoints Zeesuon Grace Park as Chief Financial Officer.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428044/0/en/widepoint-appoints-zeesuon-grace-park-as-chief-financial-officer.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "GRCE",
+    "WYY"
+   ],
+   "title_tickers": [
+    "GRCE",
+    "WYY"
+   ],
+   "cats": [
+    "mgmt"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2a3d7a711ee1c46f",
+   "title": "SANGRIX Closes US$36.36 Million Private Placement to Fund Its AI Infrastructure Strategy",
+   "summary": "SANGRIX Closes US$36.36 Million Private Placement to Fund Its AI Infrastructure Strategy",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428047/0/en/sangrix-closes-us-36-36-million-private-placement-to-fund-its-ai-infrastructure-strategy.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "MSTR",
+    "SGRX"
+   ],
+   "title_tickers": [
+    "MSTR",
+    "SGRX"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "489afec4a869f10c",
+   "title": "THE MEXICO FUND, INC. ISSUES ITS 2026 ANNUAL REPORT",
+   "summary": "COLUMBIA, Md., Dec. 29, 2026 /PRNewswire/ -- The Mexico Fund, Inc. (NYSE: MXF), today issued its fiscal 2026 Annual Report for the period ended October 31, 2026. A full version of the report is available at the company's website – www.themexicofund.com Annual Report 2026 Highlights During...",
+   "link": "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-issues-its-2026-annual-report-302974936.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "CLBK",
+    "MXF"
+   ],
+   "title_tickers": [
+    "MXF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "456388383c9804c3",
+   "title": "Velo3D Appoints Shai Shahar as Chief Financial Officer",
+   "summary": "Seasoned public company CFO brings more than 25 years of finance and accounting experience FREMONT, Calif., Dec. 29, 2026 /PRNewswire/ -- Velo3D, Inc. (\"Velo3D\" or the \"Company\") (NASDAQ: VELO), a metal additive manufacturing technology company, today announced that Shai Shahar has been...",
+   "link": "https://www.prnewswire.com/news-releases/velo3d-appoints-shai-shahar-as-chief-financial-officer-302975444.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "NDAQ",
+    "VELO"
+   ],
+   "title_tickers": [
+    "VELO"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a38f3a4bacb3a0a1",
+   "title": "Kroger Makes Sticking to New Year's Resolutions Easy with Expanded Simple Truth™ Protein Products",
+   "summary": "This Quitter's Day, Kroger is making protein more affordable with 50% OFF one Simple Truth™ Protein product. CINCINNATI, Dec. 29, 2026 /PRNewswire/ -- As customers make their resolutions, Kroger (NYSE: KR), America's grocer, is making it simpler to have a protein-rich diet. With more than...",
+   "link": "https://www.prnewswire.com/news-releases/kroger-makes-sticking-to-new-years-resolutions-easy-with-expanded-simple-truth-protein-products-302975361.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "CINF",
+    "KR"
+   ],
+   "title_tickers": [
+    "KR"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6475d841e6b2237e",
+   "title": "Discover Your Body's Melody with Zilo's Next-Generation AI Smart Rings at CES 2027",
+   "summary": "LAS VEGAS, Dec. 29, 2026 /PRNewswire/ -- Zilo, a ComBodied AI brand, will introduce its Zilo ONE and Zilo Air smart rings at CES 2027 alongside BodyMelody, an AI framework grounded in inflammation research that helps people understand their individual physiological patterns and make more...",
+   "link": "https://www.prnewswire.com/news-releases/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-rings-at-ces-2027-302975647.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "PPLI",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "70e41ecc9fbc6018",
+   "title": "Valued at $800 Million, TRIP Enters 2027 with 396% U.S. Growth and a Kendall Jenner-fronted Campaign",
+   "summary": "TRIP has become the fastest-growing sparkling drinks brand in the U.S.,1 as it begins its next growth phase with a nationwide \"Start the year calm\" campaign Next generation's alcohol-alternative: In January 2025 more people searched for \"TRIP drinks\" than \"non-alcoholic beer,\" and in 2026...",
+   "link": "https://www.prnewswire.com/news-releases/valued-at-800-million-trip-enters-2027-with-396-us-growth-and-a-kendall-jenner-fronted-campaign-302974487.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9387906b637c57f7",
+   "title": "La Marca Prosecco and Minnie Driver Give Mondays a Makeover with La Marca Mondays",
+   "summary": "Rooted in the Italian tradition of aperitivo, the nationwide campaign invites consumers to make Mondays worth celebrating MODESTO, Calif., Dec. 29, 2026 /PRNewswire/ -- La Marca Prosecco, America's #1 sparkling wine brand¹, today announced La Marca Mondays, a nationwide campaign with...",
+   "link": "https://www.prnewswire.com/news-releases/la-marca-prosecco-and-minnie-driver-give-mondays-a-makeover-with-la-marca-mondays-302975544.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "CMS-PB"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b17c82251347a7de",
+   "title": "Sport Clips Haircuts Signs John Hill to Bring a New Location to St. Louis County, Missouri",
+   "summary": "John Hill, a Missouri entrepreneur, will expand the men's and boys' hair care franchise into St. Louis County, with the location expected to open in 2027. WILDWOOD, Mo., Dec. 29, 2026 /PRNewswire/ -- Sport Clips Haircuts, the leading franchise specializing in haircuts for men and boys,...",
+   "link": "https://www.prnewswire.com/news-releases/sport-clips-haircuts-signs-john-hill-to-bring-a-new-location-to-st-louis-county-missouri-302957739.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T14:00:00Z",
+   "tickers": [
+    "EXE"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2cb4a0b72b52da67",
+   "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+   "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+   "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-29T13:58:12Z",
+   "tickers": [
+    "BX"
+   ],
+   "title_tickers": [
+    "BX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "aac32aeee4c10247",
+   "title": "TUM and SimForge to Open-Source Munich Digital Twin and 10,000 Autonomous Driving Scenarios Built on NVIDIA Open Models and Libraries",
+   "summary": "The release includes a 20-sq-km digital twin with hd map, 10,000 scenarios and NuRec datasets from TUM's EDGAR research vehicle. MUNICH, Dec. 29, 2026 /PRNewswire/ -- The Technical University of Munich (TUM) and SimForge, a member of the NVIDIA Inception program for startups, today...",
+   "link": "https://www.prnewswire.com/news-releases/tum-and-simforge-to-open-source-munich-digital-twin-and-10-000-autonomous-driving-scenarios-built-on-nvidia-open-models-and-libraries-302975808.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T13:58:00Z",
+   "tickers": [
+    "NVDA",
+    "RSSS"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d184939ee85d1f56",
+   "title": "US Redbook YoY Actual 12.1% (Forecast , Previous 11.6%)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9910502/US-Redbook-YoY-Actual-121-Forecast--Previous-116.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-29T13:55:38Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c8a8dfc0541fe61d",
+   "title": "In HelloNation, Funeral Service Expert J. Kelcey Dickinson Shares What Documents Are Needed for Funeral Planning",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUG9OWDNUQ3dwcTd0YUZOTlpzQ0lzTThUS3lIYkJOWExDd1FsdGtvdTBIOGZma0lTbXpjaFlydW5KS1R5VFplQWxPQjF4ZVFfdDVkejFSd2JabUVST3dvQUZieEoydkdwRWFNcnpkU0hpb3dmUHVPSk4wNFp4UzNrYmpTYzh6blVheFlBX3AxQ3Z3OG9mWC0tWjBUbVJSVFhhRzJ2YnRPdWlSYVNVamxGd1ZsR1BUd3JxNEZGZVlFQlExSDNHSFZ3Ynk0QVdJRGhVNzVVZ2s4LTYzWktHV0xSTHhOOTd3a3Z3TUhGUEt3ZDk0b3J1YjJlT0VR?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T13:54:00Z",
+   "tickers": [
+    "SCI"
+   ],
+   "title_tickers": [
+    "SCI"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9c4fb9bd8846304a",
+   "title": "SanDisk Stock Fell 4% as Trump Shifted on Chip Export Bill",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPelpCSGxKTEIwUlhHY2pYOUxyOHc5U012UkRBRFdDSGwza3B1WkNab0hwM2RwS2hIR0l6U2YzMlpVekJ2YWotak1NREFrRXBnQ2FKM0RVb29teTg0MnBYWDNaVnBodUlVd0ZpbFNYRkNBTjExbXNRcHFiWTNKMHJBMDc3eHphRzA3aGp4ai1xT2EtQTNtQTFTbjFCdGE5R1lORERra090eDUwaWN5TDBqSnYtY2puOTFNbTNBWDNXM01CZWM?oc=5",
+   "source": "JournalArta",
+   "tier": null,
+   "published_utc": "2026-12-29T13:47:51Z",
+   "tickers": [
+    "SNDK"
+   ],
+   "title_tickers": [
+    "SNDK"
+   ],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "ef4fee239759b86c",
    "title": "Longtime Fort Wayne Pak Mail Location Transitions to New Ownership After 33 Years of Service",
@@ -172,12 +640,13 @@
   {
    "id": "b12046799f4c82bc",
    "title": "Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc.",
-   "summary": "SPRINGFIELD, Mo., Dec. 29, 2026 /PRNewswire/ -- Great Outdoors Group, LLC (\"Great Outdoors Group\") today announced that Summit Purchaser Sub, Inc., a wholly owned subsidiary of Great Outdoors Group (\"Purchaser\"), has commenced a tender offer to purchase all of the issued and outstanding...",
-   "link": "https://www.prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
-   "source": "PR Newswire",
+   "summary": "# Great Outdoors Group Announces Commencement of Tender Offer to Acquire Sportsman's Warehouse Holdings, Inc. SPRINGFIELD, Mo., Dec. 29, 2026 /PRNewswire/ -- Great Outdoors Group, LLC (\"Great Outdoors Group\") today announced that Summit Purchaser Sub, Inc., a wholly owned subsidiary of Great Outdoors Group (\"Purchaser\"), has commenced a tender offer to purchase all of the issued and outstanding shares of common stock, par value $0.01 per share (the \"Shares\"), of Sportsman's Warehouse Holdings, Inc. (\"Sportsman's Warehouse\") (Nasdaq: SPWH), for $3.05 per Share, in cash, net of applicable withholding taxes and without interest, upon the terms and subject to the conditions set forth in the Offer to Purchase, dated December 29, 2026 (as it may be amended or supplemented from time to time, the ",
+   "link": "https://prnewswire.com/news-releases/great-outdoors-group-announces-commencement-of-tender-offer-to-acquire-sportsmans-warehouse-holdings-inc-302975530.html",
+   "source": "prnewswire.com",
    "tier": 0,
    "published_utc": "2026-12-29T13:45:00Z",
    "tickers": [
+    "NDAQ",
     "SMMT",
     "SPWH"
    ],
@@ -434,6 +903,24 @@
    "updated_article": false
   },
   {
+   "id": "fc8e4731751b6351",
+   "title": "金隅集团(02009.HK)12月29日耗资2511.9万港元回购2480.2万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008486740?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T13:41:46Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5b34b9bfafacb61a",
    "title": "Spanish King Felipe Nominates Feijóo as Prime Minister Candidate",
    "summary": "Spanish King Felipe VI nominated People’s Party leader Alberto Núñez Feijóo as the candidate for prime minister, paving the way for the conservative leader to take power in the coming weeks.",
@@ -546,6 +1033,24 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "df009668879559d6",
+   "title": "途虎养车股份有限公司（09690.HK）回购167,300股 耗资约188.55万港元",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008486865?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T13:39:43Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1780,6 +2285,26 @@
    "updated_article": false
   },
   {
+   "id": "c975605cd86ed7f3",
+   "title": "Anthropic Stock $155: 303 Million Shares Unlock on 5 January",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdnY5bllDakN2OHZRYU1lLVNZa1EyRHRGTXYzN3lfeFVtTXFUV3FlRU5GbThhOVhmZlNDdHZqZkNUVlg2ZVgtS1MxdS1HUGI3cVhEaU82MXFwTEtmVWZGdUdySGpXT25mOTV1N25COEJrNTctRlRJMF9sRjZ4bzk3WmhDZUFWcGNJQ0w2WkZJS18zSHM3TDc4LXlfZF9HejZldGc4YTlwbDVVdkQtNU5pMw?oc=5",
+   "source": "FinanceFeeds",
+   "tier": null,
+   "published_utc": "2026-12-29T13:20:25Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "80c91622a50b8518",
    "title": "Verastem-Aktie startet Phase-3-Studie mit VS-7375",
    "summary": "# Verastem-Aktie startet Phase-3-Studie mit VS-7375 Verastem-Aktie startet die Rekrutierung für eine Phase-3-Studie zu Bauchspeicheldrüsenkrebs. Weitere FDA-Abstimmungen stärken die Pipeline. - Verastem rekrutiert für TARGET-D 301 erstmals Patienten in einer Phase-3-Studie zu metastasiertem Bauchspeicheldrüsenkrebs. - Die FDA akzeptierte die Designs für geplante Phase-3-Studien bei Darm- und Lungenkrebs grundsätzlich. - Für RAMP 301 wurde die Primäranalyse der KRAS-mutierten Gruppe auf das dritte Quartal 2027 verschoben. Verastem Oncology hat am 28. Dezember ein Update zur klinischen Entwicklung von VS-7375 veröffentlicht. Wie das Unternehmen in einer [Mitteilung bei Business Wire](https://www.businesswire.com/news/home/20261228160601/en/Verastem-Oncology-Advances-VS-7375-KRAS-G12D-Clinica",
@@ -1798,26 +2323,6 @@
     "reg"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2cb4a0b72b52da67",
-   "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
-   "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-   "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-29T13:16:12Z",
-   "tickers": [
-    "BX"
-   ],
-   "title_tickers": [
-    "BX"
-   ],
-   "cats": [],
-   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3275,7 +3780,7 @@
   },
   {
    "id": "cf080be9628551a3",
-   "title": "大摩：下调北美大型银行的行业观点至“中性”，维持 富国银行 、花旗、道富及五三银行增持",
+   "title": "大摩：下调北美大型银行的行业观点至“中性”，维持富国银行、花旗、道富及五三银行增持",
    "summary": "",
    "link": "https://news.futunn.com/post/1008481283?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -9570,26 +10075,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "打破美 GE 、西门子垄断！昔日汽轮机业最年轻总工带队，AI算力缺电下，交货2万零件全国产50MW重型燃气轮机，再砸2.64亿扩产",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612291928519513f9e8&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T09:56:17Z",
-   "tickers": [
-    "GE"
-   ],
-   "title_tickers": [
-    "GE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "3a291a1ce4618f8f",
    "title": "丘钛科技(01478.HK)12月29日耗资299.52万港元回购76.6万股",
    "summary": "",
@@ -15827,1258 +16312,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "0af6f4a471d7cde7",
-   "title": "Models – DailySynapse",
-   "summary": "21 Dec [Anthropic](https://dailysynapse.com/news/company/anthropic/)[Anthropic to limit Claude Opus help with model training](https://dailysynapse.com/news/anthropic-claude-opus-pretraining-limits/) 21 Dec [Anthropic](https://dailysynapse.com/news/company/anthropic/)[Anthropic to restrict pretraining research on Claude](https://dailysynapse.com/news/anthropic-claude-pretraining-restrictions/) 20 Dec [Google](https://dailysynapse.com/news/company/google/)[Google DeepMind researcher resigns and urges AI slowdown](https://dailysynapse.com/news/google-deepmind-researcher-resigns-urges-ai-slowdown/)",
-   "link": "https://dailysynapse.com/news/subject/models?dsp=5",
-   "source": "dailysynapse.com",
-   "tier": null,
-   "published_utc": "2026-12-29T04:39:52Z",
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "RSSS"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "cb55ed606532aadf",
-   "title": "Megan DiTrolio - Page 7",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pdnJUSWk3aWxyM1pBc0dUMWdVYklRVG4xaDctWW9yS2NqNDVQWmVrVGV6VGc4SVg2NnRSeHFNaXhrM1RuRXFQdzdheDJTQVU1TUtKcHVuajI5UVZm?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T04:37:15Z",
-   "tickers": [
-    "MGN"
-   ],
-   "title_tickers": [
-    "MGN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "87651e611ae591c1",
-   "title": "Vanguard Target Maturity 2033 Corporate Bond ETF (VBCG.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nZ2ZCWDdRODdySHFNcDZSM3pyYWJSQkJ5clJITFlfVDVuSm1rSFNscUljZUNQZjZCVGp6UC1BUlB3Vk92a1Q0UGFnaTUwc1JiSWY0dFVkRVk?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T04:36:09Z",
-   "tickers": [
-    "TGT"
-   ],
-   "title_tickers": [
-    "TGT"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2ce2ee70905800b4",
-   "title": "Google DeepMind Restricts Gemini's Cryptography Research, Raising Concerns About AI and Mathematics",
-   "summary": "# Google DeepMind Restricts Gemini's Cryptography Research, Raising Concerns About AI and Mathematics *Google DeepMind has joined Anthropic and OpenAI in restricting some uses of advanced AI models for cryptography research. The move is intended to protect digital security, but researchers fear it could also obstruct legitimate mathematical work.* DeepMind has added new safeguards to its Gemini Carbon and Neon models to prevent them from being used to develop ways of breaking widely used encryption systems. The changes were announced on 27 December, following similar announcements from Anthropic and OpenAI earlier this month. Anthropic and OpenAI had already said that testing advanced models had revealed weaknesses in the mathematical foundations of some cryptographic systems. Anthropic up",
-   "link": "https://startupfortune.com/google-deepmind-restricts-geminis-cryptography-research-raising-concerns-about-ai-and-mathematics",
-   "source": "startupfortune.com",
-   "tier": null,
-   "published_utc": "2026-12-29T04:34:34Z",
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "GOOGL",
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "229d5a589829669d",
-   "title": "Au Gold Corp (AUGC.V) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UUjI1U0xWUXFvQ01rblk0UUMzS1g3VFQta3cxeGU1ZjY0b1FYRTdGNE5TbThpQXIxRW5ybmp6M1BXbGJLX2JoTVp6NUJQRTJfcUhtVXlDMW9JR1NlTzJzTXlhYTdYWE41MHNv?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T04:34:09Z",
-   "tickers": [
-    "AUGCF"
-   ],
-   "title_tickers": [
-    "AUGCF"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "49cfe45ed924cb1a",
-   "title": "SBC Medical Completes Acquisition of Sakura Vision, Management Support Provider to Sakura Eye Clinic",
-   "summary": "# SBC Medical Completes Acquisition of Sakura Vision, Management Support Provider to Sakura Eye Clinic ![](https://cts.businesswire.com/ct/CT?id=bwnews&sty=20261228774104r1&sid=bwiftp&distro=ftp) **Business Wire India** **SBC Medical Group Holdings Incorporated (Nasdaq: SBC) (“The Company” or “SBC Medical”), a Medical Services Organization (MSO) providing management support across a wide range of healthcare fields, today announced that its wholly owned subsidiary, SBC Medical Group Co., Ltd., acquired all outstanding shares of Sakura Vision Co., Ltd. on December 28, 2026. Sakura Vision provides management support to Keishokai Medical Corporation, which operates four Sakura Eye Clinic locations in western Tokyo. Through Sakura Vision, SBC Medical will provide management support to these cli",
-   "link": "https://indianweb2.com/2026/12/sbc-medical-completes-acquisition-of.html",
-   "source": "indianweb2.com",
-   "tier": null,
-   "published_utc": "2026-12-29T04:33:00Z",
-   "tickers": [
-    "NDAQ",
-    "SBC"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "625c060355450127",
-   "title": "China States Opposition to US Strikes on Cuba",
-   "summary": "Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-29T04:32:57Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e5f20a328fbce494",
-   "title": "AcroMeta Signs Azure OpenAI Customer Deal but Retains Microsoft Spending Shortfall Risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmxsVTI0el94bXNSZGlJSmNZQ25RT2FLRkpQVHJKQ3d4SXNkXzJNRnI3LWRHZHpNTVRUY3RMeGdhMnBMenZXQ25RQnp5aGVKXzNWVWJaTlZLQzFTYXNNUUVTNGdGN0hYNHVScEtHWDByakFRQWRFYkRFSmo1WF8wVkJzalBpMUdoQWhFNHVYNXpkVnppZjh5VU5LWFVlN0RaMUNYSkQ2U1RMRnkzMl9YOTBUZTFFVE85OGlvZkwtRUhuQ00?oc=5",
-   "source": "Windows Forum",
-   "tier": null,
-   "published_utc": "2026-12-29T04:32:03Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "title_tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e342b17787dc3911",
-   "title": "Smith, Green dig in to erase New Zealand's lead in third test",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1NqWDUzOEJoNzFGbTNGZWRmaENwWXNlb2NpWTFkQ2NtT2NDVEl2UU05czh0NjVLTS12eC1mRmYxb2FlT0NpMm1KWHNOWHU2aW13TlhGMDZscGNzT29fVVZpbHhOeFRXVGtObVFyN21jSGZBam44WDE5Vms5b2ZSXzVUZXAzVnVBS0h1VTFaRDg0VnBwcDlwdXVQcE04WmVIX2FLT1BfOTlPeG9VMlQw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T04:31:25Z",
-   "tickers": [
-    "NZERF"
-   ],
-   "title_tickers": [
-    "NZERF"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "47b324de362f1894",
-   "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon - The News92",
-   "summary": "# Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon Google DeepMind has started rolling out **Gemini cryptanalysis safeguards** on its latest models, Carbon and Neon. The [December 27 announcement](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) says they aim to stop people using Gemini to break widely used cryptography. For developers, the practical question is which cryptography requests still work. Google team states defensive work, post-quantum migration and textbook study stay open. Sponsored ## **TL;DR** - **What it is:** A policy change and model-level safeguards. - **Size:** [Carbon](https://aistudio.google.com/docs/models/gemini-4-carbon) and [Neon](https://aistudio.google.com/docs/models/gemini-4-neon) each have a 1,048,576-token",
-   "link": "https://thenews92.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini-carbon-and-neon",
-   "source": "thenews92.com",
-   "tier": null,
-   "published_utc": "2026-12-29T04:30:32Z",
-   "tickers": [
-    "GOOGL",
-    "PPLI",
-    "QMCO"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "63920cb73e1cbe11",
-   "title": "Micot’s MT1013 shows superiority over cinacalcet in China Phase III trial",
-   "summary": "HONG KONG, December 29, 2026: Micot (02335.HK) has reported that its first-in-class dual-target peptide drug MT1013 achieved statistically significant superiority over cinacalcet on both primary endpoints in a confirmatory Phase III clinical trial in China for secondary hyperparathyroidism in chronic kidney disease patients undergoing maintenance hemodialysis. The topline results from Study MT1013-III-C01, which enrolled 435 patients across 107 clinical centers since July 2025, exceeded clinical expectations. MT1013 demonstrated higher proportions of subjects achieving over 50% and over 30% reductions in intact parathyroid hormone (iPTH) during the Efficacy Assessment Phase compared to cinacalcet, meeting pre-specified superiority criteria. The study also showed significant and sustained s",
-   "link": "https://businessfortnight.com/micots-mt1013-shows-superiority-over-cinacalcet-in-china-phase-iii-trial",
-   "source": "businessfortnight.com",
-   "tier": null,
-   "published_utc": "2026-12-29T04:30:19Z",
-   "tickers": [
-    "TGT"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4993dae90643c1c5",
-   "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T04:28:28Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "300c1dd2a6d37aa7",
-   "title": "Red Bull Monitors Torino After Cairo Opens Door To Sale - Archysport",
-   "summary": "# Red Bull Monitors Torino After Cairo Opens Door To Sale Foreign investors are circling Torino after club president Urbano Cairo opened the door to selling the Serie A side, Foot Mercato reported. The Austrian group Red Bull has monitored Torino for two years and wants to add a historic Italian club to its international network, according to Foot Mercato. Cairo said on November 18 that he was available to sell but had received no offer. On December 3, during Torino’s 120th anniversary, he repeated that position and described himself as optimistic. Foreign interlocutors are studying the dossier at a valuation between 250 million and 300 million euros, Foot Mercato reported, citing its own sources. No acquisition has been agreed. Red Bull has tracked a Torino takeover for two years, Foot Me",
-   "link": "https://archysport.com/2026/12/red-bull-monitors-torino-cairo-opens-door-sale",
-   "source": "archysport.com",
-   "tier": null,
-   "published_utc": "2026-12-29T04:26:41Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c452ac35452be783",
-   "title": "D-Link Expands 5G and 4G Mobile Hotspot Range as AI Fuels Cybersecurity Concerns",
-   "summary": "The F509 and DWR-933W offer dedicated Wi-Fi networks in place of public hotspots. TAIPEI, Dec. 28, 2026 /PRNewswire/ -- D-Link Corporation (TWSE: 2332) today announced the expansion of its 5G and 4G mobile hotspot range with the F509 and DWR-933W for people working and traveling over the...",
-   "link": "https://www.prnewswire.com/news-releases/d-link-expands-5g-and-4g-mobile-hotspot-range-as-ai-fuels-cybersecurity-concerns-302975665.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T04:22:00Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8c5a33baa25cd280",
-   "title": "Data centre giant rejects takeover attempt from Goodman and Digital Realty",
-   "summary": "# NextDC fends off rivals in battle for control of data centre giant NextDC has knocked back two rivals that raided its share register and now want board seats, accusing them of trying to take control without paying shareholders for it. The data centre giant’s board unanimously rejected the plan from Ackland Investments, a vehicle owned equally by property group Goodman and US data centre operator Digital Realty. Ackland has [snapped up a 19.9 per cent interest](https://smh.com.au/business/companies/aftermarket-raid-embattled-data-centre-company-nextdc-s-shares-soar-20261105-p61bof.html) in NextDC in about five weeks, stopping just short of the 20 per cent mark that generally triggers a full takeover offer. It wants board seats for Goodman chief executive Greg Goodman and Digital Realty ch",
-   "link": "https://smh.com.au/technology/nextdc-fends-off-rivals-in-battle-for-control-of-data-centre-giant-20261229-p61p5n.html",
-   "source": "smh.com.au",
-   "tier": null,
-   "published_utc": "2026-12-29T04:21:43Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9a2a1f5f0fa5a9bd",
-   "title": "Data centre giant rejects takeover attempt from Goodman and Digital Realty",
-   "summary": "# NextDC fends off rivals in battle for control of data centre giant NextDC has knocked back two rivals that raided its share register and now want board seats, accusing them of trying to take control without paying shareholders for it. The data centre giant’s board unanimously rejected the plan from Ackland Investments, a vehicle owned equally by property group Goodman and US data centre operator Digital Realty. Ackland has [snapped up a 19.9 per cent interest](https://brisbanetimes.com.au/business/companies/aftermarket-raid-embattled-data-centre-company-nextdc-s-shares-soar-20261105-p61bof.html) in NextDC in about five weeks, stopping just short of the 20 per cent mark that generally triggers a full takeover offer. It wants board seats for Goodman chief executive Greg Goodman and Digital",
-   "link": "https://brisbanetimes.com.au/technology/nextdc-fends-off-rivals-in-battle-for-control-of-data-centre-giant-20261229-p61p5n.html",
-   "source": "brisbanetimes.com.au",
-   "tier": null,
-   "published_utc": "2026-12-29T04:21:43Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1ae7b53a93f4b51c",
-   "title": "Data centre giant rejects takeover attempt from Goodman and Digital Realty",
-   "summary": "# NextDC fends off rivals in battle for control of data centre giant NextDC has knocked back two rivals that raided its share register and now want board seats, accusing them of trying to take control without paying shareholders for it. The data centre giant’s board unanimously rejected the plan from Ackland Investments, a vehicle owned equally by property group Goodman and US data centre operator Digital Realty. Ackland has [snapped up a 19.9 per cent interest](https://watoday.com.au/business/companies/aftermarket-raid-embattled-data-centre-company-nextdc-s-shares-soar-20261105-p61bof.html) in NextDC in about five weeks, stopping just short of the 20 per cent mark that generally triggers a full takeover offer. It wants board seats for Goodman chief executive Greg Goodman and Digital Realt",
-   "link": "https://watoday.com.au/technology/nextdc-fends-off-rivals-in-battle-for-control-of-data-centre-giant-20261229-p61p5n.html",
-   "source": "watoday.com.au",
-   "tier": null,
-   "published_utc": "2026-12-29T04:21:43Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bf50893057d59bcf",
-   "title": "Data centre giant rejects takeover attempt from Goodman and Digital Realty",
-   "summary": "# NextDC fends off rivals in battle for control of data centre giant NextDC has knocked back two rivals that raided its share register and now want board seats, accusing them of trying to take control without paying shareholders for it. The data centre giant’s board unanimously rejected the plan from Ackland Investments, a vehicle owned equally by property group Goodman and US data centre operator Digital Realty. Ackland has [snapped up a 19.9 per cent interest](https://theage.com.au/business/companies/aftermarket-raid-embattled-data-centre-company-nextdc-s-shares-soar-20261105-p61bof.html) in NextDC in about five weeks, stopping just short of the 20 per cent mark that generally triggers a full takeover offer. It wants board seats for Goodman chief executive Greg Goodman and Digital Realty",
-   "link": "https://theage.com.au/technology/nextdc-fends-off-rivals-in-battle-for-control-of-data-centre-giant-20261229-p61p5n.html",
-   "source": "theage.com.au",
-   "tier": null,
-   "published_utc": "2026-12-29T04:21:43Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a6fdff4debf415f0",
-   "title": "NEXTDC Rejects Goodman–Digital Realty Plan to Gain Effective Control",
-   "summary": "# NEXTDC Rejects Goodman–Digital Realty Plan to Gain Effective Control ## Overview - [NEXTDC](https://particle.news/entity/nextdc/g/11g1mklvr2?ref=cluster:22847682)’s board unanimously rejected a proposal from Ackland Investments on Tuesday that sought board seats and asset transfers instead of a takeover offer. - Ackland, a vehicle jointly owned by [Goodman Group](https://particle.news/entity/goodman-group/m/04gk7rv?ref=cluster:22847682) and [Digital Realty](https://particle.news/entity/digital-realty/m/05c32p5?ref=cluster:22847682), holds a 19.9% relevant interest in [NEXTDC](https://particle.news/entity/nextdc/g/11g1mklvr2?ref=cluster:22847682) and proposed appointing the two firms’ chief executives to the [NEXTDC](https://particle.news/entity/nextdc/g/11g1mklvr2?ref=cluster:22847682) b",
-   "link": "https://particle.news/story/nextdc-rejects-goodmandigital-realty-plan-to-gain-effective-control",
-   "source": "particle.news",
-   "tier": null,
-   "published_utc": "2026-12-29T04:21:43Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "mgmt"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6bd44e8baa056fef",
-   "title": "[New Book Recommendation] Seeing the Full Scope of Finance Through the Silver Screen--The Joint Launch of the Five-Volume Series Learning Finance Through Movies by Professor Huasheng Gao",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPbmdjR3FlckdHOHZnc0F0alJ2R0dEX055dVRpaklEYlVZdHhlLVR6dUo1eFNtTHBNbUVKOUdYZ2Y4eURhdXZJd0pCU0tNTUpxOFdmclM2RUVVckFPNHhWZll3ZFNvNGZtRFlmTVloWkZXc3dtc2FoVzNDUmJ0dHN4N2huQVRyaXE3RkF4LXVqRmVNQlZvVTJqekltU3A5Y3dpM0xJZm95Uy1xT1lRX05PV2VlWTlUM0NiN293b256cGNBRGRfRWtNVjZhLTl2R0Q2aWlKMXNhYS0wZzU4blp2SF9RMUFJQlg5MFZwNFBYNllwcXE1eXNnRlJhMzVnSFliRU5WSHJ2MkZKMTlSN3phTnF0cGRaa3VROF94NDQwSmhqZGsydUtWZlV3bDFuNFJkQVdOREM5YnIwbDRPcGFSdGhkUm5BenhUdGkyMVBZSHhYWV9FaGpJS2ctSFpjTXMz?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T04:16:06Z",
-   "tickers": [
-    "JYNT"
-   ],
-   "title_tickers": [
-    "JYNT"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3f2dff77447a6a74",
-   "title": "Compass Pathways-Aktie: FDA akzeptiert Antrag am 23. Dezember",
-   "summary": "# Compass Pathways-Aktie: FDA akzeptiert Antrag am 23. Dezember Compass Pathways-Aktie: Die FDA akzeptierte am 23. Dezember 2026 den COMP360-Antrag. Die Prüfung erhält den Status Priority Review. Die FDA gewährte dem Antrag den Status Priority Review. Als reguläres Zieldatum für die Entscheidung wurde Juli 2027 genannt; zugleich will die Behörde nach Unternehmensangaben wegen eines National Priority Vouchers früher handeln. Die Annahme des Antrags basiert auf Daten aus zwei Phase-3-Studien und einer Phase-2b-Studie mit insgesamt mehr als 1.000 Teilnehmern. Laut der Mitteilung wurden die primären Endpunkte in allen drei Studien erreicht. Die FDA habe keine möglichen Prüfprobleme identifiziert und plane derzeit keine Sitzung eines Beratungsausschusses.",
-   "link": "https://ad-hoc-news.de/boerse/news/nebenwerte/compass-pathways-aktie-fda-akzeptiert-antrag-am-23-dezember/70708377",
-   "source": "ad-hoc-news.de",
-   "tier": null,
-   "published_utc": "2026-12-29T04:11:00Z",
-   "tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "title_tickers": [
-    "CMPS",
-    "COMP"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "66942fff9da15d59",
-   "title": "Record 61 New Drugs Approved by FDA in 2026, Including a Weight-Loss Pill and New Blood Pressure Medicines",
-   "summary": "The Food and Drug Administration's drug center approved 61 new medicines in 2026, the most in a single year. The total, which runs through Dec. 18, surpasses the previous record of 59 set in 2018, [Becker's Hospital Review reported](https://www.beckershospitalreview.com/pharmacy/fda-approves-record-number-of-new-drugs-in-2026/).",
-   "link": "https://medicaldaily.com/fda-record-61-novel-drugs-approved-2026-482903",
-   "source": "medicaldaily.com",
-   "tier": null,
-   "published_utc": "2026-12-29T04:10:54Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5effc77b1bfa079b",
-   "title": "Emerging Market Equities Poised to Gain From Earnings Growth, Attractive Valuations",
-   "summary": "Emerging market equities could benefit from attractive valuations relative to U.S. stocks, earnings growth and the potential for a sustained reallocation of global capital heading into 2027, William Blair said.",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-29T04:10:00Z",
-   "tickers": [
-    "EMRH"
-   ],
-   "title_tickers": [
-    "EMRH"
-   ],
-   "cats": [
-    "supply"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "124b41a8fe784d21",
-   "title": "Everest Medicines Limited: Dual Primary Endpoint Superiority! Micot's(02335.HK) First-in-Class Dual-Target Peptide Drug MT1013 Achieves Better-than-Expected Topline Results in a Confirmatory Phase III Clinical Trial in China",
-   "summary": "# Everest Medicines Limited: Dual Primary Endpoint Superiority! Micot's(02335.HK) First-in-Class Dual-Target Peptide Drug MT1013 Achieves Better-than-Expected Topline Results in a Confirmatory Phase III Clinical Trial in China ![](https://www.acnnewswire.com/images/company/2026micot220px.jpg) HONG KONG, Dec 29, 2026 - (ACN Newswire) - Key Highlights - Statistically Significant Superiority on Both Primary Endpoints, Exceeding Clinical Expectations: In a head-to-head registrational Phase III clinical study against cinacalcet, the proportions of subjects in the MT1013 group achieving >50% and >30% reductions in iPTH during the Efficacy Assessment Phase (EAP) were both significantly superior to those in the cinacalcet group-with the former meeting the pre-specified superiority criterion and th",
-   "link": "https://finanznachrichten.de/nachrichten-2026-12/70480021-everest-medicines-limited-dual-primary-endpoint-superiority-micot-s-02335-hk-first-in-class-dual-target-peptide-drug-mt1013-achieves-better-than-ex-011.htm",
-   "source": "finanznachrichten.de",
-   "tier": null,
-   "published_utc": "2026-12-29T04:10:00Z",
-   "tickers": [
-    "EG",
-    "TGT"
-   ],
-   "title_tickers": [
-    "EG",
-    "TGT"
-   ],
-   "cats": [
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T10:11:32.405209Z",
-   "id": "57b868cf50759834",
-   "title": "South Korea says 398,000 foreigners' personal information leaked in website hacks",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.406573Z",
-   "id": "23f10b91a334585a",
-   "title": "South Korea chief justice seeks dismissal of historic impeachment case",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.447334Z",
-   "id": "785f5ecfaa9864c6",
-   "title": "VinFast Widens Entry Points for First-Time EV Buyers in Indonesia, With E-Motorcycles From Rp17.5 Million and the VF 3 From Rp156 Million – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.462226Z",
-   "id": "ece74353692e6d51",
-   "title": "Rightmove Plc - Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.522051Z",
-   "id": "279944c6307bcbd4",
-   "title": "A Dramatic U.S. Attack, but Cuba Has Already Suffered a Year of Crisis",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.524965Z",
-   "id": "2fc2a9df0abc6717",
-   "title": "Opinion | What the Science Says About Manifesting Your Hopes and Dreams",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.526261Z",
-   "id": "cf9340e64aada5c3",
-   "title": "‘Sex Contracts’ Scandal Roils Colombia and Former President Gustavo Petro",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.531611Z",
-   "id": "5fe08cf872ca6aa9",
-   "title": "Kingfisher Reviews a Successful 2026 and Outlines 2027 Plans",
-   "source": "TMX Newsfile",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:11:32.533611Z",
-   "id": "c6e33acecb5af164",
-   "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-   "source": "CoinDesk",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:40.886451Z",
-   "id": "e17c8e09f67edf6a",
-   "title": "Übernahme in Frankfurt: Commerzbank-Aufsicht stellt sich gegen Unicredit",
-   "source": "n-tv.de",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:40.897286Z",
-   "id": "fd6c0ee9ef5f8994",
-   "title": "Bill Gates' Cascade kauft Four-Seasons-Anteil von saudischem Prinzen Alwaleed",
-   "source": "aktien.news",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.011883Z",
-   "id": "40964a5a049ac5e6",
-   "title": "Cuban President Warns of Being Dragged Into War",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.482527Z",
-   "id": "b06cdda321cee2f7",
-   "title": "Transaction in Own Shares | SHEL Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.485707Z",
-   "id": "48e60bb7097dc9e8",
-   "title": "Noah's U.S. Fintech Platform ArkOS Launches Access to Business Banking Accounts Through a U.S. Bank Partner, Helping Companies Go Global and Manage Funds Worldwide | NOAH Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.575510Z",
-   "id": "da5ea022ef3740b3",
-   "title": "Noah's U.S. Fintech Platform ArkOS Launches Access to Business Banking Accounts Through a U.S. Bank Partner, Helping Companies Go Global and Manage Funds Worldwide",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.619983Z",
-   "id": "685bcf56c10e56ce",
-   "title": "Guinea-Bissau prosecutors summon seven suspects in rapper's killing",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.624648Z",
-   "id": "7eca820c7f9f7e1f",
-   "title": "Interim Maple Leafs coach Gerard Gallant set for debut against Ducks",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.664281Z",
-   "id": "cc9fc4067518b583",
-   "title": "Noah's U.S. Fintech Platform ArkOS Launches Access to Business Banking Accounts Through a U.S. Bank Partner, Helping Companies Go Global and Manage Funds Worldwide – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.672887Z",
-   "id": "55549a3defb312a2",
-   "title": "Saniona submits clinical trial application in the EU for SAN2668 in severe pediatric epilepsies",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.674066Z",
-   "id": "65b7db26207882e9",
-   "title": "Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.677473Z",
-   "id": "23025d8c1feaf059",
-   "title": "UK ‘can’t support’ US strikes on Cuba, says Ed Miliband",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.694314Z",
-   "id": "8ee97de0007879e0",
-   "title": "Exit Interview: Retiring W.N.B.A. Commissioner Cathy Engelbert",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.702281Z",
-   "id": "6226258349cb9af8",
-   "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.708981Z",
-   "id": "e014abc7154c80b6",
-   "title": "Artificial Intelligence - Page 7",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:21:41.758577Z",
-   "id": "794fada90a8cdfb5",
-   "title": "Noah's U.S. Fintech Platform ArkOS Launches Access to Business Banking Accounts Through a U.S. Bank Partner, Helping Companies Go Global and Manage Funds Worldwide",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "BDTX",
-    "NOAH",
-    "SMMT"
-   ]
-  },
-  {
-   "utc": "2026-12-29T10:21:41.767410Z",
-   "id": "39b16d64d898fa4f",
-   "title": "iHuman Inc. Announces Third Quarter 2026 Unaudited Financial Results | IH Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "IH"
-   ]
-  },
-  {
-   "utc": "2026-12-29T10:31:26.616098Z",
-   "id": "88601d0f3f15da5b",
-   "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:26.623474Z",
-   "id": "97edd769ef3c2ee7",
-   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:26.637974Z",
-   "id": "3312dd05cd488616",
-   "title": "Shapiro faces the left in first big 2028 test",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:27.311438Z",
-   "id": "dd04f4476b41ec9d",
-   "title": "A股工业母机概念股普涨，大族数控涨超11%，日发精机10CM涨停",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:27.312183Z",
-   "id": "5768ac92dca21420",
-   "title": "工业母机概念反复活跃 大族数控涨超12%",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.274937Z",
-   "id": "7fbf76b5d689e7de",
-   "title": "W.MANAGEMENT Opens Its First Global Flagship Store in Hong Kong",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.291954Z",
-   "id": "8ec0a6b1ecbe6c1a",
-   "title": "Flavors of Friendship: Tracing Hainanese Roots in Nanyang",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.293124Z",
-   "id": "9475782b07832e8e",
-   "title": "Pro Wrestling League expands Season 6 broadcast to Saudi Arabia and Qatar",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.327245Z",
-   "id": "08e9a5fedb046122",
-   "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.328403Z",
-   "id": "480a6e6c25a4e9a3",
-   "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.341419Z",
-   "id": "0c9080f8b3cfd7e3",
-   "title": "Nuveen Ultra Short Income ETF (NUSB.O) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.433536Z",
-   "id": "4bcf805d91542fdc",
-   "title": "K33 announces timetable for the distribution in kind of shares in Reverion Capital",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.463456Z",
-   "id": "610041d164fcb516",
-   "title": "Canada World Junior goalie William Lacelle has a ‘superpower’: His hearing loss",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.464599Z",
-   "id": "1549f6e35d8e5cfc",
-   "title": "Will NBA’s conference finals curse change contenders’ approaches?",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:31:28.567236Z",
-   "id": "90c11d250b197e6d",
-   "title": "UnitedHealth Surgery Partners Bid Cleared for Talks",
-   "source": "distilinfo.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "SGRY",
-    "UNH"
-   ]
-  },
-  {
-   "utc": "2026-12-29T10:36:41.611762Z",
-   "id": "ddb96cb060a93fc7",
-   "title": "Trump’s Foreign Policy Undercuts Support by Shutting Out Congress and Voters",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:41.615685Z",
-   "id": "183e07bd3233dfc7",
-   "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:41.617257Z",
-   "id": "5d8426a59ceaa29f",
-   "title": "The Misguided Government Rule Creating AI Blind Spots",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:41.847087Z",
-   "id": "a4aa7d2f56bec7aa",
-   "title": "Nifty Likely to be Sideways Till March, Emkay Says",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:41.847111Z",
-   "id": "c0b085ab832e1a3a",
-   "title": "高盛研报：哔哩哔哩新游《三国：王道天下》开局稳健，维持「买入」评级，目标价 17 美元和 132 港元",
-   "source": "TechFlow",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:42.154723Z",
-   "id": "daf3abac3954d86d",
-   "title": "普利特（002324）股东周文质押4800万股，占总股本4.32%",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:42.930328Z",
-   "id": "4edc186d3abb2964",
-   "title": "TBURF.PQ - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:42.936609Z",
-   "id": "878eaa3eecdbaba0",
-   "title": "Stalled shareholder meet casts uncertainty over key decisions at India's Tata Sons",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:42.964057Z",
-   "id": "12e1137993ada40a",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:42.991778Z",
-   "id": "d5f3040ebbcb0319",
-   "title": "NBPE - Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:43.003944Z",
-   "id": "c3126e0c4c31c230",
-   "title": "Docs emerge for Southeast Asia's largest advanced plastics recycling plant",
-   "source": "The News International",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:36:43.095510Z",
-   "id": "c23ec9316454852c",
-   "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
-   "source": "The Globe and Mail",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "AVGO",
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-29T10:41:27.531190Z",
-   "id": "e6d5201d8ce395ab",
-   "title": "铸帝控股(01413.HK)完成配售合共6560万股 净筹1170万港元",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:27.531819Z",
-   "id": "9d9536d7bdcdcb27",
-   "title": "港股通建行净流入6.19亿港元",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:27.542668Z",
-   "id": "46261679e91d7601",
-   "title": "日发精机(002520.SZ)：截至目前Airwork公司仍处于被银团接管状态",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:27.544895Z",
-   "id": "c9c6d9c069bab2b8",
-   "title": "港股异动 | 国民技术(02701)现涨逾7% 全球网络安全风险升温 公司具备后量子密码相关能力芯片已批量出货",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:28.362796Z",
-   "id": "c1048970bdaba1ca",
-   "title": "Artificial Intelligence Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:28.365791Z",
-   "id": "1901a95172074ee7",
-   "title": "Sign In - PR Newswire for Journalists",
-   "source": "PR Newswire for Journalists",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:28.428559Z",
-   "id": "8d76a5442636bc96",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:28.484306Z",
-   "id": "96ce53fc832e2f88",
-   "title": "New Oriental to Report Second Quarter 2027 Financial Results on January 27, 2027 – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:41:28.505589Z",
-   "id": "c076131fdd1d7367",
-   "title": "WHY Does Customer Concentration Make Celestica (TSX:CLS) Stock Swing So Sharply?",
-   "source": "kalkine.ca",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:25.326836Z",
-   "id": "e3f0c8298908318a",
-   "title": "China to improve approaches on consumer goods trade-in",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:25.342561Z",
-   "id": "4c42d6b1b775b6c6",
-   "title": "Democrats' Supreme Court reform push gains midterm momentum",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.329374Z",
-   "id": "eec2cd435200bb9e",
-   "title": "LULU Stock News: BFA Law Files Expanded Securities Fraud Class Action Against Lululemon, Extending Class Period Back to December 6, 2024",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.367155Z",
-   "id": "7ee7737364646a0f",
-   "title": "RH Stock News: RH Investigated for Securities Fraud Over Potential Misstatements about its Consumer Demand Issues",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.370636Z",
-   "id": "bc6e6d5e1fa6b6c7",
-   "title": "How Much Iron Should Be in a Prenatal Vitamin? (2027): Needed Selected for Its Separate Iron Supplementation Approach by Consumer365",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.782311Z",
-   "id": "a19eb4373b815012",
-   "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.797252Z",
-   "id": "6acc3a7180efc499",
-   "title": "Software & SaaS Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.818462Z",
-   "id": "a4b16d6547cce18f",
-   "title": "GOF Stock News: Guggenheim Strategic Sued for Securities Fraud Over Alleged Misstatements about its Monthly Distribution Issues",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.842972Z",
-   "id": "48a2ea4777ad9f73",
-   "title": "RH Stock News: RH Investigated for Securities Fraud Over Potential Misstatements about its Consumer Demand Issues",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.843010Z",
-   "id": "a0f81673b001ad7a",
-   "title": "LULU Stock News: BFA Law Files Expanded Securities Fraud Class Action Against Lululemon, Extending Class Period Back to December 6, 2024",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.854197Z",
-   "id": "39165473cc66fa94",
-   "title": "How Much Iron Should Be in a Prenatal Vitamin? (2027): Needed Selected for Its Separate Iron Supplementation Approach by Consumer365",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.878485Z",
-   "id": "b38225f8ea65ab5a",
-   "title": "Microport Cardioflow Medtech Corp (2160.HK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.883945Z",
-   "id": "31f301a0a486f47c",
-   "title": "KraneShares Hedgeye Hedged Equity Index ETF (KSPY.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T10:51:26.885002Z",
-   "id": "2d9acb69c8652afa",
-   "title": "Innovator US Equity Accelerated Plus ETF - October (XTOC.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-29T10:51:26.887130Z",
    "id": "f4af9d84207a1dd3",
@@ -24565,6 +23801,795 @@
    "cats": [],
    "tickers": [
     "SPRC"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:31.927682Z",
+   "id": "a8117aad03b3d3bb",
+   "title": "Effective Fed Funds Rate 4.14% Dec. 28 vs 4.14% Dec. 24.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:31.949325Z",
+   "id": "a0089786b4552598",
+   "title": "US extends ban on American flights over Cuba until 7pm GMT - AFP",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.328008Z",
+   "id": "2209d80ab536554d",
+   "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.339240Z",
+   "id": "a61bad32732b5727",
+   "title": "Stock Market Today: Treasury Yields Rise, Stock Futures Slip",
+   "source": "WSJ",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.366351Z",
+   "id": "cb48b3446c414ad2",
+   "title": "Indonesia levy on miners’ profits hits shares",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.443832Z",
+   "id": "f3796aabea0d0d75",
+   "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.568134Z",
+   "id": "e6c6768f923e859a",
+   "title": "韩国科斯达克今年新上市 65 家，创 12 年新低",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.572386Z",
+   "id": "d890754e38ee590e",
+   "title": "Strategists Downplay Yen Intervention Risk Despite Weakness",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.576118Z",
+   "id": "c1c4454d2e2dd82c",
+   "title": "China's foreign minister: boost collaboration with law enforcement and security agencies",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.578098Z",
+   "id": "f4b5a06f1476effa",
+   "title": "China's foreign minister: we will enhance quality and impact of personnel protection",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.579684Z",
+   "id": "424ef66168c20c8a",
+   "title": "China's foreign minister: persistently pursue solutions to hotspot issues, with Chinese characteristics",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.583228Z",
+   "id": "e01ff6b0ca2be07f",
+   "title": "China's foreign minister: we will actively advance peace and settle international and regional disputes",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.616529Z",
+   "id": "184c56eb8f7678ec",
+   "title": "China's foreign minister: will actively maintain stability in major-country relations",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.617850Z",
+   "id": "64181fa86cefe8fb",
+   "title": "China’s foreign minister: we will perform well as BRICS president",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.622039Z",
+   "id": "cbc5d701d5625826",
+   "title": "China's foreign minister: continue to erect barriers to safeguard overseas interests and security",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:32.695715Z",
+   "id": "29c4255098eb3a57",
+   "title": "JD Reportedly in Talks for Stake in Magazine Luiza",
+   "source": "gurufocus.com",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.181387Z",
+   "id": "fe40b90ed5f8f46c",
+   "title": "lululemon athletica, inc. (NASDAQ: LULU) SHAREHOLDER ALERT: Investors with Losses may Seek to Lead the Class Action in lululemon athletica, inc. Securities Lawsuit - Contact Portnoy Law Firm",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.186558Z",
+   "id": "ea686807dde86b53",
+   "title": "Catch Makes the Phone App Smart",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.190217Z",
+   "id": "f22cb3fa5a121f99",
+   "title": "NVIDIA Corp. (NASDAQ: NVDA) INVESTIGATION ALERT: Portnoy Law Firm Announces Investigation into NVIDIA Corp. Concerning Potential Securities Fraud",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.190259Z",
+   "id": "c4e8b7a0fed41355",
+   "title": "Kinross Gold Corporation (NYSE: KGC) SHAREHOLDER ALERT: Investors With Losses May Seek to Lead the Class Action in Kinross Gold Corporation Securities Lawsuit - Contact Portnoy Law Firm",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.190292Z",
+   "id": "62c86ba65c297661",
+   "title": "Arbor Realty Trust, Inc. (NYSE: ABR) SHAREHOLDER ALERT: Investors With Losses May Seek to Lead the Class Action in Arbor Realty Trust, Inc. Securities Lawsuit - Contact Portnoy Law Firm",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.190319Z",
+   "id": "617d8f6d75c31cdb",
+   "title": "Lennar Corporation (NYSE: LEN) SHAREHOLDER ALERT: Investors With Losses May Seek to Lead the Class Action in Lennar Corporation Securities Lawsuit - Contact Portnoy Law Firm",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.190348Z",
+   "id": "9fdefa9e1b295d32",
+   "title": "NuScale Power Corporation (NYSE: SMR) SHAREHOLDER ALERT: Investors With Losses May Seek to Lead the Class Action in NuScale Power Corporation Securities Lawsuit - Contact Portnoy Law Firm",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.195504Z",
+   "id": "a86d5e78212d38b5",
+   "title": "Pittsfield Village Receives 2026 Associa Green Grant",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.198204Z",
+   "id": "415d022769824fe3",
+   "title": "Associa Cares Canada Awards $5,000 Disaster Relief Grant to Parachutes for Pets",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.200262Z",
+   "id": "f2e847559ac43569",
+   "title": "Refresh Your Workspace: A 2027 Guide to Upgrading Your Home Office",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.220912Z",
+   "id": "93d0ac90e43f81bf",
+   "title": "Paris Baguette Brings Back Fan-Favorite Cookie Butter Pastries & Beverages For Winter",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.231454Z",
+   "id": "bcdcb9db10e6aa01",
+   "title": "Fit Bodies Academy Launches: Affordable Online Fitness Certifications from Suzelle Snowden, with Teaching Vacation Opportunities",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.236933Z",
+   "id": "eba7bac6376d5874",
+   "title": "Smashburger Puts New Year's Resolutions on Hold with Launch of New Hangover Brunch Box",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.273986Z",
+   "id": "93dde4681111e8a4",
+   "title": "Baby Reveal™ Announces First-of-Its-Kind Pregnancy Wellness Platform and Complimentary Gender Testing for 100 Expectant Mothers",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.283801Z",
+   "id": "67b76fe06540394c",
+   "title": "Museum of Illusions Makes 2026 a Year of Growth: Eight New Museums, Three Relaunches, and a Gift to Communities Nationwide",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.289226Z",
+   "id": "e1d47b26eabcf844",
+   "title": "NIRON MAGNETICS TO SHOWCASE RARE-EARTH-FREE MOTORS, ACTUATORS AND SPEAKERS AT CES 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.300587Z",
+   "id": "63e7df780a8b8889",
+   "title": "Natus Takes on Challenges in Neurodiagnostic Industry with Creation of ND Professional Series",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.305261Z",
+   "id": "96f48592f4c0c7c3",
+   "title": "New Year, Simpler Wellness: Totaria Encourages Small, Sustainable Habits for 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.318868Z",
+   "id": "f2209bbce934e111",
+   "title": "Hunter Nation Members are America's Greatest Conservationists",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.324006Z",
+   "id": "e7d4a34cb7ab4bed",
+   "title": "Phones Are Leaving Classrooms and AI Is Arriving. CENTEGIX Predicts 2027 Is the Year School Districts Answer, \"Who's Watching?\"",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.328841Z",
+   "id": "3ec0e252837436d0",
+   "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:33.334201Z",
+   "id": "caf32e32ca4e6166",
+   "title": "IFA Names Steve White of PuroClean as Recipient of 2026 William Rosenberg Foundation Leadership Award",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.199423Z",
+   "id": "1127c14c1bdad680",
+   "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+   "source": "Bloomberg.com",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.329792Z",
+   "id": "7a9b7311dd582fb8",
+   "title": "The National Police Association Supports South Carolina Bill Creating Dedicated Advocate for First Responder Families",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.364835Z",
+   "id": "60e7ea831c71e857",
+   "title": "HelloNation Features HVAC Expert Darryl Johnson on What to Know Before Replacing an Old Furnace",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.559169Z",
+   "id": "ff2f81abaf6ebba2",
+   "title": "Phones Are Leaving Classrooms and AI Is Arriving. CENTEGIX Predicts 2027 Is the Year School Districts Answer, \"Who's Watching?\"",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.565832Z",
+   "id": "1d1f4b577d500432",
+   "title": "Hunter Nation Members are America's Greatest Conservationists",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.580711Z",
+   "id": "4e75f711ed8efe67",
+   "title": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.620748Z",
+   "id": "1442eda7df39c7c7",
+   "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.622776Z",
+   "id": "759cddb94c9d2e0c",
+   "title": "IFA Names Steve White of PuroClean as Recipient of 2026 William Rosenberg Foundation Leadership Award",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.644072Z",
+   "id": "8136d4027cace843",
+   "title": "Optical Expert Shawn \"Jake\" Smith Shares Signs That Glasses Need a Professional Adjustment in HelloNation",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.648403Z",
+   "id": "3ccfd1a6975d8136",
+   "title": "Dental Experts Dr. Ryan Smith & Dr. Scott Wilkes Discuss Root Canal vs. Tooth Extraction Decisions in HelloNation",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.656532Z",
+   "id": "9b12a2cd11ff8576",
+   "title": "HelloNation Highlights Support for Forgotten Child Fund & Love's Arm in Chattanooga",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.673596Z",
+   "id": "22c67a638cf1b96f",
+   "title": "Cresivus Investment LLC Invests in Thedex Inc., a Silicon Valley-Based AI-Native Security Platform",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.710247Z",
+   "id": "716f535eb5295a7f",
+   "title": "VictoryShares Small Cap Free Cash Flow ETF (SFLO.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.719125Z",
+   "id": "a4a0589c39cdb686",
+   "title": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.737614Z",
+   "id": "0cd9cfa4160ccc2d",
+   "title": "Colorado, Denver tangle in non-conference matchup",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.739832Z",
+   "id": "b29f06044f8203c5",
+   "title": "Cooper Koch, streaking Iowa set sights on South Dakota",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.812858Z",
+   "id": "57ae203862038a0a",
+   "title": "Shiffrin leads American one-two in Gosau for first win of season",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.830398Z",
+   "id": "33ce72b4f281f970",
+   "title": "Chile orders Anglo American to clear spill residue at halted Los Bronces mine",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.884388Z",
+   "id": "534403cc4b2465f0",
+   "title": "Form 8.3 - DCC Energy plc – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.886426Z",
+   "id": "11283d78bb1eb4d4",
+   "title": "Details re adjustment of company investments",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.929472Z",
+   "id": "9cce30b1eba3e492",
+   "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.943278Z",
+   "id": "ffc1cac3043d1f41",
+   "title": "Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.958319Z",
+   "id": "b37365d38edc7444",
+   "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.972811Z",
+   "id": "14a61d303818afdd",
+   "title": "20261222_Melrose Ind PLC_8.5 EPT RI_UK_MLI_replace – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:34.996834Z",
+   "id": "9df0302ea828369c",
+   "title": "Singapore's AcroMeta signs Azure OpenAI customer deal",
+   "source": "TNGlobal",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:35.009411Z",
+   "id": "c9ac65c7a9644daa",
+   "title": "AI Raced Ahead in 2026 Despite Doomsday Warnings",
+   "source": "Newsmax",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T14:01:35.187361Z",
+   "id": "c8a8dfc0541fe61d",
+   "title": "In HelloNation, Funeral Service Expert J. Kelcey Dickinson Shares What Documents Are Needed for Funeral Planning",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "SCI"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.192282Z",
+   "id": "54286d70c03ba834",
+   "title": "Davis Air Conditioning and Heating Coaches Technicians in Real Time and Scores Every Sales Call with ServiceTitan Max Package",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "TTAN"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.194639Z",
+   "id": "41542d8e0b73e527",
+   "title": "Illinois' Leading Multi-Location Cannabis Retailer Brings Drive-Through Convenience to Cannabis Consumers Statewide — More Locations Coming Soon",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CMS-PB",
+    "MIST",
+    "SCI"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.196938Z",
+   "id": "a8659a21cc599fd9",
+   "title": "Did You Lose Money on Goosehead Insurance, Inc. Stock? The Law Offices of Howard G. Smith Continues Its Securities Fraud Investigation After 15.64% Share Price Decline",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GSHD"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.199267Z",
+   "id": "9e5ddfa45fc9049a",
+   "title": "Did You Lose Money on Abacus Global Management, Inc. Stock? The Law Offices of Howard G. Smith Continues Its Securities Fraud Investigation After 23.12% Share Price Decline",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ABX"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.206328Z",
+   "id": "489afec4a869f10c",
+   "title": "THE MEXICO FUND, INC. ISSUES ITS 2026 ANNUAL REPORT",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CLBK",
+    "MXF"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.208137Z",
+   "id": "456388383c9804c3",
+   "title": "Velo3D Appoints Shai Shahar as Chief Financial Officer",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "NDAQ",
+    "VELO"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.210097Z",
+   "id": "a38f3a4bacb3a0a1",
+   "title": "Kroger Makes Sticking to New Year's Resolutions Easy with Expanded Simple Truth™ Protein Products",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CINF",
+    "KR"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.214488Z",
+   "id": "70e41ecc9fbc6018",
+   "title": "Valued at $800 Million, TRIP Enters 2027 with 396% U.S. Growth and a Kendall Jenner-fronted Campaign",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "PPLI"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.216292Z",
+   "id": "9387906b637c57f7",
+   "title": "La Marca Prosecco and Minnie Driver Give Mondays a Makeover with La Marca Mondays",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CMS-PB"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.218211Z",
+   "id": "b17c82251347a7de",
+   "title": "Sport Clips Haircuts Signs John Hill to Bring a New Location to St. Louis County, Missouri",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "EXE"
+   ]
+  },
+  {
+   "utc": "2026-12-29T14:01:35.275608Z",
+   "id": "c975605cd86ed7f3",
+   "title": "Anthropic Stock $155: 303 Million Shares Unlock on 5 January",
+   "source": "FinanceFeeds",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
    ]
   }
  ]
