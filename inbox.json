@@ -1,16 +1,211 @@
 {
- "updated_utc": "2026-12-29T21:41:30.063082Z",
+ "updated_utc": "2026-12-29T21:52:40.098518Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1669,
-  "new": 24,
-  "candidates": 176,
-  "judged": 6,
-  "pushed": 0
+  "fetched": 1061,
+  "new": 15,
+  "candidates": 183,
+  "judged": 4,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "f8af785671fead4e",
+   "title": "LeonaBio Reports Inducement Grant Under Nasdaq Listing Rule 5635(c)(4)",
+   "summary": "BOTHELL, Wash., Dec. 29, 2026 (GLOBE NEWSWIRE) -- LeonaBio, Inc. (NASDAQ: LONA), a clinical-stage biopharmaceutical company dedicated to the development of novel therapeutics for diseases with high unmet medical needs, today reported, as required by Nasdaq Listing Rule 5635(c)(4) (the “Nasdaq Rule”), an equity inducement award to Dawn Carter Bir, LeonaBio’s President and Chief Executive Officer.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428244/0/en/leonabio-reports-inducement-grant-under-nasdaq-listing-rule-5635-c-4.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T21:46:00Z",
+   "tickers": [
+    "LONA",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "LONA",
+    "NDAQ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b27192352d04fe3c",
+   "title": "LeonaBio Reports Inducement Grant Under Nasdaq Listing Rule 5635(c)(4) | LONA Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/LONA/leona-bio-reports-inducement-grant-under-nasdaq-listing-rule-5635-c-amf9yt967vtb.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-29T21:46:00Z",
+   "tickers": [
+    "LONA",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "LONA",
+    "NDAQ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "096ecc672a86663a",
+   "title": "US API Gasoline Stock Change Actual -2.1M (Forecast -, Previous 4.06M)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9910919/US-API-Gasoline-Stock-Change-Actual--21M-Forecast---Previous-406M.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:43:19Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8da53f53fb4309a5",
+   "title": "US API Cushing Stock Change Actual -0.4M (Forecast -, Previous 1.7M)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9910918/US-API-Cushing-Stock-Change-Actual--04M-Forecast---Previous-17M.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:43:05Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3564402d92f8dbd8",
+   "title": "US API Distillate Stock Change Actual 1.1M (Forecast -, Previous 3.8M)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9910917/US-API-Distillate-Stock-Change-Actual-11M-Forecast---Previous-38M.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:42:50Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro_data"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "db3e80dd8d871e2a",
+   "title": "US API Crude Stock Change Actual 8.5M (Forecast -2.1M, Previous 2.484M)",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9910916/US-API-Crude-Stock-Change-Actual-85M-Forecast--21M-Previous-2484M.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:42:35Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro",
+    "macro_data"
+   ],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e6f6a9366a138efd",
+   "title": "Did You Lose Money Investing In ServiceNow, Inc.? Contact Bragar Eagel & Squire, P.C. for Information About Your Righs - NOW",
+   "summary": "Purchasers of ServiceNow securities between July 22, 2026 and October 28, 2026 have until February 11, 2027 to seek lead plaintiff role with the firm.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428241/0/en/did-you-lose-money-investing-in-servicenow-inc-contact-bragar-eagel-squire-p-c-for-information-about-your-righs-now.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T21:41:00Z",
+   "tickers": [
+    "NOW"
+   ],
+   "title_tickers": [
+    "NOW"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c3bc7055368d493e",
+   "title": "DocGo Announces 1-for-10 Reverse Stock Split Effective December 31, 2026 | DCGO Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/DCGO/doc-go-announces-1-for-10-reverse-stock-split-effective-december-31-mlshwrse4vbl.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-29T21:40:00Z",
+   "tickers": [
+    "DCGO"
+   ],
+   "title_tickers": [
+    "DCGO"
+   ],
+   "cats": [
+    "financing"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8658be964233702e",
+   "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+   "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-29T21:37:43Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "e08377f6e726fc78",
    "title": "Urban League of Union County Receives $20,000 Grant to Expand Employment Opportunities",
@@ -883,6 +1078,97 @@
    "updated_article": false
   },
   {
+   "id": "94fb9f84f5760186",
+   "title": "HeartCore Enterprises сообщила о переговорах о смене контроля",
+   "summary": "# HeartCore Enterprises сообщила о переговорах о смене контроля HeartCore Enterprises, Inc. () во вторник сообщила, что продолжает переговоры о потенциальной сделке по смене контроля над компанией. Согласно пресс-релизу и материалам, поданным в Комиссию по ценным бумагам и биржам США (SEC), 27 ноября компания заключила необязывающее соглашение об основных условиях сделки (term sheet) с ARC Group International, Ltd. Предполагаемая сделка подразумевает, что ARC или назначенное ею лицо приобретет контрольный пакет, составляющий более 50% голосующих акций HeartCore. Предполагаемая сделка предусматривает совокупное вознаграждение в размере $6,5 млн наличными при закрытии сделки, а также возможность дополнительной выплаты в размере $4 млн акциями объединенной компании в случае завершения последу",
+   "link": "https://ru.investing.com/news/sec-filings/article-93CH-3514581",
+   "source": "ru.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:20:48Z",
+   "tickers": [
+    "HTCR"
+   ],
+   "title_tickers": [
+    "HTCR"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "574fadbce7b53df2",
+   "title": "HeartCore Enterprises atualiza discussões sobre possível mudança de controle",
+   "summary": "# HeartCore Enterprises atualiza discussões sobre possível mudança de controle A HeartCore Enterprises, Inc. () informou na terça-feira que continua envolvida em discussões sobre uma possível transação de mudança de controle. De acordo com um comunicado à imprensa e um documento protocolado na SEC, a empresa firmou um termo de compromisso não vinculante com a ARC Group International, Ltd. em 27 de novembro para um acordo proposto no qual a ARC, ou seu representante designado, adquiriria um bloco de controle representando mais de 50% das ações com direito a voto da HeartCore. A transação proposta inclui uma contraprestação total de US$ 6,5 milhões em dinheiro no fechamento, com a possibilidade de US$ 4 milhões adicionais em ações da empresa resultante da combinação, caso uma fusão ou operaç",
+   "link": "https://br.investing.com/news/sec-filings/heartcore-enterprises-atualiza-discussoes-sobre-possivel-mudanca-de-controle-93CH-2162445",
+   "source": "br.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:20:32Z",
+   "tickers": [
+    "HTCR",
+    "OPRA"
+   ],
+   "title_tickers": [
+    "HTCR"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dceb0ae9f6ae277c",
+   "title": "HeartCore Enterprises aggiorna sulle discussioni per un cambio di controllo",
+   "summary": "# HeartCore Enterprises aggiorna sulle discussioni per un cambio di controllo HeartCore Enterprises, Inc. () ha comunicato martedì di essere ancora impegnata in discussioni riguardanti una potenziale operazione di cambio di controllo. Secondo un comunicato stampa e un documento depositato presso la SEC, la società ha sottoscritto il 27 novembre un term sheet non vincolante con ARC Group International, Ltd. per un’operazione proposta in cui ARC o un suo designato acquisterebbe un blocco di controllo rappresentante più del 50% dei titoli con diritto di voto di HeartCore. Il blocco di controllo contemplato include le azioni detenute da Crom Structured Opportunities Fund I, LP, nonché le azioni ordinarie emettibili a seguito della conversione di alcune azioni privilegiate di Serie A detenute d",
+   "link": "https://it.investing.com/news/sec-filings/heartcore-enterprises-aggiorna-sulle-discussioni-per-un-cambio-di-controllo-93CH-3700196",
+   "source": "it.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:20:27Z",
+   "tickers": [
+    "HTCR"
+   ],
+   "title_tickers": [
+    "HTCR"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c4fb6b6148439892",
+   "title": "HeartCore Enterprises updates on potential change-of-control discussions",
+   "summary": "# HeartCore Enterprises updates on potential change-of-control discussions HeartCore Enterprises, Inc. () reported Tuesday that it continues to engage in discussions regarding a potential change-of-control transaction. According to a press release statement and SEC filing, the company entered into a non-binding term sheet with ARC Group International, Ltd. on November 27 for a proposed deal in which ARC or its designee would acquire a controlling block representing more than 50% of HeartCore’s voting stock. The proposed transaction includes an aggregate consideration of $6.5 million in cash at closing, with the possibility of an additional $4 million in shares of the combined company if a subsequent business combination, such as a merger, is completed. No definitive agreement has been sign",
+   "link": "https://ca.investing.com/news/stock-market-news/heartcore-enterprises-updates-on-potential-changeofcontrol-discussions-93CH-5031207",
+   "source": "ca.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:20:13Z",
+   "tickers": [
+    "HTCR",
+    "XYZ"
+   ],
+   "title_tickers": [
+    "HTCR"
+   ],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "699d4db16645fefa",
    "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff",
    "summary": "Stocks dropped on concern about a more aggressive US approach to reining in artificial intelligence model developers amid cybersecurity risks. Bond yields rose. In a thin trading session, the S&P 500 sent a bearish “death cross” technical signal. Alphabet Inc. led losses in megacaps as a hacker breached Google’s system, stealing copies of its Gemini models’ AI code. Chipmakers sank on fears the AI boom could slow down. Nancy Tengler, CEO of Laffer Tengler Investments said that growth stocks still look like a good value. (Source: Bloomberg)",
@@ -897,6 +1183,28 @@
    "title_tickers": [],
    "cats": [],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8fb97dec187bd786",
+   "title": "HeartCore Enterprises meldt voortgang in gesprekken over mogelijke controleovername",
+   "summary": "# HeartCore Enterprises meldt voortgang in gesprekken over mogelijke controleovername HeartCore Enterprises, Inc. () heeft dinsdag bekendgemaakt dat het bedrijf gesprekken voert over een mogelijke controleovername. Volgens een persbericht en een SEC-filing heeft het bedrijf op 27 november een niet-bindende termsheet gesloten met ARC Group International, Ltd. In het kader van de voorgestelde deal zou ARC, of een door ARC aangewezen partij, een controlerend belang verwerven dat meer dan 50% van de stemrechten in HeartCore vertegenwoordigt. De voorgestelde transactie omvat een totale vergoeding van $ 6,5 mln. in contanten bij de afronding, met de mogelijkheid van een aanvullende $ 4 mln. in aandelen van het gecombineerde bedrijf, mits een daaropvolgende bedrijfscombinatie — zoals een fusie — ",
+   "link": "https://nl.investing.com/news/sec-filings/heartcore-enterprises-meldt-voortgang-in-gesprekken-over-mogelijke-controleovername-93CH-1007671",
+   "source": "nl.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T21:20:03Z",
+   "tickers": [
+    "HTCR"
+   ],
+   "title_tickers": [
+    "HTCR"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2376,6 +2684,31 @@
     "reg"
    ],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "80722e68ba056138",
+   "title": "Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update",
+   "summary": "# Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update NEW YORK, Dec. 29, 2026 (GLOBE NEWSWIRE) -- Anavex Life Sciences Corp. (Nasdaq: AVXL) (“Anavex” or the “Company”), a clinical-stage biopharmaceutical company developing investigational therapeutics for the potential treatment of central nervous system diseases with high unmet medical need, today reported its fiscal fourth quarter and full year 2026 financial results and provided a business update. - Anavex plans to meet with the FDA to provide an overview of its early Alzheimer’s disease development program, discuss additional clinical pharmacology studies, including a potential dose-titration and tolerability study, and begin discussions on the design of a Phase 3 trial p",
+   "link": "https://morningstar.com/news/globe-newswire/9902912/anavex-life-sciences-reports-fiscal-fourth-quarter-and-full-year-2026-financial-results-and-provides-business-update",
+   "source": "morningstar.com",
+   "tier": null,
+   "published_utc": "2026-12-29T21:00:00Z",
+   "tickers": [
+    "AVXL",
+    "DSGN",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "AVXL"
+   ],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -7128,7 +7461,7 @@
   },
   {
    "id": "44af2a913f1fadd6",
-   "title": "Cathie Wood的未来主义者预计，随着估值差距达到5730亿美元， 特斯拉 与SpaceX的谈判将重启。",
+   "title": "Cathie Wood的未来主义者预计，随着估值差距达到5730亿美元，特斯拉与SpaceX的谈判将重启。",
    "summary": "",
    "link": "https://news.futunn.com/post/1008500696?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8478,26 +8811,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 智能系统更新推送，辅助驾驶切换世界模型",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230002256a6a6399f&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:21:06Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "dac32dd73c5f0e32",
    "title": "Drake's® Cakes Unveils Two New Snack Cakes: Limited-Edition Secret Admirer Valentine Donut Dogs and Year-Round Birthday Cake Doodle Dogs™",
    "summary": "Iconic bakery brand pairs a playful Valentine's Day mystery glaze with a festive new permanent addition to the Doodle Dogs™ lineup. COLLEGEDALE, Tenn., Dec. 29, 2026 /PRNewswire/ -- Building on more than 130 years of baking heritage, Drake's® Cakes is bringing new flavors and interactive...",
@@ -9801,7 +10114,7 @@
   },
   {
    "id": "04b0bdaeccb86e8e",
-   "title": "OpenAI、谷歌、Meta及 特斯拉 等公司高管将于2月9日出席听证会",
+   "title": "OpenAI、谷歌、 Meta 及特斯拉等公司高管将于2月9日出席听证会",
    "summary": "",
    "link": "https://news.futunn.com/flash/1008495917?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16115,415 +16428,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "363950e889eba42d",
-   "title": "Form 8.3 - The Vanguard Group, Inc.: Prologis, Inc. – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa0pZY2lYTk01aG1EU1Rwbmt3VHFTQVcyVVM0UERVYkVpR3ZIWWRCRW1xcHdzNm9pV3BNc01aVE1oSVY1bmdQYmdOWTFDN2NxVUJjc1FpdmJRbmwweExyZ2RPV0dUbHRFRGxoVExfcGw3U0g3cWJjdmVWRXUzT2hobVF3cElOYk9qeHhXWmY4bXR0ZjRNR2hqbXJ3WVVGd1RiWlpJY2xuX19PdzA?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T13:32:00Z",
-   "tickers": [
-    "PLD"
-   ],
-   "title_tickers": [
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b390eca1fa8fcfbd",
-   "title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
-   "summary": "The first and only SCS to give physicians automatic, objective, daily visibility to physical activity data without requiring wearable devices or manual activity tracking LAKE OSWEGO, Ore., Dec. 29, 2026 /PRNewswire/ -- BIOTRONIK Neuro today announced U.S. Food and Drug Administration...",
-   "link": "https://www.prnewswire.com/news-releases/fda-approves-biotronik-neuros-prospera-rm-a-spinal-cord-stimulator-scs-with-automatic-daily-activity-monitoring-302975541.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:31:00Z",
-   "tickers": [
-    "WLDS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6e0cc40b6e68b80a",
-   "title": "Is the iPhone Behind Falling Birthrates?",
-   "summary": "In the rush to identify long-term economic and social shifts of falling fertility rates, we might be overlooking a factor that's staring us in the face, Bloomberg Opinion columnist Daniel Moss says. According to a study published this year, the iPhone, introduced by Apple in 2007, has made a major contribution to a retreat in fertility. (Source: Bloomberg)",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-29/opinion-is-the-iphone-behind-falling-birthrates-video",
-   "source": "Bloomberg",
-   "tier": 1,
-   "published_utc": "2026-12-29T13:31:00Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d656f8a19538cd05",
-   "title": "Healthy Smart Mart™ Honors Late Mentor Brian Tracy's Legacy of Entrepreneurial Self-Reliance",
-   "summary": "FORT COLLINS, Colo., Dec. 29, 2026 /PRNewswire/ -- Healthy Smart Mart™ Founder Bill Way has published an official tribute honoring his late friend and mentor, renowned personal achievement author Brian Tracy, who died at age 82 on November 12, 2026. The announcement celebrates Tracy's...",
-   "link": "https://www.prnewswire.com/news-releases/healthy-smart-mart-honors-late-mentor-brian-tracys-legacy-of-entrepreneurial-self-reliance-302975490.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:31:00Z",
-   "tickers": [
-    "FGL",
-    "RS"
-   ],
-   "title_tickers": [
-    "RS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f1cae454e6ee4f2c",
-   "title": "Parks Associates Announces Its Annual 2026 Top Leaders In Technology",
-   "summary": "Research firm recognizes industry leaders advancing innovation and creating new opportunities across connected consumer and commercial markets PLANO, Texas, Dec. 29, 2026 /PRNewswire/ -- Parks Associates, the leading research and consulting authority on IoT and consumer tech, today...",
-   "link": "https://www.prnewswire.com/news-releases/parks-associates-announces-its-annual-2026-top-leaders-in-technology-302975369.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:31:00Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "85a170e8e4e391fc",
-   "title": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWUVnaHFYSlV1MnNsRWFaeVA3ZnZlMTV1YXA4SUFYYnlxVVF5QUhHQThjb3VpeWJDZzB5Rk1hSW12eFJUVXhHMkdLeU84a19lOVpkOWpMdS14NU1HWU51S1Jkb0NkR24xbGprSzhCa1U3S2x0LW5XOVJfMTh5R3Zkd3RJZzFyajk3TkljQ2JVMnp6c2lxWkUwQkVHV2dIdkxTZ285TVg4SmF4RmhHMS1RemJFam9Lc2dHNTFPbjVJb3hRXy1Hd1pzZ3U2Vk9VMXR1UXFFSzhRbTJBQy1uTEEtM1M2bTNONjY4cmRycDFQYS1fVVc2eVUxbEZkTQ?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:31:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2bf2d9317e713821",
-   "title": "Healthy Smart Mart™ Honors Late Mentor Brian Tracy's Legacy of Entrepreneurial Self-Reliance",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLXlTeGFYaTVOMVpiUlZyZU9kN1F4U0hoZzJFQVE5M0xQVWtKZlJldU92YzhvY05BZjZNQzk0bU9ldTZQZGdKOENmSXN0TXRySERocjJZeFpYeW9FLVJkWE9HMFo5ODdsdXFYRU4welZiNWFwZGJQeU14TUwtMlRRUllVcGQzUDdqYlZWUTdPY2NWQzBTSGlDTGktYVV0WEhxWTY5eWpIV3FYZFBJaklPQ2dGU0d2cm9FbjMwaEhDY0hHeXlNSGtPZ3E0dE1yTkFzY3EzWGpxSkRvb1FVZ05z?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:31:00Z",
-   "tickers": [
-    "RS"
-   ],
-   "title_tickers": [
-    "RS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ccb889c909e9a9d3",
-   "title": "Alto Ingredients, Inc. Applauds Enactment of Nationwide, Year-Round E15 Legislation",
-   "summary": "PEKIN, Ill., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Alto Ingredients, Inc. (NASDAQ: ALTO), a leading producer and distributor of specialty alcohols, renewable fuels and essential ingredients, applauded the enactment of legislation authorizing the nationwide, year-round sale of E15.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428020/11185/en/alto-ingredients-inc-applauds-enactment-of-nationwide-year-round-e15-legislation.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:30:00Z",
-   "tickers": [
-    "ALTO",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "ALTO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "90e7e93c564d26cc",
-   "title": "Patriot National Bancorp Opens Beverly Hills Branch",
-   "summary": "Patriot National Bancorp Opens Beverly Hills Branch",
-   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428024/31179/en/patriot-national-bancorp-opens-beverly-hills-branch.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:30:00Z",
-   "tickers": [
-    "PNBK",
-    "TBBK"
-   ],
-   "title_tickers": [
-    "PNBK",
-    "TBBK"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "183365f92f94631a",
-   "title": "LIS Technologies Inc. Selected for U.S. Department of Energy’s GAIN Voucher Award in Collaboration with Oak Ridge National Laboratory to Evaluate Novel Utilization of UF6 Cylinders as Cold Traps",
-   "summary": "Oak Ridge, Tennessee, Dec. 29, 2026 (GLOBE NEWSWIRE) -- LIS Technologies Inc. (NASDAQ: LIS) (“ LIS ” or the “ Company ”), a U.S.-based nuclear fuel technology company advancing its patented, U.S.-origin CRISLA laser-based uranium enrichment platform and associated proprietary capabilities toward commercial deployment, today announced that it has been selected to receive a nuclear energy voucher (“GAIN Voucher”) through the U.S. Department of Energy’s (DOE) Gateway for Accelerated Innovation in Nuclear (GAIN) program.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428025/0/en/lis-technologies-inc-selected-for-u-s-department-of-energy-s-gain-voucher-award-in-collaboration-with-oak-ridge-national-laboratory-to-evaluate-novel-utilization-of-uf6-cylinders-a.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:30:00Z",
-   "tickers": [
-    "LIS",
-    "NDAQ",
-    "UEC"
-   ],
-   "title_tickers": [
-    "LIS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b49e6b7fcbc301d0",
-   "title": "Nightfood Holdings Builds Strong Commercial Momentum Across Robotics and Semiconductor Equipment Divisions, Positioning for Significant Growth in 2027",
-   "summary": "Increasing customer demand drives operational expansion and production preparations; Company targets Jan. 28 for comprehensive financial and growth outlook. Increasing customer demand drives operational expansion and production preparations; Company targets Jan. 28 for comprehensive financial and growth outlook.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428026/0/en/nightfood-holdings-builds-strong-commercial-momentum-across-robotics-and-semiconductor-equipment-divisions-positioning-for-significant-growth-in-2027.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:30:00Z",
-   "tickers": [
-    "NGTF",
-    "OTLK"
-   ],
-   "title_tickers": [
-    "NGTF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "97b9ab63a6acb432",
-   "title": "Cellebrite Announces Participation in the 29th Annual Needham Growth Conference",
-   "summary": "TYSONS CORNER, Va. and PETAH TIKVA, Israel, Dec. 29, 2026 /PRNewswire/ -- Cellebrite DI Ltd. (NASDAQ: CLBT), a global leader in AI-powered Digital Investigative and Intelligence solutions for the public and private sectors, today announced that the Company plans to participate in the...",
-   "link": "https://www.prnewswire.com/news-releases/cellebrite-announces-participation-in-the-29th-annual-needham-growth-conference-302975453.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:30:00Z",
-   "tickers": [
-    "CLBT",
-    "NDAQ"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4acb60eff5802eed",
-   "title": "Jinxin Technology (NASDAQ: NAMI) Huixue AI Cloud: 100+ Clients, 5,000+ Books in 3 Months; Replicable AI Platform Sparks Global Ed's Second Growth Curve, Targeting 2027 Tens of Millions RMB Incremental Revenue",
-   "summary": "SHANGHAI, Dec. 29, 2026 /PRNewswire/ -- Jinxin Technology Holding Company (NASDAQ: NAMI) (\"the Company\") has unveiled the latest commercial progress of Huixue AI Cloud, its integrated AI publishing platform. Launched in September 2026, the platform has secured more than 100 contracted...",
-   "link": "https://www.prnewswire.com/news-releases/jinxin-technology-nasdaq-nami-huixue-ai-cloud-100-clients-5-000-books-in-3-months-replicable-ai-platform-sparks-global-eds-second-growth-curve-targeting-2027-tens-of-millions-rmb-incremental-revenue-302975764.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:30:00Z",
-   "tickers": [
-    "NAMI",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "NAMI",
-    "NDAQ"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "641090b2073b092c",
-   "title": "Tropical Smoothie Cafe® Reaches 1,800-Cafe Milestone, Capping a Transformative Year",
-   "summary": "Landmark Opening in Indiana Underscores Strength of Franchise Network and National Expansion Strategy ANDERSON, Ind., Dec. 29, 2026 /PRNewswire/ -- Tropical Smoothie Cafe, one of the nation's leading fast-casual restaurant brands, announced the opening of its 1,800th cafe in Anderson,...",
-   "link": "https://www.prnewswire.com/news-releases/tropical-smoothie-cafe-reaches-1-800-cafe-milestone-capping-a-transformative-year-302975515.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T13:30:00Z",
-   "tickers": [
-    "MIST",
-    "MSTR",
-    "QSR"
-   ],
-   "title_tickers": [
-    "MIST"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T16:31:44.404377Z",
-   "id": "f487308570ee1b01",
-   "title": "BTIG 将 Coinbase 目标价从 240 美元下调至 170 美元，维持买入评级",
-   "source": "TechFlow",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:44.406305Z",
-   "id": "51e54c1c27938ff3",
-   "title": "Treasury and European Bond Yields Climb Due to Geopolitical Concerns",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:44.619042Z",
-   "id": "2aa56b50b736c62f",
-   "title": "周鸿祎就银企支付 ERP 遭攻击发警告：大规模攻击还在路上",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:44.620097Z",
-   "id": "3a7a6d93d8894668",
-   "title": "DeepSeek：DeepSeek 网页/API 性能下降，正在实施修复",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:44.622425Z",
-   "id": "d12c8f69cad8a903",
-   "title": "Singapore’s IHH Healthcare Restricts Hospital Websites Post Cybersecurity Breach",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:44.704009Z",
-   "id": "5c29f81d47fe557c",
-   "title": "安进 高管加入艾伯维，担任肥胖症战略副总裁",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:44.725273Z",
-   "id": "f75148c5b1556dd8",
-   "title": "意大利参议院通过2027年预算案，梅洛尼拟在大选前推出多项减税及激励措施",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:44.727565Z",
-   "id": "30869d077fb356ca",
-   "title": "今日大行评级 | BTIG削 Coin base目标价至170美元，JFrog获美银证券看高至135美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:45.090489Z",
-   "id": "a304a86176c91d2d",
-   "title": "Wolf Haldenstein Adler Freeman & Herz LLP announces that it has filed a class action lawsuit against Magnitude International Limited (NASDAQ: MAGH)",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:45.090530Z",
-   "id": "3c792a34773efa88",
-   "title": "Hepsiburada (HEPS) ADSs Drop 31.5% After Nasdaq Delisting Announcement – Kehoe Law Firm, P.C. Investigating",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:45.988840Z",
-   "id": "33dad389be2bcb35",
-   "title": "Bangladesh Calls India’s Role in Hasina Return Bid a Concern",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T16:31:46.029819Z",
-   "id": "2b1f52ea5ce5e252",
-   "title": "Newsroom | 235998 results",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-29T16:31:46.095453Z",
    "id": "6223fca7d73c3e19",
@@ -24685,6 +24592,126 @@
    "id": "5c6041017d4a598e",
    "title": "Worth Charting Options Income Fund (WRTH) - No Q4 Distribution – Company Announcement",
    "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:40.725071Z",
+   "id": "cf688fb3dc8e169c",
+   "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.395727Z",
+   "id": "839ab41f1b2cb6c1",
+   "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in MNTN, Inc. of Class Action Lawsuit and Upcoming Deadlines – MNTN",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.395744Z",
+   "id": "64dc2b4bf4e97938",
+   "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against SRX Global Inc. f/k/a SRx Health Solutions, Inc. Fund and Certain Officers – SRXH",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.395756Z",
+   "id": "3fddb00423e8de03",
+   "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against lululemon athletica inc. and Certain Officers – LULU",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.395765Z",
+   "id": "dfb2bed0083511bf",
+   "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against EyePoint, Inc. and Certain Officers – EYPT",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.395774Z",
+   "id": "229106f4edbdeed9",
+   "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Portillo’s Inc. of Class Action Lawsuit and Upcoming Deadlines – PTLO",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.395824Z",
+   "id": "e517cee70ae993a1",
+   "title": "ROSEN, HIGHLY REGARDED INVESTOR COUNSEL, Encourages Alignment Healthcare, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - ALHC",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.400595Z",
+   "id": "50e51ac9ca76f1d2",
+   "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Build-A-Bear Workshop, Inc. of Class Action Lawsuit and Upcoming Deadlines – BBW",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.400638Z",
+   "id": "e2936aa885318b10",
+   "title": "Bragar Eagel & Squire, P.C. Urgently Reminds Portillo’s Inc. Investors a Class Action Lawsuit Has Been Filed and Encourages Investors to Contact the Firm Before January 11th - PTLO",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.403477Z",
+   "id": "9b081ba217cdb07d",
+   "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in FMC Corporation of Class Action Lawsuit and Upcoming Deadlines – FMC",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.462203Z",
+   "id": "b54ca0a709b9eeb0",
+   "title": "PRA Praises Bipartisan Leadership as Healthcare Price Transparency Becomes Law",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T21:52:41.465051Z",
+   "id": "ce062a913f87b4cd",
+   "title": "Schüler können in BusyBee Chats Berufsfelder erkunden; mittlerweile wurden über 600.000 Nachrichten verzeichnet.",
+   "source": "PR Newswire",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
