@@ -1,16 +1,36 @@
 {
- "updated_utc": "2026-12-29T23:11:29.952070Z",
+ "updated_utc": "2026-12-29T23:21:27.924209Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1700,
-  "new": 4,
-  "candidates": 181,
-  "judged": 1,
+  "fetched": 1636,
+  "new": 8,
+  "candidates": 144,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "531832829b0aa08a",
+   "title": "Seattle Reign acquire USWNT's Michelle Cooper from Kansas City",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzNTJpdEdTVmxBNGw2cGtUVG5TZFpsOHA4N3FvRkJKYXhZZWo2cnhaR0Z0SlNZYnVGbmpPOXZlNDl2SWk3b3NVM0xoTUNqcWE5YldWOUJQS04?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-29T23:09:24Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "f861467cfe3b1e93",
    "title": "谷歌TPU明年产量将与英伟达持平、 Meta 包租2027年产能：AI芯片“去英伟达化“现苗头",
@@ -31,6 +51,32 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e5e92b601d440986",
+   "title": "沙特王子阿尔瓦利德·本·塔拉勒旗下王国控股公司出售花旗集团、 Meta 、优步、阿里巴巴等多家跨国企业价值20.7亿美元的股份",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008516391?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T23:02:30Z",
+   "tickers": [
+    "BABA",
+    "META",
+    "UBER"
+   ],
+   "title_tickers": [
+    "BABA",
+    "META",
+    "UBER"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -94,6 +140,91 @@
     "financing"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "245f3c3328574c55",
+   "title": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+   "summary": "# Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4 Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests. Publié hier à 23h59 Temps de Lecture 1 min. Google a révélé, mardi 29 décembre, qu’un pirate informatique avait copié, les 24 et 25 décembre, des secrets de fabrication de deux de ses modèles d’intelligence artificielle (IA), dont le plus puissant. S’emparer des poids permet à un pirate d’*« exploiter le modèle pour son propre usage »*, selon une étude du centre de réflexion américain Rand publiée en 2024. Y accéder *« permet de supprimer la plupart des garde-fous »*, écrivait en février 2025 Google DeepMind",
+   "link": "https://lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html?lmd_campaign=envoye-par-appli&lmd_creation=ios&lmd_medium=al&lmd_source=bluesky",
+   "source": "lemonde.fr",
+   "tier": null,
+   "published_utc": "2026-12-29T22:59:28Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2fa97437d893e5d3",
+   "title": "Elizabeth Holmes’ Bid To Toss Conviction Comes Too Late, US Says",
+   "summary": "A last-ditch bid by Theranos Inc. founder Elizabeth Holmes to have her fraud conviction tossed out was filed too late and may be challenged by the government on procedural grounds, federal prosecutors told a judge.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/elizabeth-holmes-bid-to-toss-conviction-comes-too-late-us-says",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-29T22:58:32Z",
+   "tickers": [
+    "FGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b9d480e6a386c518",
+   "title": "McKinley altera termos de fusão com Space-Eyes e ajusta valor patrimonial",
+   "summary": "# McKinley altera termos de fusão com Space-Eyes e ajusta valor patrimonial A McKinley Acquisition Corp () anunciou na segunda-feira que alterou seu acordo de combinação de negócios com a Space-Eyes, Inc., de acordo com um comunicado baseado em um recente registro na SEC. Com uma capitalização de mercado de aproximadamente US$ 254 milhões e ações negociadas em torno de US$ 10,43, os dados do [InvestingPro](https://br.investing.com/pro/MKLY) mostram que a empresa foi lucrativa nos últimos doze meses — mas negocia a um elevado índice P/L de cerca de 55x, sugerindo que o mercado está precificando expectativas significativas de crescimento com o negócio pendente. A emenda, assinada em 21.12.2026, introduz várias mudanças importantes nos termos originais da fusão. Se a Space-Eyes concluir sua a",
+   "link": "https://br.investing.com/news/sec-filings/mckinley-altera-termos-de-fusao-com-spaceeyes-e-ajusta-valor-patrimonial-93CH-2162509",
+   "source": "br.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T22:56:01Z",
+   "tickers": [
+    "MKLY",
+    "VAI"
+   ],
+   "title_tickers": [
+    "VAI"
+   ],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c076b10c8879c197",
+   "title": "McKinley Acquisition Corp amends merger terms with Space-Eyes, adjusts equity value",
+   "summary": "# McKinley Acquisition Corp amends merger terms with Space-Eyes, adjusts equity value McKinley Acquisition Corp () announced Monday that it has amended its business combination agreement with Space-Eyes, Inc., according to a statement based on a recent SEC filing. With a market cap of roughly $254 million and shares trading around $10.43, [InvestingPro](https://www.investing.com/pro/MKLY) data shows the company has been profitable over the last twelve months—yet trades at a lofty P/E ratio of about 55x, suggesting the market is pricing in significant growth expectations from the pending deal. The amendment, signed December 21, 2026, introduces several key changes to the original merger terms. If Space-Eyes completes its acquisition of KMS Solutions, LLC—a systems engineering services compa",
+   "link": "https://investing.com/news/sec-filings/mckinley-acquisition-corp-amends-merger-terms-with-spaceeyes-adjusts-equity-value-93CH-5106852",
+   "source": "investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T22:54:52Z",
+   "tickers": [
+    "MKLY"
+   ],
+   "title_tickers": [
+    "MKLY"
+   ],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -197,6 +328,26 @@
    "updated_article": false
   },
   {
+   "id": "0fdf8163a113402a",
+   "title": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWjFFdVYwV21jVEZJN2Z4czFOelYweEtzUkV0QWQ0YnZjN0NpTjBwQTAxTW9tMWp4TVdfWWxpcWJWX0s1WkJDaklYbFJCZDdHU0VTNkctZHJIV2x6T3lIbzdGMkFNVDFTeWJIVVN0Q2N1Q3BqMFFRSENMZzRQV2thN1ZmWUxQUXFoakdtc09GTTNqVGtwbTI5MG9EdjZicjJMb29zZ3FUWS1FaWMydjhsbC1BT29hT19oQWxYamNVcDVLNjNIX1NPY3c4RlpJZ05m?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-29T22:40:23Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4d722543d475ce41",
    "title": "洛克希德马丁 获得价值$6,980万的美军AH-64阿帕奇支援合同",
    "summary": "",
@@ -237,6 +388,26 @@
    "updated_article": false
   },
   {
+   "id": "5658506f91d30d40",
+   "title": "Anthropic Ends Claude Desktop Fraud Test and Pledges Data Deletion",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNU11VHh0c1E2TWdwR0ZIWUJBYWRmbG9wQWNSMmdjR3VxNGtVVnpyTXI0N1VuQU55dkxFb0o5Y19rVmEyMUpZc2hFUmxYcnRtM1BDMFVBb0liODdfelNNUmFOUlJ1TnRSMDU2cG15MDBaLU9PcXhRQjVXWEtZRGhyVGFjeUdMeExWdTF6QnpNeHhoMUct?oc=5",
+   "source": "gadget.qoo10.co.id",
+   "tier": null,
+   "published_utc": "2026-12-29T22:28:33Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c708d3cfa4449630",
    "title": "Local Bounti Responds to NYSE Delisting Notice and Intends to Appeal",
    "summary": "Business operations continue as Company integrates the Revol Greens acquisition and advances its growth plan with support of its existing strategic investors HAMILTON, Mont., Dec. 29, 2026 /PRNewswire/ -- Local Bounti Corporation (NYSE: LOCL) (\"Local Bounti\" or the \"Company\"), a...",
@@ -253,6 +424,25 @@
    ],
    "score": 6,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8219cdf09c46d211",
+   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-29T22:27:12Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -6654,25 +6844,6 @@
    "updated_article": false
   },
   {
-   "id": "8219cdf09c46d211",
-   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T19:06:50Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "08f6a72e54f06861",
    "title": "Wisdomtree Commodity Securities Ltd (4RT4.DE) | Stock Price & Latest News",
    "summary": "",
@@ -9432,7 +9603,7 @@
   },
   {
    "id": "44af2a913f1fadd6",
-   "title": "Cathie Wood的未来主义者预计，随着估值差距达到5730亿美元， 特斯拉 与SpaceX的谈判将重启。",
+   "title": "Cathie Wood的未来主义者预计，随着估值差距达到5730亿美元，特斯拉与SpaceX的谈判将重启。",
    "summary": "",
    "link": "https://news.futunn.com/post/1008500696?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -10802,26 +10973,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 智能系统更新推送，辅助驾驶切换世界模型",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230002256a6a6399f&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:21:06Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "dac32dd73c5f0e32",
    "title": "Drake's® Cakes Unveils Two New Snack Cakes: Limited-Edition Secret Admirer Valentine Donut Dogs and Year-Round Birthday Cake Doodle Dogs™",
    "summary": "Iconic bakery brand pairs a playful Valentine's Day mystery glaze with a festive new permanent addition to the Doodle Dogs™ lineup. COLLEGEDALE, Tenn., Dec. 29, 2026 /PRNewswire/ -- Building on more than 130 years of baking heritage, Drake's® Cakes is bringing new flavors and interactive...",
@@ -12105,7 +12256,7 @@
   },
   {
    "id": "04b0bdaeccb86e8e",
-   "title": "OpenAI、谷歌、Meta及 特斯拉 等公司高管将于2月9日出席听证会",
+   "title": "OpenAI、谷歌、 Meta 及特斯拉等公司高管将于2月9日出席听证会",
    "summary": "",
    "link": "https://news.futunn.com/flash/1008495917?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16291,315 +16442,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "2a3d7a711ee1c46f",
-   "title": "SANGRIX Closes US$36.36 Million Private Placement to Fund Its AI Infrastructure Strategy",
-   "summary": "SANGRIX Closes US$36.36 Million Private Placement to Fund Its AI Infrastructure Strategy",
-   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428047/0/en/sangrix-closes-us-36-36-million-private-placement-to-fund-its-ai-infrastructure-strategy.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:00:00Z",
-   "tickers": [
-    "MSTR",
-    "SGRX"
-   ],
-   "title_tickers": [
-    "MSTR",
-    "SGRX"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "489afec4a869f10c",
-   "title": "THE MEXICO FUND, INC. ISSUES ITS 2026 ANNUAL REPORT",
-   "summary": "COLUMBIA, Md., Dec. 29, 2026 /PRNewswire/ -- The Mexico Fund, Inc. (NYSE: MXF), today issued its fiscal 2026 Annual Report for the period ended October 31, 2026. A full version of the report is available at the company's website – www.themexicofund.com Annual Report 2026 Highlights During...",
-   "link": "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-issues-its-2026-annual-report-302974936.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:00:00Z",
-   "tickers": [
-    "CLBK",
-    "MXF"
-   ],
-   "title_tickers": [
-    "MXF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "456388383c9804c3",
-   "title": "Velo3D Appoints Shai Shahar as Chief Financial Officer",
-   "summary": "Seasoned public company CFO brings more than 25 years of finance and accounting experience FREMONT, Calif., Dec. 29, 2026 /PRNewswire/ -- Velo3D, Inc. (\"Velo3D\" or the \"Company\") (NASDAQ: VELO), a metal additive manufacturing technology company, today announced that Shai Shahar has been...",
-   "link": "https://www.prnewswire.com/news-releases/velo3d-appoints-shai-shahar-as-chief-financial-officer-302975444.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:00:00Z",
-   "tickers": [
-    "NDAQ",
-    "VELO"
-   ],
-   "title_tickers": [
-    "VELO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a38f3a4bacb3a0a1",
-   "title": "Kroger Makes Sticking to New Year's Resolutions Easy with Expanded Simple Truth™ Protein Products",
-   "summary": "This Quitter's Day, Kroger is making protein more affordable with 50% OFF one Simple Truth™ Protein product. CINCINNATI, Dec. 29, 2026 /PRNewswire/ -- As customers make their resolutions, Kroger (NYSE: KR), America's grocer, is making it simpler to have a protein-rich diet. With more than...",
-   "link": "https://www.prnewswire.com/news-releases/kroger-makes-sticking-to-new-years-resolutions-easy-with-expanded-simple-truth-protein-products-302975361.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:00:00Z",
-   "tickers": [
-    "CINF",
-    "KR"
-   ],
-   "title_tickers": [
-    "KR"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6475d841e6b2237e",
-   "title": "Discover Your Body's Melody with Zilo's Next-Generation AI Smart Rings at CES 2027",
-   "summary": "LAS VEGAS, Dec. 29, 2026 /PRNewswire/ -- Zilo, a ComBodied AI brand, will introduce its Zilo ONE and Zilo Air smart rings at CES 2027 alongside BodyMelody, an AI framework grounded in inflammation research that helps people understand their individual physiological patterns and make more...",
-   "link": "https://www.prnewswire.com/news-releases/discover-your-bodys-melody-with-zilos-next-generation-ai-smart-rings-at-ces-2027-302975647.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:00:00Z",
-   "tickers": [
-    "PPLI",
-    "RSSS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "70e41ecc9fbc6018",
-   "title": "Valued at $800 Million, TRIP Enters 2027 with 396% U.S. Growth and a Kendall Jenner-fronted Campaign",
-   "summary": "TRIP has become the fastest-growing sparkling drinks brand in the U.S.,1 as it begins its next growth phase with a nationwide \"Start the year calm\" campaign Next generation's alcohol-alternative: In January 2025 more people searched for \"TRIP drinks\" than \"non-alcoholic beer,\" and in 2026...",
-   "link": "https://www.prnewswire.com/news-releases/valued-at-800-million-trip-enters-2027-with-396-us-growth-and-a-kendall-jenner-fronted-campaign-302974487.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:00:00Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9387906b637c57f7",
-   "title": "La Marca Prosecco and Minnie Driver Give Mondays a Makeover with La Marca Mondays",
-   "summary": "Rooted in the Italian tradition of aperitivo, the nationwide campaign invites consumers to make Mondays worth celebrating MODESTO, Calif., Dec. 29, 2026 /PRNewswire/ -- La Marca Prosecco, America's #1 sparkling wine brand¹, today announced La Marca Mondays, a nationwide campaign with...",
-   "link": "https://www.prnewswire.com/news-releases/la-marca-prosecco-and-minnie-driver-give-mondays-a-makeover-with-la-marca-mondays-302975544.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:00:00Z",
-   "tickers": [
-    "CMS-PB"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T17:51:27.985457Z",
-   "id": "1c4b067f609d395f",
-   "title": "TwentyFour Income Fund Limited - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T17:51:27.995691Z",
-   "id": "7770fde65cc56ce6",
-   "title": "Transaction in Own Shares – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T17:51:28.010367Z",
-   "id": "47d1a5ddbc94c112",
-   "title": "Why did the US really attack Cuba?",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T17:51:28.011196Z",
-   "id": "d93decbe4d44c56d",
-   "title": "Trump’s reckless trifecta of wars of choice",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T17:51:28.148295Z",
-   "id": "ca09159bdfc93b2a",
-   "title": "Anthropic Stock Outruns Alphabet as AI Spending Fuels Divergence",
-   "source": "BigGo Finance",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOG",
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-29T18:01:25.134362Z",
-   "id": "0be2a2a6d8d83c02",
-   "title": "Unless China approves the appointment of consul general in Chongqing, no approval for successor to consul general in Osaka - Nikkei.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:25.135729Z",
-   "id": "be6e918d3ffdd99c",
-   "title": "China submitted application to appoint successor to Xue Jian, Japan withholding approval - Nikkei citing multiple sources close to Japan Govt",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:25.147534Z",
-   "id": "12dbc060e6fb21b4",
-   "title": "Trump’s reckless trifecta of wars of choice",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:25.639202Z",
-   "id": "1847e78009018f37",
-   "title": "飞塔信息 股价再创52周新高——发生了什么？",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:25.911683Z",
-   "id": "618868872907a45c",
-   "title": "Therap Services Streamlines Inquiry and Referral Tracking with Information & Referral Management System",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:25.966742Z",
-   "id": "5f84012bb508e8c2",
-   "title": "TestMu AI lance les TestMu Embody Runners pour exécuter des flux de travail GitHub Actions sur Linux et macOS",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:26.078837Z",
-   "id": "3ec0e252837436d0",
-   "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:26.277507Z",
-   "id": "63e7df780a8b8889",
-   "title": "Natus Takes on Challenges in Neurodiagnostic Industry with Creation of ND Professional Series",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:26.282144Z",
-   "id": "96f48592f4c0c7c3",
-   "title": "New Year, Simpler Wellness: Totaria Encourages Small, Sustainable Habits for 2027",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:26.511555Z",
-   "id": "1127c14c1bdad680",
-   "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
-   "source": "Bloomberg.com",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:01:26.538037Z",
-   "id": "0bcb469730da59f0",
-   "title": "Finance Industry Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-29T18:01:26.597771Z",
    "id": "39178fb1e48e1049",
@@ -24674,6 +24519,172 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:28.443221Z",
+   "id": "fb3dd7f86a9ecfb4",
+   "title": "Fed bids for 7-Year notes total $4.3 bln",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:28.461203Z",
+   "id": "381d5964bda64cbf",
+   "title": "How ‘Seinfeld’ Deepfakes Capture the Zeitgeist",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:28.612716Z",
+   "id": "2209d80ab536554d",
+   "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:28.791706Z",
+   "id": "a8117aad03b3d3bb",
+   "title": "Effective Fed Funds Rate 4.14% Dec. 28 vs 4.14% Dec. 24.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:28.795832Z",
+   "id": "a0089786b4552598",
+   "title": "US extends ban on American flights over Cuba until 7pm GMT - AFP",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:29.251695Z",
+   "id": "c55a9b48def2f219",
+   "title": "Harmed CVRX Investors Should Contact Robbins LLP Before the January 8, 2027 Lead Plaintiff Deadline for Information About Leading the Class Action Against CVRx, Inc.",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.237228Z",
+   "id": "609febd2df66a894",
+   "title": "Leverage Shares 2X Long HUT Daily ETF (HUTG.O) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.243941Z",
+   "id": "dfc743c15d539657",
+   "title": "Power companies, biotechs are among best stock plays in AI now, says CIO",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.252460Z",
+   "id": "86f9ab02198dfe95",
+   "title": "Russian air attack strikes buildings in Kyiv, mayor says",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.276610Z",
+   "id": "253c5ebf8641d5c6",
+   "title": "26 photos that captured the year in showbiz",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.279037Z",
+   "id": "d7beb3e1fa81e4a3",
+   "title": "Times Square confetti test brings taste of New Year's Eve",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.281624Z",
+   "id": "3964fb22751378ac",
+   "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
+   "source": "The Motley Fool",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.289337Z",
+   "id": "2dbdbfea9534cff6",
+   "title": "The Human Cost of Digital Dependence on machines",
+   "source": "Daily Excelsior",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T23:21:30.398850Z",
+   "id": "5658506f91d30d40",
+   "title": "Anthropic Ends Claude Desktop Fraud Test and Pledges Data Deletion",
+   "source": "gadget.qoo10.co.id",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-29T23:21:30.400575Z",
+   "id": "0fdf8163a113402a",
+   "title": "Anthropic Can Dominate AI And Still Be A Terrible Investment, Warns Analyst",
+   "source": "TradingView",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-29T23:21:30.402669Z",
+   "id": "245f3c3328574c55",
+   "title": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+   "source": "lemonde.fr",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
+   ]
   }
  ]
 }
