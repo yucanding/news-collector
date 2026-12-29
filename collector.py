@@ -255,8 +255,11 @@ BUCKETS = {
     "guidance_warn": (4, r"(cuts?|lowers?|raises?|withdraws?|suspends?) (its )?(guidance|outlook|forecast)|"
                          r"profit warning|preannounc|below (its )?(guidance|expectations)",
                       "", r"下调指引|上调指引|利润预警"),
-    "index_event": (2, r"added to (the )?(s&p|nasdaq|dow)|removed from (the )?(s&p|nasdaq|dow)|"
-                       r"index (rebalance|reconstitution|inclusion|deletion)", "", r"纳入指数|剔除指数"),
+    # 2026-12-29 用户批准：标普500/中盘400纳入官宣（IONQ Join S&P MidCap 400
+    # 标题不匹配旧模式且分值2<预筛门3被丢弃教训）；SmallCap 600 不套用控噪音。
+    "index_event": (3, r"(added to|join(s|ing)?|set to join|will join) (the )?(s&p|nasdaq|dow)|"
+                       r"removed from (the )?(s&p|nasdaq|dow)|"
+                       r"index (rebalance|reconstitution|inclusion|deletion)", "", r"纳入指数|剔除指数|加入标普"),
     "incident": (3, r"data breach|cyber ?attack|outage|explosion|grounded|bankruptcy|chapter 11|restate|"
                     r"halts? production", "", r"停产|爆炸|宕机|破产|网络攻击"),
     "scoop": (2, r"\bexclusive\b|scoop|people familiar with the matter", "", r"独家|知情人士"),
@@ -1274,6 +1277,7 @@ importance 不得超过 3。
   无变化”封顶（$MO 收购帝国品牌董事会转态 BBG imp5 被拦、
   13 小时后聚合站迟推教训）；无态度变化的例行跟进仍封顶 3。
 - 重大地缘政治事件首发 imp 至少 4（2026-12-28 用户批准）：一国对另一国发动军事打击/空袭/导弹袭击、宣战、重大制裁或封锁等由官方或权威媒体首发的重大地缘事件，importance 至少 4，不得以“无具体上市公司主体/影响难量化”封顶 3；tickers 填 SPY、QQQ（可再加直接受影响板块龙头，如油气 XOM、军工 LMT），不要把标题里的普通英文词当代码（2026-12-28 特朗普宣布打击古巴原帖被判 imp3 且代码误配 DTIL/PPLI/SO、两小时后 WSJ 油价总结与 Bloomberg 期货总结反而 imp4 推出教训）。后续市场反应总结/综述打包稿（油价上扬、期货下跌类）不是首发，importance 不得超过 3，event_type 填 commentary。
+- 标普指数纳入官宣 imp 至少 4（2026-12-29 用户批准）：S&P Dow Jones Indices 官宣某公司加入标普500或标普中盘400（S&P 500 / S&P MidCap 400，标题常见 "to Join S&P..."，多经 PR Newswire 发布）时 importance 至少 4，tickers 填被纳入公司（被剔除方若为上市公司可并列），不得以"指数调整是例行事项/生效日在数日后"封顶 3——被动资金须在生效日前买入，股价通常提前反应（2026-12-28 美东约17:54 IONQ 加入标普中盘400官宣未被推送、次日盘前涨约6.6%教训）。标普小盘600（S&P SmallCap 600）纳入不套用本条，按常规判定控噪音；媒体转述/盘点同一纳入消息仍按转述上限处理。
 - 非美股上市超级大公司/热门公司的同业传导（2026-12-28 用户批准）：新闻主体是没有美股上市的超级大公司或热门公司（如长鑫存储、长江存储、华为、字节跳动、DeepSeek、SpaceX、OpenAI 等未在美股上市的行业巨头），其重要新闻（被移出/加入制裁或管制名单、重大产能/技术突破、大客户订单得失、重大融资或 IPO 进展、被调查处罚等）可能显著影响美股上市同业、尤其同业也是超级大公司时，必须进行判定，不得以“主体未上市/matched_tickers 为空”封顶 3 或不推；tickers 填受影响的美股同业龙头（最多 4 个），reason 写清传导路径（竞争格局/份额/定价/供应链），对同业方向明确且影响大时 importance 至少 4（2026-12-28 长鑫存储被移出 1260H 名单首发 FinancialJuice 08:48 ET、Reuters 09:11 ET，标题无美股代码被预筛丢弃未判定，SKHY 当日下跌教训）。主体是小公司或影响传导牵强的仍按旧规封顶。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。唯一例外：周一盘前补抓轮（候选 age 普遍数百至数千分钟、且是周末首发事件）时，imp>=4 的周末首发可推，仍须事件级首发校验通过、已推过的旧闻不推。
 
