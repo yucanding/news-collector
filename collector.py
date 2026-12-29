@@ -65,7 +65,7 @@ WINDOW_HOURS = 12
 JUDGED_KEEP_HOURS = 36  # 判定历史保留36h供事件级首发校验（$CMRC隔夜转述教训）
 INBOX_MAX = 800             # 需覆盖 12 小时窗口，回锅旧闻检查靠它
 SEEN_KEEP_DAYS = 14
-PUSHED_KEEP_HOURS = 72
+PUSHED_KEEP_HOURS = 14 * 24  # 2026-12-29 用户批准：72h 太短，$XIFR 12-24 已推、12-28 重推时历史已剪掉，事件级首发校验无从命中；扩到 14 天
 DEDUP_HOURS = 24
 GATE_DEDUP_HOURS = 72  # 2026-12-23: gate标题去重查72h防feed重发旧闻（$NVDA）
 LOG_KEEP_LINES = 3000
@@ -142,6 +142,10 @@ GOOGLE_NEWS_QUERIES = [
     ("gn-atm", '("at-the-market" OR "ATM offering" OR "secondary offering" OR "public offering of" OR "shares of common stock") (million OR billion)', "en"),
     ("gn-reuters", 'site:reuters.com (business OR markets OR technology)', "en"),
     ("gn-ft", 'site:ft.com (companies OR markets)', "en"),
+    # 前沿 AI 实验室财务独家（2026-12-29 用户批准）：FT OpenAI Q4 未达
+    # 内部目标、单季现金消耗约 135 亿美元盘前已出，gn-ft 宽查询没抓到、
+    # 判定零记录。规则层 imp4 已有，只补抓取：实验室名 + 财务词窄口径。
+    ("gn-ai-lab-fin", '(OpenAI OR Anthropic OR "xAI" OR DeepSeek) ("cash burn" OR "burn rate" OR "revenue target" OR "misses targets" OR "missed its target" OR "internal target" OR losses OR spending)', "en"),
     ("gn-t1-scoop2", '(site:theinformation.com OR site:axios.com OR site:semafor.com OR site:cnbc.com) (exclusive OR "sources say" OR "people familiar" OR "in talks")', "en"),
     ("gn-nyt-deals", 'site:nytimes.com (acquire OR merger OR takeover OR "in talks" OR deal)', "en"),
     ("gn-supply", '(site:digitimes.com OR site:trendforce.com OR site:asia.nikkei.com) (orders OR "price hike" OR shortage)', "en"),
@@ -340,6 +344,21 @@ def effective_age_minutes(pub, now):
     if not pub:
         return None
     return (now - pub).total_seconds() / 60
+
+
+
+def monday_catchup(now):
+    """周一凌晨补抓窗口（2026-12-29 用户批准）：周末 collector 停跑，
+    周日首发事件周一才抓到时 age 已超 60 分钟硬闸全被丢弃（特朗普周日
+    芯片法案表态周一 04:52 才以总结版推出教训）。周一 00:00-09:30 ET
+    判定 age 上限放宽到 72 小时、gate 时效门同步放宽，但只放行
+    importance>=4 且事件级首发校验照常（已推/已判过的旧闻仍拦）。"""
+    try:
+        from zoneinfo import ZoneInfo
+        et = now.astimezone(ZoneInfo("America/New_York"))
+    except Exception:
+        return False
+    return et.weekday() == 0 and (et.hour, et.minute) < (9, 30)
 
 
 def et_str(utc_iso):
@@ -1256,7 +1275,7 @@ importance 不得超过 3。
   13 小时后聚合站迟推教训）；无态度变化的例行跟进仍封顶 3。
 - 重大地缘政治事件首发 imp 至少 4（2026-12-28 用户批准）：一国对另一国发动军事打击/空袭/导弹袭击、宣战、重大制裁或封锁等由官方或权威媒体首发的重大地缘事件，importance 至少 4，不得以“无具体上市公司主体/影响难量化”封顶 3；tickers 填 SPY、QQQ（可再加直接受影响板块龙头，如油气 XOM、军工 LMT），不要把标题里的普通英文词当代码（2026-12-28 特朗普宣布打击古巴原帖被判 imp3 且代码误配 DTIL/PPLI/SO、两小时后 WSJ 油价总结与 Bloomberg 期货总结反而 imp4 推出教训）。后续市场反应总结/综述打包稿（油价上扬、期货下跌类）不是首发，importance 不得超过 3，event_type 填 commentary。
 - 非美股上市超级大公司/热门公司的同业传导（2026-12-28 用户批准）：新闻主体是没有美股上市的超级大公司或热门公司（如长鑫存储、长江存储、华为、字节跳动、DeepSeek、SpaceX、OpenAI 等未在美股上市的行业巨头），其重要新闻（被移出/加入制裁或管制名单、重大产能/技术突破、大客户订单得失、重大融资或 IPO 进展、被调查处罚等）可能显著影响美股上市同业、尤其同业也是超级大公司时，必须进行判定，不得以“主体未上市/matched_tickers 为空”封顶 3 或不推；tickers 填受影响的美股同业龙头（最多 4 个），reason 写清传导路径（竞争格局/份额/定价/供应链），对同业方向明确且影响大时 importance 至少 4（2026-12-28 长鑫存储被移出 1260H 名单首发 FinancialJuice 08:48 ET、Reuters 09:11 ET，标题无美股代码被预筛丢弃未判定，SKHY 当日下跌教训）。主体是小公司或影响传导牵强的仍按旧规封顶。
-- age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。
+- age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。唯一例外：周一盘前补抓轮（候选 age 普遍数百至数千分钟、且是周末首发事件）时，imp>=4 的周末首发可推，仍须事件级首发校验通过、已推过的旧闻不推。
 
 判定示例（只学分界，不要套用内容）：
 - “Samsung to acquire Modexus for $14.5B”（Reuters，matched_tickers 为空）
@@ -1561,7 +1580,9 @@ def gate(dec, item, pushed, judged=None):
             return "影响有限"
     pub = to_dt(item.get("published_utc"))
     if pub and importance < 5 and effective_age_minutes(pub, now_utc()) > 75:
-        return "时效不足（发布已超 75 分钟且重要度不足 5）"
+        # 周一补抓窗口内 imp>=4 放行（周末首发，见 monday_catchup）
+        if not (importance >= 4 and monday_catchup(now_utc())):
+            return "时效不足（发布已超 75 分钟且重要度不足 5）"
     if dec.get("event_type") == "rating" and importance < 5:
         # 2026-12-23 用户批准：信用评级机构因调查/治理下调巨头
         # （$NVDA S&P AA→AA-）不落评级封顶，imp4 放行；分析师评级仍拦。
@@ -1736,7 +1757,7 @@ def gate(dec, item, pushed, judged=None):
             same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
             shared = set(tickers) & set(p.get("tickers") or [])
             if similarity(item["title"], p.get("title", "")) >= 0.8:
-                return f"标题去重命中 {p['ref']}"  # pushed 保留72h，防feed重发旧闻（2026-12-23 $NVDA旧闻）
+                return f"标题去重命中 {p['ref']}"  # pushed 保留14天，防feed重发旧闻（2026-12-23 $NVDA、12-28 $XIFR）
             # macro 的 tickers 是产业链龙头而非事件主体：同龙头+标题粗相似
             # 不算同事件（贝森特 H200 上限 imp4 被 NVDA 同主题推送误拦教训）。
             # macro 的 same_key 单独命中也不算同事件：模型生成的 event_key
@@ -1926,11 +1947,12 @@ def select_judge_batch(groups, now):
     不标记已判定，下轮候选里还会出现（届时若已超时会被旧闻过滤）。
     返回 (batch, n_old_dropped, n_deferred)。
     """
+    max_age = 72 * 60 if monday_catchup(now) else JUDGE_MAX_AGE_MINUTES
     fresh, n_old = [], 0
     for g in groups:
         pub = to_dt(g.get("published_utc"))
         age = effective_age_minutes(pub, now) if pub else None
-        if age is not None and age > JUDGE_MAX_AGE_MINUTES:
+        if age is not None and age > max_age:
             n_old += 1
             continue
         fresh.append(g)
