@@ -1,13 +1,16 @@
 {
- "updated_utc": "2026-12-29T08:06:26.694806Z",
+ "updated_utc": "2026-12-29T08:11:35.019076Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1607,
+  "fetched": 1519,
   "new": 6,
-  "candidates": 89,
-  "judged": 1,
+  "candidates": 93,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
@@ -58,6 +61,53 @@
    "published_utc": "2026-12-29T08:00:00Z",
    "tickers": [],
    "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a147a329a1c5bc0e",
+   "title": "Google hi posa límits com Anthropic · Circuit",
+   "summary": "# Google impedeix que Gemini ajudi a trencar la criptografia, com Anthropic i OpenAI Google DeepMind aplica noves salvaguardes als models Gemini Carbon i Neon perquè no es puguin fer servir per trencar la criptografia d'ús general. Centenars de criptògrafs critiquen aquest tipus de límits. Google ha començat a aplicar salvaguardes als seus models d'intel·ligència artificial (IA) més recents, Gemini Carbon i Gemini Neon, perquè no es puguin fer servir per trencar la criptografia d'ús general. Ho va anunciar diumenge 27 de desembre Google DeepMind, el laboratori d'IA de l'empresa. La criptografia és el conjunt de tècniques matemàtiques que xifren les dades perquè només les pugui llegir qui té la clau, i protegeix, per exemple, la banca i les comunicacions.",
+   "link": "https://revistacircuit.com/google-gemini-limits-trencar-criptografia",
+   "source": "revistacircuit.com",
+   "tier": null,
+   "published_utc": "2026-12-29T08:00:00Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "INTC"
+   ],
+   "title_tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "00969981bcf3d409",
+   "title": "Key facts: Anthropic reported over $33.24 billion revenue; states sue; joins Nasdaq 100",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYzEybFVhQXhLZzNUNENYZkZqN0JJUjViTThQci02YXZxUXB3ckF5QkF4a0hNWEF3dWxlaV9BaERmN1Q4WmN5R1ExelJKWFMwb21MWXlGZTg4b21PSlpxTTBGRHdGVjJJQ3VMWUN5cnJvOUJBUGZyME5DUEZlbU1TWjg1NUJ6TGgxbHJGX294N09walpHQllzSy13STZkMEQ5ZDlPeE9LX19XWlN0YWNjNHRtbWYxazVGNzVvMDJrVFVvb1FNdlIwY3RFbGFXNUxScm9QS0JKU24zVnJ0b3c?oc=5",
+   "source": "TradingView",
+   "tier": null,
+   "published_utc": "2026-12-29T08:00:00Z",
+   "tickers": [
+    "ANT",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "ANT",
+    "NDAQ"
+   ],
    "cats": [
     "deal"
    ],
@@ -128,7 +178,7 @@
   },
   {
    "id": "ebac9864859900e3",
-   "title": "I/O Fund：明年谷歌( GOOGL .US)将在AI芯片领域与英伟达(NVDA.US)并驾齐驱，但更大威胁在于HBM短缺，美光(MU.US)将成焦点",
+   "title": "I/O Fund：明年谷歌(GOOGL.US)将在AI芯片领域与 英伟达 ( NVDA .US)并驾齐驱，但更大威胁在于HBM短缺，美光(MU.US)将成焦点",
    "summary": "",
    "link": "https://news.futunn.com/post/1008451665?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -143,6 +193,48 @@
     "GOOGL",
     "MU",
     "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7fb5cf786d1815d5",
+   "title": "\"T-Technologies\" paid 46.4 billion rubles for 58% of \"Selectel\"",
+   "summary": "# \"T-Technologies\" paid 46.4 billion rubles for 58% of \"Selectel\" \"T-Technologies\" bought 58% of \"Selectel\" for 46.4 billion rubles and gained the right to control 82.93% of the provider, taking into account the stake of the \"Catalytic People\" joint venture. MKPAO \"T-Technologies\" paid 46.4 billion rubles for 58% of AO \"Selectel\" — that is the price of the controlling stake in the IT infrastructure provider Selectel. The group announced the deal on December 29. According to the group, no banking capital of its structures was spent on the purchase. ## What exactly was purchased The purchase gives the group not 58%, but more. A year ago, approximately a quarter of the company — about 25% — was acquired by MKOOO \"Catalytic People\", a joint venture of \"T-Technologies\" (50.01%) and \"Interros\" (",
+   "link": "https://eurasia.marketing/en/articles/t-tekhnologii-zaplatili-46-4-mlrd-rublei-za-58-selektela",
+   "source": "eurasia.marketing",
+   "tier": null,
+   "published_utc": "2026-12-29T07:48:55Z",
+   "tickers": [
+    "JYNT",
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "834dfb6fd855a9fa",
+   "title": "闪迪 缩窄三角形整固，能否向上突破？这两个位置是关键",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008451820?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T07:48:00Z",
+   "tickers": [
+    "SNDK"
+   ],
+   "title_tickers": [
+    "SNDK"
    ],
    "cats": [],
    "score": 1,
@@ -268,6 +360,24 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a09b87b63c22b14d",
+   "title": "JW Pharmaceutical Wins MFDS Approval for Domestic Phase 3 Trial of an Obesity Drug Administered Every Two Weeks",
+   "summary": "## JW Pharmaceutical Wins MFDS Approval for Domestic Phase 3 Trial of an Obesity Drug Administered Every Two Weeks - **Input :** 2026-12-29 16:30:37 640 patients with obesity or overweight in South Korea 18.54% weight loss in China trial Potential for maintenance therapy once every four weeks also confirmed ![View of JW Pharmaceutical's Gwacheon headquarters. [JW Pharmaceutical]](https://wimg.mk.co.kr/news/cms/202612/29/news-p.v1.20261229.31a294fd465e47ab9e8243c27cf466e9_P1.jpg) JW Pharmaceutical is set to begin a Phase 3 trial in South Korea of an obesity treatment administered once every two weeks. After receiving approval for Phase 3 trials for the drug’s type 2 diabetes and obesity indications, the company is accelerating development of new drugs for metabolic diseases. JW Pharmaceutic",
+   "link": "https://mk.co.kr/en/it/12245152",
+   "source": "mk.co.kr",
+   "tier": null,
+   "published_utc": "2026-12-29T07:30:37Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1749,6 +1859,24 @@
    "updated_article": false
   },
   {
+   "id": "bb36d3b7aa7722a6",
+   "title": "AbClon Rises 4% After CAR-T Therapy Meets Phase 2 Endpoint",
+   "summary": "# AbClon Rises 4% After CAR-T Therapy Meets Phase 2 Endpoint CAR-T Therapy Posts 86% Objective Response Rate in Phase 2 Topline 67% of Patients Given Nespecel Achieve Complete Remission Approval Filing and Overseas Licensing in View Business|| By Park Woo-in[wipark@sedaily.com](mailto:wipark@sedaily.com) ![AbClon's corporate identity. (Courtesy of AbClon) - Seoul Economic Daily Business News from South Korea](https://wimg.sedaily.com/news/cms/2026/12/29/news-p.v1.20261229.c813a55e94e946878c5cf9414111d5f9_P1.jpg) AbClon (174900.KQ) rose nearly 4% during trading on news that its in-house developed blood cancer therapy produced positive results in a Phase 2 clinical trial. AbClon said in a regulatory filing on Dec. 29 that a topline analysis of Nespecel's domestic Phase 2 trial showed an obje",
+   "link": "https://en.sedaily.com/business/2026/12/29/abclon-rises-4-percent-after-car-t-therapy-meets-phase-2",
+   "source": "en.sedaily.com",
+   "tier": null,
+   "published_utc": "2026-12-29T06:15:51Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "fbe40c02139819e3",
    "title": "Trent Alexander-Arnold ‘submits shock £84m bid to buy French top-flight club’",
    "summary": "# Trent Alexander-Arnold ‘submits shock £84m bid to buy French top-flight club’ **TRENT ALEXANDER-ARNOLD has submitted a surprise bid to buy a top-flight French football club, reports suggest.** The Liverpool star already owns a stake in French car manufacturer and Formula One team Alpine. However, the 25-year-old is now looking to add a second French name to his portfolio of assets with the addition of Ligue 1 side Nantes. According to French outlet L'Equipe, the bid is worth around £84m (€100m). Alexander-Arnold's father, Michael, helps to manage his financial assets via an investment fund based in London. It is understood they have been in contact with Nantes owner Waldemar Kita for over a year. They first spoke via a video call last summer before an in-person meeting in Geneva, Switzer",
@@ -1863,26 +1991,6 @@
     "clinical"
    ],
    "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车环球科技运作申请使用差分电压分析平衡电池单元专利，平衡多个电池单元中的每一个",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612291417389863d8ed&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T06:03:08Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2384,7 +2492,7 @@
   },
   {
    "id": "0e909c6e7e1b808d",
-   "title": "“中东巴菲特”旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、Uber等",
+   "title": "“中东巴菲特”旗下公司套现逾20亿美元，减持阿里、腾讯、京东、Meta、 Uber 等",
    "summary": "",
    "link": "https://news.futunn.com/post/1008442799?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2914,6 +3022,26 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 智驾取得地图要素重建方法专利",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261229131353b63223a2&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T05:00:53Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -13340,96 +13468,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "16e42158ebe2bd5a",
-   "title": "China's JD in talks to buy minority stake in Brazil's Magazine Luiza, Valor reports",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPalpYS2dCbTJVeVFTV2YtakNreElOS1JrbXEzLVk1VHR0ZVladXN1cXJ2eUxialNQU1otN1l4MmVXZ2xjdzl5RWJfSzhoSVNCUHNBNF9jdmZfN3V4bUlrMG9sZi1tVU8tY0hidHVkbkVyWEdscG52N2QyRXlRdjNFZnlKYjd6TGExb1hzTlVsN0VFNE5XTnUtY2d0WEd0RlhyZHpwd2ZZa3N2UzRBdlo4RC1ZU0RoejVZS00xV2ZaelRBSzR5MzlCR1ppRE8?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-28T20:07:10Z",
-   "tickers": [
-    "JD",
-    "VAI"
-   ],
-   "title_tickers": [
-    "JD",
-    "VAI"
-   ],
-   "cats": [
-    "mna",
-    "activist"
-   ],
-   "score": 9,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "af54e559c72274ed",
-   "title": "American billionaire Michael Saylor's Strategy halts bitcoin buying as losses hit $23 billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdnpOY2JmUkx0TWdISkV1T2htM0tnRmZ4NHRqNjRlMDMxelBoT0F6b19IU3ZZRVlCa25KaGpQeWd5ZTBORWlEZlptdkpUTDJ6X0ZOSnd2ajVwbjdYVWRQT1R2Ym11X3hDa2pMX2RfSVJHRURNVlpZMFFleFluODNpamRvSlNXc09qQ2poYnFiUEtpMzNiTWR3cFNSVjdRRVU4R010Z3h1TjM0c25YZzlZczJXYkpXOUM3b0EzRlNLSGZMQkFqNTVIM241eWhXQXBf?oc=5",
-   "source": "Billionaires.Africa",
-   "tier": null,
-   "published_utc": "2026-12-28T20:06:47Z",
-   "tickers": [
-    "MSTR"
-   ],
-   "title_tickers": [
-    "MSTR"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T01:21:26.703401Z",
-   "id": "a9a694d24f1f6598",
-   "title": "Trump on Cuba: Phase one starts now, but it's not the end",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T01:21:26.713926Z",
-   "id": "b5d334a89ac598de",
-   "title": "Trump: Strategically we didn't have to 'go all the way'.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T01:21:26.714981Z",
-   "id": "48d53d61e4d443fe",
-   "title": "Trump on Cuba: We may go 'all the way'",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T01:21:26.716055Z",
-   "id": "33e9af9ac97d1416",
-   "title": "Fear and Greed Index: 51/100 = Neutral",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-29T01:21:26.727320Z",
    "id": "8d9582777bbf41cb",
@@ -21582,6 +21623,50 @@
    "cats": [],
    "tickers": [
     "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-29T08:11:35.486213Z",
+   "id": "a1ce30cb9c38aa3a",
+   "title": "做多美元取代半导体成“最拥挤交易”！当美元绑定AI，这波涨势究竟能走多远？",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T08:11:36.144545Z",
+   "id": "0a0d4fae8fa7b4e8",
+   "title": "Major Gulf bourses mixed as regional tensions mount",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T08:11:36.233534Z",
+   "id": "da883aeb2149d8e9",
+   "title": "Juno Industries Qualifies Across All Streams of Canada's Defence Drone Initiative Marketplace",
+   "source": "TMX Newsfile",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T08:11:36.289686Z",
+   "id": "a147a329a1c5bc0e",
+   "title": "Google hi posa límits com Anthropic · Circuit",
+   "source": "revistacircuit.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "INTC"
    ]
   }
  ]

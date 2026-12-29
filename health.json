@@ -51,8 +51,8 @@
   "error": null
  },
  "gn-wires": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-short": {
   "fails": 0,
@@ -143,8 +143,8 @@
   "error": null
  },
  "gn-nyt-deals": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "stocktitan": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-29T08:06:26.694806Z",
-  "candidates": 89,
-  "judged": 1,
+  "last_judged_utc": "2026-12-29T08:11:35.019076Z",
+  "candidates": 93,
+  "judged": 3,
   "stall_alert": false
  },
  "gn-newsfile": {
