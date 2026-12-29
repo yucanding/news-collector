@@ -1,16 +1,139 @@
 {
- "updated_utc": "2026-12-29T19:21:30.887340Z",
+ "updated_utc": "2026-12-29T19:31:25.786597Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-crypto-event": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1633,
-  "new": 5,
+  "fetched": 1519,
+  "new": 8,
   "candidates": 121,
-  "judged": 3,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "4e16cbefc6225232",
+   "title": "苹果 股票怎么了？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008505702?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T19:28:29Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "title_tickers": [
+    "AAPL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d87609745e6fd0d1",
+   "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "link": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-29T19:27:36Z",
+   "tickers": [
+    "MU",
+    "SBUX"
+   ],
+   "title_tickers": [
+    "MU",
+    "SBUX"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a020931fcac2aeaf",
+   "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-29T19:27:18Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9bc7413b8e0f1bd7",
+   "title": "股市必读：百联股份新发布《百联股份关于股份回购比例达到1%暨回购进展公告》",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008505677?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T19:26:14Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ab28fa7f9c7520f0",
+   "title": "GOF Stockholders Have Rights – If You Lost Money Investing in Guggenheim Strategic Opportunities Fund Contact Robbins LLP for Information About Recovering Your Losses",
+   "summary": "Guggenheim Strategic Opportunities Fund (GOF) faces allegations that it misled investors about how it funded its monthly distributions.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428190/32719/en/gof-stockholders-have-rights-if-you-lost-money-investing-in-guggenheim-strategic-opportunities-fund-contact-robbins-llp-for-information-about-recovering-your-losses.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-29T19:23:00Z",
+   "tickers": [
+    "GOF"
+   ],
+   "title_tickers": [
+    "GOF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f02df34cd0a1065f",
+   "title": "An Intruder Copied Code From Google's Gemini 4 Hydrogen and Gemini 4 Carbon Models - Archynewsy",
+   "summary": "Carbon originated from Google DeepMind and serves complex tasks in programming, engineering, cybersecurity, and scientific research. Hydrogen was designed to complete tasks faster, such as programming and workflow automation, and can operate independently or alongside multiple models. Hydrogen was introduced on November 12, 2026, while Carbon became generally available on November 10, 2026. Stern also reported that the AI company Anthropic disclosed unsuccessful attacks in September aimed at stealing code from unreleased AI models.",
+   "link": "https://archynewsy.com/intruder-copied-code-googles-gemini-4-hydrogen-gemini-4",
+   "source": "archynewsy.com",
+   "tier": null,
+   "published_utc": "2026-12-29T19:20:37Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "RSSS"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "12a5f79bae53ed3d",
    "title": "FBI investigates theft of Google’s state-of-the-art AI model - FT $GOOGL",
@@ -32,6 +155,27 @@
    "updated_article": false
   },
   {
+   "id": "03f1807990a36105",
+   "title": "AI holdcos take on PE with $7.7B Baldwin buyout",
+   "summary": "# AI holdcos take on PE with $7.7B Baldwin buyout ![](https://sg-imgs.dealroom.co/15fa6843e8ee5b545cb5c583ecc61b5f.jpeg?auto=compress&cs=origin) **What's the deal?** A new breed of AI holding companies is winning buyouts against established private-equity firms, the Wall Street Journal reported on December 29, 2026. Michael J. Lee's roughly one-year-old [Sequence Holdings](https://dealroom.co/companies/sequence-holdings/) beat dozens of bidders to take [The Baldwin Group](https://dealroom.co/companies/the-baldwin-group/) private for $7.7 billion, at $32.50 per share, with the deal expected to close in the first quarter of 2027. **Who's backing it?** Michael Dell's family office, DFO Management, committed $4.6 billion to the Baldwin acquisition. Josh Kushner's [Thrive Holdings](https://deal",
+   "link": "https://dealroom.co/news/185609-ai-holdcos-take-on-pe-with-7-7b-baldwin-buyout",
+   "source": "dealroom.co",
+   "tier": null,
+   "published_utc": "2026-12-29T19:12:47Z",
+   "tickers": [
+    "DELL"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "a77e0df0192af412",
    "title": "FBI investigates theft of Google’s state of the art AI model",
    "summary": "",
@@ -48,6 +192,26 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "452d3f323da70f18",
+   "title": "FBI investigates theft of Google’s state of the art AI model",
+   "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+   "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-29T19:11:29Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -682,6 +846,32 @@
    "title_tickers": [],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3f4818f341756c22",
+   "title": "Evolus stock rises after FDA approves Evolysse Sculpt filler, BTIG and Stifel comment",
+   "summary": "# Evolus stock rises after FDA approves Evolysse Sculpt filler, BTIG and Stifel comment ![© Reuters.](https://content-media.investing.com/news/LYNXMPEDAF0IH_L.jpg) © Reuters. ## In this article: Investing.com -- Evolus ([NASDAQ:EOLS](https://ph.investing.com/equities/evolus-inc)) stock rose 4.07% after the U.S. Food and Drug Administration approved Evolysse Sculpt, an injectable hyaluronic acid gel for cheek augmentation in adults aged 22 and older. The company expects to launch the product in the U.S. in early 2027, with revenue contributions beginning in the first quarter of 2027.",
+   "link": "https://ph.investing.com/news/stock-market-news/evolus-stock-rises-after-fda-approves-evolysse-sculpt-filler-btig-and-stifel-comment-93CH-2770552",
+   "source": "ph.investing.com",
+   "tier": 3,
+   "published_utc": "2026-12-29T18:30:10Z",
+   "tickers": [
+    "EOLS",
+    "NDAQ",
+    "SF"
+   ],
+   "title_tickers": [
+    "EOLS",
+    "SF"
+   ],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -4018,7 +4208,7 @@
   },
   {
    "id": "6cd469c6362d46b3",
-   "title": "约瑟夫·卡尔森称，亚马逊是“市场上最佳的机器人概念股”，甚至“优于 特斯拉 ”",
+   "title": "约瑟夫·卡尔森称， 亚马逊 是“市场上最佳的机器人概念股”，甚至“优于特斯拉”",
    "summary": "",
    "link": "https://news.futunn.com/post/1008498400?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4356,24 +4546,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a020931fcac2aeaf",
-   "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T16:04:37Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -7916,7 +8088,7 @@
   },
   {
    "id": "9daf4c8a19256334",
-   "title": "美股开市：三大指数微跌，AMD、英特尔跌超1%， 小鹏集团 涨超7%",
+   "title": "美股开市：三大指数微跌， AMD 、英特尔跌超1%，小鹏集团涨超7%",
    "summary": "",
    "link": "https://news.futunn.com/flash/1008490176?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12401,13 +12573,12 @@
   {
    "id": "c977e46928c97438",
    "title": "Tesla Door Probe Expands to Cover Most US Cars Since 2013",
-   "summary": "US regulators have widened their investigation of Tesla Inc.’s electric door handles to include all the vehicles the company has sold in the US through September — an escalation of a probe that began last year after Bloomberg News uncovered at least 15 deaths of people trapped inside the cars.",
+   "summary": "US regulators have widened their investigation of Tesla Inc.’s electric door handles to include all the vehicles the company has sold in the US through September — an escalation of a probe that began last year.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-expands-probe-of-tesla-door-handles-to-3-7-million-vehicles",
    "source": "BBG",
    "tier": 1,
    "published_utc": "2026-12-29T13:25:37Z",
    "tickers": [
-    "PPLI",
     "TSLA"
    ],
    "title_tickers": [
@@ -12845,6 +13016,30 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "高盛： 亚马逊 AWS AI服务营收2028年将达约1370亿美元，超过AWS 2025年全部营收",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612292104299778de32&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T13:03:51Z",
+   "tickers": [
+    "AMZN",
+    "GS"
+   ],
+   "title_tickers": [
+    "AMZN",
+    "GS"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -14144,7 +14339,7 @@
   },
   {
    "id": "cf080be9628551a3",
-   "title": "大摩：下调北美大型银行的行业观点至“中性”，维持 富国银行 、花旗、道富及五三银行增持",
+   "title": "大摩：下调北美大型银行的行业观点至“中性”，维持富国银行、花旗、道富及五三银行增持",
    "summary": "",
    "link": "https://news.futunn.com/post/1008481283?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16209,315 +16404,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "8cd45435bb286427",
-   "title": "先健科技(01302)12月29日耗资约138.15万港元回购80万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008478048?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T11:54:37Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8ed5a6b6cc10febf",
-   "title": "Fortress-Owned Poundstretcher Starts Insolvency Process in UK",
-   "summary": "Thousands of jobs at Poundstretcher are at risk after the UK-based discount retailer began insolvency proceedings following a surge in costs over the past year.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/fortress-owned-poundstretcher-insolvency-filing-risks-uk-jobs",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-29T11:54:17Z",
-   "tickers": [
-    "FBIO"
-   ],
-   "title_tickers": [
-    "FBIO"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b66a977333cb5b8a",
-   "title": "“ 苹果 和Epic须在明天前向法官提交50份文件”——MacRumors",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008477887?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T11:53:26Z",
-   "tickers": [
-    "AAPL"
-   ],
-   "title_tickers": [
-    "AAPL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "88f9d74e9c5bb243",
-   "title": "BlackRock Frontiers Investment Trust Plc - Net Asset Value(s) – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHFocjJBUFRVcjJiYmlzU00xaFRrRkJRV1hHN2lNUmRsRTZSV3BJX0VoLWRDWkxNV1Q5ZFJpMmlnWWhRLWxBTnItS29QLS1TdDFEbS1QSENBNDYyNDcwOEFQZXZZb3pkb1FOUzBmY0VvWWJlTGR3Szl4eDZRRzdVWnNGVno5R0NaT2czNTBBZjUtQU9q?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T11:53:00Z",
-   "tickers": [
-    "BLK"
-   ],
-   "title_tickers": [
-    "BLK"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "234b27a1d49042ea",
-   "title": "BlackRock Smaller Companies Trust Plc - Net Asset Value(s)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFBvbGxja2hqSENSZjB4MHdVaHUxcG9YU3UtalplX0xCSGlIaV96MGVlYXkyRUdad2dnUWFZSnZ1bXItUk92LWt0YTBHOEhHTVdHdWVBa3VPOFhKbk45SGxSYkxMNzJ0c2FWTWZrblU4UEYxM1hMbWJaQnp3aDBEZUJmNFBFZzNLOWpyUU1sNTdUczZh?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T11:53:00Z",
-   "tickers": [
-    "BLK"
-   ],
-   "title_tickers": [
-    "BLK"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "dacbc2848aa7b4a4",
-   "title": "BlackRock Income and Growth Investment Trust Plc - Net Asset Value(s) – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOGNjMHdQWGNHbDhwZ185TUJwQ3MyVmlCdTY2Y1pJbDBER3JFY1FnQnVJd1JyaE9JQUlLU1d4OUtlSTNLVWdCaUFBWVp4VDJ0UWVZWWp5UWMwd1ZWUVFVRHZRRC1RdUd3QmkyVGM2dU1tc1RBbHlaaUh1eHZzdDFYNjNhUG1VTUFKTl9yOVVzazNQY1dQ?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T11:52:00Z",
-   "tickers": [
-    "BLK"
-   ],
-   "title_tickers": [
-    "BLK"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3f6e7a2ce151a3ce",
-   "title": "BlackRock Latin American Investment Trust Plc - Net Asset Value(s) – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVV0Y1p4c1RIWDlDNmZLSERVYVN2VmR4VndpOUNQT2VxaW44aHFQOC13SkpxMXAzejJPZjhoZ0hyNWprWEpMNjh4c1Vla09xTl9nYWN6c2dlR0hrdlFRcXQ2SDRFLWFnSkpMX0FLbEFtTjNwN2R5bklfNWcxZFdDa09fWDFQTnNWNFFFbzYxTGVoNGxT?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T11:51:00Z",
-   "tickers": [
-    "BLK"
-   ],
-   "title_tickers": [
-    "BLK"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "761352571e8f9398",
-   "title": "Tlc: Liberty Global cede maggioranza di Wyre a Ardian per 711mln (FT)",
-   "summary": "# Tlc: Liberty Global cede maggioranza di Wyre a Ardian per 711mln (FT) *(Il Sole 24 Ore Radiocor) -* Liberty Global venderà una quota di maggioranza della sua attività belga nel settore della banda larga, Wyre, al gruppo francese di private equity Ardian per 711 milioni di euro. L’operazione, scrive il Financial Times, è volta a ridurre il debito in vista della quotazione in Borsa delle sue attività nel Benelux prevista per il prossimo anno. In base all’accordo, che dovrebbe essere annunciato già oggi, Ardian acquisirà una quota del 56,8% di Wyre in un’operazione che valuta l’azienda circa 4 miliardi di euro, debito compreso, secondo fonti vicine alla vicenda. L’operazione fa parte del più ampio piano di Liberty Global di quotare in Borsa il Gruppo Ziggo che comprende Telenet in Belgio e ",
-   "link": "https://ilsole24ore.com/art/tlc-liberty-global-cede-maggioranza-wyre-ardian-711mln-ft-AJbwUmzC",
-   "source": "ilsole24ore.com",
-   "tier": null,
-   "published_utc": "2026-12-29T11:50:40Z",
-   "tickers": [
-    "LBRT",
-    "LBTYA"
-   ],
-   "title_tickers": [
-    "LBRT",
-    "LBTYA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d74c8c89256fa88c",
-   "title": "UK Jobs Are Being Devoured by AI’s Advance, Recruiter Warns",
-   "summary": "British jobs are being “devoured” by the rise in artificial intelligence as the emerging technology continues to have a huge impact on the labor market, one of the UK’s top recruiters said.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/uk-jobs-are-being-devoured-by-ai-s-advance-recruiter-warns",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-29T11:50:22Z",
-   "tickers": [
-    "EMRH"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T14:51:29.988579Z",
-   "id": "8fc1c0c334d32cc5",
-   "title": "Anthropic's $200 Claude Ultra Plan Delivers $22,926 in Compute Through Jan. 3",
-   "source": "BigGo Finance",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "utc": "2026-12-29T14:51:29.989630Z",
-   "id": "bc5d1e6b913fc629",
-   "title": "Google 聖誕遭駭：兩款 Gemini 程式碼被偷",
-   "source": "blocktempo.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-29T14:51:29.991049Z",
-   "id": "dd32b69d363eb5b0",
-   "title": "Nvidia stock has 65% upside potential in 2027 as Anthropic faces 3% downside, analysts' price targets show | Hindustan Times",
-   "source": "Hindustan Times",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-29T14:51:29.992657Z",
-   "id": "1e75dad966258dbe",
-   "title": "美股开盘三大股指集体低开，IonQ 高开 8.4%",
-   "source": "TechFlow",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "COIN",
-    "CRML",
-    "GOOGL",
-    "META",
-    "MSFT",
-    "MSTR",
-    "NVDA",
-    "TSLA",
-    "XPEV"
-   ]
-  },
-  {
-   "utc": "2026-12-29T14:51:29.994130Z",
-   "id": "23042ac2938e0dc7",
-   "title": "Fluidstack 合作方相继退出，Anthropic 与 Cipher Digital 签署 52 亿美元算力协议",
-   "source": "TechFlow",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "CIFR",
-    "GOOGL",
-    "HUT",
-    "WULF"
-   ]
-  },
-  {
-   "utc": "2026-12-29T14:51:29.995533Z",
-   "id": "56aa6222f1b32e13",
-   "title": "Deutsche Bank Sees Anthropic Reaching Half of Microsoft’s Share of Global IT Spending by 2028. That’s a Big Problem for Microsoft",
-   "source": "TIKR.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "MSFT"
-   ]
-  },
-  {
-   "utc": "2026-12-29T15:01:35.094241Z",
-   "id": "a143e3a3cfc28d98",
-   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T15:01:35.879623Z",
-   "id": "643afe9644c2c06d",
-   "title": "美国袭击古巴加剧财政和通胀担忧，10 年期美债收益率升至 5.06%",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T15:01:35.926449Z",
-   "id": "f5adecc369f812a5",
-   "title": "小鹏汽车芯片部门XENITH与SENIOR AUTO、JOYNEXT合作，布局L4级重型商用车人工智能",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T15:01:35.950375Z",
-   "id": "b6117ae4f5744d15",
-   "title": "2连板通鼎互联：与网络安全等概念直接相关的业务收入占公司营业收入的比例较小",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-29T15:01:36.166400Z",
    "id": "1e54d08bb794481a",
@@ -24690,6 +24579,112 @@
    "cats": [],
    "tickers": [
     "AIR"
+   ]
+  },
+  {
+   "utc": "2026-12-29T19:31:25.945776Z",
+   "id": "efe7cbf1a91d3b95",
+   "title": "‘Doomspending’ gives the US economy a bittersweet boost",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:26.749156Z",
+   "id": "841aa21fec5bba01",
+   "title": "What Does Lululemon Athletica, Inc's 17.38% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:27.166028Z",
+   "id": "6e1d0b458f4df6f3",
+   "title": "Goodyear Showcases Ultra-High Performance with Eagle F1 Tires and Frankie Muniz Revving up Excitement at the Goodyear Cotton Bowl Classic | GT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:27.394763Z",
+   "id": "015fd28aa670b2cc",
+   "title": "Liverpool’s Lucca Brughmans has lost his Genk place, a first bump in the road for talented teen - The Athletic",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:27.424042Z",
+   "id": "0641777c97a8e109",
+   "title": "What Does Lululemon Athletica, Inc's 17.38% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:27.443821Z",
+   "id": "5aae10ff8c791746",
+   "title": "Airlines suspend flights to Cuba following US military strikes",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:27.446725Z",
+   "id": "e0a92dc023ed2c9a",
+   "title": "FT Vest U.S. Equity Quarterly 15 Buffer ETF (SQBA.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:27.494472Z",
+   "id": "a2839ae985898659",
+   "title": "Top luxury customers ‘must have some kind of illness,’ Kering chief says at Gucci event",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-29T19:31:27.544482Z",
+   "id": "ab28fa7f9c7520f0",
+   "title": "GOF Stockholders Have Rights – If You Lost Money Investing in Guggenheim Strategic Opportunities Fund Contact Robbins LLP for Information About Recovering Your Losses",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOF"
+   ]
+  },
+  {
+   "utc": "2026-12-29T19:31:27.589460Z",
+   "id": "f02df34cd0a1065f",
+   "title": "An Intruder Copied Code From Google's Gemini 4 Hydrogen and Gemini 4 Carbon Models - Archynewsy",
+   "source": "archynewsy.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "RSSS"
    ]
   }
  ]
