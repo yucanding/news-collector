@@ -171,8 +171,8 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-30T13:21:42.613347Z",
-  "candidates": 248,
+  "last_judged_utc": "2026-12-30T13:31:26.881485Z",
+  "candidates": 228,
   "judged": 6,
   "stall_alert": false
  },
@@ -181,7 +181,7 @@
   "error": null
  },
  "gn-ai-lab-fin": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  }
 }
