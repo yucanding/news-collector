@@ -35,8 +35,8 @@
   "alerted": "2026-11-27T04:10:48.987202Z"
  },
  "gn-kuo-en": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-kuo-zh": {
   "fails": 0,
@@ -167,13 +167,13 @@
   "error": "ERR HTTP Error 403: Forbidden"
  },
  "gn-crypto-event": {
-  "fails": 1,
-  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "fails": 0,
+  "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-30T05:01:42.697703Z",
-  "candidates": 86,
-  "judged": 4,
+  "last_judged_utc": "2026-12-30T05:06:32.406865Z",
+  "candidates": 101,
+  "judged": 12,
   "stall_alert": false
  },
  "gn-newsfile": {
