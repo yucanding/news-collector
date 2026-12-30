@@ -59,8 +59,8 @@
   "error": null
  },
  "gn-supply": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gemini": {
   "fails": 0,
@@ -143,8 +143,8 @@
   "error": null
  },
  "gn-nyt-deals": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "stocktitan": {
   "fails": 0,
@@ -171,7 +171,7 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-30T02:51:24.697809Z",
+  "last_judged_utc": "2026-12-30T03:01:24.573653Z",
   "candidates": 96,
   "judged": 4,
   "stall_alert": false

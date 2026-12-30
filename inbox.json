@@ -1,16 +1,163 @@
 {
- "updated_utc": "2026-12-30T02:51:24.697809Z",
+ "updated_utc": "2026-12-30T03:01:24.573653Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1662,
-  "new": 8,
+  "fetched": 1649,
+  "new": 12,
   "candidates": 96,
   "judged": 4,
-  "pushed": 1
+  "pushed": 0
  },
  "items": [
+  {
+   "id": "326a0069487e66a7",
+   "title": "China offers first-time EV buyers 12% subsidy to revive slowing car market",
+   "summary": "China has expanded its subsidies for car purchases in a bid to revive its sluggish automotive market, granting first-time buyers of electric vehicles (EVs) discounts of up to 20,000 yuan (US$2,980) per car. The National Development and Reform Commission and Ministry of Finance announced in a circular on Tuesday that all buyers of pure electric and plug-in hybrid cars would receive a subsidy equivalent to 12 per cent of the vehicle’s price, capped at 20,000 yuan. The move marks an extension of...",
+   "link": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-30T03:00:16Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3f7f0c1c561e7dc8",
+   "title": "亚马逊 又涨价了：砍掉AI算力预订折扣 企业客户租一套每周或多掏35万元 年内多次上调部分AI算力服务价格",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008535263?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T02:58:44Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [
+    "supply"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "df1d9b86a4088a62",
+   "title": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMnJ4NjFmamNMSHdSN2ZqTFRudjVNUUtlR3NzVGZOcHpqdzRjQUNwNGZzZzZIaVNvTWpGUU1uZ2VxTWpmOEpZWWZNM3gxanlsSWJ6SXA3WWQ3RGxnTkpESzZkdFA5d1BHNUt0NmtOTHRYMEw3UlJkdktnbmR3eW9RcEZ3ay1OZnVzQzVYOXQ2OUxRanp4bmdHcG1qUW1HZUt0d21UUzExbm95ampwVzVXRA?oc=5",
+   "source": "investingLive",
+   "tier": null,
+   "published_utc": "2026-12-30T02:57:25Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "02b25f678ec27cfe",
+   "title": "Samsung to Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNel9XZldHU24wQnZoeEVNM2tTSHJ4djZoTmRjWGZoVTEtU2t6SHVQRUFlWlU4WTdldll4bUpfUjd4S2owc2ducnBreldEeGZBNWZPNWFodVpRSWNEbHNwdHZHb2t4Z0hqR3llQkhQaWVHc0tuRklvNFdJUjVjQVk5T0txWXZrNy11a0l0VEhLWnFtWXl3aVJpTVcxZzhqX0s5eGNfaEUxQmp6MUJNcDNMTG9ELTBJSGJFbXlfbUg5Q2NRU1dR?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-30T02:56:47Z",
+   "tickers": [
+    "ODTX"
+   ],
+   "title_tickers": [
+    "ODTX"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3dc7cd98739c012d",
+   "title": "LEAD Intelligent Successfully Delivers Warm Isostatic Pressing Equipment",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR1JNRWN1amUyalQyYjJNeVlOelhYQzZxS1hFdDlWdHlEQlcxenRzUlJ1M1YzOUlhYUhLNkFwTF9GQW1saTBod1NneGlRWThzUEJEUkZ6Q3BzbVJHMWZKSWpqNmg4dVJuZlMwaU85MDVFanZ5ckJaY3ktNXdrSFdEbDJObURha1g5RmNaNGJsaE1ZUmNmVmtYLWtsV3g5Q2d5dER2VU5SVk9ra2phUVZ6dHRJWU9mbG4yaU1ONldjM0tUNFVINURMLVJOc2ktQQ?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-30T02:56:47Z",
+   "tickers": [
+    "INTJ"
+   ],
+   "title_tickers": [
+    "INTJ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "fea2291647cc1ca5",
+   "title": "Sieyuan Electric Marks One-Year Milestone for 550kV Clean-Air Current Transformer in Commercial Grid Operation",
+   "summary": "A Pioneering Innovation Advancing Global Environmental Sustainability and China's Dual Carbon Targets RUGAO, China, Dec. 29, 2026 /PRNewswire/ -- As of May 30, 2026, the EGC-550kV clean-air current transformer — independently developed and produced by Jiangsu Sieyuan Hertz Instrument...",
+   "link": "https://www.prnewswire.com/news-releases/sieyuan-electric-marks-one-year-milestone-for-550kv-clean-air-current-transformer-in-commercial-grid-operation-302976186.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-30T02:52:00Z",
+   "tickers": [
+    "MIST"
+   ],
+   "title_tickers": [
+    "MIST"
+   ],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "628db29fa5169e10",
+   "title": "Sieyuan Electric Marks One-Year Milestone for 550kV Clean-Air Current Transformer in Commercial Grid Operation",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUGY2clV0N0pkeERRX25wcUFhbjhrQTdPSGlLYy04eGlGRnV4UF9SeGsxT0VWYmtjWm5GazJ1NHB6Q3VTa09kRTV3YndLOThiZnAzVUlkV3VnTGlWU2NGRW1rZFhDUF9hTm81ZG1YUTA1cFFzT1FQenJDSVNiU1lMSWxnSjNnRlk3ZmdaRDd4T3pZZWpTa1dEY1VIZDY3YTBDdTVlaVI4SDNyNzVtZmZEZUpNVWl3QkRGTlJ4aWlDWG5yd0pRY2lDbFRmRXZTUVNFXzFnUWUtSjd0REVMdFM4emZZY09Rb0tReC1rbTk2LTFhUmotcm5NYnZn?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-30T02:52:00Z",
+   "tickers": [
+    "MIST"
+   ],
+   "title_tickers": [
+    "MIST"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "80e6f11e8fde8ef2",
    "title": "摩根士丹利研报：维持台积电「增持」评级，预计 2027 年资本开支飙至 800 亿至 850 亿美元",
@@ -238,6 +385,31 @@
    "updated_article": false
   },
   {
+   "id": "3106b8374f0ae335",
+   "title": "Meridian Buys Foretravel, Keeps Texas Factory",
+   "summary": "# New Owners Vow to Keep Foretravel Coaches Built in Nacogdoches ![](https://www.briefs.co/wp-content/uploads/2026/12/new-owners-vow-to-keep-foretravel-coaches-built-in-nacogdoch.png) ###### **Summary:** - Meridian Luxury Group closed its purchase of Foretravel, Inc. on December 18, 2026, and the deal was announced on December 29, 2026. - Foretravel will remain based in Nacogdoches and will continue producing its coaches there; the company builds Class A diesel motorcoaches such as the Realm and the Realm Presidential and has a workforce of over 190 people. - Chris Cantrell has been named chief executive officer of Foretravel; Viking Mergers & Acquisitions advised the sellers, and Blue Compass RV has extended its role as the sole authorized dealer for Foretravel's latest motorcoach models ",
+   "link": "https://briefs.co/news/new-owners-vow-to-keep-foretravel-coaches-built-in-nacogdoch",
+   "source": "briefs.co",
+   "tier": null,
+   "published_utc": "2026-12-30T02:30:00Z",
+   "tickers": [
+    "COMP",
+    "MRBK",
+    "PPLI",
+    "VIK"
+   ],
+   "title_tickers": [
+    "MRBK"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "de2f4d03064a8481",
    "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
    "summary": "Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns and undermining the trust it's built with some of its most loyal customers. Why it matters: AI companies are gaining unprecedented access to their customers' computers right as they face mounting pressure to police who's using their technology and how. Driving the news: Security leaders, developers and power users are voicing outrage and canceling Claude subscriptions after the discovery of undisclosed data-tracking software. The company has since disabled the tool, but not before starting an uproar among some of the most high-profile thought leaders in the tech and cybersecurity industries. \"Trust. Earned in drips. Lost in buckets,\" CrowdStrike CEO George Kurtz p",
@@ -292,6 +464,26 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "288d8ecefe5f5b7a",
+   "title": "Open-Source Tool Used for Free, Original Author Banned Instead: Anthropic Faces Collective Backlash from Life Sciences Community",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81MTdJLUhkY2pyQm5IZXZiSURTQjFrcmlmQlI1VmdOSmJkNURQVWplYnRhT3NxX0RUb1lqQTVlWkFQMWRBVnBTOFNhR2lsUnp6X0FfcmVqRUhkVU1LS2tsTE5xUFRPNDd0azhxc2RZajdGWmdwMHc?oc=5",
+   "source": "BigGo Finance",
+   "tier": null,
+   "published_utc": "2026-12-30T02:25:00Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -474,6 +666,27 @@
    "updated_article": false
   },
   {
+   "id": "d5b3998241ca27dd",
+   "title": "Transactions UK : Law360 UK : Legal News & Analysis",
+   "summary": "### [A&O Shearman-Led SAP To Buy Latham-Guided Pigment](https://law360.co.uk/transactions-uk/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment) German software giant SAP has said it is in talks to buy French planning and performance management software company Pigment as it seeks to strengthen its position in the rapidly growing market for AI-powered business software.",
+   "link": "https://law360.co.uk/transactions-uk",
+   "source": "law360.co.uk",
+   "tier": null,
+   "published_utc": "2026-12-30T02:14:00Z",
+   "tickers": [
+    "GTHP",
+    "SWIM"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1249f7f6c18a1523",
    "title": "Trump says weapons in Cuba could have come from Iran",
    "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
@@ -533,7 +746,7 @@
    "title": "Goldman Sachs: AI Security Spending to Grow 50% Annually, Cybersecurity Becomes a Fixed Cost for Enterprises",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQQmYzVnplYXJTc3p4ZllzdlZHLThGcV82ZC1qOER3MmNraG5FYmlYUGdrZ0dPZzlNUGtpUTQzNlRPQWg4djJDcTZNNkF2d0hIMl9xZUF0NUFKNHZsdHdaM2ljRFJ5bmtWd2hCZjZadUJIR1hTdFE?oc=5",
-   "source": "finance.biggo.com",
+   "source": "BigGo Finance",
    "tier": null,
    "published_utc": "2026-12-30T02:06:00Z",
    "tickers": [
@@ -608,6 +821,24 @@
    ],
    "cats": [
     "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3106c373096af25e",
+   "title": "NEXTDC Rejects Goodman–Digital Realty Plan to Gain Control",
+   "summary": "# NEXTDC Rejects Goodman–Digital Realty Plan to Gain Control ## Overview - [NEXTDC](https://particle.news/entity/nextdc/g/11g1mklvr2?ref=cluster:22847682)’s board unanimously rejected Ackland Investments’ proposal on Tuesday, December 29, saying the plan sought effective control without offering a premium to all shareholders. - Ackland, a vehicle owned by [Goodman Group](https://particle.news/entity/goodman-group/m/04gk7rv?ref=cluster:22847682) and [Digital Realty](https://particle.news/entity/digital-realty/m/05c32p5?ref=cluster:22847682), has built a 19.9% relevant interest in [NEXTDC](https://particle.news/entity/nextdc/g/11g1mklvr2?ref=cluster:22847682) after about five weeks of buying and stopped just below the 20% threshold that typically triggers a full takeover offer. - Ackland’s w",
+   "link": "https://particle.news/story/nextdc-rejects-goodmandigital-realty-plan-to-gain-control",
+   "source": "particle.news",
+   "tier": null,
+   "published_utc": "2026-12-30T01:59:01Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
    ],
    "score": 4,
    "link_is_redirect": false,
@@ -1068,28 +1299,8 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "本地AI算力暴涨 492.31%： 英特尔 Nova Lake 迎史诗级 NPU 升级",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230093529a6a6bee9&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T01:34:34Z",
-   "tickers": [
-    "INTC"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "7e69ab52bc40d6c6",
-   "title": "“大空头”Burry：清仓 英伟达 转投博通，押注定制AI芯片取代GPU霸权",
+   "title": "“大空头”Burry：清仓英伟达转投 博通 ，押注定制AI芯片取代GPU霸权",
    "summary": "",
    "link": "https://news.futunn.com/post/1008524674?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1145,6 +1356,28 @@
    "title_tickers": [],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "04539885269774a8",
+   "title": "Amgen plows ahead with costly, highly toxic cancer dosing despite FDA challenge",
+   "summary": "The FDA conditionally approved sotorasib but required Amgen to conduct a study comparing the labeled dosage of 960 mg with a dosage of 240 mg. The trial, published in November, showed that the 960-mg dose may have given patients a month more of life, on average, but caused more severe side effects than the lower dose.",
+   "link": "https://medicalxpress.com/news/2024-05-amgen-plows-highly-toxic-cancer.pdf",
+   "source": "medicalxpress.com",
+   "tier": null,
+   "published_utc": "2026-12-30T01:31:04Z",
+   "tickers": [
+    "AMGN"
+   ],
+   "title_tickers": [
+    "AMGN"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1336,26 +1569,8 @@
    "updated_article": false
   },
   {
-   "id": "32f0045182c48fb6",
-   "title": "Letter: Batteries are prime example of how the EU depends on China",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Z1VOTUxiMENvSG9SMHQxQnNqcWJKaVJyNUVucW5fajhvdkdwTnZreFo4dVlDa3JZVWVVckVDSTlHY2hJUzIzS3dWZGZxOUJmN1EzT3gydkhKU21aaXF0NGhDcHNfVW5WRHc0WE5rRm4?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-30T01:23:33Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4dbc297db7f62ec3",
-   "title": "亚马逊(AMZN.US)机器人估值 26 倍 PE：卡尔森称其优于 特斯拉 ( TSLA .US)",
+   "title": "亚马逊 ( AMZN .US)机器人估值 26 倍 PE：卡尔森称其优于特斯拉(TSLA.US)",
    "summary": "",
    "link": "https://news.futunn.com/post/1008528151?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1372,6 +1587,24 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "32f0045182c48fb6",
+   "title": "Letter: Batteries are prime example of how the EU depends on China",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80Z1VOTUxiMENvSG9SMHQxQnNqcWJKaVJyNUVucW5fajhvdkdwTnZreFo4dVlDa3JZVWVVckVDSTlHY2hJUzIzS3dWZGZxOUJmN1EzT3gydkhKU21aaXF0NGhDcHNfVW5WRHc0WE5rRm4?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-30T01:22:49Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2699,6 +2932,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "应用材料 ：单元微缩放缓后，DRAM 性能提升转向外围电路与逻辑级技术",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230081323a4514299&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T00:00:00Z",
+   "tickers": [
+    "AMAT"
+   ],
+   "title_tickers": [
+    "AMAT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c14a0b0b31e0160a",
    "title": "谷歌 Gemini 4 测试环境遭入侵，OpenAI 启动 IPO 筹备 · 1230-953期",
    "summary": "## 🔍 核心洞察 本周 AI 行业安全与商业化信号密集：**谷歌 Gemini 4** 测试环境遭入侵、**Anthropic** 因秘密采集设备数据道歉，与此同时 **OpenAI** 启动 IPO 筹备、**面壁智能** 开源全双工多模态模型，行业在风险与加速之间快速切换 [1][2][3][4]。 - **Anthropic 就 Umber Finch 模块道歉并删除数据** [4]：该隐藏模块秘密采集 Claude 用户设备数据，已停用并删除所采集信息。 - **Anthropic 就 Umber Finch 模块道歉并删除数据** [4]：该隐藏模块秘密采集 Claude 用户设备数据，已停用并删除所采集信息。",
@@ -3414,7 +3667,7 @@
   },
   {
    "id": "e5e92b601d440986",
-   "title": "沙特王子阿尔瓦利德·本·塔拉勒旗下王国控股公司出售花旗集团、 Meta 、优步、阿里巴巴等多家跨国企业价值20.7亿美元的股份",
+   "title": "沙特王子阿尔瓦利德·本·塔拉勒旗下王国控股公司出售花旗集团、Meta、优步、 阿里巴巴 等多家跨国企业价值20.7亿美元的股份",
    "summary": "",
    "link": "https://news.futunn.com/post/1008516391?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -14777,8 +15030,8 @@
   },
   {
    "id": "e59cbbbf725a08a4",
-   "title": "China to Subsidize New Electric Cars and Pickups to Boost Sales",
-   "summary": "China will subsidize the purchase of new electric vehicles and hybrids in 2027 as it attempts to reverse a worsening rout in its auto market.",
+   "title": "China to Subsidize New EV Buyers to Boost Sales, Speed Up Shift",
+   "summary": "China will directly subsidize new hybrid and electric car purchases by as much as 13,000 yuan ($1,950) next year in an attempt to reverse a worsening rout in its auto market and accelerate the shift away from gasoline cars.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-29/china-to-subsidize-new-electric-cars-and-pickups-to-boost-sales",
    "source": "BBG",
    "tier": 1,
@@ -16190,415 +16443,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "a9bd889e3b8e2e5d",
-   "title": "Service Experts Returns to Ridgeland, Mississippi Under National Franchise Model",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNEF1RUg3SjFfanVHSWlvcXM1NWRYNndIams2MEo3bFhaUDFCZnN4ZTI0NFRrakx1aUFjMndSRU1JY194bFA3OElHVUdHelo3VWN6b214Y0dGNkNxZGl5a0Z0cGFqMFZkcGdpSWlpYjNBQlVtMk1iWmdNQWFieFU2S0FNenRsVmhyZUpFT2ZkcVhDWE9fZmV6X2Z4enUwQjd1RmxnNTFSMWN5T1dMNFZsSWQwbllka2RnaW94UmpjRW9wcERqSzdhbWQzWUt3R2JY?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T15:27:00Z",
-   "tickers": [
-    "SCI"
-   ],
-   "title_tickers": [
-    "SCI"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f3b8e901b3cbbadc",
-   "title": "Form 8.3 - Prologis Inc – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTVNZlpPdTZzTk43WDZjanVnZ3VXNVJ6YkV5YkJHUUFRTlo0OUVRazc0LTRnbDRyeHFCSlppNDM1NDVJZnJiZFhiQWpDNXRJbjBjMEgtLTFLNVlIVWp3X19VcXZ6SnlCNXR4TGRyekNreU1OU1c2Q0tPOS1zTFpBZmJMSGxfOTBCd2xGMTBsN1U0QVhw?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T15:25:00Z",
-   "tickers": [
-    "PLD"
-   ],
-   "title_tickers": [
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "92240c1dcfa6ff35",
-   "title": "微软 联合高校提出AI智能体自主组队框架 编程测试中模型调用成本降逾四成",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008495251?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T15:24:33Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "title_tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "64c34a7e8c31da84",
-   "title": "Google impede que sua inteligência artificial ajude usuários a quebrar criptografia",
-   "summary": "O Google começou a restringir o que seus modelos de inteligência artificial mais avançados podem responder aos usuários sobre como quebrar criptografia, unindo-se à OpenAI e à Anthropic no esforço para evitar que seus chatbots cada vez mais capazes enfraqueçam os alicerces matemáticos da segurança na internet. O Google DeepMind [anunciou](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) no domingo que deu início à implementação de proteções específicas para o Gemini Carbon e o Neon voltadas para a criptanálise — a área de estudos dedicada a identificar vulnerabilidades em sistemas criptográficos. “O uso de IA na criptanálise está acelerando rapidamente o risco de quebra de criptografias amplamente utilizadas”, escreveu o Google DeepMind.",
-   "link": "https://inforex.com.br/investimentos/google-impede-que-sua-inteligencia-artificial-ajude-usuarios-a-quebrar-criptografia",
-   "source": "inforex.com.br",
-   "tier": null,
-   "published_utc": "2026-12-29T15:24:03Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "dfa139e8a6687ff8",
-   "title": "AI in 2026: Scientific Leaps and Over $750 Billion in Spending Amid Growing Fears of Unchecked Proliferation - صحيفة مال",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPay1Wb2xRcnNCUWVCeDVxWWI2ajRrYXZ2SU95MWdVQ1Z1eEFUS1VXVnA1NjNKZzNsaE53eFdkcGhSZHZicTVRWTJ6QTJWOVVvcEVyQ29DMzh0S1NyWElOMC1TVjRGYzlHVU5GQ0FXRXNlZHJaRjkyMm5vVGM4ZHJZMHAyUkFmZHVUQ3BDaHlXR21MQXVpM1hoRS05QQ?oc=5",
-   "source": "صحيفة مال",
-   "tier": null,
-   "published_utc": "2026-12-29T15:23:41Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "cf77f3e14ed632c6",
-   "title": "Proofpoint Completes 6.3 Billion Dollar All-Cash Purchase of Varonis and Takes Cybersecurity Firm Private",
-   "summary": "### Proofpoint Completes 6.3 Billion Dollar All-Cash Purchase of Varonis and Takes Cybersecurity Firm Private Proofpoint has completed its acquisition of Varonis Systems in an all-cash transaction valued at approximately 6.3 billion dollars, the company announced on December 28 from Miami and Sunnyvale, California. Varonis shareholders were to receive 49.75 dollars per share in cash under the agreement first announced in October. With the deal closed, Varonis common stock has ceased trading on the Nasdaq and the company is now privately held. The closing came well ahead of the timetable set when the deal was announced. The companies had originally expected to finish in the first half of 2027, but the transaction closed on December 28, about 74 days after signing, following an overwhelming ",
-   "link": "https://usa-news-headlines-live.blogspot.com/2026/12/proofpoint-completes-63-billion-dollar.html",
-   "source": "usa-news-headlines-live.blogspot.com",
-   "tier": null,
-   "published_utc": "2026-12-29T15:22:00Z",
-   "tickers": [
-    "NDAQ",
-    "VRNS"
-   ],
-   "title_tickers": [
-    "VRNS"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "04ac53da8221a43f",
-   "title": "美国怀俄明州遭网络攻击宣布进入紧急状态 网络安全股集体上涨 Palo Alto Networks ( PANW .US)创历史新高",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008496474?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T15:21:40Z",
-   "tickers": [
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [
-    "incident"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6955f4e9c7a48973",
-   "title": "Putin Offers Solidarity But No Aid to Cuba After US Strikes",
-   "summary": "President Vladimir Putin expressed Russia’s “firm solidarity” with Cuban leader Miguel Diaz-Canel in talks a day after US military strikes on the island nation.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/putin-offers-solidarity-but-no-aid-to-cuba-after-us-strikes",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-29T15:21:29Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "717b05bb6a783a9e",
-   "title": "美国怀俄明州遭网络攻击宣布进入紧急状态 网络安全股集体上涨 Palo Alto Networks 创历史新高",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008496459?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T15:21:00Z",
-   "tickers": [
-    "PANW"
-   ],
-   "title_tickers": [
-    "PANW"
-   ],
-   "cats": [
-    "incident"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d2b74c2405d1cb9e",
-   "title": "SanDisk stock falls on Tuesday: here’s why",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZUJWalBYUzNvbkhQQ1YyV3EyWTFvN2ltdGZRcXpMV0F6b3JORHRfa3BYVU5KUTBfcmZXLTEzWDFvYVJDczlqSkxXVFlZZm45X1VEVTc0YXF0RnlRMEktcUlYN3A5c0E1RGVkTlBkcUFQOWpaQUlSRzVfWE0xbEh0TjV5azkyQQ?oc=5",
-   "source": "Invezz",
-   "tier": null,
-   "published_utc": "2026-12-29T15:20:56Z",
-   "tickers": [
-    "SNDK"
-   ],
-   "title_tickers": [
-    "SNDK"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1775cd5dbf770da6",
-   "title": "SanDisk stock falls on Tuesday: here’s why",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObFlqMlJkS2dmTkJXMjB3dXFaQkg1eE1FMHNmUWNMUlpkUVNmS3NqWVZaRVlYdEJvM0VJbDBQNVFRdHJyV0VZNUdPLW1GNGg2cGJrb09aUVpZVnY2SV9LSDZicVFMcFZaYUZqZjZxdGpUczBaN2FRbXlvaXBQbWN0RndvWFUydw?oc=5",
-   "source": "Invezz",
-   "tier": null,
-   "published_utc": "2026-12-29T15:20:17Z",
-   "tickers": [
-    "SNDK"
-   ],
-   "title_tickers": [
-    "SNDK"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6b05e15d74c8ff78",
-   "title": "What's Going On With Anthropic Stock Tuesday?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNGFkbWxaTWFBaTJ5TExqWnl1UC10UnZWMUtxQWJUdTJMRGo2XzBwYk90RHdNMHNRdTdqeG5lbE5mM1NMb2Q4VEtMaE94bGdNWmR3WEx4MllJV1BqcDVwNFhxOXF4cno0b0s0YUdISFBucGFweWl0S0ZpU3RuSTRlVlNJdVRCZGJrVHc5ZjU3bnhabTc5eXhKdEY2bEc?oc=5",
-   "source": "Benzinga",
-   "tier": 3,
-   "published_utc": "2026-12-29T15:19:57Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T21:01:29.177497Z",
-   "id": "b0b580078649fe49",
-   "title": "What's Next for Arbor Realty Trust, Inc. Shareholders After 29.14% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:29.177528Z",
-   "id": "a2f0b4768feacfa0",
-   "title": "Rosen Law Firm Encourages Praxis Precision Medicines, Inc. Investors to Inquire About Securities Class Action Investigation - PRAX",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:29.177586Z",
-   "id": "85badf90ec799554",
-   "title": "Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:29.183734Z",
-   "id": "f93e70e1ff8a235b",
-   "title": "Rosen Law Firm Encourages Six Flags Entertainment Corporation Investors to Inquire About Securities Class Action Investigation - FUN",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.287521Z",
-   "id": "2ca9cb0c4ae14bb4",
-   "title": "Statement of Senegal's Steering Committee of Bondholders",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.306205Z",
-   "id": "031e581dd2d359e6",
-   "title": "Robbins LLP Urges BABA Stockholders to Contact the Firm for Information About the Alibaba Group Holdings Class Action Lawsuit",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.344538Z",
-   "id": "d7636d6a3dddad4a",
-   "title": "NKN0f.TRE - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.346600Z",
-   "id": "aa48f367a8b9eb55",
-   "title": "Total Energy Services Inc (0S9F.L) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.366451Z",
-   "id": "b61d53da45bac852",
-   "title": "Mauricio Pochettino: Folarin Balogun red card hurt US World Cup chances",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.419013Z",
-   "id": "768695df964d2aaf",
-   "title": "OpenAI Tops Arena Chatbot Leaderboard, With Gemini Close Behind at Half the Price Per Token",
-   "source": "BigGo Finance",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.450132Z",
-   "id": "91c1c222a5be4a0e",
-   "title": "Video: Were W.N.B.A. Media Rights Undervalued?",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:01:30.520951Z",
-   "id": "a6c10981a9476832",
-   "title": "Anavex Life Sciences Reports Fiscal Fourth Quarter and Full Year 2026 Financial Results and Provides Business Update",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "AVXL"
-   ]
-  },
-  {
-   "utc": "2026-12-29T21:06:26.722393Z",
-   "id": "5815e951d04c5701",
-   "title": "美国 11 月货物贸易逆差达 1627 亿美元",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:06:27.036270Z",
-   "id": "15c7ae0be4d18b36",
-   "title": "Rep. Pallone: Dario Amodei, Pichai, Zuckerberg to testify Feb 9. Musk and Altman to also testify.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:06:27.366516Z",
-   "id": "59ea2ce8aae0e2f3",
-   "title": "FDA受理三星Bioepis关于 默沙东 Keytruda拟议生物类似药的申请",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:06:27.664990Z",
-   "id": "8f6e4b92bb7ff8ba",
-   "title": "Carlsmed to Participate in the J.P. Morgan 2027 Healthcare Conference",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-29T21:06:27.982382Z",
    "id": "0952f9ad110f4b5e",
@@ -24629,6 +24476,172 @@
    "cats": [],
    "tickers": [
     "ORCL"
+   ]
+  },
+  {
+   "utc": "2026-12-30T03:01:25.149940Z",
+   "id": "01d3be2f0a00b5b7",
+   "title": "Turkey’s Karpowership Deploys First Power Barge in Venezuela",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:25.205328Z",
+   "id": "1fa7cbdb76ad97c5",
+   "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:25.463580Z",
+   "id": "d48fb54ee2a0e1a4",
+   "title": "融资客看好3股 买入占成交比例超三成",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:25.464217Z",
+   "id": "caac66e5f971802c",
+   "title": "港股异动 | 奇瑞汽车(09973)早盘跌超4% 27年汽车国补只补新能源车 公司燃油车比例仍较高",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:25.736698Z",
+   "id": "a5ed349b01356a27",
+   "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+   "source": "New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:25.792280Z",
+   "id": "b770b0b0957ecc11",
+   "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Applied Aerospace & Defense, Inc. of Class Action Lawsuit and Upcoming Deadlines – AADX",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:25.792328Z",
+   "id": "014991ae5db70437",
+   "title": "Boeing (BA) Investors: Kahn Swick & Foti Alerts Shareholders to Class Action — Lead Plaintiff Deadline February 2, 2027",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:25.810567Z",
+   "id": "0949092d136704b3",
+   "title": "Gundry MD Celebrates 23 Wins at the 2026 Nourish Awards",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:26.105157Z",
+   "id": "2b8ed0ce0088449a",
+   "title": "Students Can Explore Careers in BusyBee Chats, Now Past 600,000 Messages",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:26.661765Z",
+   "id": "495fb1f5d3b5825f",
+   "title": "Gundry MD Celebrates 23 Wins at the 2026 Nourish Awards",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:26.666824Z",
+   "id": "9303eaed51b16b88",
+   "title": "For most Cubans, day-to-day survival remains the priority",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:26.683354Z",
+   "id": "ea3b638b2c8dfad6",
+   "title": "Key points from North Korean leader Kim Jong Un's year-end policy speech",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:26.705538Z",
+   "id": "54ff904476393715",
+   "title": "Hornets stifle Magic for 9th win in 10 games",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T03:01:26.805041Z",
+   "id": "02b25f678ec27cfe",
+   "title": "Samsung to Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ODTX"
+   ]
+  },
+  {
+   "utc": "2026-12-30T03:01:26.806024Z",
+   "id": "3dc7cd98739c012d",
+   "title": "LEAD Intelligent Successfully Delivers Warm Isostatic Pressing Equipment",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "INTJ"
+   ]
+  },
+  {
+   "utc": "2026-12-30T03:01:26.841674Z",
+   "id": "288d8ecefe5f5b7a",
+   "title": "Open-Source Tool Used for Free, Original Author Banned Instead: Anthropic Faces Collective Backlash from Life Sciences Community",
+   "source": "BigGo Finance",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
    ]
   }
  ]
