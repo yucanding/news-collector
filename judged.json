@@ -1,25 +1,5 @@
 {
  "judged": {
-  "15ccbb2bcd8afbce": {
-   "utc": "2026-12-29T01:41:27.135472Z",
-   "rank": 1,
-   "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
-   "tickers": [],
-   "event_type": "macro",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "macro|macro|china_tech"
-  },
-  "a76ba3963d2b3222": {
-   "utc": "2026-12-29T01:41:27.135472Z",
-   "rank": 3,
-   "title": "Dolphin Daily | OpenAI revenue stalls: who pays the $90bn compute bill?",
-   "tickers": [],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "openai|commentary|revenue"
-  },
   "867b0fdc07c79133": {
    "utc": "2026-12-29T01:51:27.450885Z",
    "rank": 3,
@@ -13603,16 +13583,18 @@
    "event_key": "nrg|contract_financing|ai_plant"
   },
   "717f36381b45f8d2": {
-   "utc": "2026-12-30T13:31:26.881485Z",
-   "rank": 2,
-   "title": "Google and Wyoming Hit by Cyberattacks as TRWD Expands Into the Cybersecurity Sector | TRWD Stock News",
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 1,
+   "title": "Google and Wyoming Hit by Cyberattacks as TRWD Expands Into the Cybersecurity Sector – Company Announcement",
    "tickers": [
-    "GOOGL"
+    "GOOGL",
+    "OKTA",
+    "CRWD"
    ],
-   "event_type": "other",
-   "importance": 2,
+   "event_type": "recall_incident",
+   "importance": 3,
    "pushed": false,
-   "event_key": "googl|other|wyoming"
+   "event_key": "googl|recall_incident|trwd"
   },
   "204197c31dae8bc5": {
    "utc": "2026-12-30T13:36:28.094143Z",
@@ -13842,6 +13824,120 @@
    "importance": 1,
    "pushed": false,
    "event_key": "mstr|other|branding"
+  },
+  "f8275d7b84724bbd": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 1,
+   "title": "China Issues New Rules to Curb Food Delivery Subsidy Competition",
+   "tickers": [
+    "PDD",
+    "BABA",
+    "MEIT"
+   ],
+   "event_type": "macro",
+   "importance": 4,
+   "pushed": true,
+   "event_key": "pdd|macro|china_regulator"
+  },
+  "cbfae6dc62a39309": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 1,
+   "title": "Google and Wyoming Hit by Cyberattacks as TRWD Expands Into the Cybersecurity Sector – Company Announcement",
+   "tickers": [
+    "GOOGL",
+    "OKTA",
+    "CRWD"
+   ],
+   "event_type": "recall_incident",
+   "importance": 3,
+   "pushed": false,
+   "event_key": "googl|recall_incident|trwd"
+  },
+  "fa1dd5b5e1fec6e6": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 0,
+   "title": "Ecopetrol Group and the National Government make progress on FEPC obligations, with payments for the first three quarters of 2026 scheduled for 2027",
+   "tickers": [
+    "EC"
+   ],
+   "event_type": "other",
+   "importance": 3,
+   "pushed": false,
+   "event_key": "ec|other|colombia"
+  },
+  "0a2cb55fda18411f": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 0,
+   "title": "Ecopetrol Group and the National Government make progress on FEPC obligations, with payments for the first three quarters of 2026 scheduled for 2027",
+   "tickers": [
+    "EC"
+   ],
+   "event_type": "other",
+   "importance": 3,
+   "pushed": false,
+   "event_key": "ec|other|colombia"
+  },
+  "f1bb2efdaf7d7fbb": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 3,
+   "title": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "event_type": "commentary",
+   "importance": 3,
+   "pushed": false,
+   "event_key": "avgo|commentary|orcl"
+  },
+  "36c6f43319fd042d": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 3,
+   "title": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "event_type": "commentary",
+   "importance": 3,
+   "pushed": false,
+   "event_key": "avgo|commentary|orcl"
+  },
+  "8b72e86a3b1f5d6a": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 0,
+   "title": "Fermi Signs Amended and Restated Ground Lease with The Texas Tech University System for Project Matador, in Amarillo, Texas",
+   "tickers": [
+    "FRMI"
+   ],
+   "event_type": "other",
+   "importance": 2,
+   "pushed": false,
+   "event_key": "frmi|other|texas_tech"
+  },
+  "3110c68281d9163d": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 0,
+   "title": "Fermi Signs Amended and Restated Ground Lease with The Texas Tech University System for Project Matador, in Amarillo, Texas",
+   "tickers": [
+    "FRMI"
+   ],
+   "event_type": "other",
+   "importance": 2,
+   "pushed": false,
+   "event_key": "frmi|other|texas_tech"
+  },
+  "efb931fe4baf3eec": {
+   "utc": "2026-12-30T13:41:29.270891Z",
+   "rank": 3,
+   "title": "RENX: RenX Enterprises Corp. filed SEC Form 8-K: Material...",
+   "tickers": [
+    "RENX"
+   ],
+   "event_type": "regulatory",
+   "importance": 2,
+   "pushed": false,
+   "event_key": "renx|regulatory|sec"
   }
  }
 }
