@@ -43,8 +43,8 @@
   "error": null
  },
  "gn-t1-exclusive": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-t1-mna": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-30T15:36:30.812377Z",
-  "candidates": 234,
-  "judged": 2,
+  "last_judged_utc": "2026-12-30T15:41:31.634943Z",
+  "candidates": 225,
+  "judged": 3,
   "stall_alert": false
  },
  "gn-newsfile": {

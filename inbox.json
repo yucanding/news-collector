@@ -1,16 +1,40 @@
 {
- "updated_utc": "2026-12-30T15:36:30.812377Z",
+ "updated_utc": "2026-12-30T15:41:31.634943Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1810,
-  "new": 15,
-  "candidates": 234,
-  "judged": 2,
+  "fetched": 1714,
+  "new": 9,
+  "candidates": 225,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "f32d812cfc931357",
+   "title": "SpaceX和 特斯拉 据悉已无法使用人工智能公司Anthropic的AI模型",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008604332?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T15:38:00Z",
+   "tickers": [
+    "ANT",
+    "TSLA"
+   ],
+   "title_tickers": [
+    "ANT",
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "906359cf5de4cad7",
    "title": "纽约时报：SpaceX 暗中用 Claude 训练 Grok，Anthropic 切断其与特斯拉访问",
@@ -74,6 +98,26 @@
    "updated_article": false
   },
   {
+   "id": "fd1b4e664b191266",
+   "title": "Lindsay Clancy returns to court as prosecutors seek to bar livestreaming March retrial",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-30T15:33:59Z",
+   "tickers": [
+    "LNN"
+   ],
+   "title_tickers": [
+    "LNN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "6d21e5e1086083fb",
    "title": "Joby Aviation Is Down 80% From Its January High. What Will It Take to Get Back to $16?",
    "summary": "",
@@ -130,6 +174,26 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2957e7c4a44c2e0b",
+   "title": "“为何总是搞出烂摊子？”Ed Zitron质问为何是 甲骨文 而非OpenAI购买OpenAI的芯片",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008604026?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T15:31:05Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -264,6 +328,24 @@
    "updated_article": false
   },
   {
+   "id": "ab7cc39634b187b1",
+   "title": "Trelleborg completes acquisition of Tri-Mack – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONW1VMGdid0tEQXpoMXVpaUpRbnhhclg0aG1TMzRucWhkVjE4SG1tTGhYQi1yMlBKTjdudXJVSzE2Y0NtYURUTmtlNFBUT2FidWdnR2JLUkJVaHI3NXh2RXM2RHFJR3gzNXdJaEtFN1lFdmdldEhkU0Z1UG93aUM5UHc4bG9GVGdGTUhIVlVUZC01QWVRVVRUZ09yaFpuWjU1aWFCc1d4S1MwMnJtVjAwTEtWY1czRklrTGJj?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-30T15:30:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c56147c774ddfa2a",
    "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
    "summary": "",
@@ -304,6 +386,26 @@
    "updated_article": false
   },
   {
+   "id": "7b61354b89e7526f",
+   "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-30T15:27:25Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "bf9f7594406d00bb",
    "title": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election",
    "summary": "Cyberattacks in Italy have surged more than ten times in the past three months compared to last year, according to government officials, who warned against systemic risks to critical industries.",
@@ -317,6 +419,30 @@
     "incident"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "15550109a7bc7740",
+   "title": "Regeneron stock: FDA supports Livsayis data despite trial issues",
+   "summary": "# Regeneron stock: FDA supports Livsayis data despite trial issues Regeneron stock draws attention after an FDA review supported Livsayis data despite trial-quality issues. The approval remains in force. Published on 12/30/2026 at 16:25 | Editorial responsibility: Rafael Müller, [Editor-in-Chief AD HOC NEWS](https://ad-hoc-news.de/redaktion) ## FDA Review Supports Livsayis Evidence - The FDA found that trial irregularities did not undermine the evidence supporting Livsayis for antibody-positive generalized myasthenia gravis. - Regeneron's approval remains supported by efficacy analyses, pharmacodynamic evidence and the drug's mechanism of action. On December 29, FDA Webview reported that the U.S. Food and Drug Administration found clinical-trial irregularities did not undermine the evidenc",
+   "link": "https://ad-hoc-news.de/boerse/news/corporate-news/regeneron-stock-fda-supports-livsayis-data-despite-trial-issues/70711991",
+   "source": "ad-hoc-news.de",
+   "tier": null,
+   "published_utc": "2026-12-30T15:25:29Z",
+   "tickers": [
+    "REGN",
+    "RFL"
+   ],
+   "title_tickers": [
+    "REGN"
+   ],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -449,6 +575,51 @@
    "updated_article": false
   },
   {
+   "id": "94eaeab6a660dc9f",
+   "title": "Palo Alto, Okta, Oracle, IonQ, NRG, and More Stocks That Explain Today's Market -- Barrons.com",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008602800?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T15:16:00Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "133d028e4690edd6",
+   "title": "PayPal Stock Jumps 17% on Stripe and Advent's $53 Billion Takeover Bid: What Investors Should Know",
+   "summary": "# PayPal Stock Jumps 17% on Stripe and Advent's $53 Billion Takeover Bid: What Investors Should Know By: WEEX| Reading time: 8 min 0 Share ![copy](https://weex.com/pages_static/_next/static/media/link_icon.3hlloqd76eolr.svg) [![Prefer us on Google](https://weex.com/pages_static/_next/static/media/google.134eih_hqj9nb.svg)Prefer us on Google](https://google.com/preferences/source?q=weex.com) PayPal stock produced one of its best single day performances in years on July 15, and the reason is straightforward. Stripe, the privately held payments giant founded by Patrick and John Collison, and private equity firm Advent International jointly approached PayPal's board with an acquisition offer valuing the company at approximately $53 billion. The bid landed at $60.50 per share, a roughly 28% pre",
+   "link": "https://weex.com/learn/articles/paypal-stock-jumps-17-on-stripe-and-advents-53-billion-takeover-bid-what-investors-should-know-szbb3qp3o33vs014e3a8jp65",
+   "source": "weex.com",
+   "tier": null,
+   "published_utc": "2026-12-30T15:15:50Z",
+   "tickers": [
+    "GOOGL",
+    "PYPL",
+    "RDI"
+   ],
+   "title_tickers": [
+    "PYPL"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "8194f97560cb239a",
    "title": "周三 强生 股票发生了什么？",
    "summary": "",
@@ -549,6 +720,24 @@
    "updated_article": false
   },
   {
+   "id": "e82a347b71bf08a4",
+   "title": "KFC owners to take control of Chicken Republic as private equity investors exit",
+   "summary": "# KFC owners to take control of Chicken Republic as private equity investors exit Yum! Brands, the American restaurant company behind KFC, has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian operator of Chicken Republic, in a transaction that will bring an end to the involvement of two private equity investors that helped finance the company’s expansion. Development Partners International (DPI) and African Capital Alliance (ACA), which have backed Food Concepts through different stages of its growth, will fully exit the business once the acquisition is completed. DPI initially backed the company before African Capital Alliance joined as an investor. In 2021, ACA acquired a 31% interest in Food Concepts from DPI, establishing a partnership that supporte",
+   "link": "https://parrotnigeria.com/2026/12/30/kfc-owners-to-take-control-of-chicken-republic-as-private-equity-investors-exit",
+   "source": "parrotnigeria.com",
+   "tier": null,
+   "published_utc": "2026-12-30T15:12:09Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1d734794e84ea6e5",
    "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
    "summary": "",
@@ -608,6 +797,28 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3674465a1708e502",
+   "title": "Microsoft AI Chief Predicts U.S.-China AI Hotline by 2027, a Possible Nvidia Dip-Buy Signal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZHRjaG54eEpta3p0anpfN0xOWHBlbU1HOHN4cHIxTnA0VENwVEN4Q2tJNFNKRmtqN1dMMkFpMWI1ZmMxYmRrQnF2VHRrRnZYUURTTzRIQTJxRzdMekdBLW9OeGw5RkozS0h1aVg2aFBfelhOaFE?oc=5",
+   "source": "BigGo Finance",
+   "tier": null,
+   "published_utc": "2026-12-30T15:08:20Z",
+   "tickers": [
+    "MSFT",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "MSFT",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -696,6 +907,24 @@
    "updated_article": false
   },
   {
+   "id": "7a9fdb09a90a1896",
+   "title": "药明巨诺-B（02126.HK）获批延长持续关连交易豁免 替代上限为销售净额16%",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008602759?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T15:06:18Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "a14eb9a4e65d5d36",
    "title": "Tencent's AI \"Track Switch\": CNY 166.2 Billion in Capital Spending Through First Three Quarters, WorkBuddy Daily Active Users Top 10 Million",
    "summary": "",
@@ -741,6 +970,24 @@
    "summary": "# Bharat Rasayan approves merger of two group firms, promoter holding to remain unchanged ![Image for Bharat Rasayan approves merger of two group firms, promoter holding to remain unchanged](https://img.etimg.com/thumb/width-210,height-158,imgsize-145792,resizemode-75,msid-137175013/markets/stocks/news/bharat-rasayan-approves-merger-of-two-group-firms-promoter-holding-to-remain-unchanged/bharat-rasayan-approves-merger-of-two-group-firms-promoter-holding-to-remain-unchangedbr.jpg)Agencies Agrochemical manufacturer [Bharat Rasayan](https://economictimes.indiatimes.com/bharat-rasayan-ltd/stocks/companyid-10986.cms) on Wednesday said its board has approved a [composite scheme of arrangement](https://economictimes.indiatimes.com/topic/composite-scheme-of-arrangement) involving the merger of two",
    "link": "https://m.economictimes.com/markets/stocks/news/bharat-rasayan-approves-merger-of-two-group-firms-promoter-holding-to-remain-unchanged/articleshow/137174979.cms",
    "source": "m.economictimes.com",
+   "tier": null,
+   "published_utc": "2026-12-30T15:01:15Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b8beadc820ec2af6",
+   "title": "Bharat Rasayan approves merger of two group firms, promoter holding to remain unchanged",
+   "summary": "# Bharat Rasayan approves merger of two group firms, promoter holding to remain unchanged ![Image for Bharat Rasayan approves merger of two group firms, promoter holding to remain unchanged](https://img.etimg.com/thumb/width-210,height-158,imgsize-145792,resizemode-75,msid-137175013/markets/stocks/news/bharat-rasayan-approves-merger-of-two-group-firms-promoter-holding-to-remain-unchanged/bharat-rasayan-approves-merger-of-two-group-firms-promoter-holding-to-remain-unchangedbr.jpg)Agencies Agrochemical manufacturer [Bharat Rasayan](https://economictimes.indiatimes.com/bharat-rasayan-ltd/stocks/companyid-10986.cms) on Wednesday said its board has approved a [composite scheme of arrangement](https://economictimes.indiatimes.com/topic/composite-scheme-of-arrangement) involving the merger of two",
+   "link": "https://economictimes.indiatimes.com/markets/stocks/news/bharat-rasayan-approves-merger-of-two-group-firms-promoter-holding-to-remain-unchanged/articleshow/137174979.cms",
+   "source": "economictimes.indiatimes.com",
    "tier": null,
    "published_utc": "2026-12-30T15:01:15Z",
    "tickers": [],
@@ -1024,28 +1271,6 @@
    "updated_article": false
   },
   {
-   "id": "3674465a1708e502",
-   "title": "Microsoft AI Chief Predicts U.S.-China AI Hotline by 2027, a Possible Nvidia Dip-Buy Signal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZHRjaG54eEpta3p0anpfN0xOWHBlbU1HOHN4cHIxTnA0VENwVEN4Q2tJNFNKRmtqN1dMMkFpMWI1ZmMxYmRrQnF2VHRrRnZYUURTTzRIQTJxRzdMekdBLW9OeGw5RkozS0h1aVg2aFBfelhOaFE?oc=5",
-   "source": "BigGo Finance",
-   "tier": null,
-   "published_utc": "2026-12-30T14:55:00Z",
-   "tickers": [
-    "MSFT",
-    "NVDA"
-   ],
-   "title_tickers": [
-    "MSFT",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "c9b0a8c419aa83c4",
    "title": "smbc to acquire yes bank control in rs 69928 crore mega deal",
    "summary": "# SMBC करेगा Yes Bank में ₹69,928 करोड़ का निवेश, हिस्सेदारी बढ़कर होगी 62% ## जापान के सुमितोमो मित्सुई बैंकिंग कॉरपोरेशन ने यस बैंक का नियंत्रण हासिल करने के लिए भारी-भरकम सौदे की योजना बनाई है। इसके तहत बैंक में नई इक्विटी पूंजी डालने के साथ भारत में उसकी शाखाओं का विलय और ओपन ऑफर शामिल होगा। नियामकीय मंजूरी मिलते ही जापानी बैंक यस बैंक का नया प्रवर्तक बन जाएगा। जापान का दूसरा सबसे बड़ा बैंक सुमितोमो मित्सुई बैंकिंग कॉरपोरेशन (एसएमबीसी) 69,928 करोड़ रुपये (7.5 अरब डॉलर) तक के बड़े निवेश के जरिये यस बैंक का नियंत्रण अपने हाथ में लेगा। यह किसी भारतीय बैंक में अबतक का सबसे बड़ा निवेश होगा। यस बैंक के निदेशक मंडल ने बुधवार को विलय की योजना को मंजूरी दी।",
@@ -1109,7 +1334,7 @@
   },
   {
    "id": "d4e4b61a0f547587",
-   "title": "谷歌证实Gemini代码遭窃——为何Palo Alto Networks和 CrowdStrike 股价大涨",
+   "title": "谷歌证实Gemini代码遭窃——为何 Palo Alto Networks 和CrowdStrike股价大涨",
    "summary": "",
    "link": "https://news.futunn.com/post/1008600595?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1641,26 +1866,6 @@
    "updated_article": false
   },
   {
-   "id": "fd1b4e664b191266",
-   "title": "Lindsay Clancy returns to court as prosecutors seek to bar livestreaming March retrial",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T14:35:43Z",
-   "tickers": [
-    "LNN"
-   ],
-   "title_tickers": [
-    "LNN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4cedd2e85e1fd2c0",
    "title": "Fennell group eyes $69 million for Nunavut gold hunt",
    "summary": "# Fennell group eyes $69 million for Nunavut gold hunt The Cullaton Lake property is a high-grade gold system that has yet to be explored this century. [ Henry Lazenby ](https://www.mining.com/external-author?external-author=Henry+Lazenby) | December 30, 2026 - 9:35 am Categories: [Canada](https://www.mining.com/region/canada/) [Exploration](https://www.mining.com/category/exploration/) [Gold](https://www.mining.com/commodity/gold/) Reunion Gold founder David Fennell plans to take his latest venture public through a reverse takeover of Avidian Gold (TSXV: AVG) to explore around a Nunavut gold mine that’s been idle for four decades. The companies aim to raise C$65–C$100 million ($45.3–$69.7 million) alongside the deal announced Tuesday. The combined company would take the name Cold Gold Res",
@@ -1742,7 +1947,7 @@
   },
   {
    "id": "c82c5d37e573acbe",
-   "title": "微软 人工智能首席执行官称，中美“人工智能热线”或于2027年开通。为何这可能成为英伟达的逢低买入时机",
+   "title": "微软人工智能首席执行官称，中美“人工智能热线”或于2027年开通。为何这可能成为 英伟达 的逢低买入时机",
    "summary": "",
    "link": "https://news.futunn.com/post/1008598815?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2487,7 +2692,7 @@
   },
   {
    "id": "7ea56569afe24de1",
-   "title": "“多空交战区”不改AI信仰！艾夫斯点名Palantir、 CrowdStrike 等五股为2027年科技首选",
+   "title": "“多空交战区”不改AI信仰！艾夫斯点名 Palantir 、CrowdStrike等五股为2027年科技首选",
    "summary": "",
    "link": "https://news.futunn.com/post/1008597159?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -8095,6 +8300,26 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "毛利连跌五年： 甲骨文 高利润靠压费撑",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230220951b6347889&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T12:30:00Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16051,417 +16276,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "fa295e4daacb193d",
-   "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTTBIaGVqQU1XYUFZeDFGeDFFcjdVVzFKdjZKQjNhQS02WEx3RWlLbVVjOEhHZlA0dEdUU0VOVlB1OTM5Wi1YSFVOQnBDV2p0VXRsUWhaenNwenhhZFpuYkV0UHpwNlNSVjVQRll5UHhPVTNHRzdPWWJHMEV2dW92WXd4YUVUZGQybGFxR25qd0dqZEF4?oc=5",
-   "source": "Yahoo Finance",
-   "tier": 3,
-   "published_utc": "2026-12-30T08:50:02Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d39ee5a2418016bc",
-   "title": "英伟达 （ NVDA ）黄仁勋被曝助力Megaspeed，搭建AI芯片流转渠道",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008564785?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T08:50:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e40eb5bb644ca4bb",
-   "title": "福特汽车 任命杨博为新设立的福特中国总裁",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008563148?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T08:47:22Z",
-   "tickers": [
-    "F"
-   ],
-   "title_tickers": [
-    "F"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "66d6b5371fc9f848",
-   "title": "UKMTO：阿联酋富查伊拉附近一艘汽车运输船遭不明弹药击中起火",
-   "summary": "深潮 TechFlow 消息，12 月 30 日，据英国海上贸易行动办公室（UKMTO）发布的第 281-26 号警告，该机构收到报告，阿联酋富查伊拉以东约 5 海里处发生一起事件。 UKMTO 称，有第三方消息来源报告，一艘汽车运输船被不明弹药击中，导致船上起火。目前尚无关于袭击方的信息。 UKMTO 建议途经船只谨慎通行，并向其报告任何可疑活动。富查伊拉是霍尔木兹海峡外重要的航运与能源中转枢纽。",
-   "link": "https://www.techflowpost.com/newsletter/151730/ukmto-vehicle-carrier-hit-projectile-fujairah",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2026-12-30T08:46:08Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro_data"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c76be393d046cad",
-   "title": "Hackean a Google: le roban el código fuente de sus mejores modelos de IA (Gemini 4 Hydrogen y Carbon)",
-   "summary": "# Hackean a Google: le roban el código fuente de sus mejores modelos de IA (Gemini 4 Hydrogen y Carbon) 30/12/2026 [ Inteligencia Artificial](https://elchapuzasinformatico.com/varios/inteligencia-artificial/) [Google ha confirmado](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) haber sufrido un importante ciberataque durante las Navidades, y son \"buenas y malas\" noticias, ya que implica que se ha liberado el código fuente de sus dos modelos de IA más avanzados: emini 4 Hydrogen y Gemini 4 Carbon. Hablamos de dos modelos lanzados hace apenas unas semanas, los cuales llegaron para plantar cara a los modelos más avanzados de OpenAI y Anthropic. ¿Por qué es una buena/mala noticia? Evidentemente, para Google es mala, para el rest",
-   "link": "https://elchapuzasinformatico.com/2026/12/hackean-google-roban-codigo-fuente-modelos-ia-gemini-4-hydrogen-carbon",
-   "source": "elchapuzasinformatico.com",
-   "tier": null,
-   "published_utc": "2026-12-30T08:45:59Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "63b893aacfaa711c",
-   "title": "Australia skipper Cummins wants Smith playing tests for another decade",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGc2NmRJQ0dfM3hBMzhnOFk5N01oNmhfQjhvUS11cFZ2dHNFR1lEM0lhb1VUYnR4Rkg3dW80MElQcFdZb1RBRUZIQzB2WGFFS3F1aU41dUI4Wi1YWGhmUVZMcUVaXzVDbnFzRy03Z1o3OVJ4VFpPbzFRYm52a1dxZ0EyX01TdHZJeUFUaFM4RGZiRXFwUjJKUEhpUnNWcDQ3QmoteW1QRTJEazRCQ3RrWmtjUkZmWnhN?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T08:45:43Z",
-   "tickers": [
-    "CMI"
-   ],
-   "title_tickers": [
-    "CMI"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bb7cc0b8ded0da6d",
-   "title": "Appeal over: Novus must pay more for Mustek",
-   "summary": "# Appeal over: Novus must pay more for Mustek ![Mustek](https://techcentral.co.za/wp-content/uploads/2026/09/mustek-1500-800-1024x546.jpg) **Novus Holdings must** raise its offer for Mustek from R13 to R15.41 per share, after the Takeover Special Committee made its settlement with the Takeover Regulation Panel a binding order. [Monday’s sharply-worded 58-page decision](https://trpanel.co.za/wp-content/uploads/2026/12/Novus-and-Numus-v-TRP-TSC-Decision-Settlement-Application-28-December-2026.pdf) ends a year-long appeal by Novus, a listed printing and packaging group, and its broker, Numus Capital. They had challenged the panel’s ruling that they acted in concert in Novus’s pursuit of Mustek, a listed technology distributor. When Novus [announced the settlement in May](https://techcentral.c",
-   "link": "https://techcentral.co.za/novus-mustek-offer-settlement-order/289921",
-   "source": "techcentral.co.za",
-   "tier": null,
-   "published_utc": "2026-12-30T08:45:21Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "05746173eca649c6",
-   "title": "XPENG’s 100,000th Overseas Delivery of 2026 Sees a Returning Customer Take Home Norway’s First G9L | XPEV Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/XPEV/xpeng-s-100-000th-overseas-delivery-of-2026-sees-a-returning-xdvzvkw3mick.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-30T08:45:00Z",
-   "tickers": [
-    "XPEV"
-   ],
-   "title_tickers": [
-    "XPEV"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "aecab0bebb887361",
-   "title": "小鹏汽车2026年第100,000辆海外交付：挪威首位回购客户提走当地首台G9L",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008563654?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T08:45:00Z",
-   "tickers": [
-    "XPEV"
-   ],
-   "title_tickers": [
-    "XPEV"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "691be2c3eae08448",
-   "title": "Anthropic’s cash and enterprise customers may g...",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0todjNpYkNiMC1sYnRramNVNC1LOXVVWGRWaEtqZFk1UHBlLVl0T1d0UDU0dDRYWVp5a3Zab01jQkVaX01fUXZoZThEWENFNTFseExGV25CMXl0bHpfU0lOQlNxdHdhNDZOMldZMS1lT1EtZDZQOUJWM2FQak9UUUVDZElPQVJRTGFJQ05BWVpZa3BwUVlN?oc=5",
-   "source": "Pluang",
-   "tier": null,
-   "published_utc": "2026-12-30T08:44:12Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "816a9291c31c8b33",
-   "title": "New business growth in central and southern Taiwan outpaces national average",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0Z4TE9yeTNES3I0aGVONkpJRFlvZmFPdWhhX0RpbEVxVklONUswV0ZBUUNQS2M5dzBraDl0QXgxa1R6elZLTDVXTDJaX252WUJucUsxU2YxRVc4UV9idzNQdWVQTVZWWlJOUTVLdXF0OWlCU2ZiMVFSYnRtZ2VDUUluWDkySHhzQjlSTDM1UQ?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-30T08:44:00Z",
-   "tickers": [
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-30T12:36:29.173605Z",
-   "id": "39259c8292de6406",
-   "title": "Five IPOs Push Nairobi Stock Market to Trillions",
-   "source": "Khusoko",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.207647Z",
-   "id": "b62b29f9ef187bbf",
-   "title": "Corgi Bloomberg U.S. Mid Cap ETF (MCA.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.212710Z",
-   "id": "af82ecab62d51b36",
-   "title": "8975.JNU - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.234395Z",
-   "id": "3ba68edbbab7b83e",
-   "title": "برازيليون يحتفون بإلهة البحر \"يمانجا\" ضمن احتفالات نهاية العام",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.276887Z",
-   "id": "d07c16c0e1959f2d",
-   "title": "Jumpgate AB extends existing loan financing until 30 June 2028 and proposes a directed issue of warrants",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.330911Z",
-   "id": "0f52732c0b8195d5",
-   "title": "Form 8.3 Melrose Industries plc Replacement – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.341745Z",
-   "id": "3f77c93dd5a8f6c0",
-   "title": "Kamux to present German operations as discontinued operations – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.391050Z",
-   "id": "d7144c0d85923e77",
-   "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.393246Z",
-   "id": "22463fa2eb51d1fb",
-   "title": "What to read in 2027",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.431642Z",
-   "id": "90ab15d73debc3dc",
-   "title": "Opinion | America Is Souring on Gambling. Democrats Stand to Gain.",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.433934Z",
-   "id": "1c9d6d4fcc105118",
-   "title": "U.S. News - Page 8",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.446480Z",
-   "id": "f93560018624656f",
-   "title": "Pasinex Enters into Long-Term Germanium-Bearing Zinc Offtake Agreement with Teck",
-   "source": "TMX Newsfile",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:36:29.552508Z",
-   "id": "f56dd1cae9ddb453",
-   "title": "Revival Gold 2026 Year in Review | RVLGF Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "RVLGF"
-   ]
-  },
-  {
-   "utc": "2026-12-30T12:36:29.558757Z",
-   "id": "d696bb044b96f197",
-   "title": "wirtschaft: Red Cat sichert sich Mehrheit an Steyr Motors",
-   "source": "ooe.orf.at",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CAT",
-    "RCAT"
-   ]
-  },
-  {
-   "utc": "2026-12-30T12:36:29.565205Z",
-   "id": "7d8a42dd2a53c526",
-   "title": "Global AI Sentiment Plummets: New YouGov Study Reveals Growing Public Negativity",
-   "source": "FF News",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "GLAI"
-   ]
-  },
-  {
-   "utc": "2026-12-30T12:41:30.187592Z",
-   "id": "896803b63eed5d57",
-   "title": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:41:30.440961Z",
-   "id": "3f3aad682109b2a6",
-   "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T12:41:30.884326Z",
-   "id": "2209d80ab536554d",
-   "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
-   "source": "NYT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-30T12:41:31.082004Z",
    "id": "c5ded2857cf5f0e7",
@@ -24500,6 +24317,186 @@
     "ANT",
     "TSLA"
    ]
+  },
+  {
+   "utc": "2026-12-30T15:41:31.671102Z",
+   "id": "3dea73e3e77fc3a5",
+   "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:31.678680Z",
+   "id": "013625975c460bbf",
+   "title": "Snap to Pay Up to $500 Million to Settle Teen Addiction Suits",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:31.787685Z",
+   "id": "b40a42b6435c813c",
+   "title": "UAE to try Flydubai co-pilot for terrorism",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:32.516900Z",
+   "id": "95bc7c5ff779ea29",
+   "title": "国会议员在2026年八次抛售该石油股后再度买入，现在是买入时机吗？",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:32.586282Z",
+   "id": "dde0688ccb55a86c",
+   "title": "周三 Zs caler股票发生了什么？",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:32.617695Z",
+   "id": "078cd880bf9f5a9e",
+   "title": "Former Poundland bidder offers £1 for Poundstretcher, report says",
+   "source": "bmmagazine.co.uk",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:32.729136Z",
+   "id": "42283f7a690dd40f",
+   "title": "Why These Three Tech Stocks Slumped",
+   "source": "baystreet.ca",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.017203Z",
+   "id": "e95bc1c65fd95cca",
+   "title": "NVDA DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds NVIDIA (NASDAQ: NVDA) Investors of Securities Class Action Lawsuit Deadline on January 8, 2027",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.689012Z",
+   "id": "1e960b5351044e1e",
+   "title": "Magma Silver Appoints Torudag as Executive Director | MAGMF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.689034Z",
+   "id": "8b00a941bcdef625",
+   "title": "Zoetis to Host Webcast and Conference Call on Fourth Quarter and Full Year 2026 Financial Results | ZTS Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.693192Z",
+   "id": "ab5ed369fc0cbc2f",
+   "title": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas | NRG Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.778894Z",
+   "id": "b50edff17705e2f4",
+   "title": "CDMA Business Model® Unveils Human-Verified Digital Showcase Badges and Serialized Print Editions for 2027 Work-Based Learning Cohorts",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.886918Z",
+   "id": "6f290f184deefd7b",
+   "title": "Coal-Fired Pizza Experience Explained in HelloNation Featuring Pizza Expert Ben Boggess",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.893826Z",
+   "id": "4b8a4444eb156d81",
+   "title": "GOF DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds Guggenheim Strategic Opportunities Fund (NYSE: GOF) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.927023Z",
+   "id": "7fa131735463554c",
+   "title": "Harbor Human Capital Factor US Small Cap ETF (HAPS.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.931324Z",
+   "id": "c244ee5733931232",
+   "title": "Heaviest snowfall in decades kills 25 in Indian Kashmir, authorities say",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.938603Z",
+   "id": "033ba2c55e081cc0",
+   "title": "Russians trim New Year celebration spending as inflation bites",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T15:41:33.943056Z",
+   "id": "1493d8d11e4d9827",
+   "title": "Club Brugge appoint Schreuder to replace title-winning manager Leko",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
