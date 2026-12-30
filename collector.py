@@ -200,6 +200,7 @@ HARD_NOISE_RE = re.compile(
     r"class action|investor alert|shareholder alert|lead plaintiff|law firm|"
     r"deadline (alert|reminder|approaching)|investigat\w+ .{0,60}on behalf of|"
     r"rosen law|pomerantz|levi & korsinsky|bronstein|"
+    r"^(firstft|morning briefing|daily briefing|the morning brief|newsletter)\s*[:|]|"
     r"^(stock market today|market wrap|u\.s\. stocks|dow jones futures|market movers|"
     r"stocks to watch|market today|今日美股|美股收盘|美股三大指数|美股盘前)|"
     r"(opinion|editorial|review)\s*:|price prediction|stock forecast|"
@@ -1231,6 +1232,15 @@ duplicate_of 填原编号，可推。换一家媒体报道同一事实、标题�
 新事实：先换算核对，金额等价就是 duplicate（2026-12-21 $MO 帝国品牌
 每股 38.50 英镑与每股 49.18 美元是同一报价，被两家媒体各推一遍）。
 同一批候选内讲同一事件的，只推信源最好的一条。
+同一事件换视角不是新事件：借款方「拟借款160亿美元」与出借方「同意
+提供157亿美元借款」是同一笔交易，金额相差在约25%内、主体/对手方
+互换表述、reportedly 转述他媒独家，都算 duplicate（2026-12-30
+The Information 首发后 digitimes 转述重推教训）；digitimes/trendforce
+等专业媒体转述顶级媒体已报道事实时 importance 上限 3。
+新闻简报/综述栏目（FirstFT、Morning Briefing 等）是总结性质不是首发，
+event_type 填 commentary、importance 上限 3；「谈判进展极好」类无新
+事实的表态汇总，同主题 24 小时内已推过的不推（2026-12-30 FirstFT
+古巴谈判总结被判 reversal imp4 推出教训）。
 
 信源级别：0=官方/公司原文，1=顶级媒体，2=专业媒体，3=聚合转述，null=未知。
 级别 2/3/null 且未写明消息来自谁的爆料，importance 不得超过 3。
@@ -1525,6 +1535,25 @@ def squash(s):
     return re.sub(r"[\W_]+", "", (s or "").lower())
 
 
+def _big_amounts(text):
+    """抽大额金额（亿美元口径）：中文 X亿美元 / 英文 $X billion。"""
+    out = []
+    for n in re.findall(r"([\d,]+\.?\d*)\s*亿美元", str(text or "")):
+        out.append(float(n.replace(",", "")))
+    for n in re.findall(r"\$\s?([\d,]+\.?\d*)\s*billion", str(text or ""), re.I):
+        out.append(float(n.replace(",", "")) * 10)
+    return [a for a in out if a >= 10]
+
+
+def _amounts_close(text_a, text_b, tol=0.25):
+    """两边都有大额金额且相差在 tol 内（如 160亿 vs 157亿）视为同一金额。"""
+    for a in _big_amounts(text_a):
+        for b in _big_amounts(text_b):
+            if a and b and abs(a - b) / max(a, b) <= tol:
+                return True
+    return False
+
+
 def gate(dec, item, pushed, judged=None):
     """模型说推之后的确定性复核。返回拒绝原因；None 表示放行。"""
     if dec.get("push") is not True:  # 防止字符串 "false" 被当成真
@@ -1658,7 +1687,10 @@ def gate(dec, item, pushed, judged=None):
             same_key = j.get("event_key") and j["event_key"] == str(dec.get("event_key", "")).lower()
             same_event = same_key or kw_match or (
                 j.get("event_type") == dec.get("event_type")
-                and similarity(item["title"], j["title"]) >= 0.35)
+                and (similarity(item["title"], j["title"]) >= 0.35
+                     or (similarity(item["title"], j["title"]) >= 0.2
+                         and _amounts_close(item["title"] + " " + str(dec.get("event") or ""),
+                                            j["title"] + " " + str(j.get("event") or "")))))
             if same_event:
                 return "事件级首发校验未过（同事件此前已判定，本条为转述）"
     # imp5 并购/私有化与 FDA/临床豁免市值门槛（2026-12-19 用户批准，
@@ -1788,6 +1820,25 @@ def gate(dec, item, pushed, judged=None):
             # 可能过粗撞车（2026-12-23 镓罚款与稀土限制考虑同为
             # rare_earth|macro|china，路透原文 imp4 被误杀、晚推 33 分钟），
             # 须标题或事件描述也相似才拦；真重复换源报道标题相似度约 0.5。
+            # 2026-12-30 语义去重（$ORCL/$AVGO 教训）：同一借款事件换
+            # 视角（借款方 Oracle 拟借160亿 vs 出借方 Broadcom 同意借
+            # 157亿）、event_key 主体互换、标题/事件相似度仅 0.28/0.27，
+            # 旧 0.35/0.45/0.5 阈值全漏，digitimes 转述 3 小时后重推。
+            # 同代码+同类型+24h内+相似度>=0.2+大额金额接近（差<=25%）
+            # 即同一事件；金额 160 vs 157、主体表述差异不算新事实。
+            if (dec.get("event_type") != "macro" and shared
+                    and p.get("event_type") == dec.get("event_type")
+                    and max(similarity(item["title"], p.get("title", "")),
+                            similarity(str(dec.get("event")), p.get("event", ""))) >= 0.2
+                    and _amounts_close(
+                        item["title"] + " " + str(dec.get("event") or ""),
+                        p.get("title", "") + " " + p.get("event", ""))):
+                try:
+                    _pa = datetime.fromisoformat(str(p.get("utc", "")).replace("Z", "+00:00"))
+                    if (now_utc() - _pa).total_seconds() < 24 * 3600:
+                        return f"语义去重命中 {p['ref']}（同事件换视角/转述，金额接近）"
+                except Exception:
+                    pass
             if dec.get("event_type") == "macro":
                 if same_key and (similarity(item["title"], p.get("title", "")) >= 0.45 or
                                  similarity(str(dec.get("event")), p.get("event", "")) >= 0.35):
