@@ -140,7 +140,11 @@ GOOGLE_NEWS_QUERIES = [
     ("gn-clinical", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("topline" OR "Phase 1" OR "Phase 2" OR "Phase 3" OR "primary endpoint" OR "ASH" OR "presented at" OR "submits IND" OR "IND clearance") (results OR data OR endpoint OR IND)', "en"),
     ("gn-fda", '(site:businesswire.com OR site:globenewswire.com OR site:prnewswire.com) ("complete response letter" OR "FDA approves" OR "FDA approval" OR "clinical hold" OR "PDUFA")', "en"),
     ("gn-atm", '("at-the-market" OR "ATM offering" OR "secondary offering" OR "public offering of" OR "shares of common stock") (million OR billion)', "en"),
-    ("gn-reuters", 'site:reuters.com (business OR markets OR technology)', "en"),
+    # gn-reuters 加 world（2026-12-30 用户批准）：12-29 Reuters 独家
+    # 「Nvidia's grip on AI market loosens」在 /world/ 版块、标题不含
+    # business/markets/technology，旧查询全天没抓到、只有 X 版判 imp4 被拦；
+    # 加 world 后实测 Google News 能返回该文，噪音靠预筛过滤。
+    ("gn-reuters", 'site:reuters.com (business OR markets OR technology OR world)', "en"),
     ("gn-ft", 'site:ft.com (companies OR markets)', "en"),
     # 前沿 AI 实验室财务独家（2026-12-29 用户批准）：FT OpenAI Q4 未达
     # 内部目标、单季现金消耗约 135 亿美元盘前已出，gn-ft 宽查询没抓到、
@@ -991,6 +995,12 @@ matched_tickers 是代码侧匹配结果，为空只代表未匹配上，
 tickers，一个不漏（最多 4 个，按标题出现顺序）；title_tickers 是代码侧
 从标题匹配到的代码，须逐一核对、确属标题主体的全部保留，不得只挑
 市值最大的填。
+tickers 实体校验（2026-12-30 用户批准，$RCKT/$SCI 误配教训）：tickers
+必须是标题/摘要中明确命名的上市公司实体本身，名称相近但不同的公司
+不得填——Rocket One 不是 Rocket Pharmaceuticals（$RCKT）、荷兰银行
+不是 Service Corporation International（$SCI）；子公司/品牌须确认
+上市母公司归属无误才填母公司代码。拿不准宁可不填该 ticker，
+不得凭名称相似猜代码；同业映射补的代码同样须是确有传导的真实龙头。
 标题出现公司名时，先按美股上市公司处理；公司品牌名与代码不一致很常见
 （如 Modexus=$MOD、Skydance=$SKYD、Principal Financial=$PFG），
 主体是事件的当事人，不是标题里顺带提及的客户或合作方。
@@ -1089,7 +1099,11 @@ other 只允许 importance 不超过 3 的条目。
 扩展数据为由压到 3——对单资产生物科技公司，这类数据就是全部估值。
 - 政府贷款/融资承诺：单项约 10 亿美元以上的政府或军方贷款承诺、合同、
 融资，gov_exception=true（$FRVO 获能源部最高 48 亿美元贷款承诺被误判
-为非上市公司私企而漏推）。主体是否上市以 matched_tickers 与标题的
+为非上市公司私企而漏推）。但临床前/动物实验数据（preclinical、
+animal model、in vitro/体外、细胞实验）importance 上限 3 不推
+（2026-12-30 用户批准，$RKTO 子公司 GDNF 临床前数据判 imp4 推出
+教训）；人体临床数据（一二三期、topline）不受此限，仍按上一条。
+主体是否上市以 matched_tickers 与标题的
 交易所代码为准，不得凭印象断言某公司未上市。
 - 对外军售（FMS）批准/合同（2026-12-22 用户批准，$LMT 向加拿大售
 16 架黑鹰 13 亿美元被推教训：成熟型号常规军售、金额相对市值太小）：
@@ -1156,6 +1170,12 @@ event_type 填 regulatory 按 imp4 评估，不落评级类封顶；分析师评
 - 同业映射扩展：竞品 FDA 批准/临床重大进展补同靶点竞品（如 $GILD
 获批补 $LEGN）；中国反制/稀土表态补稀土链龙头（如 $MP）。仍最多补
 2 只、event 写清传导。
+- 同业映射扩展网络安全事件（2026-12-30 用户批准，Gemini 代码被窃
+只标 $GOOGL、$OKTA 当日 +4.99% 教训）：大型平台代码/数据被窃、
+重大数据泄露/勒索/身份安全事件类推送，除事件主体外映射身份安全/
+网络安全龙头最多 2 只（如 $OKTA、$CRWD、$PANW 中选与事件最相关的），
+event 写清传导（如"平台被窃推升身份安全/零信任需求"）；小公司
+被黑、影响面不明的仍不补，不得为凑代码扩大名单。
 - 法院量化判决：法院判付明确金额（如 $GLXY 判付 1 亿美元终止费）
 是可量化新事实，direction 按实际利好/利空填，不得以「影响有限」
 封顶；金额相对市值显著时 imp4。
