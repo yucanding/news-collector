@@ -1,13 +1,15 @@
 {
- "updated_utc": "2026-12-30T16:06:27.379441Z",
+ "updated_utc": "2026-12-30T16:11:30.177653Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-short": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1798,
+  "fetched": 1800,
   "new": 10,
-  "candidates": 179,
-  "judged": 3,
+  "candidates": 183,
+  "judged": 6,
   "pushed": 0
  },
  "items": [
@@ -26,6 +28,42 @@
    ],
    "score": 4,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5a6f2d356a36931d",
+   "title": "Record IPO Boom Masks Private Exit Crunch: Freidheim",
+   "summary": "Isabelle Freidheim, founder and chief executive officer at Athena Capital, says record IPO proceeds mask a lack of liquidity across private markets, with 80% of proceeds concentrated in three companies. “Private investors do need real exits, not just paper value,” Freidheim says on “Bloomberg Surveillance.” (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/record-ipo-boom-masks-private-exit-crunch-freidheim-video",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-30T16:03:49Z",
+   "tickers": [
+    "FGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e22b54aaec902aac",
+   "title": "Maybank Singapore cyberattack caused by authentication flaws, central bank says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-30T16:01:34Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -170,6 +208,29 @@
    "updated_article": false
   },
   {
+   "id": "6b82923b6af93c86",
+   "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+   "summary": "Staff for Elon Musk’s SpaceX covertly used Anthropic PBC’s artificial intelligence models to train their own competing products until the Claude developer cut off access, the New York Times reported.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-30T15:58:50Z",
+   "tickers": [
+    "ANT",
+    "NYT",
+    "TSLA"
+   ],
+   "title_tickers": [
+    "ANT",
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "aa58fbceec21d0f3",
    "title": "Zydus and Formycon sign exclusive licensing agreement for pembrolizumab biosimilar FYB206 for European market",
    "summary": "Exclusive licensing and supply agreement for FYB206, a proposed biosimilar to Keytruda®1 (pembrolizumab), covering 21 major European markets including Western Europe countries Germany, France, Italy, Spain, the United Kingdom and Switzerland. The agreement extends Zydus' pembrolizumab...",
@@ -219,6 +280,27 @@
    "title_tickers": [],
    "cats": [
     "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c84354f3eb14a113",
+   "title": "MTN Pursues Telkom Takeover as South Africa’s Telecoms Market Faces Major Shake-up",
+   "summary": "[# MTN Pursues Telkom Takeover as South Africa’s Telecoms Market Faces Major Shake-up](https://birrmetrics.com/mtn-pursues-telkom-takeover-as-south-africas-telecoms-market-faces-major-shake-up/) *A potential acquisition could expand MTN’s fibre and mobile infrastructure footprint, but government ownership and competition concerns remain significant obstacles to a deal* MTN Group and Telkom have continued discussions over a potential takeover that could reshape South Africa’s telecommunications industry, as Africa’s largest mobile operator seeks to strengthen its infrastructure position and expand its presence in the fixed broadband market. The companies confirmed on December 30, 2026, that negotiations remain ongoing, following their initial disclosure in November. The proposed transaction",
+   "link": "https://birrmetrics.com/mtn-pursues-telkom-takeover-as-south-africas-telecoms-market-faces-major-shake-up",
+   "source": "birrmetrics.com",
+   "tier": null,
+   "published_utc": "2026-12-30T15:52:54Z",
+   "tickers": [
+    "BEEP",
+    "EXE"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
    ],
    "score": 5,
    "link_is_redirect": false,
@@ -502,6 +584,46 @@
    "updated_article": false
   },
   {
+   "id": "0df829a125e50bde",
+   "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVnFaRnJxWWZ0TWNMS3FXdVpMSGphc1dhUEoyeGw1clFEbXctVGZGQnNESERjZ09LNXBEZ0o2RWJzRmkxTlZweUNDeGZUSzVtSmxESzFyMlR5b3U3X0RDVGh0LWRQY1M1cDJRejFsNVh0c1lLNGRUZ3VOeUdxaFREdENEaFZGMms3THUxUWFUT1lrb0ZUci1oTC1wMTBScmJpRjhlYkhCakhaSW9FdjJ4QWI4NUoxeEZ5NzBJNUlvX1ZuWU5zUkFZY05zT0VHYk5VQ0hwOA?oc=5",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-30T15:45:11Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f1c96e932031a23c",
+   "title": "Dwight Evans众议员减持 英伟达 股份，套现金额高达$15,000",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008604858?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T15:45:10Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "837b882f5a92e289",
    "title": "Marler Clark Files Two Citizen Petitions Asking FDA to Require Warning Statements on Raw Milk Cheese and Raw Sprouts",
    "summary": "Stop Foodborne Illness joins the cheese petition. Both would add a prescribed warning to the federal rule that already covers unpasteurized juice and shell eggs. BAINBRIDGE ISLAND, Wash., Dec. 30, 2026 /PRNewswire/ -- Bill Marler, managing partner of Marler Clark, The Food Safety Law...",
@@ -540,26 +662,6 @@
    "updated_article": false
   },
   {
-   "id": "0df829a125e50bde",
-   "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVnFaRnJxWWZ0TWNMS3FXdVpMSGphc1dhUEoyeGw1clFEbXctVGZGQnNESERjZ09LNXBEZ0o2RWJzRmkxTlZweUNDeGZUSzVtSmxESzFyMlR5b3U3X0RDVGh0LWRQY1M1cDJRejFsNVh0c1lLNGRUZ3VOeUdxaFREdENEaFZGMms3THUxUWFUT1lrb0ZUci1oTC1wMTBScmJpRjhlYkhCakhaSW9FdjJ4QWI4NUoxeEZ5NzBJNUlvX1ZuWU5zUkFZY05zT0VHYk5VQ0hwOA?oc=5",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-30T15:44:41Z",
-   "tickers": [
-    "COIN"
-   ],
-   "title_tickers": [
-    "COIN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "7fe6b0b6749af6a5",
    "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
    "summary": "",
@@ -576,6 +678,28 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "91a690810d01e957",
+   "title": "NVIDIA Corp., Nike Share Losses Contribute To Dow's Nearly 250-Point Fall",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008604818?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T15:44:00Z",
+   "tickers": [
+    "NKE",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NKE",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -717,6 +841,25 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5517a86c2e66caa9",
+   "title": "Sumitomo Mitsui Banking Corporation proposed to acquire additional 26% stake in Yes Bank Limited for approximately INR 370 billion.",
+   "summary": "# Sumitomo Mitsui Banking Corporation proposed to acquire additional 26% stake in Yes Bank Limited for approximately INR 370 billion. Published on 12/30/2026 at 10:36 am EST S&P Capital IQ Sumitomo Mitsui Banking Corporation proposed to acquire additional 26% stake in Yes Bank Limited (NSEI:YESBANK) for approximately INR 370 billion on December 30, 2026. A cash consideration valued at INR 22.1 per share will be paid by Sumitomo Mitsui Banking Corporation. As part of consideration, INR 365.67 billion is paid towards common equity of Yes Bank Limited. Upon completion Sumitomo Mitsui Banking Corporation will hold 50.9% stake in Yes Bank Limited. Along with this Sumitomo Mitsui Banking Corporation intends to merge SMBC?s India Operations into YES BANK and subscribe for newly issued shares of Y",
+   "link": "https://marketscreener.com/news/sumitomo-mitsui-banking-corporation-proposed-to-acquire-additional-26-stake-in-yes-bank-limited-for-ce7959d8d181f526",
+   "source": "marketscreener.com",
+   "tier": null,
+   "published_utc": "2026-12-30T15:36:20Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1005,6 +1148,30 @@
     "mna"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "880c789995252c43",
+   "title": "First Mid Bancshares Seeks Shares for Evergreen Merger",
+   "summary": "# First Mid Bancshares Seeks Shares for Evergreen Merger Available on EDGAR 12/30/2026 - 10:32 AM EST Accepted by SEC EDGAR 12/30/2026 - 10:31 AM EST Ticker **NASDAQ:[FMBH](https://stocktitan.net/overview/FMBH/)** Form **S-4/A** Rhea-AI ImpactLow SentimentNeutral First Mid Bancshares, Inc. has filed a preliminary S-4 seeking to register **up to 1,109,690 shares of First Mid common stock** for issuance in its proposed merger with Evergreen Bancshares, Inc., subject to effectiveness and closing conditions. If completed, each Evergreen common share outstanding immediately before the merger, other than treasury and dissenting shares, would convert into the right to receive **$5.20 in cash and 0.4081 First Mid shares per Evergreen share**, subject to adjustments under the merger agreement. Aggr",
+   "link": "https://stocktitan.net/sec-filings/FMBH/s-4-a-first-mid-bancshares-inc-amends-s-4-registration-statement-398614897775.html",
+   "source": "stocktitan.net",
+   "tier": 2,
+   "published_utc": "2026-12-30T15:31:12Z",
+   "tickers": [
+    "FMBH",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "FMBH"
+   ],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2250,7 +2417,7 @@
   },
   {
    "id": "d4e4b61a0f547587",
-   "title": "谷歌证实Gemini代码遭窃——为何Palo Alto Networks和 CrowdStrike 股价大涨",
+   "title": "谷歌证实Gemini代码遭窃——为何 Palo Alto Networks 和CrowdStrike股价大涨",
    "summary": "",
    "link": "https://news.futunn.com/post/1008600595?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2620,6 +2787,26 @@
    "updated_article": false
   },
   {
+   "id": "438cf6042fa7d925",
+   "title": "Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLW4wWFo5MHI1a3MwRkJvc2dBU0xxTERxRHFoVTUtSTJLazRyZ0dWMlRydmRzZURDSTRLLU9qNGVqcHJRMWxjbUlsUUNVZU5rdjExVmFJMGI0cDNpdkFzdWhraFVxNEtlYTRtZEQzdzdZRmkzc3FYaXBtT3EwTEgzUXU4Ym5ndGJVQm1BTkJYZThJTTdYQUFrYWozQ0ZzZzFqNmV0clJPZVBOZzlMRlc4SXFZTWQ5WlRabksxUWhhRjVGRmxtQVlkV2lTYUhEdWZ4TWc?oc=5",
+   "source": "The Globe and Mail",
+   "tier": null,
+   "published_utc": "2026-12-30T14:41:06Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5151aab5188aa572",
    "title": "以下是五年前投资于Cloudflare的$1,000在今天的价值",
    "summary": "",
@@ -2869,7 +3056,7 @@
   },
   {
    "id": "c82c5d37e573acbe",
-   "title": "微软 人工智能首席执行官称，中美“人工智能热线”或于2027年开通。为何这可能成为英伟达的逢低买入时机",
+   "title": "微软人工智能首席执行官称，中美“人工智能热线”或于2027年开通。为何这可能成为 英伟达 的逢低买入时机",
    "summary": "",
    "link": "https://news.futunn.com/post/1008598815?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3103,6 +3290,28 @@
     "clinical"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b96903c36e89c941",
+   "title": "☕️ Google says hacker stole two Gemini 4 models",
+   "summary": "[LINK](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) - Google disclosed yesterday that an attacker breached a cloud testing environment over Christmas and stole code for two deployed models, Gemini 4 Hydrogen and Gemini 4 Carbon. - The intrusion, on December 24 and 25, 2026, exploited a vulnerability tied to an employee credential; Google has since cut off the attacker's access and found no signs of model tampering or insider involvement. - Google says the breach is part of broader attempts to exfiltrate and distill AI model code industry-wide, and reports no evidence the attacker reached training data or its unreleased next-generation models, though it did not disclose the exact flaw. 🔒 Anthropic retains Claude Opus 5.6 data for 30 days [LINK](https://the-",
+   "link": "https://archive.aipresso.com/p/google-says-hacker-stole-two-gemini-4-models-2026-12-30",
+   "source": "archive.aipresso.com",
+   "tier": null,
+   "published_utc": "2026-12-30T14:29:02Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "INTZ"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3614,7 +3823,7 @@
   },
   {
    "id": "7ea56569afe24de1",
-   "title": "“多空交战区”不改AI信仰！艾夫斯点名Palantir、 CrowdStrike 等五股为2027年科技首选",
+   "title": "“多空交战区”不改AI信仰！艾夫斯点名 Palantir 、CrowdStrike等五股为2027年科技首选",
    "summary": "",
    "link": "https://news.futunn.com/post/1008597159?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15680,6 +15889,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 重构NOMI始末",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230181457951589de&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:53:28Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3e9b704183dd63f1",
    "title": "HD 现代电气赢得韩国2,225亿韩元风电EPC合同",
    "summary": "",
@@ -16061,428 +16290,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "58228679691ba4ab",
-   "title": "抵制“内卷式”竞争！京沪市监部门联合约谈美团外卖、淘宝闪购、京东外卖",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008570138?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T09:33:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "086779d7165452b0",
-   "title": "Janus Henderson Global Research-Engineered Equity Active Core UCITS - Net Asset Value(s)",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3RiWnM3N1VQR2RGeFVJUktXTE9DMTJkZzVNVndIMjRDZzlQWjZla1hRc0FpWlpDU0dFR3BBR2JmREs2cE80YVhWdUNqUXNWZV94ajlHa05ISjhncDZXanNINkdsVTFMb0RicHlMTmVZMGwyVkRoTEFPc051ZWJDVVRiN29ycGIyTkN3UTkwOUpVdDJM?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-30T09:33:00Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8308daf7c28cfe1d",
-   "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
-   "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
-   "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-30T09:31:00Z",
-   "tickers": [
-    "ASML",
-    "SKHY"
-   ],
-   "title_tickers": [
-    "ASML",
-    "SKHY"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ea391b15391dcb29",
-   "title": "Google Expects 2027 TPU Output to Match Nvidia; Rubin Chip Lists Nearly Triple Training Peak",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOak1feGdjYzNnQkROVmtjQUJuZmRpNnI2ckRyd0RqX3RBY1dKUG9BemxDRmFWTW84RW1BWHRlTmxveG81QjBEV1hWVF9PTk1RM0RZY29td0tyaEpDT0hqcEF2UmxjQzJkaDI0ZXF5akVlajJENmktVlNNcWVXNjRNN3FOcWdYUUxja2t0eHB1djBvaC13VDF4bW5HRFZTa0RzVE0zS3JsNUgyN205UjN3UWJRcHJnVldCOUhnRDF0Mi1VNk85aFBCQUNmTjBYd0Z3d1dzVHJjd3VmVUE?oc=5",
-   "source": "Tech Times",
-   "tier": null,
-   "published_utc": "2026-12-30T09:30:58Z",
-   "tickers": [
-    "GOOGL",
-    "MTCH",
-    "NVDA"
-   ],
-   "title_tickers": [
-    "GOOGL",
-    "MTCH",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5569d187f74f172b",
-   "title": "L&G WTW Global Equity Diversified UCITS USD Acc ETF (WTWG.DE) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MktJYlc2dTVvZE9hX0FrSFFHN1E3blB5WUxMVkNVcmNkcmZrQTVYRmozTFBVZHd4aUFXcXYzd0luSWFCaXZPQXp3LXB5S1cxbmhpallfbWc5dw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T09:30:52Z",
-   "tickers": [
-    "DEC"
-   ],
-   "title_tickers": [
-    "DEC"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8906bf9cf10fb53b",
-   "title": "据报道，12月29日， Palantir 首席信息安全官Michael Losapio将在社交媒体上每日发布网络安全建议，以回应大量请求。",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008569925?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T09:30:17Z",
-   "tickers": [
-    "PLTR"
-   ],
-   "title_tickers": [
-    "PLTR"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "976d7e9f955fdf99",
-   "title": "The Bear Case for Anthropic: Open-Weight AI, Nvidia and the Erosion of Trust",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUplWF9IYzRwemhuZnF0SUNvMHg0NFAwcG54elBrRGJlQTlnWmNhbUVZNlo1eXo5MVh2VE5RVTducHdDbU1nMTI0dExkdXNOU3V4Mllzd0U4dFktT1UtSmlZOG0tMTR2dkhoZ1p5S2ZyUUhBbmhJY3pTekM0NHhQTzE1NDdlM29BMmp5SzJodnExLTFTSUZwdW9IeTVhUERzblA1TzlyZE13a1U?oc=5",
-   "source": "Moomoo",
-   "tier": null,
-   "published_utc": "2026-12-30T09:25:13Z",
-   "tickers": [
-    "ANT",
-    "NVDA"
-   ],
-   "title_tickers": [
-    "ANT",
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "deb6f41f0deb4a60",
-   "title": "时代电气(03898.HK)12月30日耗资4149.11万港元回购124.31万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008569261?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T09:24:44Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "327e6ac1993d9def",
-   "title": "FDA accepts Samsung Bioepis’ SB27 BLA for review",
-   "summary": "# FDA accepts Samsung Bioepis’ SB27 BLA for review Source: Hospital Management Salong Debbarma Updated Wed, December 30, 2026 at 1:23 AM PST 2 min read The US Food and Drug Administration (FDA) has accepted a biologics license application (BLA) from Samsung Bioepis for SB27, an investigational biosimilar candidate referencing Keytruda (pembrolizumab). The regulatory filing incorporates analytical, nonclinical, and clinical data, including results from a 555-patient study. Clinical evidence submitted to the agency includes results from a randomised, double-blind, parallel-group, multicentre Phase III trial (NCT06348199) involving patients with metastatic non-squamous non-small cell lung cancer (NSCLC). SB27 showed clinical biosimilarity to reference pembrolizumab, matching overall response ",
-   "link": "https://yahoo.com/news/science/articles/fda-accepts-samsung-bioepis-sb27-092325328.html",
-   "source": "yahoo.com",
-   "tier": 3,
-   "published_utc": "2026-12-30T09:23:25Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "125e2843e1dd3156",
-   "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQS0gyakRZR2tmYV9zVWNmeEZSLWUxOEF5MlpRajVJaHlZajFQQkU4eGRyU0U0SGJVOVEtNnd0U21lTXJPck1EUG04djZ5VWVuM2w0ckI0X2FBMnNIOHFEeHdLZGtnd2pQV1NSTUlHSTZYclBidlV4MDh0bDQ4UUs0TUpRNU5ubjl1Y0pHR2o2ZGZmVXhqbnRUd3YzT1k3OEpRNXZub0s5THdRa2ZNazFWNHRVUlFnbUlBTWkzVzNHQ3hiRm5EY3VRQ3lSYi00dXVxdTZKUzIwSkl2ZkZVbWd2U3JMZ2Q2SDdvTktWTTU3Q2hKV1U5M1Bxc1J2OTBZY28tcjJ1NU1aTGpqYnFyN0ZFdA?oc=5",
-   "source": "The Globe and Mail",
-   "tier": null,
-   "published_utc": "2026-12-30T09:20:11Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1617fab7c3e27917",
-   "title": "奥精医疗(688613.SH)：独立董事赵凌云、李晓明辞职",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008568521?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T09:19:46Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-30T13:01:36.943755Z",
-   "id": "07db32651abe571d",
-   "title": "Squawk Box: Watch Interviews & Clips, Schedule, Latest News",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:01:36.944768Z",
-   "id": "466d7b54f52a7bbc",
-   "title": "AI - Artificial Intelligence",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:01:37.137389Z",
-   "id": "ac8afc961f4b50bc",
-   "title": "The Lodge at Chalk Hill Highlights the Benefits of Indoor Event Venues With Outdoor Space in the Laurel Highlands",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "POWW"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:06:27.720121Z",
-   "id": "2cc83f37080611bb",
-   "title": "Real Estate Market Slump Hits Homebuilders as They Pile On Incentives",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:28.261177Z",
-   "id": "2c42592590d34414",
-   "title": "UKMTO has received a report of an incident 5NM east of Fujairah.",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:28.922859Z",
-   "id": "c99a99eeb8333947",
-   "title": "鸿腾精密(06088.HK)：杨俊翰获委任为首席财务官",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.637739Z",
-   "id": "79fb5c8f40167656",
-   "title": "India's Solar Additions Rise 28% to Record as Adani Leads Battery Build-Out",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.653422Z",
-   "id": "5859e85c3960a13c",
-   "title": "In HelloNation, Well Pump Expert Melissa Barton Explains Well Pump Warning Signs",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.658216Z",
-   "id": "351800dc378577f9",
-   "title": "Air Duct Cleaning Expert Wayne Johnson Explains How Whole-Home Air Purification Works",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.671519Z",
-   "id": "830d2f2a7700a215",
-   "title": "In HelloNation, ABA Therapy Expert Rob Shapiro Explains How ABA Therapy Builds Daily Living Skills at Home",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.681693Z",
-   "id": "87a866805b15b1f0",
-   "title": "Starter Home Market Cools as Sales Decline, Price Growth Stalls",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.688403Z",
-   "id": "98218be94bbdcbde",
-   "title": "U.S. Army Awards Teradar $11.5M to Advance Entirely New Sensing Modality for the Detection of UAS Drone and Ground Threats",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.694918Z",
-   "id": "e57d2a700a39e3bd",
-   "title": "IT SOUNDS CRAZY, BUT IT'S REAL: \"BLOOD BEHIND US\" LAUNCHES $100,000 CHALLENGE TO BRING AUDIENCES BACK TO THE BIG SCREEN",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:29.734024Z",
-   "id": "79204b5f57ed7fa8",
-   "title": "EagleSight Dynamics to Make CES 2027 Debut, Exploring New Possibilities in Bio-Inspired Flight",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:30.323868Z",
-   "id": "fbdd5f4fd2a65b84",
-   "title": "Adaptive Biotechnologies to Present at the 45th Annual J.P. Morgan Healthcare Conference | ADPT Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:30.325125Z",
-   "id": "dc6adb429138b273",
-   "title": "Izotropic Announces AGM Results | IZOZF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:30.347652Z",
-   "id": "b9971c1bcd3c49c5",
-   "title": "Starter Home Market Cools as Sales Decline, Price Growth Stalls | RKT Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:30.347680Z",
-   "id": "dafe462a3b2e34dc",
-   "title": "GeneDx to Present at the J.P. Morgan 2027 Healthcare Conference | WGS Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:06:30.347709Z",
-   "id": "5c33a445b7db55b2",
-   "title": "Guardant Health to Participate in the 45th Annual J.P. Morgan Healthcare Conference | GH Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-30T13:06:30.616061Z",
    "id": "c2e69cee03ac5c72",
@@ -24522,6 +24332,202 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:30.473056Z",
+   "id": "7fc0b3de331d175e",
+   "title": "Oil Prices Fall as Ample Supply Outweighs Shipping Risks, Houthi Strikes",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:30.523563Z",
+   "id": "873bceb31c0dc442",
+   "title": "Secured overnight financing rate 4.21% Dec. 29th vs 4.22% December 28th",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.026242Z",
+   "id": "2e365176a6c55dbb",
+   "title": "韩国产业银行推出 4 万亿韩元专项资金，重点支持 AI、半导体及数据中心",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.058847Z",
+   "id": "a307706729b8afcd",
+   "title": "Currency Strength Chart: Strongest: JPY, CHF, EUR, USD, NZD, GBP, CAD, AUD - Weakest",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.061910Z",
+   "id": "450d774f6e605ca3",
+   "title": "Gucci Owner’s CEO Says Sorry for Calling Customers ‘Crazies’",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.253174Z",
+   "id": "770a769bdd4d7c0a",
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.314352Z",
+   "id": "6621e14316612b44",
+   "title": "Seeking Alpha 2027年情绪调查现已上线。立即参与！",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.315627Z",
+   "id": "c5ded2857cf5f0e7",
+   "title": "美元指数突破107关口！刷新2025年3月以来高位；去年看走眼的华尔街，如今怎么看？",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.929485Z",
+   "id": "6fd27f3ec9694424",
+   "title": "Mike Waltz Declines to Say Cuba Posed Imminent Threat to US",
+   "source": "NBC News",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:31.938822Z",
+   "id": "68700afb93358029",
+   "title": "FTMO Lets U.S. Traders Leverage Digital Asset Rails, Powered by zerohash",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.058534Z",
+   "id": "c0061d934e484a5f",
+   "title": "Riot Extends $573 Million Rockdale Interim Financing Facility | RIOT Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.078120Z",
+   "id": "86fb418745e92af0",
+   "title": "3 E Network Announces HK$10 Million Convertible Note Issuance by Maskmeta Limited | MASK Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.233518Z",
+   "id": "c59b23be987dcd98",
+   "title": "Social Media Breaking News and Press Releases",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.384498Z",
+   "id": "7fa6eca657004d05",
+   "title": "Gold nears one-month low as dollar firms ahead of Fed minutes",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.540549Z",
+   "id": "e092a395bb7b2131",
+   "title": "New shares registered with the Swedish Companies Registration Office and Board resolves on compensation issue",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.583874Z",
+   "id": "4439b10466d4c5fc",
+   "title": "Anthropic's $2 Trillion Valuation Faces a New Test as AI Agents Go to Work",
+   "source": "MarketBeat",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.648918Z",
+   "id": "c0bb52f9454dc2f6",
+   "title": "From likely to long-shot, The Athletic’s sports business predictions for 2027",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T16:11:33.821466Z",
+   "id": "b96903c36e89c941",
+   "title": "☕️ Google says hacker stole two Gemini 4 models",
+   "source": "archive.aipresso.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "INTZ"
+   ]
+  },
+  {
+   "utc": "2026-12-30T16:11:33.828570Z",
+   "id": "438cf6042fa7d925",
+   "title": "Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No",
+   "source": "The Globe and Mail",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
   }
  ]
 }
