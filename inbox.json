@@ -1,16 +1,227 @@
 {
- "updated_utc": "2026-12-30T09:51:30.049850Z",
+ "updated_utc": "2026-12-30T10:01:26.970541Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-nyt-deals": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1695,
-  "new": 9,
-  "candidates": 128,
-  "judged": 4,
+  "fetched": 1663,
+  "new": 19,
+  "candidates": 129,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "8ff59b6f90d6e898",
+   "title": "CrowdStrike 异动期权指南：盘前续涨3.2%，AI安全预算与网安情绪共振",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008566697?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T10:01:12Z",
+   "tickers": [
+    "CRWD"
+   ],
+   "title_tickers": [
+    "CRWD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "06b0bac4ff01ab11",
+   "title": "Dow Jones Top Company Headlines at 5 AM ET: SK Hynix to Buy About $7 Billion of Equipment From ASML | Inside ...",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008573361?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T10:00:00Z",
+   "tickers": [
+    "ASML",
+    "SKHY"
+   ],
+   "title_tickers": [
+    "ASML",
+    "SKHY"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1ec9282332976025",
+   "title": "Bybit and PolyU Research Paper Accepted at NDSS 2027, One of the World's Leading Cybersecurity Conferences",
+   "summary": "Research conducted with The Hong Kong Polytechnic University addresses an emerging Bitcoin-forked blockchain security risk; Head of Group Risk Control and Security at Bybit David Zong to present findings in Seoul in March 2027 DUBAI, UAE, Dec. 30, 2026 /PRNewswire/ -- Bybit, the New...",
+   "link": "https://www.prnewswire.com/news-releases/bybit-and-polyu-research-paper-accepted-at-ndss-2027-one-of-the-worlds-leading-cybersecurity-conferences-302976298.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-30T10:00:00Z",
+   "tickers": [
+    "EMRH",
+    "RSSS"
+   ],
+   "title_tickers": [
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "00d69db7957f42ee",
+   "title": "津上机床中国(01651.HK)12月30日耗资917.9万港元回购22万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008573356?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:59:46Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "22b2bb38cede4641",
+   "title": "每日期权前瞻 | PANW、 CRWD 盘前齐涨超3%，谷歌模型代码被盗带动网路安全股走强；稀土股成交活跃，芯片出口法推高担忧",
+   "summary": "",
+   "link": "https://q.futunn.com/feed/117874671753888?futusource=news_search_searchnews",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:59:12Z",
+   "tickers": [
+    "CRWD",
+    "GOOGL",
+    "PANW"
+   ],
+   "title_tickers": [
+    "CRWD",
+    "GOOGL",
+    "PANW"
+   ],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d42181cc8485925a",
+   "title": "绿城服务(02869)12月30日斥资约95.04万港元回购21.6万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008573364?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:59:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "34230537e1260f0f",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-30T09:57:05Z",
+   "tickers": [
+    "HAPN"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d435b99ffb011ecb",
+   "title": "SK海力士将从 ASML Netherlands收购价值9.313万亿韩元的深紫外光刻扫描仪",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008573145?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:55:50Z",
+   "tickers": [
+    "ASML"
+   ],
+   "title_tickers": [
+    "ASML"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f230e4eb279c86e1",
+   "title": "Nasdaq Pullback Leaves AI Heavyweights Cheap: Amazon at 22x, Nvidia at 15x",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12YzRMeDB2LWFueVZLaU5FM1hLaTR1SVpSek9KQjNvY2FMVmpBNnF6dkhOVXE0X083YmRPTnNOd05jRnlqMjhEWXdyUVRRdW5JaElmdjVOU2RuVVdWWmppUDh3QUhLMTMtTUhnV0lkZ1ZIVVFOVGc?oc=5",
+   "source": "BigGo Finance",
+   "tier": null,
+   "published_utc": "2026-12-30T09:55:00Z",
+   "tickers": [
+    "AMZN",
+    "NDAQ",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "AMZN",
+    "NDAQ",
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ada6ea092bed7acf",
+   "title": "有赞(06051.HK)12月30日耗资134.94万港元回购140万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008573050?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:54:34Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "3e9b704183dd63f1",
    "title": "HD 现代电气赢得韩国2,225亿韩元风电EPC合同",
@@ -29,6 +240,42 @@
     "deal"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8e8d13d75b0d5db3",
+   "title": "民银资本(01141.HK)12月30日耗资3.13万港元回购6万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008572244?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:49:42Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "340b61235b4e4039",
+   "title": "先导智能(00470.HK)12月30日耗资279.47万港元回购15万股",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008572153?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:48:37Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "financing"
+   ],
+   "score": -1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -69,6 +316,66 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0f92c3b106ea5760",
+   "title": "iQIYI Advances AI-Assisted Long-Form Storytelling With the Premiere of \"Immortals Over Mortal Love\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWnVtT055V0psTmU5dW8wRW9FbXRwbjZoTHJtRmp5SzJ4VjNCbXM4eVNyVi0tYmJsRHFwdWhQcHpIenVzSUoyaUhSZjBHV3YtdnBqb1ZJNy03MjdEYUpyR0NPb3BRYmhVdWtTQktUT3BWeTZlcDhpMjl4bXFGSmZXUlhWMXgtUk1VSFJoUnVyWjkzTy1YSklfc1libnc2OEZuQTJqd1pUdUFfR2VfX1hRSllTSUZkbGxOWjlFSU9WVVpvYTltdHRnMVlNbk94TzJmaXcyT0JJNDFFRlUwa2Z0RG1oLVpxbTNy?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-30T09:47:00Z",
+   "tickers": [
+    "IQ"
+   ],
+   "title_tickers": [
+    "IQ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "63b01b69e06f9dd9",
+   "title": "iQIYI Advances AI-Assisted Long-Form Storytelling With the Premiere of \"Immortals Over Mortal Love\"",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWndoOHloVXVHZm5WUTVTTEVJWGRQcEphaFZEaVA3UEVieTdnM0NtZ3FsYXp6SUk1Z080ckI5bEQ1Y3YycjJzamkxeVhkejlyUmVmZ1FJZ1k5a21LZ3A5enVXaXdDSW9MMzZaVmdxcWtPSF9lMnhhVUFJMzZuRTc2RnN1b1FaWk5NcXpyNXhmb1pJYlFMLWlqeg?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-30T09:47:00Z",
+   "tickers": [
+    "IQ"
+   ],
+   "title_tickers": [
+    "IQ"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7cf1d8e900347013",
+   "title": "苹果 iPhone Duo交货周期大幅缩短，Gene Munster称供需正趋于“平衡”，预测2027财年销售额达2,000万，超出预期",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008571523?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:44:07Z",
+   "tickers": [
+    "AAPL"
+   ],
+   "title_tickers": [
+    "AAPL"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -128,6 +435,24 @@
    "updated_article": false
   },
   {
+   "id": "a74ae05cc1e4d7ce",
+   "title": "SK海力士拟斥资约70亿美元向 阿斯麦 采购光刻设备 扩产以对抗三星",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008571179?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T09:41:32Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "8f1be761c7edcb7e",
    "title": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
    "summary": "",
@@ -141,6 +466,29 @@
     "macro"
    ],
    "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a4d1c54af1344b0c",
+   "title": "Rafael Holdings (NYSE:RFL) Soars on the NYSE Composite After the FDA Granted Priority Review to Remibetadex",
+   "summary": "# Rafael Holdings (NYSE:RFL) Soars on the NYSE Composite After the FDA Granted Priority Review to Remibetadex December 30, 2026 01:39 AM PST | By [Anmol Khazanchi](https://kalkinemedia.com/author/anmol-khazanchi) > ### **Highlights** > > - Rafael Holdings soared after the FDA accepted the remibetadex new drug application for filing. > - The agency granted Priority Review and set a PDUFA goal date of late June for its decision. > - Remibetadex, also known as Trappsol Cyclo, is being developed by [subsidiary](https://kalkinemedia.com/definition/s/subsidiary) Cyclo Therapeutics for Niemann-Pick type C. > - Sources recorded different sizes for the gain, but all showed a powerful advance in the stock. A regulatory green light for a rare-disease drug turned a low-priced [holding company](https:/",
+   "link": "https://kalkinemedia.com/us/stocks/healthcare/rafael-holdings-nyserfl-soars-on-the-nyse-composite-after-the-fda-granted-priority-review-to-remibetadex",
+   "source": "kalkinemedia.com",
+   "tier": null,
+   "published_utc": "2026-12-30T09:39:00Z",
+   "tickers": [
+    "RFL"
+   ],
+   "title_tickers": [
+    "RFL"
+   ],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -305,6 +653,26 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a5c175670d455b87",
+   "title": "Des secrets de l'IA de Google copiés par un pirate, l'ampleur du vol reste inconnue",
+   "summary": "# Des secrets de l'IA de Google copiés par un pirate, l'ampleur du vol reste inconnue Google a révélé mardi qu'un pirate avait copié des secrets de fabrication de modèles d'intelligence artificielle (IA) du groupe, dont le plus puissant, ravivant les craintes sur la protection de cette technologie à risques, convoitée par les États comme par les criminels. Les 24 et 25 décembre, l'intrus a obtenu *\"des copies de code\"*, c'est-à-dire des instructions informatiques écrites pour deux modèles, baptisés Gemini 4 Hydrogen et Gemini 4 Carbon, a expliqué le groupe sur son blog. Y accéder *\"permet de supprimer la plupart des garde-fous\"* d'un modèle, écrivait en février 2025 Google DeepMind, le laboratoire d'IA du groupe. Carbon, le plus puissant modèle de Google, sait repérer des failles informati",
+   "link": "https://snrtnews.com/fr/article/des-secrets-de-lia-de-google-copies-par-un-pirate-lampleur-du-vol-reste-inconnue-164983",
+   "source": "snrtnews.com",
+   "tier": null,
+   "published_utc": "2026-12-30T09:18:00Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -756,6 +1124,27 @@
    "updated_article": false
   },
   {
+   "id": "9cd84810843806b3",
+   "title": "Approval Pending - Americans Buy Two-Thirds of Steyr Motors",
+   "summary": "# Americans Buy Two-Thirds of Steyr Motors 67 percent of the shareholders of the Austrian engine manufacturer voted in favor of the deal with the U.S. drone company Red Cat. However, regulatory approval is still pending. What does the future hold for the approximately 150 employees in Steyr? Steyr Motors is expected to soon begin producing its specialty engines for military vehicles under American ownership. As reported, the U.S. drone company Red Cat made an offer to all Steyr Motors shareholders to buy their shares for 39 euros each (for comparison: on Tuesday, the share price was around 34 euros). It is now clear that this takeover offer has secured a large majority: 67.36 percent of shareholders voted in favor of the deal and intend to sell their shares to the Americans. Approval from ",
+   "link": "https://krone.at/4429105",
+   "source": "krone.at",
+   "tier": null,
+   "published_utc": "2026-12-30T09:05:52Z",
+   "tickers": [
+    "CAT",
+    "RCAT"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "0dc68ef51eed4329",
    "title": "MARA 基金会：近期中型巨鲸增持约 11.7 万枚 BTC，可能主要源于量子安全钱包迁移",
    "summary": "",
@@ -1052,6 +1441,26 @@
    "updated_article": false
   },
   {
+   "id": "eae19b7f68160d2a",
+   "title": "Manulife Conservative ETF Portfolio (MCAP.TO) | Stock Price & Latest News",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iR2puSlZIcXNoVnRTUVpKMFZpRG5GcEJZZk01QkVKbGxsLUhoam1yMUFzQVZwa2g2QVA1WFhKM2ZBVlVFcE9PX0JiRHk1Vk95MWNwV2FUUU5QeTZRcXMxV2drNGpxajVEU05DSXlB?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-30T08:50:14Z",
+   "tickers": [
+    "MFC"
+   ],
+   "title_tickers": [
+    "MFC"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "fa295e4daacb193d",
    "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027.",
    "summary": "",
@@ -1268,6 +1677,24 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bc7ea3b250085408",
+   "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-30T08:38:28Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -1650,24 +2077,6 @@
    "updated_article": false
   },
   {
-   "id": "bc7ea3b250085408",
-   "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T08:23:55Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "fd2f8e380ad84ec6",
    "title": "微软 人工智能主管表示，到2027年人类可能面临“外星智能”，并警告称灾难将成为“压垮愤怒且恐惧的公众的最后一根稻草”",
    "summary": "",
@@ -1900,7 +2309,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG13c1U0RGptNG12bFc5bHhEWmRvNFdzaEhUSWdXeUFQNndiaFFYWlBHdXhSSzhGWlJPU3YwN3l3dGZCT2d0UUQ5VFJJSkF5U2hVaHhESHJScmQzcUFKUE05dnJDVkFNbXdEVmVuT3lzbjh2TDJuU3lZTklzV0RDZVVmUk5xWlpx?oc=5",
    "source": "조선일보",
    "tier": null,
-   "published_utc": "2026-12-30T08:15:00Z",
+   "published_utc": "2026-12-30T08:15:07Z",
    "tickers": [
     "ANT"
    ],
@@ -2194,26 +2603,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请用于直流快速充电器激活的车载充电模块专利，利用第一直流功率对电池充电",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026123016161295156148&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T08:02:51Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2691,7 +3080,7 @@
   },
   {
    "id": "d053db6d4fd5be16",
-   "title": "英伟达 股价明年还会翻倍？分析师：仍是AI芯片首选股，博通与之完美互补！",
+   "title": "英伟达股价明年还会翻倍？分析师：仍是AI芯片首选股， 博通 与之完美互补！",
    "summary": "",
    "link": "https://news.futunn.com/post/1008555081?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4874,6 +5263,32 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "花旗——美国互联网：2027年首选：META、AMZN、GOOGL； ABNB 、CVNA、XMTR（附下载）",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612301541169865999a&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T06:12:49Z",
+   "tickers": [
+    "ABNB",
+    "AMZN",
+    "GOOGL",
+    "META"
+   ],
+   "title_tickers": [
+    "ABNB",
+    "AMZN",
+    "GOOGL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "d0792884e8897e0c",
    "title": "Liberty Global verkauft Wyre-Anteil vor geplantem Börsengang der Ziggo Group",
    "summary": "# Liberty Global verkauft Wyre-Anteil vor geplantem Börsengang der Ziggo Group Der französische Finanzinvestor Ardian übernimmt 56,8 Prozent am belgischen Breitbandgeschäft Wyre und zahlt 711 Millionen Euro. Liberty Global verkauft eine Mehrheitsbeteiligung an seinem belgischen Breitbandgeschäft Wyre. Käufer ist die französische Private-Equity-Gruppe Ardian, die für einen Anteil von 56,8 Prozent 711 Millionen Euro zahlt. Der Deal wurde am Dienstag bekanntgegeben und soll die Schuldenlast des Konzerns vor einer geplanten Börseneinführung der Benelux-Sparte im nächsten Jahr reduzieren. Die Transaktion bewertet Wyre mit rund 4 Milliarden Euro einschließlich Schulden. Das berichtet eine mit der Angelegenheit vertraute Person. Der Verkauf ist Teil eines umfassenderen Plans von Liberty Global, d",
@@ -4932,24 +5347,6 @@
     "activist"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "34230537e1260f0f",
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-30T06:07:04Z",
-   "tickers": [
-    "HAPN"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -7805,7 +8202,7 @@
   },
   {
    "id": "ba37612a0db0257e",
-   "title": "博通向 甲骨文 提供最高157亿美元融资，专门用来买OpenAI自研芯片",
+   "title": "博通 向甲骨文提供最高157亿美元融资，专门用来买OpenAI自研芯片",
    "summary": "",
    "link": "https://news.futunn.com/post/1008538027?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -13902,608 +14299,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "d2380110ec936cff",
-   "title": "Ascend Wellness Holdings Repurchases Approximately 2.7 Million Shares Under Share Buyback Program",
-   "summary": "Total repurchases reach approximately 30 million shares outstanding since 2024 NEW YORK, Dec. 29, 2026 /PRNewswire/ -- Ascend Wellness Holdings, Inc. (\"AWH,\" \"Ascend,\" or the \"Company\") (CSE: AAWH.U) (OTCQX: AAWH), a multi-state, vertically integrated cannabis operator and consumer...",
-   "link": "https://www.prnewswire.com/news-releases/ascend-wellness-holdings-repurchases-approximately-2-7-million-shares-under-share-buyback-program-302976065.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T22:00:00Z",
-   "tickers": [
-    "AAWH"
-   ],
-   "title_tickers": [
-    "AAWH"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a83fbb934dd4e496",
-   "title": "Clinch Resources Ltd. Announces Change in Financial Year End | CLCHF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/CLCHF/clinch-resources-ltd-announces-change-in-financial-year-o3vx8ge43n1a.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-29T22:00:00Z",
-   "tickers": [
-    "CLCHF"
-   ],
-   "title_tickers": [
-    "CLCHF"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "32ac03312af4bdb2",
-   "title": "Ascend Wellness Holdings Repurchases Approximately 2.7 Million Shares Under Share Buyback Program | AAWH Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/AAWH/ascend-wellness-holdings-repurchases-approximately-2-7-million-j6j1x3i4bval.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-29T22:00:00Z",
-   "tickers": [
-    "AAWH"
-   ],
-   "title_tickers": [
-    "AAWH"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c22dbefe0273d5ad",
-   "title": "Blossom Gold Provides 2026 Year-End Update and 2027 Outlook | BGAUF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/BGAUF/blossom-gold-provides-2026-year-end-update-and-2027-mpmz5uh9eho1.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-29T22:00:00Z",
-   "tickers": [
-    "OTLK"
-   ],
-   "title_tickers": [
-    "OTLK"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ca4c8415f0697f62",
-   "title": "Ascend Wellness Holdings Repurchases Approximately 2.7 Million Shares Under Share Buyback Program",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNHB4TmxUSy0ybGppQUVUV3Zpb1ZUNUtsSlhCeG9HaG51TmxvM3dhZDU3RDZGTjZURS1xNXhvOWJfb2NlQVRrdzVxVHJGbU9QTEUyalJMVExrejB3M294STllWDBqTzVSMEJSMWlraW5YTDZGWExqWVdkMGFnYnNXYWlFeFZDeVJqeWYyVTFiQndRQ0lIWmxONTg3ckk3QTlhNHhnMTBmRXZrVjEySzdPQjZHUE5DYnBxMHVOV3JaZllZOVdSNVBIZzhmeG5FWEFYVER1SGstS19aZW4zM2xxU0xiM3lyTlV4?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T22:00:00Z",
-   "tickers": [
-    "AAWH"
-   ],
-   "title_tickers": [
-    "AAWH"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c0b22b3d3c752d90",
-   "title": "Ascend Wellness Holdings Repurchases Approximately 2.7 Million Shares Under Share Buyback Program",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamVaajV4a1FzSERrdC1nTjNmaEJ0TmJKMjFmcHBEQ0lUNm4zbGpiR3FJWHdoWTVhS1o3RzZoS1lqOWlSMlp4emNmM3VubTRrby0xNGxMdHZjV0JVU1J2MEVTbDFSU2lJUktaeGlNR1JXU29KalY0N0kwZklyblo5a255bzBoUXZXa3I3VGU4cFR0QVpUOGlvZA?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T22:00:00Z",
-   "tickers": [
-    "AAWH"
-   ],
-   "title_tickers": [
-    "AAWH"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 6,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b2aab6b5baa4d18c",
-   "title": "Invesco BulletShares 2033 Corporate Bond ETF (BSCX.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PQjZUNGpuSzA5X2lOUEdhSHlQWXNLZ0dPemVmWlBvRjlfYVp3aXFUX1R1NHpNOG5sZHFQZS14dkNJSm0wOU5jazV2dzBsd1cweklBZTFrUVE?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T21:59:42Z",
-   "tickers": [
-    "IVZ"
-   ],
-   "title_tickers": [
-    "IVZ"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e9fed46f9a36368f",
-   "title": "Renewal by Andersen of Boise, a Nampa Window Replacement Company, Announces Its Brand's 2026 #1 J.D. Power Customer Satisfaction Ranking Among Window and Patio Door Manufacturers and Retailers",
-   "summary": "Rated 4.9 stars across 1,264 Google reviews and twice named an Idaho's Best Award winner, the company offers window replacement in Nampa, Meridian and Boise from its Meridian showroom. Rated 4.9 stars across 1,264 Google reviews and twice named an Idaho's Best Award winner, the company offers window replacement in Nampa, Meridian and Boise from its Meridian showroom.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428258/0/en/renewal-by-andersen-of-boise-a-nampa-window-replacement-company-announces-its-brand-s-2026-1-j-d-power-customer-satisfaction-ranking-among-window-and-patio-door-manufacturers-and-r.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T21:58:00Z",
-   "tickers": [
-    "ANDG",
-    "GOOGL",
-    "MRBK"
-   ],
-   "title_tickers": [
-    "ANDG"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "308530b1df4b8e72",
-   "title": "Capital City Bank Establishes Risk Division to Support Enterprise-Wide Risk Management",
-   "summary": "Strategic Organizational Realignment Builds on Established Risk Management Practices and Supports Long-Term Growth Strategic Organizational Realignment Builds on Established Risk Management Practices and Supports Long-Term Growth",
-   "link": "https://www.globenewswire.com/news-release/2026/12/29/3428259/9284/en/capital-city-bank-establishes-risk-division-to-support-enterprise-wide-risk-management.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T21:58:00Z",
-   "tickers": [
-    "CCBG"
-   ],
-   "title_tickers": [
-    "CCBG"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "317c7eb3ec82cfc2",
-   "title": "Capital City Bank Establishes Risk Division to Support Enterprise-Wide Risk Management | CCBG Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/CCBG/capital-city-bank-establishes-risk-division-to-support-enterprise-hwvwad5wosof.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-29T21:58:00Z",
-   "tickers": [
-    "CCBG"
-   ],
-   "title_tickers": [
-    "CCBG"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f64c350f5857c27c",
-   "title": "EigenQ Holdings, Inc. (EIGQ.OQ) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jMDdGMVZ1VUM1SFF2TEJfbWZ5dDFqeU9jSXZLUFBjS3dHb0VVaG5CcXFRUnBEUFNWWGU1dnMwRjZZTW96cU5NMXhJdnR2SmpFSVUtLTdQVE5NODZTRnVqaGJVTFI0WkNfUlo2ZkhDVk8xSHM?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T21:57:47Z",
-   "tickers": [
-    "SVAQ"
-   ],
-   "title_tickers": [
-    "SVAQ"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a9c08574b968c6ae",
-   "title": "U.S. Court Halts Single-Stock Derivatives Trading on Kalshi, Coinbase",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ1dSWXBrM1dyZTFjMW1lV21icHhnTDFUV2FDb1Q1R2x6WjQ0UGF0NVNqcnFEMk5mbU9xRmhZR3ZXcVI2RGtDUXJ2LXhvR21IMVZmM3FFclRsZ1Z3SzIwV1E2OUljWHFHazVYQ0xTUndCbndUeTR0cDYtaC14b0EtdXJhQ2tNeEFQd1FDM2d3TDN6TzZkeTRwY3ZVUXlYMk1TTk5HRGJMbVA?oc=5",
-   "source": "The Information",
-   "tier": 1,
-   "published_utc": "2026-12-29T21:56:00Z",
-   "tickers": [
-    "COIN"
-   ],
-   "title_tickers": [
-    "COIN"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c46c48cb841a580e",
-   "title": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
-   "summary": "# Google annonce qu'un pirate a copié des secrets de fabrication de son IA Publié le 29/12/2026 à 22:55 AWP ![Google annonce qu'un pirate a copié des secrets de fabrication de son IA](https://cdn.zonebourse.com/static/resize/768/432//images//reuters/2025-07/2025-07-02T142704Z_1_LYNXMPEL610NW_RTROPTP_4_EU-ALPHABET-ANTITRUST.JPG) San Francisco (awp/afp) - Google a révélé mardi qu'un pirate informatique avait copié à Noël des secrets de fabrication de deux de ses modèles d'intelligence artificielle (IA), dont le plus puissant. L'intrus a obtenu \"des copies de code\", c'est-à-dire des instructions informatiques écrites pour ces deux modèles, baptisés Gemini 4 Hydrogen et Gemini 4 Carbon, a expliqué le groupe sur son blog. S'emparer des poids permet à un pirate d'\"exploiter le modèle pour son pr",
-   "link": "https://ch.zonebourse.com/actualite-bourse/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia-ce7959d8dd81f723",
-   "source": "ch.zonebourse.com",
-   "tier": null,
-   "published_utc": "2026-12-29T21:55:12Z",
-   "tickers": [
-    "GOOG",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOGL"
-   ],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c6e7cbc16e045565",
-   "title": "更新：受谷歌遭遇网络攻击后Alphabet股价下跌影响，美股连续第二天下跌",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008512652?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T21:55:05Z",
-   "tickers": [
-    "GOOG",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "GOOG",
-    "GOOGL"
-   ],
-   "cats": [
-    "incident"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7012a261e941de81",
-   "title": "Dormakaba Holding AG (KAB0.SG) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QQ2VFZGZlWmRZVEVRbkY2Z1Q4bXFJS2ZlRkNGNi1vaTVJNUpDYWMtNkI4TTMwaXZzNFhCM29LTC1rVnR3MkZWUjZ0bzNXem44VkxCNFpSNGMwRVVTbkN2QWw5NTkzazZrWEg3WA?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T21:53:12Z",
-   "tickers": [
-    "DRRKF"
-   ],
-   "title_tickers": [
-    "DRRKF"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bc3551a3928d54e5",
-   "title": "Investors Weigh on Oracle’s Gigantic AI Debt and Cash Flow as ORCL Stock Tests $115",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWnd4OFpjSFBnUWswR0RpNnhHWnZaTXBlZGhqWm1OYjE1MTdPNVF5OXdUR21tUFJnRW5XRFZYUXZUMkxWeVdWalVENjh5OWNEQkhZVzFSeGpXcWFQbmhsMjdjQ29EUFpCbF82blpyNFpTTVpfQzAtSjlYbmZBT1h6ZVQtcE1OWHBBN040RU04bTA5eEtoRUg2dzU2S05zMFI3ckFJbExGa3FQdkxFd0NMNHJSNmhiU2kyendpT2MxbEs3dw?oc=5",
-   "source": "FXLeaders",
-   "tier": null,
-   "published_utc": "2026-12-29T21:52:36Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "title_tickers": [
-    "ORCL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c857ab3be4f3fd65",
-   "title": "Devonian Health Group报告财年第一季度净亏损扩大",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008512569?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-29T21:51:38Z",
-   "tickers": [
-    "DVHGF"
-   ],
-   "title_tickers": [
-    "DVHGF"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-30T02:06:39.366147Z",
-   "id": "b7c3822a383e8f37",
-   "title": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:39.367134Z",
-   "id": "eb2341bdc2fe214e",
-   "title": "NYMEX Nat Gas January futures settle at $3.0800/MMBtu",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:39.367959Z",
-   "id": "7e7f7982f0b8333e",
-   "title": "NYMEX diesel January futures settle at $3.0788 a gallon",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:39.368656Z",
-   "id": "91904ce343e0bc68",
-   "title": "NYMEX gasoline January futures settle at $2.4194 a gallon",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:39.425793Z",
-   "id": "9a19c142fbdcb529",
-   "title": "U.S. Stocks Slip as Treasury Yields Climb",
-   "source": "WSJ",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:39.808381Z",
-   "id": "21b307c5022af940",
-   "title": "李书福新年致辞：依赖短期流量、价格战和低水平同质化竞争，无法支撑长期可持续发展，杜绝短平快理念造车",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:40.493001Z",
-   "id": "023b28e475aa3a57",
-   "title": "Senate Federal Donates $70,000 to Nonprofits in Year-End Giving Initiative",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:40.776655Z",
-   "id": "c28d8337c55314c8",
-   "title": "ORGANIZE: Ways & Means Investigation Suggests Organ Donation Corruption, Bringing Patients and Whistleblowers Closer to Justice",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:40.892655Z",
-   "id": "56ac27bb8d06607d",
-   "title": "CyberCatch Corporate Announcements | CYBHF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:40.894897Z",
-   "id": "34d1cae0297db3c1",
-   "title": "Edgewater Wireless Names New CFO | KPIFF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.037472Z",
-   "id": "74b9d8335e704dd4",
-   "title": "Peer To Peer Network (OTC:PTOP) Launches \"New Year, New Network\" Campaign Encouraging Professionals to Turn Forgotten Contacts Into New Revenue Opportunities in 2027 With MOBICARD(TM) | PTOP Stock New",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.120495Z",
-   "id": "7b7a40211220b706",
-   "title": "C.P. Vietnam's \"Về Ăn Cơm\" Campaign Celebrates the Unspoken Language of Love, Garnering Over 37 Million Views",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.122314Z",
-   "id": "345b225024845adf",
-   "title": "Lennar Corporation Class Action Reminder - Robbins LLP Encourages LEN Investors to Contact the Firm for Information About Their Rights Before the January 11, 2027 Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.146720Z",
-   "id": "60073a3013ee0b82",
-   "title": "0336.hk - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.156527Z",
-   "id": "416f505e0897c144",
-   "title": "US President Trump said that the US struck military facilities and destroyed offensive drones in Cuba's capital",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.181424Z",
-   "id": "2c4c6186681cc841",
-   "title": "OpenAI float: The AI float that may determine the sharemarket’s fate in 2027",
-   "source": "SMH.com.au",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.200104Z",
-   "id": "b3da2993bcd309f1",
-   "title": "Buffalo Bills - News, Schedule, Scores, Roster, and Stats - Page 6 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:06:41.239527Z",
-   "id": "cd9bd9ff960eb14d",
-   "title": "Agoda Highlights Five Cultural Celebrations Across Asia Worth Booking This January",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "BKNG"
-   ]
-  },
-  {
-   "utc": "2026-12-30T02:11:34.017870Z",
-   "id": "172476cb073500e4",
-   "title": "Changer+全球安装量突破150万，免费开放Wallet Score（风险检测）",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:11:34.621828Z",
-   "id": "f6b56a54eefae59b",
-   "title": "Intel Corporation Class Action Reminder - Robbins LLP Encourages INTC Investors to Contact the Firm for Information About Their Rights Before the January 12, 2027 Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:11:35.699770Z",
-   "id": "52add9a3b45e344d",
-   "title": "Pardee Resources Company Settles Utility Easement Legal Actions | PDER Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:11:35.751418Z",
-   "id": "7100b0529ffb1678",
-   "title": "Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:11:35.801995Z",
-   "id": "0406fa93cc7dda13",
-   "title": "Intel Corporation Class Action Reminder - Robbins LLP Encourages INTC Investors to Contact the Firm for Information About Their Rights Before the January 12, 2027 Lead Plaintiff Deadline",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T02:11:35.812675Z",
-   "id": "ffa2ef4e3e52aeb4",
-   "title": "Mexico would consider refuge for Cuban officials, sources say",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-30T02:11:35.813725Z",
    "id": "5b7c8319df2b7cf7",
@@ -22479,6 +22277,253 @@
    "tickers": [
     "ANT",
     "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-30T10:01:27.034253Z",
+   "id": "a13e06c937ac9203",
+   "title": "Mainland hotel operator hedges peak demand with lease on Hong Kong student housing: analysts",
+   "source": "SCMP",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:27.054529Z",
+   "id": "b349bc06943a24e8",
+   "title": "Pakistan Economy Grows Faster Than Expected as Recovery Builds",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:27.892817Z",
+   "id": "19ebd85040ec298d",
+   "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:28.378012Z",
+   "id": "71ae6754604012f2",
+   "title": "SK海力士将斥资$70亿购买 ASML 设备，以提升AI芯片产量",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:28.398706Z",
+   "id": "3ce20f7bdfa02507",
+   "title": "爱科赛博：控股股东一致行动人增持 持股比例达23%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:28.493168Z",
+   "id": "a381438239cda6ea",
+   "title": "TechL Decides to Acquire 65.30% of DGT for ₩15,617,140,416; Closing Scheduled for March 31, 2027",
+   "source": "tipranks.com",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:28.846034Z",
+   "id": "56101eee2e956bde",
+   "title": "CreatorGroup und Gründer Raoul Plickat geben nach neun Jahren den vollständigen Ausstieg aus CopeCart bekannt",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.201147Z",
+   "id": "a15505f42bb4d052",
+   "title": "Halfpricesoft.com Announces the Release of the ezAccounting 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.711481Z",
+   "id": "9fa9510643ac4774",
+   "title": "GDS Announces Senior Leadership Appointments | GDS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.834854Z",
+   "id": "4adf1ad3579c21a7",
+   "title": "ThreatBook Rebrands as \"The AI Security Company,\" Launches AI Offense and Defense System",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.901016Z",
+   "id": "86f9ab02198dfe95",
+   "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.949475Z",
+   "id": "a419d21f5a2fb325",
+   "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.986538Z",
+   "id": "17a0f13622a7c358",
+   "title": "M&G PLC (MNG.L) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.990725Z",
+   "id": "832c7725df48ae1a",
+   "title": "Enea Initiates Restructuring Program – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:29.994952Z",
+   "id": "e3b45e4c5ff3b05f",
+   "title": "Form 8.5 (EPT/RI)-MTU Aero Engines AG – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.004491Z",
+   "id": "19d671c853ca4e53",
+   "title": "Aberforth Geared Value & Income Trust Plc - Net Asset Value(s) – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.028412Z",
+   "id": "ac2c023710320882",
+   "title": "Total Voting Rights – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.059049Z",
+   "id": "a940aed99597e377",
+   "title": "Aberforth Smaller Companies Trust Plc - Net Asset Value(s)",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.098851Z",
+   "id": "d11e6de37ceac8f9",
+   "title": "Dong Xuanting",
+   "source": "The Information",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.099638Z",
+   "id": "4e044af96550c637",
+   "title": "DeAnn Haley",
+   "source": "The Information",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.100439Z",
+   "id": "a8aa551b2b90fb01",
+   "title": "Mark Roberts",
+   "source": "The Information",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.117659Z",
+   "id": "ec3bd5fe1bb86df9",
+   "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+   "source": "CoinDesk",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T10:01:30.192176Z",
+   "id": "1ec9282332976025",
+   "title": "Bybit and PolyU Research Paper Accepted at NDSS 2027, One of the World's Leading Cybersecurity Conferences",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "EMRH",
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-30T10:01:30.232757Z",
+   "id": "f230e4eb279c86e1",
+   "title": "Nasdaq Pullback Leaves AI Heavyweights Cheap: Amazon at 22x, Nvidia at 15x",
+   "source": "BigGo Finance",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AMZN",
+    "NDAQ",
+    "NVDA"
    ]
   }
  ]

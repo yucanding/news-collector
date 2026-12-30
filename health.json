@@ -143,8 +143,8 @@
   "error": null
  },
  "gn-nyt-deals": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "stocktitan": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-30T09:51:30.049850Z",
-  "candidates": 128,
-  "judged": 4,
+  "last_judged_utc": "2026-12-30T10:01:26.970541Z",
+  "candidates": 129,
+  "judged": 2,
   "stall_alert": false
  },
  "gn-newsfile": {
