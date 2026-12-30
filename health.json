@@ -139,8 +139,8 @@
   "error": null
  },
  "gn-t1-scoop2": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-nyt-deals": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-30T03:21:26.104209Z",
-  "candidates": 105,
-  "judged": 3,
+  "last_judged_utc": "2026-12-30T03:31:26.702250Z",
+  "candidates": 102,
+  "judged": 2,
   "stall_alert": false
  },
  "gn-newsfile": {
