@@ -1,16 +1,98 @@
 {
- "updated_utc": "2026-12-30T03:51:28.378579Z",
+ "updated_utc": "2026-12-30T04:01:27.367251Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1658,
-  "new": 7,
+  "fetched": 1623,
+  "new": 11,
   "candidates": 95,
-  "judged": 4,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "34230537e1260f0f",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-30T03:52:15Z",
+   "tickers": [
+    "HAPN"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "da236d3773828dcb",
+   "title": "Broadcom Reportedly Lends Oracle Billions For OpenAI Chips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1J3Qm9GRDJ4bzVicnVsLUFXR3lybVFmRFlDRXBRblpHVi1VTG4yLVhUNTZ0TFFFOWxQLUhuYUNFbEI1bl9aOWlNaGJqUFM2UHA2T2tkVl9aYWNTSUxjWTRkUXpxbFNZWGw0TUNncFM1cF9BQTBMd2pWeUpLRjZpS2dCTG11MlczdW1qeEYtN2o?oc=5",
+   "source": "Finimize",
+   "tier": null,
+   "published_utc": "2026-12-30T03:52:12Z",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "title_tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0fb6a16ae9a7694d",
+   "title": "Oracle to Borrow Up to $16B for OpenAI Jalapeño Chips",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjB4X1lEM3dQMzFzalo0a01nVkJJOVhJZkJqLUkyWUdoaEFvNVlXNjFRY09PRXFrV0FPNGI5bnBZUENDSDd6NEtDNjgxLUZEYlcwMlhzd1VWTURJbER3UU9WSWpvSmNsaU52ekFLZ3dLTWtkaHZlWGw5NGhwUDk4UQ?oc=5",
+   "source": "shattered.io",
+   "tier": null,
+   "published_utc": "2026-12-30T03:50:41Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6130132cb9720a8f",
+   "title": "No. 8 Vanderbilt routs Alcorn State to cap perfect nonconference slate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOekNSSDlXQ2d4VjR6QUkyWld5ckpwcnZmNEVXNGFUdFZzMlRjaC1lMUNFUlFjUmJPcjFCVmFSZUNPdVBrX0RhcEZHeF90dmlXcng0SzlFd1B2aEs5WXRrYzBBSlZaeW1QZzM0ZEpIUm4xWnV1NnEyXzRIeHM5dm95SzlUU01IWDZidUJ4WURoYXNYd0lZallXd0tia1p1UU1MZmNQc3d3amV5UUoxT1dnMi1SRGlRM3UwTHVOYUFGcmtGLXM?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-30T03:50:22Z",
+   "tickers": [
+    "PERFF"
+   ],
+   "title_tickers": [
+    "PERFF"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "149c2767f8a1aa3b",
    "title": "Broadcom is providing Oracle with up to $15.7 billion in financing, specifically for the purchase of OpenAI's self-developed chips.",
@@ -36,6 +118,26 @@
    "updated_article": false
   },
   {
+   "id": "04bfd88e352d9c47",
+   "title": "Concerned Stockholders of SRX Global Announce Delivery of Section 220 Books and Records Demand",
+   "summary": "Seek to Investigate Dilutive Transactions, Ongoing Preferred Stock Defaults and Potential Conflicts of Interest",
+   "link": "https://www.globenewswire.com/news-release/2026/12/30/3428361/0/en/concerned-stockholders-of-srx-global-announce-delivery-of-section-220-books-and-records-demand.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-30T03:49:00Z",
+   "tickers": [
+    "SRXH"
+   ],
+   "title_tickers": [
+    "SRXH"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "8658be964233702e",
    "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
    "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say Reuters",
@@ -54,20 +156,25 @@
    "updated_article": false
   },
   {
-   "id": "34230537e1260f0f",
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-30T03:48:39Z",
+   "id": "6614b79bf14c4117",
+   "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-30T03:47:25Z",
    "tickers": [
-    "HAPN"
+    "CRCW"
    ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
+   "title_tickers": [
+    "CRCW"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 8,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -87,29 +194,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6614b79bf14c4117",
-   "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNVV0Y3EzWGhkMVZIRGxIVnNVTU5OU1BDTFFvUy1WRlZXTzB4MVYzUHgxWEhLMXI2ZGtIWkpSb1NQb3k1RllKTVotNGI1UmVfbGRWRGtIT3JzSm54MnhON2tkLUNpV1VLVkNhazhaYmctRHI4ay1xTEQteVJtYXFjRzFXWjR2dV9jM3lFMEplNGRPbTcybVpOZ1RCZV9UWHptWDBrT3FCTGdfUkJaS2VVRFZwV01yTnkzb2N4UGNZTko?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T03:42:04Z",
-   "tickers": [
-    "CRCW"
-   ],
-   "title_tickers": [
-    "CRCW"
-   ],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 8,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -146,6 +230,27 @@
     "macro_data"
    ],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6163f905b74ac4a3",
+   "title": "FDA Approves Original CGuard Neck Artery Stent After Related Recall, With 2.8% One-Year Stroke Rate in Trial",
+   "summary": "# FDA Approves Original CGuard Neck Artery Stent After Related Recall, With 2.8% One-Year Stroke Rate in Trial The Food and Drug Administration (FDA) has approved the original CGuard stent system, a mesh-covered device that props open narrowed arteries in the neck to help prevent strokes. [InspireMD announced the decision](https://www.sec.gov/Archives/edgar/data/0001433607/000149315226058330/ex99-1.htm) on Dec. 28.",
+   "link": "https://medicaldaily.com/fda-approves-cguard-carotid-stent-after-recall-482953",
+   "source": "medicaldaily.com",
+   "tier": null,
+   "published_utc": "2026-12-30T03:39:45Z",
+   "tickers": [
+    "NSPR"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -191,6 +296,48 @@
    ],
    "score": 5,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ba37612a0db0257e",
+   "title": "博通 向甲骨文提供最高157亿美元融资，专门用来买OpenAI自研芯片",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008538027?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T03:33:00Z",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "title_tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8d8a569287bedd74",
+   "title": "Ashok Leyland: Completion of Merger of Hinduja Leyland Finance Limited with NDL Ventures Limited",
+   "summary": "# Ashok Leyland: Completion of Merger of Hinduja Leyland Finance Limited with NDL Ventures Limited Ashok Leyland (ASHOKLEY) filed a disclosure titled \"Completion of Merger of Hinduja Leyland Finance Limited with NDL Ventures Limited\". The company is valued at about ₹78,857 crore. BCEIE News Desk · Published 30 Dec 2026, 09:01 am IST · Filing received 30 Dec 2026, 08:45 am IST ## What happened Ashok Leyland (ASHOKLEY) filed a disclosure with the exchanges on 30 December 2026 at 08:45 AM titled \"Completion of Merger of Hinduja Leyland Finance Limited with NDL Ventures Limited\". Promoters held 51.51% at the end of Q2 FY27; 40.10% of promoter shares were pledged. Foreign institutions owned 19.90% and domestic institutions 16.64%.",
+   "link": "https://bceie.com/news/ashok-leyland-completion-of-merger-of-hinduja-leyland-finance-limited-with-ndl-2807967",
+   "source": "bceie.com",
+   "tier": null,
+   "published_utc": "2026-12-30T03:31:30Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -413,7 +560,7 @@
   },
   {
    "id": "d1bc8c48983f399d",
-   "title": "据报 Nvidia ( NVDA .US)面临更激烈竞争 客户愿意加大采用谷歌及AMD晶片",
+   "title": "据报Nvidia(NVDA.US)面临更激烈竞争 客户愿意加大采用谷歌及 AMD 晶片",
    "summary": "",
    "link": "https://news.futunn.com/post/1008536882?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -528,6 +675,30 @@
    "title_tickers": [],
    "cats": [],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "22aeaa591d324588",
+   "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+   "summary": "# South Korea blocks Naver's $11 billion takeover of crypto exchange operator ![South Korea blocks Naver's $11 billion takeover of crypto exchange operator](https://dam.mediacorp.sg/image/upload/s--jgtYspuP--/c_fill,g_center,h_598,w_747/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T030925Z_1_LYNXMPEMBT052_RTROPTP_3_TECH-SOUTHKOREA-5G-ROBOT.JPG?itok=uJi6tMUL) SEOUL, Dec 30 : South Korea's antitrust regulator blocked on Wednesday internet company Naver's proposed takeover of Dunamu, operator of the country's largest cryptocurrency exchange Upbit, citing serious risks to competition. The transaction, announced in late 2025, had put Dunamu's worth at 15.1 trillion won ($11.34 billion). Here are the details: • The Fair Trade ",
+   "link": "https://channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371",
+   "source": "channelnewsasia.com",
+   "tier": null,
+   "published_utc": "2026-12-30T03:02:52Z",
+   "tickers": [
+    "CRCW"
+   ],
+   "title_tickers": [
+    "CRCW"
+   ],
+   "cats": [
+    "mna",
+    "reg",
+    "deal"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -839,6 +1010,31 @@
    "updated_article": false
   },
   {
+   "id": "0ce27172959db70d",
+   "title": "Inox Clean nears BluPine renewable energy deal",
+   "summary": "# Inox Clean nears $2.2 billion BluPine renewable energy deal [ ![Solar and wind renewable energy projects representing Inox Clean's proposed BluPine acquisition](https://urbanacres.in/wp-content/uploads/2026/12/urban-acres-news-361271.webp) ](https://urbanacres.in/wp-content/uploads/2026/12/urban-acres-news-361271.webp) Inox Clean Energy is nearing a $2.2 billion acquisition of BluPine Energy from Actis, a transaction that could add 4 gigawatts (GW) of renewable-energy capacity to the Indian company’s existing 6 GW portfolio, Economic Times reported, citing people familiar with the matter. Inox Clean reportedly prevailed over Blackstone and state-owned Coal India, among other bidders, in the sale process. Standard Chartered Bank is advising Actis on the transaction. The deal would expand ",
+   "link": "https://urbanacres.in/inox-clean-nears-2-2-billion-ua967de251ac3bdc51",
+   "source": "urbanacres.in",
+   "tier": null,
+   "published_utc": "2026-12-30T02:52:02Z",
+   "tickers": [
+    "BX",
+    "CETY",
+    "EXE",
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "deal",
+    "scoop"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "fea2291647cc1ca5",
    "title": "Sieyuan Electric Marks One-Year Milestone for 550kV Clean-Air Current Transformer in Commercial Grid Operation",
    "summary": "A Pioneering Innovation Advancing Global Environmental Sustainability and China's Dual Carbon Targets RUGAO, China, Dec. 29, 2026 /PRNewswire/ -- As of May 30, 2026, the EGC-550kV clean-air current transformer — independently developed and produced by Jiangsu Sieyuan Hertz Instrument...",
@@ -924,6 +1120,28 @@
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblpadWRsalBoSmRDQl8wcF9zTVNmM29OSlcxalUxeVJocHVhRkhlWHR4cU9kNWpFeW5ZaDRxeHNVZ2lxaTRWNDc5MVFvTG91ME1iRGtZZ0xZMGVKenN4U2ZLZmE0VEFOUWFpVVA2VTVUMjFmQXJ1OWtwV1pNZUVpOVFobk5nUnNsVHpQdzBoNFpZaVY3bE9MQ2pJNzhpMXh2R0kxQmF0RU9RWjB6alBtZ3hKeDZtUDdOMXVKcXlGdUdidmZUb2xPWUU5WG9PUEpnSkw1ems1ODRIcWMyYmRzRg?oc=5",
    "source": "U.S. News - Money",
+   "tier": null,
+   "published_utc": "2026-12-30T02:50:00Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c5f85cd9547078cd",
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkNWLUc2ZnItc3pOMkRPODdFV2tmZExrUDdvcW1kclZMMzlwYnV3eDRmVkZtOGVHYnlMUU1aUjh2TGJpandmaVBXVkNWaVpxelJsMVZaUDE5STc5VnRiOGZIN3BnaE9MaExPWlFkT2Z6RTBXYWlHcFF5MHYtLXN6eQ?oc=5",
+   "source": "AOL.com",
    "tier": null,
    "published_utc": "2026-12-30T02:50:00Z",
    "tickers": [
@@ -1592,6 +1810,28 @@
    "cats": [],
    "score": 0,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c83062d3364b9866",
+   "title": "Private Equity : Law360 : Legal News & Analysis",
+   "summary": "### [AI Content Platform Lumina To Go Public In $500M SPAC Deal](https://law360.com/privateequity/articles/2570324/ai-content-platform-lumina-to-go-public-in-500m-spac-deal) Artificial intelligence platform Lumina AI Group Inc., led by Torres & Zheng at Law PC, has unveiled plans to go public by merging with Womble Bond Dickinson US LLP-advised special-purpose acquisition company Future Money Acquisition Corp. in a deal that provides for a company net value of $500 million. - December 23, 2026 ### [Don't Miss It: Fenwick, Latham Steer Latest Hot Deals](https://law360.com/privateequity/articles/2570954/don-t-miss-it-fenwick-latham-steer-latest-hot-deals) A lot can happen in the world of mergers and acquisitions and equity fundraising over the course of a couple of weeks, and it's difficult ",
+   "link": "https://law360.com/privateequity/news",
+   "source": "law360.com",
+   "tier": null,
+   "published_utc": "2026-12-30T02:10:58Z",
+   "tickers": [
+    "FMAC",
+    "HAPN",
+    "SWIM"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2295,28 +2535,8 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "本地AI算力暴涨 492.31%： 英特尔 Nova Lake 迎史诗级 NPU 升级",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230093529a6a6bee9&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T01:34:34Z",
-   "tickers": [
-    "INTC"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "7e69ab52bc40d6c6",
-   "title": "“大空头”Burry：清仓 英伟达 转投博通，押注定制AI芯片取代GPU霸权",
+   "title": "“大空头”Burry：清仓英伟达转投 博通 ，押注定制AI芯片取代GPU霸权",
    "summary": "",
    "link": "https://news.futunn.com/post/1008524674?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2586,7 +2806,7 @@
   },
   {
    "id": "4dbc297db7f62ec3",
-   "title": "亚马逊(AMZN.US)机器人估值 26 倍 PE：卡尔森称其优于 特斯拉 ( TSLA .US)",
+   "title": "亚马逊 ( AMZN .US)机器人估值 26 倍 PE：卡尔森称其优于特斯拉(TSLA.US)",
    "summary": "",
    "link": "https://news.futunn.com/post/1008528151?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3948,6 +4168,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "应用材料 ：单元微缩放缓后，DRAM 性能提升转向外围电路与逻辑级技术",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261230081323a4514299&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T00:00:00Z",
+   "tickers": [
+    "AMAT"
+   ],
+   "title_tickers": [
+    "AMAT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "c14a0b0b31e0160a",
    "title": "谷歌 Gemini 4 测试环境遭入侵，OpenAI 启动 IPO 筹备 · 1230-953期",
    "summary": "## 🔍 核心洞察 本周 AI 行业安全与商业化信号密集：**谷歌 Gemini 4** 测试环境遭入侵、**Anthropic** 因秘密采集设备数据道歉，与此同时 **OpenAI** 启动 IPO 筹备、**面壁智能** 开源全双工多模态模型，行业在风险与加速之间快速切换 [1][2][3][4]。 - **Anthropic 就 Umber Finch 模块道歉并删除数据** [4]：该隐藏模块秘密采集 Claude 用户设备数据，已停用并删除所采集信息。 - **Anthropic 就 Umber Finch 模块道歉并删除数据** [4]：该隐藏模块秘密采集 Claude 用户设备数据，已停用并删除所采集信息。",
@@ -4681,7 +4921,7 @@
   },
   {
    "id": "e5e92b601d440986",
-   "title": "沙特王子阿尔瓦利德·本·塔拉勒旗下王国控股公司出售花旗集团、 Meta 、优步、阿里巴巴等多家跨国企业价值20.7亿美元的股份",
+   "title": "沙特王子阿尔瓦利德·本·塔拉勒旗下王国控股公司出售花旗集团、Meta、优步、 阿里巴巴 等多家跨国企业价值20.7亿美元的股份",
    "summary": "",
    "link": "https://news.futunn.com/post/1008516391?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6856,6 +7096,26 @@
    ],
    "cats": [],
    "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e1baa19140177e97",
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc1QwTzdRLWxLSDdvazB4T01PblNYY3FESW1PeWFrdkFSUXdiWFBhZUlJVzRXbTN4V0RoMzFQVTRWeDVvV1JpVi1PR0I4SFhIZ2stRkFCNEpnS29hVlZkdUc3QVlPVmo0M2pjd2tMZThSX3RLb29RQTk5MFlZR2NDeDRlaHBJUQ?oc=5",
+   "source": "Decrypt",
+   "tier": null,
+   "published_utc": "2026-12-29T21:36:03Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -16186,437 +16446,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "869a6932afb99cc6",
-   "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
-   "summary": "# Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition Investing.com -- Shares of MiMedx Group Inc () rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H. Capper purchased nearly $1 million of company stock in the open market. The insider buy immediately followed the regenerative medicine company’s announcement on Monday that it had closed its acquisition of Sanara MedTech. According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39. The purchase, totaling roughly $958,371, increased Capper’s direct beneficial ownership to 1",
-   "link": "https://uk.investing.com/news/stock-market-news/insider-buy-lifts-mimedx-stock-3-a-day-after-closing-sanara-acquisition-5054063",
-   "source": "uk.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:08:12Z",
-   "tickers": [
-    "MDXG",
-    "SMTI"
-   ],
-   "title_tickers": [
-    "MDXG"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8e23a9a8caa122b2",
-   "title": "How North Korean Hackers Used American AI Tools to Steal Data and Crypto",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLTR3QmFHOU9meTVha1gwSDJNNUltazNzQ213dTIzbmx1bnNiQkpacnNaTzkybkJzSEo0T2ZJb3hhQ2RhcGhoaXh0UmNjbDBMT1dfVWU2WkhTRVZ6X2pWTXRRTVBJd3puYVpoMFJWa1ZNZTlZWDZaOF9fcGEtNTdLOGd2S2doQUxfdlFtLVQwemRvSEQ3TTdYb1d1M1RwdmhKcUJadTJvWk5MRUlpMmVhN1V5UHVTdw?oc=5",
-   "source": "Around Prague",
-   "tier": null,
-   "published_utc": "2026-12-29T16:07:28Z",
-   "tickers": [
-    "CRCW"
-   ],
-   "title_tickers": [
-    "CRCW"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bd0a6f1c6b933e8a",
-   "title": "Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition",
-   "summary": "# Insider buy lifts MiMedx stock 3% a day after closing Sanara acquisition Investing.com -- Shares of MiMedx Group Inc () rose 3.4% in Tuesday trading after a regulatory filing showed Chief Executive Officer Joseph H. Capper purchased nearly $1 million of company stock in the open market. The insider buy immediately followed the regenerative medicine company’s announcement on Monday that it had closed its acquisition of Sanara MedTech. According to a Form 4 filed with the Securities and Exchange Commission on Tuesday, Capper acquired 286,500 shares of MiMedx common stock on December 24 at a weighted average price of $3.3451 per share, with individual transaction prices ranging from $3.255 to $3.39. The purchase, totaling roughly $958,371, increased Capper’s direct beneficial ownership to 1",
-   "link": "https://investing.com/news/stock-market-news/insider-buy-lifts-mimedx-stock-3-a-day-after-closing-sanara-acquisition-5106248",
-   "source": "investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:06:10Z",
-   "tickers": [
-    "MDXG",
-    "SMTI"
-   ],
-   "title_tickers": [
-    "MDXG"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "30164f66c33f9f9a",
-   "title": "Un achat initié par un dirigeant propulse MiMedx de 3% après l’acquisition de Sanara",
-   "summary": "# Un achat initié par un dirigeant propulse MiMedx de 3% après l’acquisition de Sanara Investing.com - Les actions de MiMedx Group Inc () ont progressé de 3,4% lors des échanges de mardi, après qu’un dépôt réglementaire a révélé que le directeur général Joseph H. Capper avait acquis près de 1 million de dollars d’actions de la société sur le marché libre. Cet achat par un initié est intervenu immédiatement après l’annonce faite lundi par la société spécialisée en médecine régénérative, selon laquelle elle avait finalisé l’acquisition de Sanara MedTech. Selon un formulaire 4 déposé auprès de la Securities and Exchange Commission (l’autorité américaine des marchés financiers) mardi, Capper a acquis 286.500 actions ordinaires MiMedx le 24/12 à un prix moyen pondéré de 3,3451$ par action, avec",
-   "link": "https://fr.investing.com/news/stock-market-news/un-achat-initie-par-un-dirigeant-propulse-mimedx-de-3-apres-lacquisition-de-sanara-3747335",
-   "source": "fr.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:06:10Z",
-   "tickers": [
-    "MDXG",
-    "SMTI"
-   ],
-   "title_tickers": [
-    "MDXG"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "616cf938bdb24d30",
-   "title": "Acquisto insider fa salire MiMedx del 3% dopo l’acquisizione di Sanara",
-   "summary": "# Acquisto insider fa salire MiMedx del 3% dopo l’acquisizione di Sanara Investing.com - Le azioni di MiMedx Group Inc () sono salite del 3,4% nelle contrattazioni di martedì dopo che un documento regolamentare ha rivelato che il Chief Executive Officer Joseph H. Capper ha acquistato quasi 1 milione di dollari di azioni della società sul mercato aperto. L’acquisto da parte del dirigente è avvenuto immediatamente dopo l’annuncio di lunedì da parte della società di medicina rigenerativa di aver completato l’acquisizione di Sanara MedTech.",
-   "link": "https://it.investing.com/news/stock-market-news/acquisto-insider-fa-salire-mimedx-del-3-dopo-lacquisizione-di-sanara-3700087",
-   "source": "it.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:06:10Z",
-   "tickers": [
-    "MDXG",
-    "SMTI"
-   ],
-   "title_tickers": [
-    "MDXG"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a788700c1754656e",
-   "title": "Insider-aankoop stuwt MiMedx-aandeel 3% na Sanara-overname",
-   "summary": "# Insider-aankoop stuwt MiMedx-aandeel 3% na Sanara-overname Investing.com - Aandelen van MiMedx Group Inc () stegen op dinsdag met 3,4% nadat uit een regelgevingsdocument bleek dat chief executive officer Joseph H. Capper voor bijna $ 1 mln. aan aandelen van het bedrijf op de open markt had gekocht. De insider-aankoop volgde direct op de aankondiging van het regeneratieve geneeskundemiddelbedrijf op maandag dat de overname van Sanara MedTech was afgerond. Het tijdstip van de aankoop op de open markt is opmerkelijk, omdat deze plaatsvond slechts enkele dagen voordat MiMedx de overname van Sanara MedTech op 28 december afrondde. Volgens de voorwaarden van de overeenkomst ontvingen Sanara-aandeelhouders $ 33,00 in contanten en 0,4735 gewone aandelen van MiMedx voor elk gehouden aandeel. Om h",
-   "link": "https://nl.investing.com/news/stock-market-news/insideraankoop-stuwt-mimedxaandeel-3-na-sanaraovername-1007576",
-   "source": "nl.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:06:10Z",
-   "tickers": [
-    "MDXG",
-    "SMTI"
-   ],
-   "title_tickers": [
-    "MDXG"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3378324d37a9b6c8",
-   "title": "Акции MiMedx выросли на 3% после покупки акций главой компании",
-   "summary": "# Акции MiMedx выросли на 3% после покупки акций главой компании Investing.com - Акции MiMedx Group Inc () выросли на 3,4% во вторник после того, как в регуляторной отчетности было раскрыто, что генеральный директор компании Джозеф Х. Каппер приобрел на открытом рынке акции почти на $1 млн. Эта инсайдерская покупка произошла сразу после того, как в понедельник компания, специализирующаяся на регенеративной медицине, объявила о закрытии сделки по приобретению Sanara MedTech.",
-   "link": "https://ru.investing.com/news/stock-market-news/article-3514475",
-   "source": "ru.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:06:10Z",
-   "tickers": [
-    "MDXG",
-    "SMTI"
-   ],
-   "title_tickers": [
-    "MDXG"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "70f0b5b7f2ff953e",
-   "title": "MiMedx-Aktie legt nach Vollzug der Sanara-Übernahme und millionenschwerem Insiderkauf um über 3 % zu",
-   "summary": "# MiMedx-Aktie legt nach Vollzug der Sanara-Übernahme und millionenschwerem Insiderkauf um über 3 % zu Investing.com – Die Aktien der MiMedx Group Inc () legten am Dienstag um 3,4 % zu, nachdem aus einer Pflichtmitteilung hervorgegangen war, dass Chief Executive Officer Joseph H. Capper Unternehmensaktien im Wert von fast 1 Million USD über den freien Markt erworben hat. Der Insiderkauf folgte unmittelbar auf die Mitteilung des Unternehmens für regenerative Medizin vom Montag, wonach die Übernahme von Sanara MedTech erfolgreich abgeschlossen wurde.",
-   "link": "https://de.investing.com/news/stock-market-news/mimedxaktie-legt-nach-vollzug-der-sanaraubernahme-und-millionenschwerem-insiderkauf-um-uber-3--zu-3824349",
-   "source": "de.investing.com",
-   "tier": 3,
-   "published_utc": "2026-12-29T16:06:10Z",
-   "tickers": [
-    "MDXG",
-    "SMTI"
-   ],
-   "title_tickers": [
-    "MDXG"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7c3c195ecafc09b4",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr?oc=5",
-   "source": "TechCrunch",
-   "tier": 2,
-   "published_utc": "2026-12-29T16:05:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ca09159bdfc93b2a",
-   "title": "Anthropic Stock Outruns Alphabet as AI Spending Fuels Divergence",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCR2VBaU1HVjdpdlp0RzlmMVlxNC1LQnNSeVNxYk5GRGw3V3A2b3JKMW1mbW1EN0drcEo3QUhFYUxkVDFYTmxzMHFhZVJTV0p4WmhLVVhVTG9jZTQwMmRUbWpjYUhsbHh4M0R2ZnVTUmhBLVF1Wnc?oc=5",
-   "source": "BigGo Finance",
-   "tier": null,
-   "published_utc": "2026-12-29T16:05:00Z",
-   "tickers": [
-    "ANT",
-    "GOOG",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "ANT",
-    "GOOG",
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "91a1c3c2d75a8fc4",
-   "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-29T16:03:54Z",
-   "tickers": [
-    "WNRS"
-   ],
-   "title_tickers": [
-    "WNRS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7793489e2cfacd22",
-   "title": "Tech CEOs Including Musk, Altman, Pichai to Testify at US House AI Hearing",
-   "summary": "Five chief executive officers of tech and artificial intelligence firms, including OpenAI, Anthropic, Alphabet Inc., Meta Platforms Inc. and SpaceX, will testify before a US House committee hearing on Feb. 9 about the safety of their technology.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/musk-altman-pichai-and-amodei-to-sit-for-house-ai-hearing",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-29T16:03:02Z",
-   "tickers": [
-    "ANT",
-    "GOOG",
-    "GOOGL",
-    "META"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T21:31:40.427198Z",
-   "id": "261676679232a05a",
-   "title": "美股盘前：三大股指期货小幅下跌，施乐涨约 13%，IonQ 涨约 6%",
-   "source": "TechFlow",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:40.708024Z",
-   "id": "667685ec889d7938",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "source": "law360.com",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.038096Z",
-   "id": "37494e54c485e431",
-   "title": "What is the Ultimate Goal of the United States’ Strike on Cuba?",
-   "source": "NBC News",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.038166Z",
-   "id": "68abe0e242eecba4",
-   "title": "INVESTOR NOTICE: RGRD Law Announces that Stryker Corporation (SYK) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit - February 22, 2027 Deadline",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.038191Z",
-   "id": "ed57ba8654eb3f18",
-   "title": "BJ’s Restaurants, Inc. to Participate at the ICR Conference",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.038225Z",
-   "id": "e34f42ed9e1731f0",
-   "title": "Norwood Financial Corp Announces Timing of Fourth Quarter 2026 Earnings Release and Conference Call",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.044055Z",
-   "id": "96747082b0b25bc8",
-   "title": "ABR DEADLINE APPROACHING: Arbor Realty Trust, Inc. Investors Seeking Lead Plaintiff Role Have Until January 8th to Contact Bragar Eagel & Squire, P.C. Regarding Their Rights",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.106259Z",
-   "id": "26e4ee921b6d0904",
-   "title": "ASSA ABLOY's sale of PKI business unit to Vista Equity Partners completed",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.106277Z",
-   "id": "657514394d0714c4",
-   "title": "Rosen Law Firm Encourages GoodRx Holdings, Inc. Investors to Inquire About Securities Class Action Investigation",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.358262Z",
-   "id": "cf31139dce379be5",
-   "title": "Pulsar Gaming Gears Announces CES 2027 Participation, Inviting Global Media and Partners to a Private Showroom in Las Vegas",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.520656Z",
-   "id": "2f2bafdc01d70e50",
-   "title": "The American Diabetes Association Welcomes 2027 Principal Officers and Members to the National Board of Directors",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.532384Z",
-   "id": "101f21a1cb88cc78",
-   "title": "Scenthound Scenters Rally Local Communities to Support Dogs in Need This Giving Season",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.575041Z",
-   "id": "89c9414f1aa11644",
-   "title": "Totec Resources Closes Non-Brokered Flow-Through Private Placement | TTCRF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.577135Z",
-   "id": "6f02cbd7dfbb47c7",
-   "title": "Patrick Industries, Inc. to Participate in Upcoming Investor Conferences | PATK Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.579303Z",
-   "id": "828b32c911a564c1",
-   "title": "BJ’s Restaurants, Inc. to Participate at the ICR Conference | BJRI Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.579344Z",
-   "id": "8674d40e39acda21",
-   "title": "Norwood Financial Corp Announces Timing of Fourth Quarter 2026 Earnings Release and Conference Call | NWFL Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T21:31:41.825206Z",
-   "id": "639611a1908047e2",
-   "title": "Internet Technology Breaking News and Press Releases",
-   "source": "Business Wire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-29T21:31:41.827946Z",
    "id": "8a98351063de84de",
@@ -24629,6 +24461,181 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:27.417423Z",
+   "id": "848da583640915ef",
+   "title": "Why young global talent choose to develop their careers in Hong Kong",
+   "source": "SCMP",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:27.422548Z",
+   "id": "e083fab39eeb1730",
+   "title": "两家中国芯片设计公司港股首日大涨，CVA Innovation 开盘涨逾 107%",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:27.936409Z",
+   "id": "59f0ab50be723a9a",
+   "title": "Oil Futures Extend Decline With Market Focus on Middle East",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:28.217800Z",
+   "id": "4b95327311f6c653",
+   "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:28.224017Z",
+   "id": "4c3746aa2a48beb3",
+   "title": "森泰股份：期末投资金额占公司报告期末净资产比例=4947.11万元/134231.08万元=3.69%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:28.272138Z",
+   "id": "af85edddea5a7a44",
+   "title": "M&A - Public Storage - National Storage Affiliates | MLex | Specialist news and analysis on legal risk and regulation",
+   "source": "law360.com",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:28.430368Z",
+   "id": "71c61cd6861a84ce",
+   "title": "Stock Market Alerts | MarketBeat",
+   "source": "marketbeat.com",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.255700Z",
+   "id": "02b7933eb120bc26",
+   "title": "600929.SH - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.261905Z",
+   "id": "a5f0b8530bb08e2d",
+   "title": "Hefei Youibot Robotics Co., Ltd.",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.269593Z",
+   "id": "c171a3e44f3ad945",
+   "title": "Truck crash kills at least 41 in Nigeria",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.275462Z",
+   "id": "4891663214b5ee0b",
+   "title": "Barrington Hargress, Colorado hold off Denver",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.277266Z",
+   "id": "25e2917fedac9d6a",
+   "title": "Seven-point possession sparks K-State to victory over Omaha",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.281202Z",
+   "id": "e71aa529a768f5fe",
+   "title": "No. 5 Michigan State pours it on in high-scoring win over Penn",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.286695Z",
+   "id": "77bda5ea1e0ddf68",
+   "title": "No. 18 Miami dominates paint to beat NC State in ACC opener",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.341636Z",
+   "id": "bc67d81869ca8f89",
+   "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T04:01:29.394571Z",
+   "id": "04bfd88e352d9c47",
+   "title": "Concerned Stockholders of SRX Global Announce Delivery of Section 220 Books and Records Demand",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "SRXH"
+   ]
+  },
+  {
+   "utc": "2026-12-30T04:01:29.421830Z",
+   "id": "da236d3773828dcb",
+   "title": "Broadcom Reportedly Lends Oracle Billions For OpenAI Chips",
+   "source": "Finimize",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ]
   }
  ]
 }
