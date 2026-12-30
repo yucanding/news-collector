@@ -1,16 +1,39 @@
 {
- "updated_utc": "2026-12-29T23:51:50.709144Z",
+ "updated_utc": "2026-12-30T00:01:31.834378Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-reuters": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-crypto-event": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1646,
-  "new": 9,
-  "candidates": 81,
-  "judged": 2,
+  "fetched": 1438,
+  "new": 6,
+  "candidates": 70,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "94cbc18086186538",
+   "title": "From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test",
+   "summary": "At around 7pm on a recent Monday, more than half of the dozen tables were occupied at a Yangguofu Malatang restaurant in Yeoksam, an office-packed area in Seoul’s upmarket Gangnam district. Vegetables, fish balls, rice cakes and instant noodles lined a refrigerated self-service topping bar, while pickled radish, peanuts and dipping sauces were available nearby. Two employees juggled cooking, payments, serving and clearing tables in the orange-hued restaurant. Yangguofu Group, one of China’s...",
+   "link": "https://www.scmp.com/business/china-business/article/3379534/local-comfort-food-global-franchise-chinese-malatang-kings-south-korea-test",
+   "source": "SCMP",
+   "tier": null,
+   "published_utc": "2026-12-30T00:00:14Z",
+   "tickers": [
+    "FNCTF",
+    "SCI"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "5797f87d362415d4",
    "title": "Investors Weigh on Oracle’s Massive AI Debt and Cash Flow as ORCL Stock Tests $115",
@@ -134,6 +157,87 @@
    "updated_article": false
   },
   {
+   "id": "4d599af1803d6ec6",
+   "title": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVZYOUh4YklUbWQ5blYzNHo5bDVoMXhTRW83SXV0ZkNRZ0o2VTRUeEFpNDhUNWNsMG02M3lJLUtKV05WX0JLaEZkbU9SdDhOUldFazhiYndhdDhCaWswU0oxSzVPM0F0Sk03SVFpTVdta1FZcmE5aHlDTWZIWTJDc2JUQUpKcTJtX0VxbVlLd3hIOUFhZkZ4Zg?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-29T23:43:00Z",
+   "tickers": [
+    "QMCO"
+   ],
+   "title_tickers": [
+    "QMCO"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bcf6020eb575b552",
+   "title": "S&P 500 falls on Google breach as bond yields rise",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORC1WWmdjdnB6d3NleWtIcVhTMkpEQm83Mk95Vk1iSmhqUVljOGNjVjZkVzhFX1hRUm93SDJzT2trUHF6UGJMY1E3Nk15eEJqc2I1UUdmVzk0eUlRMGdiTEt0NThRV3h0ZllWVTB1UWdpQWZ3V25iY3duQzNnN0lLeUN5UGdqUVkzVS1FUlBGdHRkQ2doTFE?oc=5",
+   "source": "The Edge Singapore",
+   "tier": null,
+   "published_utc": "2026-12-29T23:39:02Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f3c0129b95a19126",
+   "title": "Yum! Brands to take control of Nigeria's Chicken Republic owner",
+   "summary": "# Yum! Brands to take control of Nigeria's Chicken Republic owner ![](https://sg-imgs.dealroom.co/7a6284e16853f1ef29d8bbfdea868dc0.jpeg?auto=compress&cs=origin) **What's the deal?** Yum! Brands has agreed to acquire an indirect controlling interest in Food Concepts Plc, the Nigerian operator behind quick-service chains Chicken Republic and PieXpress. The deal, announced in December 2026, is subject to regulatory approvals and customary closing conditions. Terms were undisclosed. **Who's involved?** Private equity backers [Development Partners International (DPI)](https://dealroom.co/investors/development-partners-international/) and African Capital Alliance (ACA) will fully exit upon completion. ACA bought a 31% stake in Food Concepts from DPI in 2021; both have since co-invested in the bu",
+   "link": "https://dealroom.co/news/185640-yum-brands-to-take-control-of-nigeria-s-chicken-republic-owner",
+   "source": "dealroom.co",
+   "tier": null,
+   "published_utc": "2026-12-29T23:36:35Z",
+   "tickers": [
+    "SCI"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cb415ea38954b469",
+   "title": "美国法院出手封堵高杠杆交易！Kalshi、 Coin base( COIN .US)个股永续合约交易遭叫停",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008517261?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-29T23:34:06Z",
+   "tickers": [
+    "COIN"
+   ],
+   "title_tickers": [
+    "COIN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "faca9ee304b9dd8d",
    "title": "Global Net Lease(GNL.US)其他相关方售出60万股普通股股份，价值约363.9万美元",
    "summary": "",
@@ -233,7 +337,7 @@
   },
   {
    "id": "e5e92b601d440986",
-   "title": "沙特王子阿尔瓦利德·本·塔拉勒旗下王国控股公司出售花旗集团、 Meta 、优步、阿里巴巴等多家跨国企业价值20.7亿美元的股份",
+   "title": "沙特王子阿尔瓦利德·本·塔拉勒旗下王国控股公司出售花旗集团、Meta、优步、 阿里巴巴 等多家跨国企业价值20.7亿美元的股份",
    "summary": "",
    "link": "https://news.futunn.com/post/1008516391?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -303,7 +407,7 @@
   {
    "id": "b48b1de7f6667d6c",
    "title": "From Firmus Debacle to CXMT Blockbuster: Asia’s IPOs of 2026",
-   "summary": "Initial public offering in Asia raised the most money in 2026 in four years on heavy artificial intelligence supply chain demand, before the momentum buckled as investors questioned the outlook for the AI trade.",
+   "summary": "Initial public offerings in Asia raised the most money in 2026 in four years on heavy artificial intelligence supply chain demand, before the momentum buckled as investors questioned the outlook for the AI trade.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-29/from-firmus-debacle-to-cxmt-blockbuster-asia-s-ipos-of-2026",
    "source": "BBG",
    "tier": 1,
@@ -1013,6 +1117,26 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "895bc0f525756e61",
+   "title": "AI Daily Digest December 30, 2026: OpenAI Goes Cyber, Anthropic Pulls a Hidden Device Scan",
+   "summary": "# AI Daily Digest December 30, 2026: OpenAI Goes Cyber, Anthropic Pulls a Hidden Device Scan [![cover](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3tgkxdab6bua4grbrj60.png)](https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F3tgkxdab6bua4grbrj60.png) ## 1. OpenAI ships GPT-6.2 Cyber and widens Daybreak access OpenAI introduced GPT-6.2 Cyber on Monday, calling it the company's strongest model for finding exploits, patching the bugs behind them and red-teaming the robustness of its own patches, including working exploits for flaw",
+   "link": "https://practicaldev-herokuapp-com.freetls.fastly.net/hiroki-ii-ai/ai-daily-digest-december-30-2026-openai-goes-cyber-anthropic-pulls-a-hidden-device-scan-1jj0",
+   "source": "practicaldev-herokuapp-com.freetls.fastly.net",
+   "tier": null,
+   "published_utc": "2026-12-29T22:12:38Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -7323,7 +7447,7 @@
   },
   {
    "id": "f91087b8b27198fb",
-   "title": "英伟达 AI霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和AMD，黄仁勋麻烦继续",
+   "title": "英伟达AI霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和 AMD ，黄仁勋麻烦继续",
    "summary": "",
    "link": "https://news.futunn.com/post/1008511246?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -11480,7 +11604,7 @@
   },
   {
    "id": "6cd469c6362d46b3",
-   "title": "约瑟夫·卡尔森称，亚马逊是“市场上最佳的机器人概念股”，甚至“优于 特斯拉 ”",
+   "title": "约瑟夫·卡尔森称， 亚马逊 是“市场上最佳的机器人概念股”，甚至“优于特斯拉”",
    "summary": "",
    "link": "https://news.futunn.com/post/1008498400?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15362,7 +15486,7 @@
   },
   {
    "id": "9daf4c8a19256334",
-   "title": "美股开市：三大指数微跌，AMD、英特尔跌超1%， 小鹏集团 涨超7%",
+   "title": "美股开市：三大指数微跌， AMD 、英特尔跌超1%，小鹏集团涨超7%",
    "summary": "",
    "link": "https://news.futunn.com/flash/1008490176?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16326,212 +16450,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "5803e9a346775bd0",
-   "title": "When El Niño Leaves Roads Damaged: What Drivers Should Know About Potholes, Debris and Auto Claims",
-   "summary": "Mercury Insurance explains which coverage may help pay for repairs and what to tell your insurer if you never saw what you hit LOS ANGELES, Dec. 29, 2026 /PRNewswire/ -- Mercury Insurance (NYSE/NYSE TX: MCY) says a single tree branch can lead to two different kinds of auto claims during a...",
-   "link": "https://www.prnewswire.com/news-releases/when-el-nino-leaves-roads-damaged-what-drivers-should-know-about-potholes-debris-and-auto-claims-302975624.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:06:00Z",
-   "tickers": [
-    "MRCY"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c0a45383d55f0d1a",
-   "title": "Mauro Pessi appointed Senior Vice President, Passenger Car Tyres, Central and Southern Europe at Nokian Tyres",
-   "summary": "NOKIA, Finland, Dec. 29, 2026 /PRNewswire/ -- Nokian Tyres plc Stock Exchange Release December 29, 2026, at 3:30 p.m. EET Mr. Mauro Pessi has been appointed Senior Vice President, Passenger Car Tyres, Central and Southern Europe, effective January 1, 2027. He will report to Paolo Pompei,...",
-   "link": "https://www.prnewswire.com/news-releases/mauro-pessi-appointed-senior-vice-president-passenger-car-tyres-central-and-southern-europe-at-nokian-tyres-302975850.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:06:00Z",
-   "tickers": [
-    "NOK",
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ce8bb027f5546857",
-   "title": "Mauro Pessi appointed Senior Vice President, Passenger Car Tyres, Central and Southern Europe at Nokian Tyres",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRk1rSlJBTlJpamFzNGdUdENqSTBHQkxMMHlmc2dFM2E5SnFlamptTnZqaV92Vlg5dHFtZXR0V1prak9NVkVsbUsyTFZuODg0Q0MxQk5tQS1PQ3lXRDZJQjFLV3NuNEFLMTJ0M2FjRXgzNU5DenhxNGxxUTd6MktDTndSekFLWUwzdHdTZDJoeWd2NVZ6ZmRzSFpmdFhQMjNLZFBWLVFMV2JJZEtGY0oxZC1IRlFmN1NiY3VaZEpyb2lLRlQ0T0xpSjZ4elQ5QmI1SmJMbjZodTlRUXo0NDg1eHVIQms3LUo5elpIeFJ2SkhaNzJGV0E?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:06:00Z",
-   "tickers": [
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4c4352395e516b65",
-   "title": "Mauro Pessi appointed Senior Vice President, Passenger Car Tyres, Central and Southern Europe at Nokian Tyres",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZDFFbHpvZFdBU1lBNGliWEgxZU9ZMWktSDZLTm5ReFdidmN2clUwM0dJSElhdENKUjItbmF3NFJRRWdoN1oyNzgyZTN0ejRsZVprOVJlMW1ySy12a21hWW56RGpwbS1OWXoyWU9WVHBmdmNJRFdyeXpic2ZHX3FJeWVlcUk1Tk1wc1c5OVNqRU9Eck1WcHZnTw?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T14:06:00Z",
-   "tickers": [
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ce2c1ba0bd8f27cc",
-   "title": "Form 8.3 - PROLOGIS INC – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEMxODM3WmlUNXpiTG1ic21zX0h1by0tWC10Nnl6TUQ5NUplQUYtZDBpRklpRXF3Z3FhSWZ0V2JkNHVSdHYxOGFNbG5QM3duckJYTTAtbkRyU0tzejU1eXctTDk1Mm85RkZhUkFBTHY3RWdwOWt6cnZqcDF4TktuV1hoeVNhRU5MZDdkOFlZNWN2UGFH?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-29T14:04:14Z",
-   "tickers": [
-    "PLD"
-   ],
-   "title_tickers": [
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d9196def5808f499",
-   "title": "Caribou Coffee® introduces Protein Lattes, bringing more to the daily coffee run",
-   "summary": "Launching Dec. 31, the protein-forward lineup features new creamy lattes and savory egg white bites MINNEAPOLIS, Dec. 29, 2026 /PRNewswire/ -- Caribou Coffee® is making it easier to work more protein into everyday routines with the launch of its new handcrafted Protein Lattes and Egg...",
-   "link": "https://www.prnewswire.com/news-releases/caribou-coffee-introduces-protein-lattes-bringing-more-to-the-daily-coffee-run-302975573.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-29T14:04:00Z",
-   "tickers": [
-    "CRBU"
-   ],
-   "title_tickers": [
-    "CRBU"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-29T18:11:29.131010Z",
-   "id": "9ed82f53fffe9d7f",
-   "title": "Nexans Acknowledges the Italian Competition Authority’s Decision in the Low-Voltage Copper Cables Case | NEXNY Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:11:29.148616Z",
-   "id": "5ae7b943aa891516",
-   "title": "Interactive Brokers Group to Host Fourth Quarter Earnings Conference Call | IBKR Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:11:29.295861Z",
-   "id": "5649827ce80a9abf",
-   "title": "Brighton bamboozled Fulham and Villa kept up incredible run. Who won the Premier League gameweek? - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:11:29.399113Z",
-   "id": "e10f381867e664d4",
-   "title": "NOTICE OF EXTRAORDINARY GENERAL MEETING ALSO CONSTITUTING SECOND CONTROL MEETING OF MAXIMUM ENTERTAINMENT AB – Company Announcement - FT.com",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:11:29.412942Z",
-   "id": "978c839f744aab82",
-   "title": "Final Days to Submit Claims to SCE's Wildfire Recovery Compensation Program – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:11:29.459671Z",
-   "id": "25440ce9dcb727d4",
-   "title": "Michelle Cooper leaves Kansas City for Seattle for a record $1.6 million",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-29T18:11:29.535971Z",
-   "id": "d3a6202bd6052988",
-   "title": "Infrastructure Capital announces dividend increases for: The Infrastructure Capital - Bond Income ETF (BNDS), Equity Income ETF (ICAP), Small Cap Income ETF (SCAP), and Nasdaq Option Income ETF (QVOL)",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NDAQ"
-   ]
-  },
-  {
-   "utc": "2026-12-29T18:11:29.536737Z",
-   "id": "cf233f0cb9d9d638",
-   "title": "Earnest Names Accredited Debt Relief a Top Debt Relief Company",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ASII"
-   ]
-  },
   {
    "utc": "2026-12-29T18:21:28.243924Z",
    "id": "4c6545b055142726",
@@ -24666,6 +24587,93 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-30T00:01:31.893966Z",
+   "id": "770a769bdd4d7c0a",
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T00:01:32.480517Z",
+   "id": "211d2152cadffd6c",
+   "title": "Democrats have limited options to quickly halt Donald Trump’s Cuba campaign",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T00:01:33.092661Z",
+   "id": "11c21ec8df4899a4",
+   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
+   "source": "law360.com",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T00:01:33.448818Z",
+   "id": "b0b005fbb4ed0114",
+   "title": "ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages The Boeing Company Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - BA",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T00:01:34.754132Z",
+   "id": "80870363a2c4beed",
+   "title": "Sherritt Announces Voting Results of Its 2026 Annual and Special Meeting of Shareholders",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T00:01:34.833597Z",
+   "id": "895bc0f525756e61",
+   "title": "AI Daily Digest December 30, 2026: OpenAI Goes Cyber, Anthropic Pulls a Hidden Device Scan",
+   "source": "practicaldev-herokuapp-com.freetls.fastly.net",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-30T00:01:34.845615Z",
+   "id": "bcf6020eb575b552",
+   "title": "S&P 500 falls on Google breach as bond yields rise",
+   "source": "The Edge Singapore",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-30T00:01:34.847339Z",
+   "id": "94cbc18086186538",
+   "title": "From local comfort food to global franchise: Chinese ‘malatang’ king’s South Korea test",
+   "source": "SCMP",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "FNCTF",
+    "SCI"
+   ]
   }
  ]
 }

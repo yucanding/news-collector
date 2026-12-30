@@ -115,8 +115,8 @@
   "error": null
  },
  "gn-reuters": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-ft": {
   "fails": 0,
@@ -151,8 +151,8 @@
   "error": null
  },
  "gn-fda": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "keenable": {
   "fails": 0,
@@ -167,13 +167,13 @@
   "error": "ERR HTTP Error 403: Forbidden"
  },
  "gn-crypto-event": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "_judge": {
-  "last_judged_utc": "2026-12-29T23:51:50.709144Z",
-  "candidates": 81,
-  "judged": 2,
+  "last_judged_utc": "2026-12-30T00:01:31.834378Z",
+  "candidates": 70,
+  "judged": 1,
   "stall_alert": false
  },
  "gn-newsfile": {
