@@ -1,16 +1,205 @@
 {
- "updated_utc": "2026-12-30T16:51:27.117644Z",
+ "updated_utc": "2026-12-30T17:01:44.505039Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-t1-mna": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1789,
-  "new": 7,
-  "candidates": 152,
-  "judged": 3,
+  "fetched": 1665,
+  "new": 17,
+  "candidates": 149,
+  "judged": 7,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "a8c96156ef6cd629",
+   "title": "CrowdStrike 股价逼近52周高点：发生了什么？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008608357?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T16:58:42Z",
+   "tickers": [
+    "CRWD"
+   ],
+   "title_tickers": [
+    "CRWD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "165b7b516cf7a189",
+   "title": "Gold Futures Lose Ground As U.S. Dollar Gains",
+   "summary": "Gold futures were lower as the U.S. dollar hit a fresh 21-month high, with the market awaiting the minutes of the Fed’s December meeting for more clues to the interest-rate outlook.",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-30T16:58:00Z",
+   "tickers": [
+    "OTLK"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "db635bf106572789",
+   "title": "Banner year for tanker stocks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZjZUcGNKR3lseXRmZEd4bTBlMkQ4czdyQzlqTDE5ejI5Q2xrZ0JjajhjUHJLOFVjUUNTdEwzZTd6T1lPRGkycDA3UmRBYUZGTEtvTEJjNF81WWlKOFVIT2Q3Qk9nN0Njdk0zZFlYbng5Rjg2ZkRrcjFzeTc?oc=5",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-30T16:55:27Z",
+   "tickers": [
+    "BANR"
+   ],
+   "title_tickers": [
+    "BANR"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b2d086f181cd26db",
+   "title": "Pancreatic Cancer Drug Plus Chemo Shrinks Tumors",
+   "summary": "The FDA approved Rasonque on Aug. 26 for adults with metastatic pancreatic adenocarcinoma. Patients must have had at least one earlier treatment or be unable to take a combination of cancer drugs. That approval was based on a trial of 500 patients. Median survival was 13.2 months with the drug and 6.7 months with chemotherapy, according to the American Association for Cancer Research. ## Phase 3 Trial Will Test First-Line Use A larger trial, RASolute 303, is enrolling patients. It compares the pancreatic cancer drug alone, the drug with chemotherapy, and chemotherapy alone.",
+   "link": "https://distilinfo.com/2026/12/30/pancreatic-cancer-drug-chemo-trial",
+   "source": "distilinfo.com",
+   "tier": null,
+   "published_utc": "2026-12-30T16:52:00Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1810373fff0b6b9a",
+   "title": "甲骨文股价下滑，据报道$157亿的 博通 交易凸显对OpenAI的风险敞口",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008608150?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T16:50:14Z",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "title_tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a6da10a1bb1473a4",
+   "title": "Oracle Stock Slips as Reported $15.7 Billion Broadcom Deal Highlights OpenAI Exposure",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVhmZG5fTTY3WjhlWUZWVURxMGF3ckRORjZvRFB3NGpfMWdYRWFOMUpWQWo4dzRFX04tdEpPUExKbW9xVjBOX001TGd0Wm1sY1FNWFMzZDdUTkVubG05TnBTb2xaR3owRFEwNW1JMXZFQXBmTVZpMXFDaXVtTmFZS2ZPdmZkTTVRZFFPRFJxWXJ1WHo2d0xWa1NxT0xQOWY4NnBBd3lQdzBNdlppdFhUNnpFcFVtcUs3a21EOTkyUGc2aG0yWS1EQUV4NWRsZHhvXzAw?oc=5",
+   "source": "Benzinga",
+   "tier": 3,
+   "published_utc": "2026-12-30T16:50:14Z",
+   "tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "title_tickers": [
+    "AVGO",
+    "ORCL"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7fe6b0b6749af6a5",
+   "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-30T16:45:46Z",
+   "tickers": [
+    "EMRH"
+   ],
+   "title_tickers": [
+    "EMRH"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0fad8bafe2a42d0f",
+   "title": "Destination XL Shareholders Reject Merger Deal",
+   "summary": "# Destination XL Shareholders Reject Merger Deal The shareholders have spoken and Destination XL Group will continue to go it alone. After more than a year of on-and-off [merger](https://wwd.com/tag/merger/) agreements with FullBeauty, an inclusive size retailer, stockholders of the men’s big and tall merchant voted late Tuesday to reject the deal. The Canton, Mass.-based DXL reported Wednesday that 65.3 percent of the votes at a special meeting were cast against the merger. FullBeauty raised its offer and even launched a tender offer last week of 85 cents a share, but DXL still continued to recommend a vote against the deal, saying the company was better off alone.",
+   "link": "https://thesmudgereport.com/destination-xl-shareholders-reject-merger-deal",
+   "source": "thesmudgereport.com",
+   "tier": null,
+   "published_utc": "2026-12-30T16:45:16Z",
+   "tickers": [
+    "DXLG"
+   ],
+   "title_tickers": [
+    "DXLG"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "06d293c450532b85",
+   "title": "Franklin Templeton Canada Announces Final December ETF Cash Distributions and Annual Reinvested Distributions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTGwtdmNROE5wUmdkUW10aHZEUHE3LVQ5ZXpBOWlfeHMzYnFvRlFfUTlzVW94VFBtb2RlZDRISkFmeU9MYzhWNHA1SHdodFdteDdHVHhQQXAwVzFHdkcwTGMzeGlTaVZSank5czVmYUNTNmZZRk5ZYW5Lb3dPYWRGcHF1aHk1cERMNTNGNzFVU0plTEM2M0E?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-30T16:45:00Z",
+   "tickers": [
+    "BEN"
+   ],
+   "title_tickers": [
+    "BEN"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "ac0e9c343fe35bb1",
    "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
@@ -27,6 +216,27 @@
    ],
    "cats": [],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "72a4d9953a4a190b",
+   "title": "Google Said a Hacker Stole Secret AI Gemini Code on Christmas Day Heist Tech Giants Have Revealed",
+   "summary": "# Ace Security Desk – Google said an attacker had used employee login details to break into its systems and clone code from Gemini 4 Hydrogen and Carbon, two of its latest AI models. # A Hacker stole secret AI code from Google in a Christmas Day heist, the tech giant has revealed. The Gemini 4 models, developed largely by staff at DeepMind, the London-based AI lab, were released last month and rank among the world’s most powerful systems. Anthropic, the US company behind the Claude chatbot, has accused Chinese AI companies of trying to clone the capabilities of AI models through a process known as distillation, in which the answers given by one model are used to train another. The stolen material is code from versions of Gemini 4 Hydrogen and [Gemini 4 Carbon](https://cybersecuritynews.com",
+   "link": "https://acenewsservices.com/2026/12/30/google-said-a-hacker-stole-secret-ai-gemini-code-on-christmas-day-heist-tech-giants-have-revealed",
+   "source": "acenewsservices.com",
+   "tier": null,
+   "published_utc": "2026-12-30T16:41:45Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -130,6 +340,28 @@
    "updated_article": false
   },
   {
+   "id": "71e691438043d36a",
+   "title": "Coinbase确认圣诞节当天的黑客攻击造成其损失$8,750万，并将原因归咎于Solana漏洞",
+   "summary": "",
+   "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 2,
+   "published_utc": "2026-12-30T16:36:58Z",
+   "tickers": [
+    "COIN",
+    "HSDT"
+   ],
+   "title_tickers": [
+    "COIN",
+    "HSDT"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "a47385c063f7879d",
    "title": "午间头条：SpaceX秘密使用Anthropic人工智能模型训练Grok； 甲骨文 安排借款$157亿以购买OpenAI芯片",
    "summary": "",
@@ -216,6 +448,26 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7d8af5fc906ab337",
+   "title": "How Much Should Cerebras Stock's Fall Change Your View?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWlOdVNrN2twYlY1OElhZ2Y0ZHA4NFNGbEtpMzFua3dCZU42M3VaQlQ1Ym15LWl3eFhaTGh6RnZ3NmJ4ODh4cmp2T2YyRGNrQTZZYnpoclVITnNWNV9yX1BPX0lOVjAzOE9YT3VKdFA2akV6M3RIRV9RZ3lIUTU4cE5UVWk4eW5DTVlYZVB5OExoRVZKMVY1aWdWX0IxZw?oc=5",
+   "source": "Yahoo Finance",
+   "tier": 3,
+   "published_utc": "2026-12-30T16:28:51Z",
+   "tickers": [
+    "CBRS"
+   ],
+   "title_tickers": [
+    "CBRS"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -356,6 +608,26 @@
    "updated_article": false
   },
   {
+   "id": "f4c0c79372151c68",
+   "title": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
+   "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-30T16:18:29Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "0717d2c3a270fa8f",
    "title": "快讯： 英特尔 股价将迎1974年以来最差季度表现",
    "summary": "",
@@ -392,6 +664,32 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "86ba79296d844c01",
+   "title": "Where Does a Pending CrowdStrike Takeover Leave Zscaler (NASDAQ:ZS) at USD 308.31?",
+   "summary": "# Where Does a Pending CrowdStrike Takeover Leave Zscaler (NASDAQ:ZS) at USD 308.31? ## **Key Highlights** - Up 4.97% to USD 308.31 on December 30, 2026, Zscaler is rallying almost in step with CrowdStrike, the company that agreed to buy it. - At 1.135 CrowdStrike shares for each one held, the value of the [Takeover](https://kalkine.com/glossary/t/takeover/) rises and falls with the buyer's stock. - About 34% was the premium attached to the USD 43.9 billion deal when it was announced on November 23, 2026. - Revenue of USD 949.3 million in the quarter ended October 31 was up 20.5%, while annual recurring [Revenue](https://kalkine.com/glossary/r/revenue/) reached USD 3.88 billion. ## **Behind the Climb: The Buyer's Stock Is Climbing** Zscaler [(NASDAQ:ZS)](https://kalkine.com/company/nasdaq-",
+   "link": "https://kalkine.com/news/merger-acquisitionma/where-does-a-pending-crowdstrike-takeover-leave-zscaler-nasdaqzs-at-usd-30831",
+   "source": "kalkine.com",
+   "tier": null,
+   "published_utc": "2026-12-30T16:18:00Z",
+   "tickers": [
+    "CRWD",
+    "NDAQ",
+    "ZS"
+   ],
+   "title_tickers": [
+    "CRWD",
+    "NDAQ",
+    "ZS"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -472,6 +770,26 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "e5c83acbf6583e84",
+   "title": "Hedge funds betting on multibillion-dollar mergers were given private access to Trump officials, report reveals",
+   "summary": "# Hedge funds betting on multibillion-dollar mergers were given private access to Trump officials, report reveals Hedge funds betting on the outcome of [multibillion-dollar corporate takeovers](https://www.ibtimes.co.uk/uk-takeovers-threaten-londons-equity-market-1840345) held private meetings with officials in President Donald Trump's administration, prompting former regulators to warn that such access could give selected [Wall Street investors](https://www.ibtimes.co.uk/us-house-stock-trading-restrictions-trump-officials-1837904) an information advantage over other market participants. A Bloomberg investigation published on Monday, 28 December 2026, disclosed a series of meetings held in Washington on 13 October involving investors whose [trading strategies](https://www.ibtimes.co.uk/kas",
+   "link": "https://msn.com/en-gb/money/executive-leadership-and-management/hedge-funds-betting-on-multibillion-dollar-mergers-were-given-private-access-to-trump-officials-report-reveals/ar-AA2kCkEF",
+   "source": "msn.com",
+   "tier": 3,
+   "published_utc": "2026-12-30T16:13:19Z",
+   "tickers": [
+    "ADV"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -701,6 +1019,28 @@
     "reg"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "72a80b373215b5b8",
+   "title": "再砸70亿美元！SK海力士重金扫货 ASML 光刻机",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008607870?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-30T16:00:17Z",
+   "tickers": [
+    "ASML"
+   ],
+   "title_tickers": [
+    "ASML"
+   ],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1306,26 +1646,6 @@
    "updated_article": false
   },
   {
-   "id": "7fe6b0b6749af6a5",
-   "title": "Emerging market investor mood at 2-year low as Fed, AI fears mount, HSBC survey shows",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRGJhdGY1NlZXMFpDb2Y1M2R4aG04TmxmRExPeENMUGVGcGZaSWVrZ1U1aU1CblRNWktfUzBYSEJVS2pMdUphazhybjdNUHg1anZ3NURzUXNxbnh5SjhBMXdMRHdVWXRzQmxVS1dpU2NkTWlxeWRrWVJZR0lqU1RHQ0lnRGN4ZUJJMWY0Z0xqNDZsb1NFaDBQTDVEd3V2SlRsUUlVSGg1ODM3bUpnb3pxQ3hzSVVqTEJUUkRRZnRWMHEzenhzcFFr?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T15:44:15Z",
-   "tickers": [
-    "EMRH"
-   ],
-   "title_tickers": [
-    "EMRH"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "91a690810d01e957",
    "title": "NVIDIA Corp., Nike Share Losses Contribute To Dow's Nearly 250-Point Fall",
    "summary": "",
@@ -1689,6 +2009,26 @@
     "deal"
    ],
    "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8b4daf4894b3dcb4",
+   "title": "Form 8.3 - Prologis Inc – Company Announcement",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWx2cV9WNEhRZXlTX2VnbG5kLUdEUWlhbnpZRGFBcDBlbXNBTU11djB6bV9qUWtsN3NQaVVyMkFvaHkxX0FhV0pua0xlaGlnd2dULUl0WDFJU2V5Wkd3MnNMT292aVVHb3gxMUpaSWVDZG5YLUkzWGR6ZlJGUzFvV1J0Y2puTWFGZjctWEFDeVFHWWNM?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-30T15:33:17Z",
+   "tickers": [
+    "PLD"
+   ],
+   "title_tickers": [
+    "PLD"
+   ],
+   "cats": [],
+   "score": 3,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -3155,7 +3495,7 @@
   },
   {
    "id": "d4e4b61a0f547587",
-   "title": "谷歌证实Gemini代码遭窃——为何 Palo Alto Networks 和CrowdStrike股价大涨",
+   "title": "谷歌证实Gemini代码遭窃——为何Palo Alto Networks和 CrowdStrike 股价大涨",
    "summary": "",
    "link": "https://news.futunn.com/post/1008600595?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4239,7 +4579,7 @@
   },
   {
    "id": "c3faa4bffef3eb39",
-   "title": "机构：3D堆叠DRAM技术推进， 科磊 、应用材料有望受益",
+   "title": "机构：3D堆叠DRAM技术推进，科磊、 应用材料 有望受益",
    "summary": "",
    "link": "https://news.futunn.com/post/1008599057?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4643,7 +4983,7 @@
   },
   {
    "id": "7ea56569afe24de1",
-   "title": "“多空交战区”不改AI信仰！艾夫斯点名 Palantir 、CrowdStrike等五股为2027年科技首选",
+   "title": "“多空交战区”不改AI信仰！艾夫斯点名Palantir、 CrowdStrike 等五股为2027年科技首选",
    "summary": "",
    "link": "https://news.futunn.com/post/1008597159?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -9689,6 +10029,27 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0fd77a9fd4e922ae",
+   "title": "Australian Startup Eudaemon Seeks $12 Million to Enter $15 Billion Condom Market",
+   "summary": "The maker of hydrogel condoms raised the target after unsolicited approaches and expects to close the round by April, says co-founder Nick Northcott.",
+   "link": "https://www.wsj.com/pro/venture-capital/australian-startup-eudaemon-seeks-12-million-to-enter-15-billion-condom-market-ab1a907c?mod=pls_whats_news_us_business_f",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-30T12:42:00Z",
+   "tickers": [
+    "FGL",
+    "TGT"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -15974,691 +16335,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "e3b61b7bd77faad3",
-   "title": "Artificial Intelligence: News, Business, Science",
-   "summary": "OpenAI is counting on specialized models, advertising, and its own chips to drive revenue growth in 2027, people familiar with the plans told the FT. The company also plans to expand sales through cloud partners including Microsoft, Amazon, and Google. Rival Anthropic has pursued a similar strategy. Despite its [successful IPO](https://the-decoder.com/anthropics-81-3-billion-ipo-shatters-spacexs-record-as-rising-rates-and-political-headwinds-shake-the-sector/), Anthropic faces the same pressure to prove its growth potential.",
-   "link": "https://the-decoder.com/deepmind-benchmark-multiVerse-ai-agents-fail-third-everyday-tasks",
-   "source": "the-decoder.com",
-   "tier": null,
-   "published_utc": "2026-12-30T10:08:23Z",
-   "tickers": [
-    "AMZN",
-    "ANT",
-    "EXE",
-    "GOOGL",
-    "MSFT",
-    "MSTR",
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8509a29354f5aed4",
-   "title": "Artificial Intelligence: News, Business, Science",
-   "summary": "OpenAI is counting on specialized models, advertising, and its own chips to drive revenue growth in 2027, people familiar with the plans told the FT. The company also plans to expand sales through cloud partners including Microsoft, Amazon, and Google. Rival Anthropic has pursued a similar strategy. Despite its [successful IPO](https://the-decoder.com/anthropics-81-3-billion-ipo-shatters-spacexs-record-as-rising-rates-and-political-headwinds-shake-the-sector/), Anthropic faces the same pressure to prove its growth potential.",
-   "link": "https://the-decoder.com/tencent-releases-hunyuan-video-an-open-source-text-to-video-model",
-   "source": "the-decoder.com",
-   "tier": null,
-   "published_utc": "2026-12-30T10:08:23Z",
-   "tickers": [
-    "AMZN",
-    "ANT",
-    "EXE",
-    "GOOGL",
-    "MSFT",
-    "MSTR",
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e08fbf0ff32cdf9f",
-   "title": "Japan's Sumitomo Mitsui Plans To Take Control Of Yes Bank",
-   "summary": "# Japan's Sumitomo Mitsui Plans To Take Control Of Yes Bank The Japanese lender will invest up to $5.7 billion for a stake of about 62% in the Indian bank, subject to approvals **What's going on here?** Japan's Sumitomo Mitsui Banking Corp plans to invest up to $5.7 billion to take control of India's Yes Bank, lifting its stake to about 62% subject to approvals. **What does this mean?** Yes Bank's board approved the deal on Wednesday, including a merger with Sumitomo Mitsui's four Indian branches, an injection of new capital, and an offer to purchase up to 26% of the enlarged bank's shares from existing shareholders. The Japanese lender already owns 24.89% and will become Yes Bank's controlling shareholder, while the Indian bank will remain listed. Yes Bank says the transaction would more ",
-   "link": "https://finimize.com/content/japans-sumitomo-mitsui-plans-to-take-control-of-yes-bank",
-   "source": "finimize.com",
-   "tier": null,
-   "published_utc": "2026-12-30T10:07:43Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c383422fc4a6dad4",
-   "title": "YES Bank board approves up to Rs 53,180 crore investment by Japans SMBC, targets 62% stake - The Tribune",
-   "summary": "# YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake [![featured-img](https://www.tribuneindia.com/sortd-service/imaginary/v22-01/webp/medium/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWQ2MjUzOGYwLTA0MzgtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=) ![featured-img](https://www.tribuneindia.com/sortd-service/imaginary/v22-01/webp/medium/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWQ2MjUzOGYwLTA0MzgtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=)](https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWQ2MjUzOGYwLTA0MzgtMTFmMi05MjEwLWQ5NDI5ZGU4MWRmNi5qcGc=) Mumbai (Maharashtra) [India], December 30 (ANI): The Board of Directors of YES Bank on Wednesday approved a propo",
-   "link": "https://tribuneindia.com/news/business/yes-bank-board-approves-up-to-rs-53180-crore-investment-by-japans-smbc-targets-62-stake",
-   "source": "tribuneindia.com",
-   "tier": null,
-   "published_utc": "2026-12-30T10:07:29Z",
-   "tickers": [
-    "SCI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ed7f0c812163dce3",
-   "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T10:07:18Z",
-   "tickers": [
-    "STLA"
-   ],
-   "title_tickers": [
-    "STLA"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "97c07252fe0f5df6",
-   "title": "YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake | Business",
-   "summary": "# YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake ## The Board of Directors of YES Bank on Wednesday approved a proposal under which Japan's Sumitomo Mitsui Banking Corporation (SMBC) will invest up to Rs 53,180 crore in fresh equity capital and increase its stake in the private sector lender from 24.9 per cent to a target of 62 per cent. The Board of Directors of YES Bank on Wednesday approved a proposal under which Japan's Sumitomo Mitsui Banking Corporation (SMBC) will invest up to Rs 53,180 crore in fresh equity capital and increase its stake in the private sector lender from 24.9 per cent to a target of 62 per cent. The proposed transaction, valued at up to Rs 69,928 crore (approximately USD 7.5 billion), also involves the merger of SMBC's f",
-   "link": "https://devdiscourse.com/article/business/4027024-yes-bank-board-approves-up-to-rs-53180-crore-investment-by-japans-smbc-targets-62-stake",
-   "source": "devdiscourse.com",
-   "tier": null,
-   "published_utc": "2026-12-30T10:06:42Z",
-   "tickers": [
-    "TGT"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "activist"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0472cec80322d0c0",
-   "title": "Autoliv retires 1.25 million shares, reducing total issued stock",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOUdxa3JGWTlHWWNJU05xZWVBUjk4QkRkRUlXSlZIQlNFRnk0eURqSE1YUXc0TVVucTNlSk9YcHlpYlFxNXpvREpDYXJabHc2RmxRX3hKZC1IVUkwYUVuVWJhVnpTdTRRSE1tVjRta2xpak5fY1dYS25ScXVKMnBwdHNRRzhtdXdseXM5VjRIRER5Z2JJaldPaWlZeUY4dG1TdW1SSFppMGhRRzdFMTRpZ2dBdGtZdjdyYzNDWlNCVUlTUHc?oc=5",
-   "source": "StreetInsider",
-   "tier": null,
-   "published_utc": "2026-12-30T10:05:53Z",
-   "tickers": [
-    "ALV"
-   ],
-   "title_tickers": [
-    "ALV"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ca6cdb47ac5d8881",
-   "title": "South Korea Rejects Naver's $11.34B Dunamu Acquisition",
-   "summary": "# South Korea Blocks Naver Financial's Takeover of Upbit Operator Dunamu Dec 30, 2026 3 min read AI Overview - South Korea's Fair Trade Commission blocked Naver Financial from acquiring all shares of Upbit operator Dunamu. - The regulator found serious competition concerns across eight markets and flagged risks in the emerging won stablecoin market. - Naver Financial and Dunamu plan to renegotiate their share exchange agreement and can still pursue business partnerships. South Korea's Fair Trade Commission (KFTC) has blocked Naver Financial from acquiring all the shares of Dunamu, the company behind the country's largest cryptocurrency exchange, Upbit. The regulator [announced its decision on Dec. 30](https://www.korea.kr/briefing/policyBriefingView.do?newsId=156796088) after [reviewing th",
-   "link": "https://coininsider.org/news/dunamu-naver-takeover-blocked-south-korea",
-   "source": "coininsider.org",
-   "tier": null,
-   "published_utc": "2026-12-30T10:04:58Z",
-   "tickers": [
-    "EMRH"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "855e5cb554d93927",
-   "title": "Bybit and PolyU Research Paper Accepted at NDSS 2027, One of the World's Leading Cybersecurity Conferences",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYzVYMDY2VUpzcGRjOFI5X21JV1pJd3oyLUdzUFI5b3NXQXhkcUQ3SmNsbVZLSy16bU1IaXE4WVZ0dlQ4SUtvWkp2RmZrU1pxb3RIWF9SSVEwbGcwNDR5VHp5OFprdWlVZ0pfWWkzRXJMRlVSZWw3UEQ1cDlyTzJmdUNMc1d3MlI5SGxEdDlDRGFLOEVPNS1YWlJOR01Fd2VBd2V4MkhUWGZxWWQ3TnBVMG5SbThLX3FjVTBDdE9LOE9KQTJjLWoxWV9rNUtER09mMXBNZ2JtRGdFM09mbnphellIVnZtY2V5c1RSQ093N1MtWVQxenc?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-30T10:03:40Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c143c48402999bff",
-   "title": "YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake",
-   "summary": "# YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake The Board of Directors of YES Bank on Wednesday approved a proposal under which Japan's Sumitomo Mitsui Banking Corporation (SMBC) will invest up to Rs 53,180 crore in fresh equity capital and increase its stake in the private sector lender from 24.9 per cent to a target of 62 per cent. Mumbai (Maharashtra) [India], December 30 (ANI): The Board of Directors of [YES Bank](https://aninews.in/topic/yes-bank) on Wednesday approved a proposal under which Japan's [Sumitomo Mitsui Banking Corporation](https://aninews.in/topic/sumitomo-mitsui-banking-corporation) (SMBC) will invest up to Rs 53,180 crore in fresh equity capital and increase its stake in the private sector lender from 24.9 per cent to a tar",
-   "link": "https://aninews.in/news/business/yes-bank-board-approves-up-to-rs-53180-crore-investment-by-japans-smbc-targets-62-stake20261230153303",
-   "source": "aninews.in",
-   "tier": null,
-   "published_utc": "2026-12-30T10:03:03Z",
-   "tickers": [
-    "TGT"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9a64db7a0a26d558",
-   "title": "Reckitt Benckiser to Pay Up to $425 Million to Settle Baby-Formula Lawsuits",
-   "summary": "The payment settles U.S. lawsuits that alleged that its formulas for premature babies increased the risk of a life-threatening intestinal disease.",
-   "link": "https://www.wsj.com/business/reckitt-benckiser-to-pay-up-to-425-million-to-settle-baby-formula-lawsuits-5aa06e3f?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-30T10:03:00Z",
-   "tickers": [
-    "RBGLY"
-   ],
-   "title_tickers": [
-    "RBGLY"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "83ed5af384190a28",
-   "title": "GEEKOM présentera une nouvelle ère de l'IA locale au CES 2027",
-   "summary": "TAIPEI, 30 décembre 2026 /PRNewswire/ -- GEEKOM, une marque de PC connue pour son informatique compacte et performante, présentera sa vision de l'IA locale au CES 2027 sous le thème « Your AI Era, Powered by GEEKOM ». Ce thème reflète l'orientation produit de GEEKOM : Rendre l'IA...",
-   "link": "https://www.prnewswire.com/news-releases/geekom-presentera-une-nouvelle-ere-de-lia-locale-au-ces-2027-302976316.html",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-30T10:03:00Z",
-   "tickers": [
-    "AERA"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b95ed0c773ea7194",
-   "title": "波音获美海军968万美元订单 维修F/A-18系列战机襟翼部件",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008576198?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T10:02:52Z",
-   "tickers": [
-    "BA"
-   ],
-   "title_tickers": [
-    "BA"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1939dc5dde6af77b",
-   "title": "The End of the Affair: A Spy Warning, Trump’s Silence and the Undoing of Jensen Huang",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-30T10:02:19Z",
-   "tickers": [
-    "SLN"
-   ],
-   "title_tickers": [
-    "SLN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "10d282713f442ac5",
-   "title": "YES Bank-SMBC merger: Board approves Rs 69,928 crore deal; Japanese lender to hold 62% stake",
-   "summary": "# YES Bank-SMBC merger: Board approves Rs 69,928 crore deal; Japanese lender to hold 62% stake ## YES Bank’s Board approved a transformational merger with Sumitomo Mitsui Banking Corporation (SMBC) on December 30, 2026. YES Bank’s Board approved a transformational merger with Sumitomo Mitsui Banking Corporation (SMBC) on December 30, 2026.SMBC’s stake in YES Bank is expected to increase from 24.89% to approximately 62% (61% in certain scenarios), making it the bank’s promoter.SMBC will infuse up to ₹53,180 crore in fresh equity capital at ₹22.10 per share.The minimum committed capital infusion is ₹16,000 crore, subject to specified regulatory adjustments.SMBC’s four Indian branches in Mumbai, Delhi, Chennai and Bengaluru will merge into YES Bank; its GIFT City branch is excluded.YES Bank w",
-   "link": "https://etnownews.com/companies/yes-bank-smbc-merger-board-approves-rs-69928-crore-deal-japanese-lender-to-hold-62-stake-article-156740812",
-   "source": "etnownews.com",
-   "tier": null,
-   "published_utc": "2026-12-30T10:01:35Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fd321b5f52a059b4",
-   "title": "Japan's SMBC to invest $5.7 billion in India's Yes Bank, take controlling stake",
-   "summary": "# Japan's SMBC to invest $5.7 billion in India's Yes Bank, take controlling stake Published on 12/30/2026 at 05:01 am EST - Modified on 12/30/2026 at 05:12 am EST Reuters ![Japan's SMBC to invest $5.7 billion in India's Yes Bank, take controlling stake](https://cdn.zonebourse.com/static/resize/768/432//images/reuters/2026-12/2026-12-30T095436Z_1_LYNXMPEMBT0IS_RTROPTP_4_YES-BANK-M-A-SMBC.JPG) Dec 30 (Reuters) - Yes Bank said on Wednesday that Japan's Sumitomo Mitsui Banking Corp will invest up to $5.7 billion in the Indian lender to take a controlling stake of about 62% in a deal that includes an open offer to shareholders. The deal, approved by Yes Bank's board on Wednesday, comprises the merger of SMBC's four Indian branches into the lender, a fresh equity infusion of up to 531.8 billion ",
-   "link": "https://marketscreener.com/news/japan-s-smbc-to-invest-5-7-billion-in-india-s-yes-bank-take-controlling-stake-ce7959d8de89f722",
-   "source": "marketscreener.com",
-   "tier": null,
-   "published_utc": "2026-12-30T10:01:17Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8ff59b6f90d6e898",
-   "title": "CrowdStrike 异动期权指南：盘前续涨3.2%，AI安全预算与网安情绪共振",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008566697?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T10:01:12Z",
-   "tickers": [
-    "CRWD"
-   ],
-   "title_tickers": [
-    "CRWD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-30T13:31:30.211172Z",
-   "id": "9354568bc5501b51",
-   "title": "Powell Max and Remington® Firearms Outline Long-Term Market Outlook and Commitment to American Manufacturing | PMAX Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "OTLK",
-    "PMAX"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:31:30.213014Z",
-   "id": "5d9ca1c7d878010c",
-   "title": "Global AI Expands Engagement with Leading Insurance Provider to Accelerate Enterprise AI Transformation | GLAI Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "GLAI"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:31:30.215017Z",
-   "id": "e78214eeff1ff939",
-   "title": "Biofrontera Inc. Announces $7.0 Million Private Placement Financing with Existing Investors | BFRI Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "BFRI"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:31:30.221545Z",
-   "id": "65ffa5b5a81a0681",
-   "title": "Pure Cycle Corporation Announces Dates for First Quarter Fiscal 2027 Earnings Release and Presentation | PCYO Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "PCYO"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:31:30.223550Z",
-   "id": "c01f09ad963d74f0",
-   "title": "Linkage Global Reports Continued Progress in U.S. Market Feasibility Assessment for AI-Enabled Acoustic Wellness Solutions | UZX Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "UZX"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:36:28.195593Z",
-   "id": "10e5182b4d4de673",
-   "title": "Stock Futures Steady as Investors Look to Fed Minutes",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:28.475054Z",
-   "id": "ddb3ebc89db13926",
-   "title": "阿里发布 Qwen-Image-3.5 图像生成与编辑模型",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:28.997061Z",
-   "id": "411bfbc8568a5898",
-   "title": "Saudi civil defense: threat has subsided in Jazan region",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:29.386812Z",
-   "id": "f993f9ef19419864",
-   "title": "Mobia Medical to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:29.496737Z",
-   "id": "d37a367e7fe87c4a",
-   "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:29.513468Z",
-   "id": "cf742ccb016a3573",
-   "title": "Lancement du système d'information de gestion agricole d'OpenAgri, propulsé par AgStack",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:29.516439Z",
-   "id": "78a5b8e0b8065be9",
-   "title": "Come to Pasadena. Drink the Air.",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.024452Z",
-   "id": "d228850529a4cbbf",
-   "title": "PTX Metals Announces Closing of Flow-Through Financing | PANXF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.344384Z",
-   "id": "4a58196eaac3dbd4",
-   "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.379108Z",
-   "id": "2e7c32445388f08f",
-   "title": "National Restaurant Association and National Restaurant Association Educational Foundation Name 2027 Boards",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.406308Z",
-   "id": "13d722d5e8d951c9",
-   "title": "Come to Pasadena. Drink the Air.",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.414256Z",
-   "id": "24c7320a71610f03",
-   "title": "Norwegian Nordic Jazz Saxophonist Piftemaen Celebrates Artists Who Go Against the Grain on 'Voices from the Backseat'",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.438666Z",
-   "id": "05e4bf1a6d8edf69",
-   "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.442281Z",
-   "id": "b1a427fa8eba976e",
-   "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.463608Z",
-   "id": "cba739037b155784",
-   "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.465102Z",
-   "id": "1a9f26e30f2a9e96",
-   "title": "600228ta.SH - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.468270Z",
-   "id": "c8bc72537d0e1709",
-   "title": "Israel forecasts Ben Gurion Airport traffic to rise 25% in 2027",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.474223Z",
-   "id": "a9a8c3ec67896432",
-   "title": "Sangetsu Corp (8130.NG) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.479803Z",
-   "id": "2d95f580fe856e59",
-   "title": "Indian federation disowns competition in which athlete fled after winning steeplechase gold",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.482759Z",
-   "id": "9abf11207385379c",
-   "title": "PEN.B - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.484085Z",
-   "id": "1137126e67653293",
-   "title": "Payton Pritchard, red-hot Celtics set sights on Bulls",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.507946Z",
-   "id": "3d518a69ab7b9b77",
-   "title": "Form 8.5 (EPT/RI) - Intertek Group plc Amend – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.683515Z",
-   "id": "185bf2336a21d937",
-   "title": "Israeli card data on AI shows Claude beats ChatGPT in spending",
-   "source": "The Jerusalem Post",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.690865Z",
-   "id": "96709d4dd65477f8",
-   "title": "The dark side of the trillion-dollar AI dream in 2026.",
-   "source": "Vietnam.vn",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T13:36:30.877922Z",
-   "id": "8cb6300624396ee5",
-   "title": "Pure Cycle Corporation Announces Dates for First Quarter Fiscal 2027 Earnings Release and Presentation",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "NDAQ",
-    "PCYO"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:36:30.883519Z",
-   "id": "1ec7f1c2a7429dc0",
-   "title": "bevri.ai Introduces Next-Generation Mortgage LOS, Unveiling an Intelligent Ecosystem Built to Transform Mortgage Lending",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "INTJ"
-   ]
-  },
-  {
-   "utc": "2026-12-30T13:36:30.885073Z",
-   "id": "6f7d2eb814de2b92",
-   "title": "National Restaurant Association and National Restaurant Association Educational Foundation Name 2027 Boards",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "FGL"
-   ]
-  },
   {
    "utc": "2026-12-30T13:36:30.888254Z",
    "id": "88d067ecdc377a6a",
@@ -24530,6 +24209,331 @@
    "score": 2,
    "cats": [],
    "tickers": [
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-30T17:01:44.544598Z",
+   "id": "61787e22db97970d",
+   "title": "Early-stage startups face cybersecurity questions",
+   "source": "Semafor",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:44.584841Z",
+   "id": "90b6522f5e807119",
+   "title": "South Africa’s Rand Breaches 18 per Dollar, Weakest Since 2025S",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:44.596965Z",
+   "id": "2aa21ea97336ce70",
+   "title": "Chicago’s ‘Band-Aid’ Budget Dares Rating Firms to Cut Credit",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:45.130445Z",
+   "id": "5c4bfb5346068c4d",
+   "title": "UK house prices fell this year for first time since 2023, says Nationwide",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:45.277835Z",
+   "id": "cc68a205adca17b5",
+   "title": "福莱新材(605488.SH)：拟与国内商业银行开展总额不超过2亿元票据池业务",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:45.279353Z",
+   "id": "552a6e8fc4ffaec6",
+   "title": "此前报道， Bill Ackman在社交媒体上表示：“显而易见，我们面临着巨大的全球网络安全问题。”",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:45.289155Z",
+   "id": "50c893a83d1612e3",
+   "title": "泰尔西咨询维持好市多( COST .US)买入评级，维持目标价1,135美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:45.788196Z",
+   "id": "f0b7bd14882eec4e",
+   "title": "Innovative Employee Solutions Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers of More Than 31,000 People Are Exposed",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:45.925193Z",
+   "id": "c7a108c8f19c7e37",
+   "title": "Karofi Highlights Salt-Free Water Treatment and Smart Drinking Innovations at CES 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.166533Z",
+   "id": "c7b155bd7b06ef7c",
+   "title": "From Staplers to Saunas: Life Time Opens 11th New York City Club in Former Bryant Park Office Supply Store on December 30 | LTH Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.380244Z",
+   "id": "c2b08102b395a77e",
+   "title": "Mobia Medical to Participate in the 45th Annual J.P. Morgan Healthcare Conference | MOBI Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.535884Z",
+   "id": "f00e26890c330586",
+   "title": "Innovative Employee Solutions Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers of More Than 31,000 People Are Exposed",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.583933Z",
+   "id": "8ef67c6b04b0c301",
+   "title": "German prosecutors intensify probe into suspected Russia-led arson plot",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.594815Z",
+   "id": "645bb0d5344864dd",
+   "title": "Austrian police investigate suspected arson attack on Social Democrat headquarters",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.598423Z",
+   "id": "66216097b8d62840",
+   "title": "Eni JV secures €385 million in state incentives for Italy battery plant",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.659968Z",
+   "id": "ce87c43f871ef111",
+   "title": "Reports: Oregon QB Dylan Raiola to enter transfer portal",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.661112Z",
+   "id": "c18732a06785a682",
+   "title": "Fact Check: UK ministry says graphic warning asylum seekers against child theft is fake",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.664937Z",
+   "id": "6039adbb2d513e35",
+   "title": "Report: Aaron Rodgers among QB options Giants have considered",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.672088Z",
+   "id": "168e0313f297c6e2",
+   "title": "Svolders substansvärde 2026-12-30: 66 SEK per aktie – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.673870Z",
+   "id": "f8e120eb94e095c7",
+   "title": "Form 8.3 - Intertek Group plc – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.682909Z",
+   "id": "3e741fc005c0d4c5",
+   "title": "Transaction in Own Shares – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.684359Z",
+   "id": "7f0c72d2df712b07",
+   "title": "Form 8.5 (EPT/RI), MTU Aero Engines AG – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.685336Z",
+   "id": "3d00941c6e4df345",
+   "title": "IMPLANET Announces Two Financing Transactions Totalling Approximately €4.1 Million",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.699116Z",
+   "id": "eb2260997e6a326e",
+   "title": "Issue of Equity – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.711533Z",
+   "id": "4957f91ae9f27271",
+   "title": "Change in the number of shares and votes in BioInvent International AB – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.722311Z",
+   "id": "5a09dfffb1b9b09d",
+   "title": "Director/PDMR Shareholding – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.728058Z",
+   "id": "924f64c1ae4eae51",
+   "title": "The Big Read",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.756092Z",
+   "id": "3e0ca95fe721ddad",
+   "title": "Elon Musk Called AI 'Labs' 'Extremely Pretentious' This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic's AI to Train Grok",
+   "source": "24/7 Wall St.",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.770940Z",
+   "id": "ba0301a6ae4f86a1",
+   "title": "Watch CNBC's full interview with former NSA cybersecurity chief Rob Joyce",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.773990Z",
+   "id": "d0109cc45796a2ed",
+   "title": "Latest Videos",
+   "source": "CNBC",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-30T17:01:46.863816Z",
+   "id": "db635bf106572789",
+   "title": "Banner year for tanker stocks",
+   "source": "CNBC",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "BANR"
+   ]
+  },
+  {
+   "utc": "2026-12-30T17:01:46.888064Z",
+   "id": "72a4d9953a4a190b",
+   "title": "Google Said a Hacker Stole Secret AI Gemini Code on Christmas Day Heist Tech Giants Have Revealed",
+   "source": "acenewsservices.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
     "GOOGL"
    ]
   }
