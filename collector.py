@@ -1535,13 +1535,32 @@ def squash(s):
     return re.sub(r"[\W_]+", "", (s or "").lower())
 
 
+def _same_event_key(a, b):
+    """event_key 归一化比较：模型写法不稳定（sk_hynix vs skhynix、
+    连字符/空格差异），squash 后判等（2026-12-31 SK海力士/ASML
+    digitimes 版换货币重推教训）。"""
+    return bool(a) and bool(b) and squash(a) == squash(b)
+
+
+# 韩元金额换算近似汇率（仅供去重金额比对，不要求精确）
+KRW_PER_USD = 1350
+
+
 def _big_amounts(text):
-    """抽大额金额（亿美元口径）：中文 X亿美元 / 英文 $X billion。"""
+    """抽大额金额（亿美元口径）：中文 X亿美元 / 英文 $X billion /
+    X万亿韩元 / KRW X trillion（按 KRW_PER_USD 换算）。"""
     out = []
     for n in re.findall(r"([\d,]+\.?\d*)\s*亿美元", str(text or "")):
         out.append(float(n.replace(",", "")))
     for n in re.findall(r"\$\s?([\d,]+\.?\d*)\s*billion", str(text or ""), re.I):
         out.append(float(n.replace(",", "")) * 10)
+    # X万亿韩元 = X*1e12 韩元 ≈ X*1e4/KRW_PER_USD 亿美元
+    for n in re.findall(r"([\d,]+\.?\d*)\s*万亿韩元", str(text or "")):
+        out.append(float(n.replace(",", "")) * 10000 / KRW_PER_USD)
+    for n in re.findall(r"(?:KRW|₩)\s?([\d,]+\.?\d*)\s*trillion", str(text or ""), re.I):
+        out.append(float(n.replace(",", "")) * 10000 / KRW_PER_USD)
+    for n in re.findall(r"([\d,]+\.?\d*)\s*trillion\s*(?:won|krw)", str(text or ""), re.I):
+        out.append(float(n.replace(",", "")) * 10000 / KRW_PER_USD)
     return [a for a in out if a >= 10]
 
 
@@ -1614,7 +1633,7 @@ def gate(dec, item, pushed, judged=None):
             if j.get("rank", 9) > 2 or (j.get("importance") or 0) < 4:
                 continue
             shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
-            if shared and (j.get("event_key") == str(dec.get("event_key", "")).lower()
+            if shared and (_same_event_key(j.get("event_key"), dec.get("event_key"))
                            or similarity(item["title"], j.get("title", "")) >= 0.35):
                 corroborated = True
                 break
@@ -1677,14 +1696,14 @@ def gate(dec, item, pushed, judged=None):
             # 不要求共同代码（古巴打击原帖代码误配、油价总结换 XOM 等
             # 代码后首发校验失效教训）。关键词段取 event_key 第三段，
             # 长度>=4 且非通用词才算，避免 macro 等泛词误配。
-            _kw = str(dec.get("event_key", "")).lower().split("|")[-1]
-            _jkw = str(j.get("event_key", "")).lower().split("|")[-1]
+            _kw = squash(str(dec.get("event_key", "")).split("|")[-1])
+            _jkw = squash(str(j.get("event_key", "")).split("|")[-1])
             _generic = {"macro", "news", "update", "general", "market", "stock"}
             kw_match = len(_kw) >= 4 and _kw not in _generic and _kw == _jkw
             shared = set(clean_tickers(dec, item)) & set(j.get("tickers") or [])
             if not shared and not kw_match:
                 continue
-            same_key = j.get("event_key") and j["event_key"] == str(dec.get("event_key", "")).lower()
+            same_key = _same_event_key(j.get("event_key"), dec.get("event_key"))
             same_event = same_key or kw_match or (
                 j.get("event_type") == dec.get("event_type")
                 and (similarity(item["title"], j["title"]) >= 0.35
@@ -1787,7 +1806,7 @@ def gate(dec, item, pushed, judged=None):
             if any(w in new_event and w not in old_event for w in _state_words):
                 continue
             old_nums = _nums(old_event)
-            same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
+            same_key = _same_event_key(p.get("event_key"), dec.get("event_key"))
             # 6 小时内同 event_key 的 is_update 一律按换媒体重报拦下，不看
             # 数字是否相同：同一报价换货币/口径表述数字必然不同，旧逻辑
             # 只拦数字子集，被 $MO 38.50 英镑 vs 49.18 美元绕过
@@ -1806,11 +1825,17 @@ def gate(dec, item, pushed, judged=None):
             if new_nums and old_nums:
                 if new_nums & old_nums and not (new_nums - old_nums):
                     return f"进展硬闸命中 {p['ref']}（核心数字无变化）"
+                # 同 event_key（归一化）且大额金额接近（含换货币表述，
+                # 如 69亿美元 vs 9.31万亿韩元）：同一金额不是新事实，
+                # 数字字面无交集也拦（2026-12-31 digitimes 重推教训）。
+                # 真进展靠上方状态词放行，不同金额新交易不受影响。
+                if same_key and _amounts_close(new_event, old_event):
+                    return f"进展硬闸命中 {p['ref']}（同 event_key 金额等价换源重报）"
             elif same_key:
                 return f"进展硬闸命中 {p['ref']}（同 event_key 无新事实）"
     if dec.get("is_update") is not True:
         for p in pushed:
-            same_key = p.get("event_key") and p["event_key"] == str(dec.get("event_key", "")).lower()
+            same_key = _same_event_key(p.get("event_key"), dec.get("event_key"))
             shared = set(tickers) & set(p.get("tickers") or [])
             if similarity(item["title"], p.get("title", "")) >= 0.8:
                 return f"标题去重命中 {p['ref']}"  # pushed 保留14天，防feed重发旧闻（2026-12-23 $NVDA、12-28 $XIFR）
