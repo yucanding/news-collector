@@ -1,34 +1,58 @@
 {
- "updated_utc": "2026-12-31T16:37:30.452596Z",
+ "updated_utc": "2026-12-31T16:41:27.962762Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "counts": {
-  "fetched": 1120,
+  "fetched": 1716,
   "new": 1,
-  "candidates": 111,
-  "judged": 2,
+  "candidates": 109,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "3f5d5f818e7c4041",
+   "title": "What Wall Street Is Watching After Oracle Stock's Brutal 2026 Slide",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPanp3OW94MC0tSHNhb0ZJUkJreGNiYnNpclRjTVJlYTVRY0xEOHhWVzZoWnZMdVZKVFFyTG1oRHVIUkw4S3NOV1l1RG02alZrbVhnOEVLcnlqWmZESFJON1FIWTA1cGVaYWUwWGNjSXVmMHp3SjlDdEtHUUx1SFktTmRn?oc=5",
+   "source": "Investor's Business Daily",
+   "tier": null,
+   "published_utc": "2026-12-31T16:33:00Z",
+   "tickers": [
+    "ORCL"
+   ],
+   "title_tickers": [
+    "ORCL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "93ffbbcafc8e5860",
+   "title": "Parallel | Web Search and Research APIs for AI Agents",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZWV0oyQXFSdnJGQWNtWjZfOFh5akdYNUNsR3c0dkx5S0M5TlNBUzllU0c5bG5WMUtWcVdxUXQ0NTN1OHpia1UtbW5XTl9oUnF4UEdlSXVNMnctbERtejBDZmNVOFBOa1BhUi13ancwall4QW9XbDJtdWIxUWs2NmlQQmdNMldWLU13T25Ra1ZpRFVyS0l5bF8xbElScjJBdFoyY2ZaTWNhVTBNNUJEQjlaWQ?oc=5",
+   "source": "Parallel Web Systems",
+   "tier": null,
+   "published_utc": "2026-12-31T16:32:44Z",
+   "tickers": [
+    "RSSS"
+   ],
+   "title_tickers": [
+    "RSSS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "4e017c386222233d",
    "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
@@ -656,6 +680,26 @@
     "incident"
    ],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 押注旅行车：从小众市场走向主流？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101000246977c51cf&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T15:45:33Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2589,7 +2633,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和博通的对比",
+   "title": "美光科技与 英伟达 和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3631,26 +3675,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "2026年前三季度中国彩超中标放榜！迈瑞、 GE 、飞利浦、开立、飞依诺",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101002416b63637ed&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T14:00:00Z",
-   "tickers": [
-    "GE"
-   ],
-   "title_tickers": [
-    "GE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -11160,26 +11184,6 @@
    "updated_article": false
   },
   {
-   "id": "93ffbbcafc8e5860",
-   "title": "Parallel | Web Search and Research APIs for AI Agents",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd0ZWV0oyQXFSdnJGQWNtWjZfOFh5akdYNUNsR3c0dkx5S0M5TlNBUzllU0c5bG5WMUtWcVdxUXQ0NTN1OHpia1UtbW5XTl9oUnF4UEdlSXVNMnctbERtejBDZmNVOFBOa1BhUi13ancwall4QW9XbDJtdWIxUWs2NmlQQmdNMldWLU13T25Ra1ZpRFVyS0l5bF8xbElScjJBdFoyY2ZaTWNhVTBNNUJEQjlaWQ?oc=5",
-   "source": "Parallel Web Systems",
-   "tier": null,
-   "published_utc": "2026-12-31T10:18:38Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "9b81686fd02bbeb7",
    "title": "华润饮料(02460.HK)12月31日耗资100万港元回购13.32万股",
    "summary": "",
@@ -16318,189 +16322,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "7d937da0d38ff5bd",
-   "title": "Bela Automotives’ takeover process resumes after court settlement",
-   "summary": "# Bela Automotives’ takeover process resumes after court settlement Public offer for 24.99% stake to open on February 16 at Rs15.33 per share; proposed acquisition could reach 75.01% through share purchase agreement and public offer worth a combined Rs36.73 million The takeover process of Bela Automotives Limited has resumed following an amicable settlement of litigation that had stalled the acquisition since July 2025, with the public offer for a 24.99% stake scheduled to open on February 16, 2027. In a [disclosure ](https://dps.psx.com.pk/download/document/291859.pdf)to the Pakistan Stock Exchange (PSX), the company said Adam Securities Limited, acting as manager to the offer on behalf of acquirer Amir Noman, had submitted an addendum dated December 29, 2026, setting out revised timeline",
-   "link": "https://profit.pakistantoday.com.pk/2026/12/31/bela-automotives-takeover-process-resumes-after-court-settlement",
-   "source": "profit.pakistantoday.com.pk",
-   "tier": null,
-   "published_utc": "2026-12-31T06:53:59Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T12:41:26.607229Z",
-   "id": "2bd5cd3d1b15b981",
-   "title": "Form 8.5 (EPT/NON-RI) - MTU AERO ENGINES AG – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.615127Z",
-   "id": "175a330181f263a1",
-   "title": "Form 8.5 (EPT/NON-RI) - MELROSE INDUSTRIES PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.620204Z",
-   "id": "29f8792381b72dd5",
-   "title": "Form 38.5a - PERMANENT TSB GROUP HOLDINGS PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.633880Z",
-   "id": "e372c201353614fb",
-   "title": "Form 8.5 (EPT/NON-RI) - INTERTEK GROUP PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.678211Z",
-   "id": "8981d6bc4fdde422",
-   "title": "New York Rangers vs Philadelphia Flyers Box Score - December 16, 2026 - The Athletic",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.800162Z",
-   "id": "e5376a0ab5984a8e",
-   "title": "Google Cloud und OpenAI: GPT-Modelle starten im Model Garden",
-   "source": "ad-hoc-news.de",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-31T12:51:22.254166Z",
-   "id": "e656587f5ff524a5",
-   "title": "美股盘前：三大股指期货小幅下跌，Freeport 涨超 10%，Strategy 涨约 7%",
-   "source": "TechFlow",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:23.246966Z",
-   "id": "82683bd13d9070ae",
-   "title": "中兰环保(300854.SZ)实控人变更为葛芳",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:23.387199Z",
-   "id": "eeb56ec687873859",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "source": "law360.com",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:23.470363Z",
-   "id": "3af84f0e5fc70a74",
-   "title": "Oculis: 'Hold' Phase 3 DME Setback And Expected Early January 2027 Licaminlimab Data",
-   "source": "seekingalpha.com",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:23.769016Z",
-   "id": "fc4ea9649723f7fd",
-   "title": "Growing Concern for Stranded Americans in Cuba After US Strike",
-   "source": "NBC News",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:23.936147Z",
-   "id": "8c2144183bf12724",
-   "title": "Huawei opent Site Power Laboratory en versterkt de betrouwbaarheid van energievoorzieningen met extreme tests voor alle gebruiksscenario's",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:25.057537Z",
-   "id": "f59e7a5445756618",
-   "title": "Deadly avalanches in the Himalayas",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:25.066501Z",
-   "id": "0eaad19b2b0d51f8",
-   "title": "Small boat migrant arrivals in UK fall to six-year low, government says",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:25.081191Z",
-   "id": "5598e2d1460ab8e4",
-   "title": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:51:25.086956Z",
-   "id": "487f41cb69222cab",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T12:51:25.261426Z",
    "id": "e972e7e1669ef09d",
@@ -24524,6 +24348,170 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:27.997947Z",
+   "id": "f810ff13535d3ce2",
+   "title": "FCC: Approved Starcloud to operate 88,000 orbital data centers",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:28.661393Z",
+   "id": "2a45b9ea78d673bd",
+   "title": "Peloton Used to Mock the Gym. Now It's Central to the Company's Revival. -- WSJ",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:28.708617Z",
+   "id": "e7c7e6fb953bc3bc",
+   "title": "马斯克向部分用户开放Grok 5测试版，称在工程测试中领先 - Cryptopolitan",
+   "source": "cryptopolitan.com",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:28.739620Z",
+   "id": "4c003368ce27c478",
+   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
+   "source": "law360.com",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:28.746167Z",
+   "id": "b8e5f1e2d0998921",
+   "title": "Raiffeisen moves to take full control of Austria's Kurier",
+   "source": "dealroom.co",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.085797Z",
+   "id": "2d59af234ed38cee",
+   "title": "Stryker Corporation (SYK) Faces Securities Class Action Amid Questions About Inari Being “Fully Operational”",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.719452Z",
+   "id": "7b707a7b84a97764",
+   "title": "China AI Tigers LLM ETF (TGRZ.OQ) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.721388Z",
+   "id": "9ea342f49f7014eb",
+   "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.725903Z",
+   "id": "c0f7c5e53bad56ef",
+   "title": "Cuba releases dissident detained shortly after US attack, activist group says",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.764546Z",
+   "id": "27256ac5c448d7d9",
+   "title": "Notification of Admission of Further Securities to Trading (PRM 1.6.4R) and Total Voting Rights",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.802208Z",
+   "id": "a202798c6240044c",
+   "title": "Barron's | Financial and Investment News",
+   "source": "Barron's",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.805787Z",
+   "id": "1a86dd26145cca5e",
+   "title": "‘The Twin,’ and 5 More Things to Watch on TV This Week",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.807273Z",
+   "id": "41494299304f4238",
+   "title": "Stanley Cup contender Panthers aren’t done making bold moves: Catching up with Bill Zito",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.808262Z",
+   "id": "2d7ab7e928bf72b1",
+   "title": "Arsenal vs Bournemouth Box Score - April 24, 2027 - The Athletic",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:41:29.912301Z",
+   "id": "93ffbbcafc8e5860",
+   "title": "Parallel | Web Search and Research APIs for AI Agents",
+   "source": "Parallel Web Systems",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-31T16:41:29.913908Z",
+   "id": "3f5d5f818e7c4041",
+   "title": "What Wall Street Is Watching After Oracle Stock's Brutal 2026 Slide",
+   "source": "Investor's Business Daily",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ORCL"
+   ]
   }
  ]
 }
