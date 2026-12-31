@@ -1,21 +1,121 @@
 {
- "updated_utc": "2026-12-31T14:31:26.677165Z",
+ "updated_utc": "2026-12-31T14:36:24.328258Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1668,
-  "new": 10,
-  "candidates": 191,
-  "judged": 5,
+  "fetched": 1775,
+  "new": 8,
+  "candidates": 197,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
   {
+   "id": "e9f055b7d0af6bb4",
+   "title": "美股开盘三大股指集体低开，Strategy 高开 6.13%",
+   "summary": "深潮 TechFlow 消息，12 月 31 日，据 Bitget 数据，美股开盘三大股指集体小幅低开：道琼斯工业指数低开 0.45%，标普 500 指数低开 0.23%，纳斯达克 100 指数低开 0.29%。 七巨头多数低开，英伟达低开 0.81%，谷歌低开 0.50%，Meta 低开 0.17%，亚马逊低开 0.06%，微软低开 0.03%；苹果高开 0.04%，特斯拉高开 0.03%。 加密概念股逆势高开，Coinbase（COIN）高开 3.67%，Circle（CRCL）高开 3.91%，Strategy（MSTR）高开 6.13%。 板块方面，能源板块高开 0.94%，表现相对较强；半导体板块低开 1.17%，科技板块低开 0.25%。 整体来看，加密概念股与大盘走势分化，Strategy、Circle 和 Coinbase 均明显高开，而七巨头中英伟达跌幅最大。 此外，Bitmine（BMNR）高开 5.34%，跳空幅度超过 5%。",
+   "link": "https://www.techflowpost.com/newsletter/151903/us-stocks-open-lower-strategy-20261231",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-31T14:34:19Z",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "COIN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "MSTR",
+    "NVDA",
+    "TSLA"
+   ],
+   "title_tickers": [
+    "MSTR"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4e017c386222233d",
+   "title": "Oil rises as Trump considers new strikes on Iran",
+   "summary": "US president is weighing military action but has yet to make a final decision",
+   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-31T14:34:06Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8fd17a7119d1bb79",
+   "title": "Google's Gemini 4 code theft follows 4 earlier tech secret losses",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGbzh3eXdjdHkxaEJIWHJtR3ItRUlfaTVXZlVPZEhwUjAtY1RGcE1qSWNoNmlKQVU4VkpEMUNrZmp4b2ROY0ZlUlBxcWZQQlJPRlhqVE5pMXc?oc=5",
+   "source": "qz.com",
+   "tier": null,
+   "published_utc": "2026-12-31T14:31:02Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "002b01e871a2295c",
+   "title": "Glance receives FSQS certifications in North America and Northern Europe",
+   "summary": "Dual certifications gives participating banks and insurers one place to review Glance's supplier assurance information. PORTSMOUTH, N.H., Dec. 31, 2026 /PRNewswire/ -- Glance, a provider of enterprise cobrowse and guided customer experience solutions, today announced that it has received...",
+   "link": "https://www.prnewswire.com/news-releases/glance-receives-fsqs-certifications-in-north-america-and-northern-europe-302977043.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T14:31:00Z",
+   "tickers": [
+    "GTHP"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ad699e7073935c0f",
+   "title": "MOO Imbalance",
+   "summary": "S&P 500: -57 mln Nasdaq 100: -7 mln Dow 30: +6 mln Mag 7: +1 mln",
+   "link": "https://www.financialjuice.com/News/9913001/MOO-Imbalance.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-31T14:30:36Z",
+   "tickers": [
+    "NDAQ"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和 博通 的对比",
+   "title": "美光科技与英伟达和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -72,6 +172,62 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "2228b19298638142",
+   "title": "Passco Companies Closes $656 Million in Multifamily Transactions in 2026, Marks Third Consecutive Year of Acquisition Growth",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTWs3NnFBakgtNVFudk1lWGpCd3dpUl9FTWpDdTdjaFVaSnJUVVZJeE9rTWxWOUZ2Yi1xYW5jbzNtajQ4amMydmhqZnZsQWdENlJOZkswSG1lbHVsX0VMSmhReFRSb0U2NGZBeGEtMzNuN0dXVFFIX0hVbFNoaGhzbjZfT0hHUnktcmRkQUpXczUwbFM5cXlfM0xFZWZYTDFJLU96US1ycEZ1aXk4Z0pfT1pRN2tpdVFwMlRCX1hMRjBGSWNDd08xSzdfM29IYU0xajU5cEd6a3RsOHVTaXd2LUZHdllMQ0dRTFM0OUpnaFhCcHYxaUdDVl9paGpSb2tyanlfZWZDSTFpZw?oc=5",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T14:30:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8e52dccb38fa1511",
+   "title": "Oil prices up over 5% after report that US is weighing new Iran strikes",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-31T14:29:46Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0a66cf906c40b62f",
+   "title": "Libyan Red Crescent rescues Sudanese migrants after deadly incident at sea",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQThHYlczdTJpcDB2a0VZb3pNNU1US2dqVUhnNDdiNUllUzZHRUFTblFqWmhvaGNnRGVRWFNxcnJSTEdjU0tlNGFvbkg1c3d4V3JvM0NLQVpOYi1mMjJWMlctX3ZXbnlQR1E1N3BGR2p2bmxzRktJVlZIT0d2aExlR0VreWFCNnFfTEZUUlo1am11U3Z0eXlweFhYM3BZRGRMU182SHdJMHlrNGNuQ0NyTE01bDluX1ROSmdVQw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-31T14:27:27Z",
+   "tickers": [
+    "CRGY"
+   ],
+   "title_tickers": [
+    "CRGY"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -154,6 +310,33 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7425212c4f9eb644",
+   "title": "From Capricor’s 75% Stock Crash To Replimune’s Comeback: Five FDA CRLs That Shook Biotech In 2026",
+   "summary": "# From Capricor's 75% Crash To Replimune’s Comeback: Five FDA CRLs That Shook Biotech In 2026 On November 23, Capricor shares plunged nearly 75%, their biggest ever intraday slump, after the FDA issued a second CRL for Deramiocel. Several biotech firms suffered significant setbacks in 2026 after the U.S. Food and Drug Administration (FDA) issued Complete Response Letters (CRL), clouding the commercial outlook for companies heavily reliant on their lead drug candidates. # FDA Decision Delay On Cogent’s Drug Raises Commercial Concerns, Says Piper Sandler – COGT Stock Heads For Worst Month In Nearly 7 Years Cogent said on Wednesday that the FDA extended its decision deadline for Bezuclastinib to March 30, 2027, over additional safety requirements.",
+   "link": "https://stocktwits.com/news-articles/markets/equity/capricor-crash-to-replimune-s-comeback-five-fda-cr-ls-that-shook-biotech-in-2026/cN3bJ0YRagO",
+   "source": "stocktwits.com",
+   "tier": null,
+   "published_utc": "2026-12-31T14:19:11Z",
+   "tickers": [
+    "CAPR",
+    "COGT",
+    "OTLK",
+    "REPL"
+   ],
+   "title_tickers": [
+    "CAPR",
+    "REPL"
+   ],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -918,6 +1101,28 @@
    "updated_article": false
   },
   {
+   "id": "efd1ba33910e8f4d",
+   "title": "LIS Technologies Announces Closing of Full Exercise of Over-Allotment Option in Initial Public Offering",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcWRJT2RyU0dxclBWOExsMUF2bENfMFlTNWJQMERCSEFRdW5uTk5BQkdGQ2haQ2gyanJDOXNuZXZZSDhrdXFsSFJkMHlRYVl6Qkd6bzFLdmxpQVVxSzEwMExHcG9fRm5qcWhKbl8zWWdNRkpPY3V1MExDYVBjX2Y5eVh0QkFoS05tc3hPWFdFVTdpUWpUbUJwWWgxdzQ1M0Yzb0o2dkxKdVp4M3AyUDJuNnhfRm8xV2ZnS3JhX05XdjRoQkRPMW0zUnI1dFZBX08tRDdHdTFJNDNNc0Z1TmMxQXltRGhrVUF5LTk2MHhla2ZWWHVQUER6WlhrVzhJdHRHcHhQTUUwOWtyVC1waWhhUmh3?oc=5",
+   "source": "The Globe and Mail",
+   "tier": null,
+   "published_utc": "2026-12-31T13:53:42Z",
+   "tickers": [
+    "LIS"
+   ],
+   "title_tickers": [
+    "LIS"
+   ],
+   "cats": [
+    "financing"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "d0f625206bfa0477",
    "title": "Navis Pack & Ship in Woodbridge, ON Celebrates 25 Years Serving the Local Community with Long-time Owner",
    "summary": "Annex Brands, Inc. Celebrates Franchise Anniversary, Ensuring the Continuation of Freight Shipping and Crating Franchise Footprint SAN DIEGO, Dec. 31, 2026 /PRNewswire/ -- Annex Brands, Inc., a leading franchisor in the packing, shipping, and office services industries, is proud to...",
@@ -1206,7 +1411,7 @@
   },
   {
    "id": "d1a30d95f70242a9",
-   "title": "NIL Club在2026年将赛百味、Meta和 亚马逊 引入大学运动员领域，并新增了创收方式",
+   "title": "NIL Club在2026年将赛百味、 Meta 和亚马逊引入大学运动员领域，并新增了创收方式",
    "summary": "",
    "link": "https://news.futunn.com/post/1008691707?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1442,6 +1647,26 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "34b091f28a4dbf5e",
+   "title": "Artificial Intelligence: News, Business, Science",
+   "summary": "**Anthropic may have gotten lucky this week, CEO Dario Amodei says.** [Amodei confirmed on X](https://x.com/DarioAmodei/status/2138418069097906601) that attackers failed to break into Anthropic, [unlike at Google](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/). But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anthropic needs much stronger security, he said. The company has spent the past few months moving some of its best developers into security roles. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year.",
+   "link": "https://the-decoder.com/anthropic-finds-ai-safety-papers-are-teaching-its-models-the-tricks-they-warn-about",
+   "source": "the-decoder.com",
+   "tier": null,
+   "published_utc": "2026-12-31T13:31:12Z",
+   "tickers": [
+    "ANT",
+    "GOOG",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3005,7 +3230,7 @@
    "id": "74f13370951ef13a",
    "title": "Silexion Therapeutics Announces Successful Completion of First Cohort Dosing in Phase 2/3 Clinical Trial of SIL204 in Locally Advanced Pancreatic Cancer",
    "summary": "# Silexion Therapeutics Announces Successful Completion of First Cohort Dosing in Phase 2/3 Clinical Trial of SIL204 in Locally Advanced Pancreatic Cancer *All patients in the first cohort dosed at leading centers in Israel and Germany, including the trial’s first patients in the European Union; SIL204 well tolerated with no dose-limiting toxicities observed to date* *First patient successfully completed the 28-day safety evaluation period and remains on treatment after three months of repeat intratumoral and systemic dosing* *Safety Review Committee to meet in late January 2027 on escalation to the second dose level; initial biomarker data expected by the end of the first quarter of 2027* Grand Cayman, Cayman Islands, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Silexion Therapeutics Corp. (NASDAQ: ",
-   "link": "https://globenewswire.com/news-release/2026/12/31/3428821/0/en/silexion-therapeutics-announces-successful-completion-of-first-cohort-dosing-in-phase-2-3-clinical-trial-of-sil204-in-locally-advanced-pancreatic-cancer.html",
+   "link": "http://globenewswire.com/news-release/2026/12/31/3428821/0/en/silexion-therapeutics-announces-successful-completion-of-first-cohort-dosing-in-phase-2-3-clinical-trial-of-sil204-in-locally-advanced-pancreatic-cancer.html",
    "source": "globenewswire.com",
    "tier": 0,
    "published_utc": "2026-12-31T13:00:00Z",
@@ -4428,24 +4653,6 @@
    "updated_article": false
   },
   {
-   "id": "4e017c386222233d",
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "summary": "US president is weighing military action but has yet to make a final decision",
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-31T12:02:30Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "44f1aa1cd767d8f9",
    "title": "Oil rises as Trump considers new strikes on Iran",
    "summary": "US president is weighing military action but has yet to make a final decision Donald Trump",
@@ -5517,24 +5724,6 @@
    ],
    "cats": [],
    "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8e52dccb38fa1511",
-   "title": "Oil prices up 6% after report that US is weighing new Iran strikes",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-31T11:37:34Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -8871,26 +9060,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "信利拟 6500 万美元采购 应用材料 设备",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231175921977be4c1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:59:16Z",
-   "tickers": [
-    "AMAT"
-   ],
-   "title_tickers": [
-    "AMAT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4d4190dea123fa7f",
    "title": "洛克希德马丁 获美空军2.93亿美元合同修改 采购6架战斗救援直升机",
    "summary": "",
@@ -11698,6 +11867,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车申请制造具有分段条的感应转子专利，提供一种制造用于感应电动机的转子的方法",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231161450a45386bc&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T08:01:34Z",
+   "tickers": [
+    "GM"
+   ],
+   "title_tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "1af115da68738530",
    "title": "Graphano Energy Highlights 2026 High-Grade Graphite Discoveries and Outlines 2027 Growth Strategy | GELEF Stock News",
    "summary": "",
@@ -12045,7 +12234,7 @@
   },
   {
    "id": "4f83ab8646ee4312",
-   "title": "AI智能体引爆CPU需求！SemiAnalysis分析师预言 AMD ( AMD .US)新一代EPYC明年将力压英伟达、英特尔",
+   "title": "AI智能体引爆CPU需求！SemiAnalysis分析师预言AMD(AMD.US)新一代EPYC明年将力压英伟达、 英特尔",
    "summary": "",
    "link": "https://news.futunn.com/post/1008657995?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16014,334 +16203,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "b48e92d2cadd1264",
-   "title": "金桥集团控股(00623.HK)12月31日耗资2.90万港元回购1.8万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008645286?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T04:29:55Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d2dfbf68ce8e292b",
-   "title": "SMIC-backed fund invests in former ASML employee's lithography startup",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcU5PbjdxME9xZ3NOSEVLSkN6U2VScWVEREhfbXR5djJUSGVja3J3WHNreUd3QUlmT1o2a1hlNmUtQko1a0tUS1BveXhMeW03T2l4aklNaGg3aXVOd19heWdRRVZ0dzR5QjRLeTNJSHJmZEpfVFRpNnZUa0dvSmJiT0pmQkJhZWNycjE5N2pR?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-31T04:29:35Z",
-   "tickers": [
-    "ASML"
-   ],
-   "title_tickers": [
-    "ASML"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9db6772062cb1bfe",
-   "title": "Trump signs order banning money transfers to Somalia from the U.S.",
-   "summary": "The executive order follows President Donald Trump’s barrage of criticisms against Somalia dating back to his first term.",
-   "link": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
-   "source": "NBC News",
-   "tier": 2,
-   "published_utc": "2026-12-31T04:29:23Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "625258062af94ec4",
-   "title": "Oracle reportedly arranges up to $15.7 billion to finance OpenAI chip purchases",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZFAyT0RSUUpoMDkyTTZDWlhlTmVLZ3BEQ3JKN0lNblhmcFhxZzdqSEEwS2tKSnBPaTNUZ0NyRDlBWHNiMUlyZXRYcTV5M2NzaGRWcmtRNE5TX2Y1N0xCMnM2UzUtQl8xVDBxdlNCblFDaDBacXZKbXRqUnFPQlQxMU91V2V0TzVVUUo2b1Y3VTg5bFJuZC1TNnVZUzdnOWd4TWRfcGpNbw?oc=5",
-   "source": "Goa Chronicle",
-   "tier": null,
-   "published_utc": "2026-12-31T04:29:15Z",
-   "tickers": [
-    "ORCL"
-   ],
-   "title_tickers": [
-    "ORCL"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "943e119aa1dca766",
-   "title": "YES Bank Shares Crash 8%: Nomura Flags SMBC Deal Risks - Markets",
-   "summary": "# YES Bank shares crash 8% after SMBC merger announcement; Nomura reveals a major concern ## YES Bank shares plunged nearly 8% following its merger announcement with SMBC. While the deal promises a stronger capital base, Nomura has flagged a key concern for existing shareholders. [YES Bank shares](https://www.etnownews.com/stocks/yes-bank-yesbank-share-price-stockdetail-132648) tumbled 7.8 per cent to an intra-day low of Rs 20.30 on the NSE after the lender approved a transformational merger with Sumitomo Mitsui Banking Corporation (SMBC) on December 30, 2026. SMBC’s stake in YES Bank is expected to increase from 24.89 per cent to approximately 62 per cent (61 per cent in certain scenarios), making it the bank’s promoter. However, Nomura pointed out that the merger dilutes the stake of exi",
-   "link": "https://etnownews.com/markets/yes-bank-shares-crash-8-after-smbc-merger-announcement-nomura-reveals-a-major-concern-article-156743037",
-   "source": "etnownews.com",
-   "tier": null,
-   "published_utc": "2026-12-31T04:28:13Z",
-   "tickers": [
-    "NMR"
-   ],
-   "title_tickers": [
-    "NMR"
-   ],
-   "cats": [
-    "mna",
-    "activist"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8cc1f7acf0bb12c2",
-   "title": "Evolus stock rises on FDA approval of Evolysse Sculpt filler",
-   "summary": "# Evolus shares gain after FDA clears third dermal filler The company said the new cheek-augmentation product should start contributing revenue in early 2027. Evolus shares advanced 4.07 percent after the U.S. Food and Drug Administration approved Evolysse Sculpt, an injectable hyaluronic acid gel intended for cheek augmentation in adults aged 22 and older. Sculpt is the third Evolysse formulation to receive FDA clearance. Form and Smooth were approved in February 2025.",
-   "link": "https://gazewire.com/economy/fintech-and-crypto/evolus-shares-gain-after-fda-clears-third-dermal-filler",
-   "source": "gazewire.com",
-   "tier": null,
-   "published_utc": "2026-12-31T04:26:50Z",
-   "tickers": [
-    "EOLS"
-   ],
-   "title_tickers": [
-    "EOLS"
-   ],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "81521f68513b9f06",
-   "title": "Rubrik CEO Warns: AI Attacks Are Collapsing the Cybersecurity \"Middle Layer,\" With a Reckoning Coming in 2027",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rQ0RONFNNazh1UkVRc1J3Rm9WVlJkZzRuLTFaYzZaMTFSWG5iVEpUU3hpRTBzOG5tdEhXMmRFdDk1dF8wc1hnWndKRU1jRl9oVk9pd21DVm4tcWlwcGxYNFAwU1JrSmhrUGNRZXNRX1I4dlZad3c?oc=5",
-   "source": "BigGo Finance",
-   "tier": null,
-   "published_utc": "2026-12-31T04:25:00Z",
-   "tickers": [
-    "RBRK"
-   ],
-   "title_tickers": [
-    "RBRK"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "63e5e90e0b89d66b",
-   "title": "Japan’s SMBC moves to take control of YES Bank in deal worth up to ₹69,928 crore - Goa Chronicle",
-   "summary": "# Japan’s SMBC moves to take control of YES Bank in deal worth up to ₹69,928 crore YES Bank’s board on Wednesday approved a transaction that would give Japan’s Sumitomo Mitsui Banking Corporation control of the Mumbai-based lender. The deal, valued at up to ₹69,928 crore, or about $7.5 billion, combines a primary equity investment, the proposed merger of SMBC’s Indian branches into YES Bank and an open offer to public shareholders. The bank’s exchange filing put the proposed primary equity investment at up to ₹53,180 crore. SMBC, already YES Bank’s largest shareholder with a 24.89 per cent holding, would become its promoter under the proposed structure. Reuters reported that the Japanese lender’s stake could rise to about 62 per cent, depending on the outcome of the transaction. SMBC is to",
-   "link": "https://goachronicle.com/japans-smbc-moves-to-take-control-of-yes-bank-in-deal-worth-up-to-%E2%82%B969928-crore",
-   "source": "goachronicle.com",
-   "tier": null,
-   "published_utc": "2026-12-31T04:24:43Z",
-   "tickers": [
-    "GPCR"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3210914eb8770f8c",
-   "title": "India’s Central Bank Flags Concerns Over Rising Household Debt",
-   "summary": "Indians are increasingly borrowing to meet consumption, raising concerns about their ability to repay loans, the country’s central bank said.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-s-central-bank-flags-concerns-over-rising-household-debt",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-31T04:22:31Z",
-   "tickers": [
-    "RPAY"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T09:41:31.876944Z",
-   "id": "9d35169ffcee7909",
-   "title": "Holding(s) in Company",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:41:31.877651Z",
-   "id": "965814972f3a71e4",
-   "title": "Estimated Daily Net Asset Value – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:41:31.879075Z",
-   "id": "622c5bbd030f4125",
-   "title": "Director/PDMR Shareholding – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:41:31.890836Z",
-   "id": "84f027b922ee1ff7",
-   "title": "Admission to Trading – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:28.441664Z",
-   "id": "f0bbb5a9119548ff",
-   "title": "Stock Futures and Treasurys Weaken as Oil Prices Climb on Last Day of 2026",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:28.863807Z",
-   "id": "454feb0e6c354be9",
-   "title": "韩国信贷金融协会会长：稳定币与 AI 代理支付是新机遇",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:28.864881Z",
-   "id": "b0078b7f484a2a17",
-   "title": "China cbank pumps 993.5 bln yuan via overnight reverse repos at 1.25%: statement",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:29.050525Z",
-   "id": "5864e70bcbcbc55b",
-   "title": "蓝科高新(601798.SH)：选举李树勋为第七届董事会职工代表董事",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:29.508165Z",
-   "id": "dc7f70e2b9efd3c8",
-   "title": "В рамках OpenAgri выпущена Информационная система управления сельскохозяйственным предприятием на базе AgStack",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:30.013392Z",
-   "id": "9b3e7f802cdb2c90",
-   "title": "News from Takata Airbag Tort Compensation Fund",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:30.024903Z",
-   "id": "df16df25024b8930",
-   "title": "Xencor: Compelling Clinical Catalysts Meet A Re-Rated Valuation (NASDAQ:XNCR)",
-   "source": "Seeking Alpha",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:30.086338Z",
-   "id": "73ba121beca61fb0",
-   "title": "Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:30.101723Z",
-   "id": "6bf0ab9f79c64356",
-   "title": "Total Voting Rights – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T09:51:30.198223Z",
-   "id": "358af5454332a0c9",
-   "title": "Concorde International Group Ltd. Reports First-Half 2026 Financial Results | CIGL Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CIGL"
-   ]
-  },
   {
    "utc": "2026-12-31T10:01:30.342632Z",
    "id": "30602ada1f8bad95",
@@ -24436,6 +24300,160 @@
    "cats": [],
    "tickers": [
     "SMHI"
+   ]
+  },
+  {
+   "utc": "2026-12-31T14:36:24.362190Z",
+   "id": "3f9e65f690b021e9",
+   "title": "Andy Burnham’s Biggest Election Next Year Will Be Across the Channel",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:24.591576Z",
+   "id": "c639df9b742fd113",
+   "title": "Qatar and Oman foreign ministers discuss diplomatic efforts to de-escalate tensions in the region - Qatari statement",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:24.592568Z",
+   "id": "cb32293bd696a3e6",
+   "title": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:24.894920Z",
+   "id": "513c21a8753398e6",
+   "title": "BAE系统获得美国海军价值$2,980万的P-8A波塞冬工作站合同",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:24.972490Z",
+   "id": "978874e3a15d2ccb",
+   "title": "Christian Dior Shareholders Approve Agache Merger and €426 Cash Offer Plan",
+   "source": "decodenewsai.us",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:25.193020Z",
+   "id": "63874c566b83a4ca",
+   "title": "Faruqi & Faruqi, LLP Urges Medline Inc. (NASDAQ: MDLN) Investors to Seek Counsel Before the January 25, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:25.193059Z",
+   "id": "e4c9c51ce9d17d15",
+   "title": "Faruqi & Faruqi, LLP Urges Applied Aerospace & Defense, Inc. (NYSE: AADX) Investors to Seek Counsel Before the February 22, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:25.707615Z",
+   "id": "fe603e0d208e20b4",
+   "title": "AMD Stock Forecast: How Much China Risk Is Priced Below $490.26?",
+   "source": "HK MoneyClub",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:25.751058Z",
+   "id": "a73f49236c962442",
+   "title": "Glance receives FSQS certifications in North America and Northern Europe",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:25.836377Z",
+   "id": "4b28c7f2002c1f22",
+   "title": "Xtrackers Cybersecurity Select Equity ETF (PSWD.O) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:25.849428Z",
+   "id": "f09a2b8a67d9affe",
+   "title": "Israel aims to revive India-Middle East-Europe economic corridor plan",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T14:36:26.049047Z",
+   "id": "002b01e871a2295c",
+   "title": "Glance receives FSQS certifications in North America and Northern Europe",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GTHP"
+   ]
+  },
+  {
+   "utc": "2026-12-31T14:36:26.084259Z",
+   "id": "8fd17a7119d1bb79",
+   "title": "Google's Gemini 4 code theft follows 4 earlier tech secret losses",
+   "source": "qz.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-31T14:36:26.086313Z",
+   "id": "e9f055b7d0af6bb4",
+   "title": "美股开盘三大股指集体低开，Strategy 高开 6.13%",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "COIN",
+    "GOOGL",
+    "META",
+    "MSFT",
+    "MSTR",
+    "NVDA",
+    "TSLA"
    ]
   }
  ]
