@@ -1,18 +1,57 @@
 {
- "updated_utc": "2026-12-31T18:01:26.289838Z",
+ "updated_utc": "2026-12-31T18:06:24.267125Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-newsfile": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1679,
-  "new": 11,
-  "candidates": 90,
-  "judged": 5,
+  "fetched": 1675,
+  "new": 2,
+  "candidates": 87,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "be530a45ba859ef0",
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-31T18:04:43Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "596a5e0d8b9aebb2",
+   "title": "Why IREN, Nebius and CoreWeave shares are down on Thursday?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTnZRUk1CNERob3owdlpPUVRSU01IVjVScm5QYkNWTFZoOENZQnhOZmdBSERoOWJZdzliNVFNZTU3YXlfLXVMVHYxalNBRWVoWk45X2lybWdmbmMzUzhzOVZwNDhEaWhyVWlXaV84cG15OGRyaktVWV9PWnR4Q1VIbE1TdEwyTDhQV0xSdWNDVTl3aHNFN09uNg?oc=5",
+   "source": "Invezz",
+   "tier": null,
+   "published_utc": "2026-12-31T18:01:06Z",
+   "tickers": [
+    "CRWV",
+    "NBIS"
+   ],
+   "title_tickers": [
+    "CRWV",
+    "NBIS"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "48ebf25bd59833cd",
    "title": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada",
@@ -47,6 +86,26 @@
     "macro"
    ],
    "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3820b1c7992807a5",
+   "title": "微软 股价将在2026年收跌：究竟发生了什么？",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008703723?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T17:56:43Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "title_tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -654,6 +713,26 @@
    "updated_article": false
   },
   {
+   "id": "68af71080456356d",
+   "title": "Real Madrid sign JJ Gabriel from Manchester United",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUllDVlIzN2l5N0tsX3JoTFhsTDQ4V3dCSno4ejlSbmI2cUptbGFDeXBGM0VzT3Fwd2NTRlFYNEZ4OWQtNzBpS0lIQ29Jc3FiZTByZGZkU0htU1BFQkVfS05Fa3RMMGxxUmZKcDFpVUU2dGl4dUNnYUotRENoZVEyXzlrZ2RUcWVMNENPaDVwRW9ZN05mQTVlelg3dlduQzdwLTdpcWZn?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-31T17:13:59Z",
+   "tickers": [
+    "MANU"
+   ],
+   "title_tickers": [
+    "MANU"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "dac2f7f649de5b1c",
    "title": "Meta, Google, TikTok Lose Bid to Block California's Child Social-Media Law",
    "summary": "",
@@ -816,25 +895,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "be530a45ba859ef0",
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-31T17:08:51Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1075,26 +1135,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "68af71080456356d",
-   "title": "JJ Gabriel completes move to Real Madrid from Manchester United",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUllDVlIzN2l5N0tsX3JoTFhsTDQ4V3dCSno4ejlSbmI2cUptbGFDeXBGM0VzT3Fwd2NTRlFYNEZ4OWQtNzBpS0lIQ29Jc3FiZTByZGZkU0htU1BFQkVfS05Fa3RMMGxxUmZKcDFpVUU2dGl4dUNnYUotRENoZVEyXzlrZ2RUcWVMNENPaDVwRW9ZN05mQTVlelg3dlduQzdwLTdpcWZn?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-31T16:58:29Z",
-   "tickers": [
-    "MANU"
-   ],
-   "title_tickers": [
-    "MANU"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4405,7 +4445,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和 博通 的对比",
+   "title": "美光科技与英伟达和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5407,6 +5447,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "2026年前三季度中国彩超中标放榜！迈瑞、 GE 、飞利浦、开立、飞依诺",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101002416b63637ed&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T14:00:00Z",
+   "tickers": [
+    "GE"
+   ],
+   "title_tickers": [
+    "GE"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e7cedc26c0a507c9",
    "title": "Artificial Intelligence: News, Business, Science",
    "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. **Anthropic may have gotten lucky this week, CEO Dario Amodei says.** [Amodei confirmed on X](https://x.com/DarioAmodei/status/2138418069097906601) that attackers failed to break into Anthropic, [unlike at Google](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/). But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anth",
@@ -5975,7 +6035,7 @@
   },
   {
    "id": "d1a30d95f70242a9",
-   "title": "NIL Club在2026年将赛百味、Meta和 亚马逊 引入大学运动员领域，并新增了创收方式",
+   "title": "NIL Club在2026年将赛百味、 Meta 和亚马逊引入大学运动员领域，并新增了创收方式",
    "summary": "",
    "link": "https://news.futunn.com/post/1008691707?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -13613,26 +13673,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "信利拟 6500 万美元采购 应用材料 设备",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231175921977be4c1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:59:16Z",
-   "tickers": [
-    "AMAT"
-   ],
-   "title_tickers": [
-    "AMAT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4d4190dea123fa7f",
    "title": "洛克希德马丁 获美空军2.93亿美元合同修改 采购6架战斗救援直升机",
    "summary": "",
@@ -16298,165 +16338,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "1ef108a785311769",
-   "title": "Iran's Foreign Minister: Any new US attack on Iran is a threat to the whole region",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9912679/Irans-Foreign-Minister-Any-new-US-attack-on-Iran-is-a-threat-to-the-whole-region.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-31T08:08:34Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9a03f0b0874524bd",
-   "title": "Iran's Foreign Minister: Any new US attack on Iran is a threat to the whole region",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9912679/Irans-Foreign-Minister-Any-new-US-attack-on-Iran-is-a-threat-to-the-whole-region.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-31T08:08:34Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T14:01:31.939711Z",
-   "id": "16ac3ccdf15c36fa",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "source": "law360.com",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.006423Z",
-   "id": "dcd4950f9bdb5370",
-   "title": "Corporate Profitability at a Discount to Start 2027, Jablonski Says",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.318084Z",
-   "id": "6668483e113b23e7",
-   "title": "Employment Law Attorneys, at Blumenthal Nordrehaug Bhowmik De Blouw LLP, File Suit Against Ansible Government Solutions, LLC, for Alleged Failure to Provide Required Meal Periods and Rest Periods",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.323161Z",
-   "id": "68d7fca1b077e0df",
-   "title": "MPM Medical Launches New Website as Surgical Collagen Drives Its Growth",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.386662Z",
-   "id": "0bdd13d6fbdcd29a",
-   "title": "Zhenneng Marks 40 Years of Cookware Manufacturing, Bringing Custom Product Development to Global Brands",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.394038Z",
-   "id": "d5e3afac7ff6ece4",
-   "title": "PostalAnnex in Fresno, CA Celebrates 20 Years Serving the Local Community with Long-time Owner",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.407315Z",
-   "id": "52da591feb4b1ad5",
-   "title": "Asian Spices Announces Grand Opening in Vernon",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.415904Z",
-   "id": "9c3a7bddc03d52ef",
-   "title": "HarrisX Shows How Gen Alpha Teens Influence Brand Discovery: NYSE Content Update",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.418624Z",
-   "id": "238463b6f30e0403",
-   "title": "PostalAnnex in Santa Clara, CA Celebrates 20 Years Serving the Local Community with Long-time Owners",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.421188Z",
-   "id": "63cfb46937799b1c",
-   "title": "PostalAnnex Owner in San Ysidro, CA Celebrates 30 Years Serving the Local Community",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.423699Z",
-   "id": "f3b00afc348b26e8",
-   "title": "Parcel Plus Owner in McLean, VA Celebrates 30 Years Serving the Local Community",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:01:32.426332Z",
-   "id": "4535821f5ce51a23",
-   "title": "PostalAnnex in Novato, CA Celebrates 30 Years Serving the Local Community with Long-time Owners",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T14:01:32.429108Z",
    "id": "bf991071a5482520",
@@ -24511,6 +24395,129 @@
    "cats": [],
    "tickers": [
     "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-31T18:06:24.470364Z",
+   "id": "9d60f2bc015169b8",
+   "title": "Effective Fed Funds rate 4.14% Dec. 30 vs 4.14% Dec. 29",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:24.674009Z",
+   "id": "0606fb935436bf34",
+   "title": "Iran's Foreign Minister: We cannot see seriousness on the US side in regard to talks",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:24.674807Z",
+   "id": "4e883b4b431dfb36",
+   "title": "Iran's Foreign Minister: There is a dialogue now between the countries of the region",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:24.675650Z",
+   "id": "8d59434a7b54b23d",
+   "title": "Iran's Foreign Minister: It is a threat to undermine the initiatives currently underway in the region",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:24.678218Z",
+   "id": "dcbd3cc98ebf4182",
+   "title": "Iran's Foreign Minister: Our armed forces are loaded and locked to confront any new aggression",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:24.679356Z",
+   "id": "b3a99d4eed50ace3",
+   "title": "纽约时报：特朗普考虑对伊朗发动新一轮大规模军事打击，油价涨超 4%",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:25.477911Z",
+   "id": "42bcdb35d37c23be",
+   "title": "Silver Hammer Issues Fahey Group Property Option Payment | HAMRF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:25.664611Z",
+   "id": "0123fdf4205ed5de",
+   "title": "INVESTOR ALERT: Stryker Corporation (SYK) Investors with Substantial Losses May Seek to Lead Class Action Lawsuit - February 22, 2027 Deadline",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:25.677071Z",
+   "id": "e4329fcdceba0a04",
+   "title": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:25.704799Z",
+   "id": "e53c2a52b574210d",
+   "title": "OSCE confirms four-year plan for future chairs, Switzerland says",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:25.716608Z",
+   "id": "2569cce76b9048d6",
+   "title": "Moreld ASA: Ocean Installer receives Limited Notice To Proceed – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T18:06:25.842562Z",
+   "id": "596a5e0d8b9aebb2",
+   "title": "Why IREN, Nebius and CoreWeave shares are down on Thursday?",
+   "source": "Invezz",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CRWV",
+    "NBIS"
    ]
   }
  ]
