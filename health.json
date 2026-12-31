@@ -139,8 +139,8 @@
   "error": null
  },
  "gn-t1-scoop2": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-nyt-deals": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-31T13:51:28.021689Z",
-  "candidates": 187,
-  "judged": 4,
+  "last_judged_utc": "2026-12-31T14:01:31.156856Z",
+  "candidates": 178,
+  "judged": 6,
   "stall_alert": false
  },
  "gn-newsfile": {
@@ -181,8 +181,8 @@
   "error": null
  },
  "gn-ai-lab-fin": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "whitehouse-actions": {
   "fails": 0,
