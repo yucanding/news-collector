@@ -1,16 +1,93 @@
 {
- "updated_utc": "2026-12-31T13:01:30.836377Z",
+ "updated_utc": "2026-12-31T13:07:46.921094Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1757,
-  "new": 25,
-  "candidates": 172,
-  "judged": 12,
+  "fetched": 1138,
+  "new": 8,
+  "candidates": 170,
+  "judged": 6,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "1e16485732dbb834",
+   "title": "New Book in the New York Times Bestselling YOU Franchise Makes Aging More Golden with Science, Straight Talk and Humor",
+   "summary": "In YOU: Getting Older, Cleveland Clinic's Michael Roizen, M.D., returns with new co-author and trust and estate attorney Ted Gordon to help older adults and their families navigate the medical, financial and social challenges of aging NEW YORK, Dec. 31, 2026 /PRNewswire/ -- As the oldest...",
+   "link": "https://www.prnewswire.com/news-releases/new-book-in-the-new-york-times-bestselling-you-franchise-makes-aging-more-golden-with-science-straight-talk-and-humor-302976739.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T13:05:00Z",
+   "tickers": [
+    "NYT"
+   ],
+   "title_tickers": [
+    "NYT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "645165d1ca3088c5",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-31T13:02:21Z",
+   "tickers": [
+    "NYT"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "362a99f820d88541",
+   "title": "Californians Turn to Disaster Apps to Navigate El Niño Flooding",
+   "summary": "In California, a new generation of natural disaster apps allow residents to track El Niño-fueled flood waters in addition to wildfires.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/californians-turn-to-disaster-apps-to-navigate-el-nino-flooding",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-31T13:00:22Z",
+   "tickers": [
+    "TRCK",
+    "WAT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "27dd191ffef450d3",
    "title": "Amped Fitness Denounces \"New Year, New You\" and Launches \"New Year, Same You.\"",
@@ -148,6 +225,108 @@
    "updated_article": false
   },
   {
+   "id": "39b0dec190031da5",
+   "title": "Herzfeld Credit Income Fund, Inc. Announces Distribution Payment",
+   "summary": "MIAMI BEACH, Fla., Dec. 31, 2026 (GLOBE NEWSWIRE) -- Herzfeld Credit Income Fund, Inc. (NASDAQ: HERZ) (the “Fund”) today announced that the Fund has made a monthly distribution of net income:",
+   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428823/0/en/herzfeld-credit-income-fund-inc-announces-distribution-payment.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T13:00:00Z",
+   "tickers": [
+    "HERZ",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "HERZ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9601cd3420f43c48",
+   "title": "BLAQclouds Announces ApolloID Phase 2 Launch, Advances Regulation A Initiative and Introduces BGTI.io Project Submissions",
+   "summary": "BLAQclouds launches ApolloID Phase 2, targeting single-click payments, advances a proposed $20M Regulation A offering and introduces BGTI.io",
+   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428824/0/en/blaqclouds-announces-apolloid-phase-2-launch-advances-regulation-a-initiative-and-introduces-bgti-io-project-submissions.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T13:00:00Z",
+   "tickers": [
+    "CLIK"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7caf9d0d4f523007",
+   "title": "Matinas BioPharma Announces Initial Closing of $5.5 Million Private Placement",
+   "summary": "PARSIPPANY, N.J., Dec. 31, 2026 (GLOBE NEWSWIRE) -- Matinas BioPharma Holdings, Inc. (NYSE American: MTNB) (the “Company”) today announced the initial closing of its previously announced approximately $5.5 million private placement. At the initial closing, the Company issued and sold an aggregate of 3,322,255 shares of common stock at a purchase price of $1.204 per share, for gross proceeds of approximately $4.0 million, before deducting offering expenses.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428825/32419/en/matinas-biopharma-announces-initial-closing-of-5-5-million-private-placement.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T13:00:00Z",
+   "tickers": [
+    "MTNB"
+   ],
+   "title_tickers": [
+    "MTNB"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3e30d3bd13db40eb",
+   "title": "Nuvectis Pharma Highlights Recent Pipeline Progress and Outlines 2027 Development Plans",
+   "summary": "Fort Lee, NJ, Dec. 31, 2026 (GLOBE NEWSWIRE) -- Nuvectis Pharma, Inc. (NASDAQ: NVCT) (\"Nuvectis\" or the \"Company\"), a clinical-stage biopharmaceutical company focused on developing innovative therapies for the treatment of complement-related conditions and oncology, announced today its business and strategic development plans for 2027, ahead of upcoming investor meetings in January.",
+   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428827/0/en/nuvectis-pharma-highlights-recent-pipeline-progress-and-outlines-2027-development-plans.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T13:00:00Z",
+   "tickers": [
+    "NDAQ",
+    "NVCT"
+   ],
+   "title_tickers": [
+    "NVCT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "490a24b1503772e2",
+   "title": "Alaska Silver Announces Grant of RSUs and Engagement of Resource Investment Publication | WAMFF Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/WAMFF/alaska-silver-announces-grant-of-rs-us-and-engagement-of-resource-nxqunqnlxzwf.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-31T13:00:00Z",
+   "tickers": [
+    "WAMFF"
+   ],
+   "title_tickers": [
+    "WAMFF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "0e028c9f6c4531c7",
    "title": "Portillo's Deadline: PTLO Investors Have Opportunity to Lead Portillo's Inc. Securities Fraud Lawsuit",
    "summary": "NEW YORK, Dec. 31, 2026 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Portillo's Inc. (NASDAQ: PTLO) between September 19, 2023 and May 4, 2026, inclusive (the \"Class Period\"), of the important January 11, 2027 lead plaintiff...",
@@ -185,6 +364,31 @@
     "deal"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "133d028e4690edd6",
+   "title": "PayPal Stock Jumps 17% on Stripe and Advent's $53 Billion Takeover Bid: What Investors Should Know",
+   "summary": "# PayPal Stock Jumps 17% on Stripe and Advent's $53 Billion Takeover Bid: What Investors Should Know By: WEEX| Reading time: 8 min 0 Share ![copy](https://weex.com/pages_static/_next/static/media/link_icon.3hlloqd76eolr.svg) [![Prefer us on Google](https://weex.com/pages_static/_next/static/media/google.134eih_hqj9nb.svg)Prefer us on Google](https://google.com/preferences/source?q=weex.com) PayPal stock produced one of its best single day performances in years on July 15, and the reason is straightforward. Stripe, the privately held payments giant founded by Patrick and John Collison, and private equity firm Advent International jointly approached PayPal's board with an acquisition offer valuing the company at approximately $53 billion. The bid landed at $60.50 per share, a roughly 28% pre",
+   "link": "https://weex.com/learn/articles/paypal-stock-jumps-17-on-stripe-and-advents-53-billion-takeover-bid-what-investors-should-know-szbb3qp3o33vs014e3a8jp65",
+   "source": "weex.com",
+   "tier": null,
+   "published_utc": "2026-12-31T12:54:53Z",
+   "tickers": [
+    "GOOGL",
+    "PYPL",
+    "RDI"
+   ],
+   "title_tickers": [
+    "PYPL"
+   ],
+   "cats": [
+    "mna",
+    "deal"
+   ],
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -321,6 +525,25 @@
     "activist"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "36e438e2d8029f27",
+   "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+   "summary": "Stock futures fell on Thursday morning as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald Trump is considering fresh military strikes on Iran. Advancing Treasury yields added to pressure on equities.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-31T12:44:18Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -4347,26 +4570,6 @@
    "updated_article": false
   },
   {
-   "id": "645165d1ca3088c5",
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-31T10:34:24Z",
-   "tickers": [
-    "NYT"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "0312352ca87635a7",
    "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
    "summary": "",
@@ -5527,26 +5730,6 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "信利拟 6500 万美元采购 应用材料 设备",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231175921977be4c1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:59:16Z",
-   "tickers": [
-    "AMAT"
-   ],
-   "title_tickers": [
-    "AMAT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -15166,6 +15349,28 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "台积电与 英特尔 加码面板级先进封装，半导体设备投资浪潮拉开帷幕",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612311039349866d753&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T02:38:44Z",
+   "tickers": [
+    "INTC",
+    "TSM"
+   ],
+   "title_tickers": [
+    "INTC",
+    "TSM"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4c189172c8c3fad4",
    "title": "Indian shares to rise on last day of 2026 on steady bank asset outlook",
    "summary": "",
@@ -16013,317 +16218,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "a20e1caf89df6015",
-   "title": "Balanced Purdue holds off Rodney Rice, No. 15 Southern California",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOE9hakEzRU5KejluYVEzNE9oeGxHcDZaZWJmS0k3aWZZRExoNnFNQnhwdFNnMzRORWtNUkZFV2NhcHByd2ZlSFhNSVNmc1VVQkRNeklmbDU0WEJYWHpvTktiUHpMU3hYbjlCR3o2eG1LNXVhWjN6WEE4NEtyOGFwbU9QWnh3dXhKbUYtR2MzTmtEZnJfVDA3WGVzbGJUcDQycHowMUx4a3FIMlVHdndENElXQVdBNzBVd2hVX3c4Zw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-31T01:57:17Z",
-   "tickers": [
-    "SO"
-   ],
-   "title_tickers": [
-    "SO"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1f34f4845844ed66",
-   "title": "SK Hynix plans KRW9.31 trillion DUV scanner purchase from ASML for memory production",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGM4dVRTWTBkWGlZTjltTmdZd294dlBad2ViRmNCMmU0S3hQNG5UM2lKOE5HajM2czVsUHRhUzlDei1zS0x0SkFzVl9FNFctRGhtc0hyeVJnYVI0Qm5JN2NhclRMZHdSLUt6bmlHNndIVVIxdFI5ZmZPNUc1ZGZXVG1wd3Jjcm9HVjg5NmdnTUdsWVE?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-31T01:56:28Z",
-   "tickers": [
-    "ASML",
-    "SKHY"
-   ],
-   "title_tickers": [
-    "ASML",
-    "SKHY"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "10d1fb7c931a3dce",
-   "title": "亚马逊 集中开展P-4账户审核 部分老店账号销售受限",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008682049?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T01:55:00Z",
-   "tickers": [
-    "AMZN"
-   ],
-   "title_tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b7312671803e951e",
-   "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmxpR3U3RVhCTkNDQnNwX25xQUdCNS1KWE8xejJtLXBITmZ3Zm1jeHFZMGItSXQwQzZTM0FkNTlTaFVnd0stZ0hIREVLZzZCQzRFelZtQmpCb1NQOUx3VVFEMUJnUjAtaktfSkFkTWdqNXpkTVFjT1ZsYllsWnRrU0t6MWdwd25pbTIxMV9CWEhoMmZNd21oLUwxSU1nWmo4TGpMT3kyMWJlU3F1TUphekxoV1FDTkh2OENkU3VhZTMzUXp5QVFfZFVaRzMxeVI2dEx3?oc=5",
-   "source": "The Economic Times",
-   "tier": null,
-   "published_utc": "2026-12-31T01:53:22Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1bf206bcfe4993bd",
-   "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmxpR3U3RVhCTkNDQnNwX25xQUdCNS1KWE8xejJtLXBITmZ3Zm1jeHFZMGItSXQwQzZTM0FkNTlTaFVnd0stZ0hIREVLZzZCQzRFelZtQmpCb1NQOUx3VVFEMUJnUjAtaktfSkFkTWdqNXpkTVFjT1ZsYllsWnRrU0t6MWdwd25pbTIxMV9CWEhoMmZNd21oLUwxSU1nWmo4TGpMT3kyMWJlU3F1TUphekxoV1FDTkh2OENkU3VhZTMzUXp5QVFfZFVaRzMxeVI2dEx30gHYAUFVX3lxTE91MnFzTkZBYmx6MlV5eHpkZkxWcXV3d3hIZ1Uxa05JZlNBVUV3VEpNYkpSZHJoSTd1NmE1MEQzRHUzMnpwMGZrdVZ0dXlrSV9zOFpMTGJNMXh5MG9YeDVfVG40ZmJuNlp0LTZpcktPb3QxRTlpMV8ySEl2Q0s2SWhrNFlQcDRVZTY4TUVoS3o0T2NqZDNJS2hIUXNxWC01QnNyU3p5YlNlY25uVE4wV09Nd2syTjREVmJidmJ3TS1ZbVpfS1F2THdSYWNqYS10N1J4ZC1FYW96ZA?oc=5",
-   "source": "The Economic Times",
-   "tier": null,
-   "published_utc": "2026-12-31T01:53:22Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6ca5f67cf19b548b",
-   "title": "Anavex (AVXL) Plunges 27% as FDA Rejects Pediatric Dose",
-   "summary": "# Anavex (AVXL) Plunges 27% as FDA Rejects Pediatric Dose By[PomiNews](https://pomegra.io/about/pomi-news) HealthcareNotable impact1m ago4 min read Share ![Anavex (AVXL) Plunges 27% as FDA Rejects Pediatric Dose](https://object.pomegra.io/public/anavex-avxl-plunges-27-as-fda-rejects-pediatric-dose.webp) Anavex shares fell about 27% to near $0.52 after the FDA disagreed with its pediatric blarcamesine dose, pausing Rett syndrome and Fragile X trial start-up. - Anavex (AVXL) fell about 27% to roughly $0.52 on Dec. 30 from a $0.713 close. - The company paused a Phase 3 Rett syndrome study and a Phase 2a Fragile X study after FDA dosing feedback. The FDA told Anavex that available nonclinical data support pediatric dosing only within defined exposure limits, and that the proposed dose was expe",
-   "link": "https://pomegra.io/news/anavex-avxl-plunges-27-as-fda-rejects-pediatric-dose",
-   "source": "pomegra.io",
-   "tier": null,
-   "published_utc": "2026-12-31T01:52:52Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "9a34c371a41109a9",
-   "title": "Surf Air Mobility to Acquire Tuvoli for $30.7M",
-   "summary": "# Surf Air Mobility to Buy Tuvoli for up to $30.7 Million ![](https://www.briefs.co/wp-content/uploads/2026/12/surf-air-mobility-to-buy-tuvoli-for-up-to-30-7-million.png) ###### **Summary:** - Surf Air Mobility Inc. (NYSE: SRFM) will acquire Tuvoli Holdings LLC in a transaction totaling as much as $30.7 million, to be paid via cash, stock and potential earn-out payments; the equity portion will equal roughly 9.99% of Surf Air Mobility common stock prior to its previously announced reverse stock split. Surf Air Mobility said it has agreed in a binding deal to purchase Tuvoli in a sale whose total consideration may reach $30.7 million and will include cash, equity and contingent earn-out amounts. The equity component will comprise about 9.99% of [Surf Air Mobility](https://www.sec.gov/Archiv",
-   "link": "https://briefs.co/news/surf-air-mobility-to-buy-tuvoli-for-up-to-30-7-million",
-   "source": "briefs.co",
-   "tier": null,
-   "published_utc": "2026-12-31T01:52:00Z",
-   "tickers": [
-    "SRFM"
-   ],
-   "title_tickers": [
-    "SRFM"
-   ],
-   "cats": [
-    "mna",
-    "financing"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "eb86726bf7cfbf20",
-   "title": "港股开盘 | 恒指低开0.66% 科技股走低 阿里巴巴-W (09988)跌1.59%",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008632130?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T01:48:19Z",
-   "tickers": [
-    "BABA"
-   ],
-   "title_tickers": [
-    "BABA"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "270f5dbd88f5729b",
-   "title": "Robin hood 第四季度加密货币交易量达482亿美元",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1008629749?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T01:46:00Z",
-   "tickers": [
-    "HOOD",
-    "RBNE"
-   ],
-   "title_tickers": [
-    "HOOD",
-    "RBNE"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T07:11:22.846325Z",
-   "id": "de0339180c2ea675",
-   "title": "Waystone ETF ICAV - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:11:22.850688Z",
-   "id": "c5cad1d051160e19",
-   "title": "Robeco UCITS ICAV - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:11:22.851396Z",
-   "id": "d8e5194efa27c33d",
-   "title": "Nordea ICAV ETF - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:11:22.852971Z",
-   "id": "c201d18ed9b8de41",
-   "title": "Koskisen Corporation changes the planned date of its Annual General Meeting 2027 – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:11:22.853813Z",
-   "id": "ab5bc620a2f141ac",
-   "title": "Palmer Square UCITS ICAV - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:11:22.855242Z",
-   "id": "0430fd1bb09b1e47",
-   "title": "Neuberger Berman Group LLC - Form 8.3 - MTU Aero Engines AG – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:11:22.856937Z",
-   "id": "8b60881dcc76eacb",
-   "title": "EQS-News: H2APEX: CFO Bert Althaus to Leave the Company – Jörg Klowat to Take Over on an Interim Basis",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:11:22.867365Z",
-   "id": "28105b20d4053476",
-   "title": "Pictet ICAV - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:21:25.222928Z",
-   "id": "30fd9f2f730b6057",
-   "title": "全国人大常委会表决通过金融法及修订后的人民银行法、银行业监督管理法",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:21:25.232455Z",
-   "id": "7057c0ebc4dd6b97",
-   "title": "China to hold 2027 annual parliamentary meeting on March 5: state media",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:21:25.233264Z",
-   "id": "a4c77b87dd5e1232",
-   "title": "Mao: no foreign ministry briefing on Jan. 1",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T07:21:25.234186Z",
-   "id": "dadc336ffef37061",
-   "title": "China to protect legitimate rights of its companies: Mao",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T07:21:25.242500Z",
    "id": "1e0160d43073b663",
@@ -24412,6 +24309,133 @@
    "cats": [],
    "tickers": [
     "MTNB"
+   ]
+  },
+  {
+   "utc": "2026-12-31T13:07:46.966157Z",
+   "id": "987418fa115c8391",
+   "title": "Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:47.233785Z",
+   "id": "8aee2cdc70a8ee26",
+   "title": "European Stocks Wrap Up Fourth Year of Gains Near Record Highs",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:47.307866Z",
+   "id": "9d7893d2dbd35bee",
+   "title": "China top legislature approves updated banking oversight law, effective April 1 - Xinhua",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:47.316163Z",
+   "id": "727ff856de7bcfa9",
+   "title": "中国外交部回应美国禁止中国汽车：违反市场经济规则，将坚决维护本国产业",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:47.317428Z",
+   "id": "6c604cc7d268747b",
+   "title": "China foreign ministry: Beijing will firmly protect its own auto sector amid US ban",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:47.324595Z",
+   "id": "6b97ae4f511b8738",
+   "title": "China foreign ministry: US breached market economy rules with Chinese car ban",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:47.439387Z",
+   "id": "a3ab138f6c093e22",
+   "title": "Data centre developers pay up to win support from locals",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:47.989165Z",
+   "id": "5569bc464d21e1f4",
+   "title": "Apolosign Introduces Interactive Virtual Fish Tank to Make Family Routines More Engaging",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:48.546602Z",
+   "id": "a46f7f916719a308",
+   "title": "Holding(s) in Company | EDVMF Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T13:07:48.682245Z",
+   "id": "39b0dec190031da5",
+   "title": "Herzfeld Credit Income Fund, Inc. Announces Distribution Payment",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "HERZ",
+    "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-31T13:07:48.689706Z",
+   "id": "1e16485732dbb834",
+   "title": "New Book in the New York Times Bestselling YOU Franchise Makes Aging More Golden with Science, Straight Talk and Humor",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "NYT"
+   ]
+  },
+  {
+   "utc": "2026-12-31T13:07:48.726017Z",
+   "id": "490a24b1503772e2",
+   "title": "Alaska Silver Announces Grant of RSUs and Engagement of Resource Investment Publication | WAMFF Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "WAMFF"
    ]
   }
  ]
