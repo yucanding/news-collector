@@ -1,13 +1,15 @@
 {
- "updated_utc": "2026-12-31T05:06:26.980111Z",
+ "updated_utc": "2026-12-31T05:12:09.643187Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "sec-8k": "ParseError: syntax error: line 1, column 61"
+ },
  "counts": {
-  "fetched": 1762,
-  "new": 12,
-  "candidates": 102,
-  "judged": 9,
+  "fetched": 1765,
+  "new": 3,
+  "candidates": 101,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
@@ -50,26 +52,6 @@
    "updated_article": false
   },
   {
-   "id": "24d9ac05e06f484b",
-   "title": "UK stocks’ biggest winners and losers of 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTFKcHJnaTJrWTRzYUtqOFNubUJteDRxcUNuV3dJN1ZvSWtHR3RPaElGWHh2dVRFbUw1OUUxVlE4V0F0RlNqZlRBYnl2MWF6Y1ZqaDlWcVJZWUl0UUV0N2V1SVZaLUlBRG1OaS1mcGthbFpmYmkzN01HMzVLU3luNWZyVEk?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-31T05:01:13Z",
-   "tickers": [
-    "WNRS"
-   ],
-   "title_tickers": [
-    "WNRS"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "ee92674de4e88b92",
    "title": "‘Fortress Europe’ creates hostile trading conditions for UK business",
    "summary": "",
@@ -103,6 +85,26 @@
     "mna"
    ],
    "score": 6,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "24d9ac05e06f484b",
+   "title": "UK stocks’ biggest winners and losers of 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTFKcHJnaTJrWTRzYUtqOFNubUJteDRxcUNuV3dJN1ZvSWtHR3RPaElGWHh2dVRFbUw1OUUxVlE4V0F0RlNqZlRBYnl2MWF6Y1ZqaDlWcVJZWUl0UUV0N2V1SVZaLUlBRG1OaS1mcGthbFpmYmkzN01HMzVLU3luNWZyVEk?oc=5",
+   "source": "Financial Times",
+   "tier": 1,
+   "published_utc": "2026-12-31T05:00:28Z",
+   "tickers": [
+    "WNRS"
+   ],
+   "title_tickers": [
+    "WNRS"
+   ],
+   "cats": [],
+   "score": 3,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -157,6 +159,26 @@
     "macro"
    ],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3bb2b729da3d4896",
+   "title": "Cloudflare ( NET ) 股票隔夜走势受关注：原因如下",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008646804?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T04:58:57Z",
+   "tickers": [
+    "NET"
+   ],
+   "title_tickers": [
+    "NET"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -414,6 +436,26 @@
     "reg"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "755407e2aa2cb206",
+   "title": "YES BANK Approves ₹53,180 Crore Investment by SMBC",
+   "summary": "# YES BANK Approves ₹53,180 Crore Investment by SMBC ## YES BANK approves a proposed ₹53,180 crore equity investment by SMBC, which will increase the Japanese banking group's stake to approximately 62%. New Update The Board of Directors of YES BANK Limited (“YES BANK” or “the Bank”), at its meeting held today, approved a transaction, to be implemented through a composite scheme of amalgamation, under which Sumitomo Mitsui Banking Corporation (“SMBC”), the Bank’s largest shareholder and a wholly owned subsidiary of Sumitomo Mitsui Financial Group, Inc. (“SMFG”), will invest up to ₹53,180 crore (~US$5.7 billion) of fresh equity capital in YES BANK and amalgamate its four onshore India branches into the Bank as an integral part of the scheme. As part of this transaction, SMBC will also make a",
+   "link": "https://smestreet.in/banking/yes-bank-smbc-investment-53180-crore-12967454",
+   "source": "smestreet.in",
+   "tier": null,
+   "published_utc": "2026-12-31T04:31:57Z",
+   "tickers": [
+    "SMFG"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -804,7 +846,7 @@
   },
   {
    "id": "2240869ef0d21ec7",
-   "title": "花旗：2027年要持有“AI脚手架”标的，维持做多PANW、 NET 等2026年赢家",
+   "title": "花旗：2027年要持有“AI脚手架”标的，维持做多 PANW 、NET等2026年赢家",
    "summary": "",
    "link": "https://news.futunn.com/post/1008644680?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -879,6 +921,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "媒体爆料领克2027年推换电新车，会接入 蔚来 换电吗？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612311217459516af85&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T04:02:36Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2790,28 +2852,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "台积电与 英特尔 加码面板级先进封装，半导体设备投资浪潮拉开帷幕",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612311039349866d753&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T02:38:44Z",
-   "tickers": [
-    "INTC",
-    "TSM"
-   ],
-   "title_tickers": [
-    "INTC",
-    "TSM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4c189172c8c3fad4",
    "title": "Indian shares to rise on last day of 2026 on steady bank asset outlook",
    "summary": "",
@@ -3295,7 +3335,7 @@
   },
   {
    "id": "18f371460dea7238",
-   "title": "马斯克与贝佐斯开辟新战场：Slate低价电动皮卡开始生产，特斯拉(TSLA.US)Cybertruck面临新对手",
+   "title": "马斯克与贝佐斯开辟新战场：Slate低价电动皮卡开始生产， 特斯拉 ( TSLA .US)Cybertruck面临新对手",
    "summary": "",
    "link": "https://news.futunn.com/post/1008636227?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4986,6 +5026,26 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9e345139d3dc7764",
+   "title": "Bitcoin Tops $51,000 Amid Signs of Consensus on Quantum Security",
+   "summary": "Bitcoin climbed above $51,000 on the final day of the year, boosted by signs that developers are edging closer to consensus on how to improve security for the original cryptocurrency.",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/bitcoin-reclaims-50-000-on-signs-of-consensus-on-new-security",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2026-12-31T00:57:21Z",
+   "tickers": [
+    "QMCO"
+   ],
+   "title_tickers": [
+    "QMCO"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -9775,7 +9835,7 @@
   },
   {
    "id": "e0725de3bb5e0518",
-   "title": "成交额TOP20｜Palantir强势十连阳，股价创新高；特斯拉上海超级工厂年产量首破百万辆；网安股升势不止，PANW、 CRWD 涨3%",
+   "title": "成交额TOP20｜Palantir强势十连阳，股价创新高；特斯拉上海超级工厂年产量首破百万辆；网安股升势不止， PANW 、CRWD涨3%",
    "summary": "",
    "link": "https://news.futunn.com/post/1008619593?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16481,222 +16541,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "a35b7e9a5559f11a",
-   "title": "Artificial Intelligence: News, Business, Science",
-   "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
-   "link": "https://the-decoder.com/luma-ais-new-uni-1-image-model-tops-nano-banana-2-and-gpt-image-1-5-on-logic-based-benchmarks",
-   "source": "the-decoder.com",
-   "tier": null,
-   "published_utc": "2026-12-30T18:17:47Z",
-   "tickers": [
-    "ANT",
-    "NYT",
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fa0dd165fb67965f",
-   "title": "Artificial Intelligence: News, Business, Science",
-   "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects involving hundreds of people. Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
-   "link": "https://the-decoder.com/openai-gpt-6-3-astra-audio-video-persistent-mode",
-   "source": "the-decoder.com",
-   "tier": null,
-   "published_utc": "2026-12-30T18:17:47Z",
-   "tickers": [
-    "ANT",
-    "NYT",
-    "PPLI"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "09e066515cd99793",
-   "title": "Hughes Satellite sends out competing bankruptcy plans to creditors",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMXlJLVUwR3F2VVlNNVltUHZDN1NHT0pPY1k1TTZkZnpLMlNPaU54TGl2bUx5U05hWkgzYjZIZ3phaW52RFE5WGcxNTQ1SDdNRERPN2J4bnFvOEdHRnVoaEZHUWMwMVFFdkNUYlM1TGozM25fTDZRYmdJZWRFbTBIbVFlVjVtek1mTHdNdHN4WWlHTllab1FZWUpUblJIR3ZrSWJ0aVZDSTF5eGhwVTk4T09QLXBWNDg?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T18:17:38Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-30T22:06:29.949299Z",
-   "id": "af478978d73b3078",
-   "title": "Miami Developer Who Fled Cuba Rules Out Building Business There",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T22:06:29.955055Z",
-   "id": "533d38e1eef58498",
-   "title": "Billionaires Set New Price Records for Mansions as Overall Home Sales Slow",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T22:06:30.012853Z",
-   "id": "67034db0cfcbc12a",
-   "title": "TALKIATRY MANAGEMENT SERVICES, LLC PROVIDES NOTICE OF DATA EVENT",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T22:06:30.063806Z",
-   "id": "c77dc6310d3aa17d",
-   "title": "Shandong Xinhua Pharmaceutical Co Ltd (SHNXY.PK) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T22:06:30.086435Z",
-   "id": "89b54a897688e165",
-   "title": "Rams QB Stetson Bennett suspended for violating PED policy",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T22:06:30.163330Z",
-   "id": "8907380941bec0d7",
-   "title": "Dow Falls Nearly 500 Points as AI Uncertainty Mounts",
-   "source": "Newsmax",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-30T22:06:30.281946Z",
-   "id": "29acb66d7e5cbcbc",
-   "title": "PBF Energy to Release Fourth Quarter 2026 Earnings Results",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "PBF"
-   ]
-  },
-  {
-   "utc": "2026-12-30T22:06:30.304069Z",
-   "id": "9a7d76183eed73a7",
-   "title": "Allied Critical Metals Inc. 2026 Year-End Letter to Shareholders | ACMIF Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ACMIF",
-    "CRML"
-   ]
-  },
-  {
-   "utc": "2026-12-30T22:06:30.304951Z",
-   "id": "48feda231474f6c9",
-   "title": "Platauro Metals Grants Stock Options | PUROF Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "PUROF"
-   ]
-  },
-  {
-   "utc": "2026-12-30T22:06:30.305888Z",
-   "id": "634fa5ef8f40b0e9",
-   "title": "Quantum Adopts Semi-Annual Financial Reporting | ATOXF Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "QMCO"
-   ]
-  },
-  {
-   "utc": "2026-12-30T22:06:30.307013Z",
-   "id": "95f05d237955758e",
-   "title": "Nixxy, Inc. Adjourns 2026 Annual Meeting of Stockholders to February 19, 2027 to Allow Additional Time for Stockholder Voting | NIXX Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NIXX"
-   ]
-  },
-  {
-   "utc": "2026-12-30T22:06:30.308040Z",
-   "id": "6f5a7b138839973d",
-   "title": "Osisko Gold Announces Resumption of MSC Construction Activities at the Cariboo Gold Project | OGG Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "OGG"
-   ]
-  },
-  {
-   "utc": "2026-12-30T22:06:30.319706Z",
-   "id": "4690ca4c1c637423",
-   "title": "New York Stocks Fall for Third Straight Day, Dow Plunges 493 Points… Nvidia Drops 2.5% as AI Chip Competition Fears Spread",
-   "source": "finance.biggo.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-30T22:11:33.280219Z",
-   "id": "8e40cb34b9fc02c8",
-   "title": "Glorysoft (Shanghai) plans 6.7 million H shares in global offering",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-30T22:11:34.135885Z",
    "id": "a7d29dd7862c23d5",
@@ -24739,6 +24586,146 @@
    "tickers": [
     "SKHY"
    ]
+  },
+  {
+   "utc": "2026-12-31T05:12:10.116947Z",
+   "id": "668c96d1c1706208",
+   "title": "Lula appoints Aguinaldo Ribeiro as trade minister",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:10.117713Z",
+   "id": "b08cb7ce48d7aed1",
+   "title": "Lula appoints Jorge Viana as Brazil environment minister",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:10.278813Z",
+   "id": "51f95b9ac621353c",
+   "title": "美国现货以太坊ETF昨日净流入2190万美元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:10.279377Z",
+   "id": "cbcd931175c3f076",
+   "title": "美国现货比特币ETF昨日净流入5320万美元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:10.281125Z",
+   "id": "bfe8cbde07cd8e20",
+   "title": "市场震荡上扬，A500ETF易方达（159361）半日获1.32亿份净申购",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:10.281832Z",
+   "id": "a14b89f484b37c98",
+   "title": "科创板系列指数集体上涨，科创50ETF易方达（588080）近一月合计“吸金”约474亿元、领跑科创50ETF",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:10.713221Z",
+   "id": "9cdb0f1e2f1d6c55",
+   "title": "Presidential campaigns and AI regulation: What we’re watching for in 2027",
+   "source": "NBC News",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:10.903530Z",
+   "id": "ad97212fa6bfd61d",
+   "title": "TALKIATRY MANAGEMENT SERVICES, LLC PROVIDES NOTICE OF DATA EVENT",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:11.339722Z",
+   "id": "6ba76f061980ea8b",
+   "title": "CVA Innovation Lists on HKEX: Automotive-Grade Chips in Mass Production and Delivery, Robotics Applications Open Long-Term Growth Potential",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:11.345411Z",
+   "id": "24e952435ae9e009",
+   "title": "News from woojumat",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:11.360900Z",
+   "id": "a3b990024f35149f",
+   "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies'",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:11.431657Z",
+   "id": "9ca7afe7271e3be5",
+   "title": "Dow Jones Futures: Market Rally Undercuts Support; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
+   "source": "Investor's Business Daily",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:11.440465Z",
+   "id": "599bcd0c3a6fbc32",
+   "title": "Quote of the Day: Cuban Military: Once Robust, Now Threadbare",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T05:12:11.442708Z",
+   "id": "bcd53e0f51ed5cfb",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }

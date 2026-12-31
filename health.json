@@ -79,8 +79,8 @@
   "error": null
  },
  "sec-8k": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "ParseError: syntax error: line 1, column 61"
  },
  "bbg-markets": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-31T05:06:26.980111Z",
-  "candidates": 102,
-  "judged": 9,
+  "last_judged_utc": "2026-12-31T05:12:09.643187Z",
+  "candidates": 101,
+  "judged": 1,
   "stall_alert": false
  },
  "gn-newsfile": {
