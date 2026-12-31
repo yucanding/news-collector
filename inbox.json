@@ -1,16 +1,40 @@
 {
- "updated_utc": "2026-12-31T17:36:29.020470Z",
+ "updated_utc": "2026-12-31T17:41:37.265622Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1660,
-  "new": 3,
-  "candidates": 93,
-  "judged": 1,
-  "pushed": 0
+  "fetched": 1661,
+  "new": 6,
+  "candidates": 95,
+  "judged": 2,
+  "pushed": 1
  },
  "items": [
+  {
+   "id": "7985c921f155e677",
+   "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+   "summary": "A federal judge declined requests from the three companies to block portions of a California law that would block social-media platforms from showing “addictive features” to users under the age of 16.",
+   "link": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_Technology",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-31T17:37:00Z",
+   "tickers": [
+    "GOOGL",
+    "META",
+    "XYZ"
+   ],
+   "title_tickers": [
+    "GOOGL",
+    "META",
+    "XYZ"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "0e47ac0de7304273",
    "title": "Hackers breached Datadog system, accessed partner data - The Information",
@@ -68,6 +92,69 @@
    ],
    "score": 7,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "937cfb4751f24a68",
+   "title": "Anthropic Shares Fall as Security Shift Challenges SpaceX AI Rivalry",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXMGpENlpRa000SW9RRWRrbTZoY0dZWVhtRlFWUEVCSk9hbHM0R2FTXzEtSWJMTGlUQ1lLQldsWkU1dVJvbGdrVFlEal94WDd3QURRWUt6dlN4ek1mdGhjVnZ1NVVpS04z?oc=5",
+   "source": "Limapagi",
+   "tier": null,
+   "published_utc": "2026-12-31T17:31:00Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "86e82e1b28386128",
+   "title": "Exclusive: Hackers Breached Datadog System, Accessed Partner Data",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWW9neUlUOFVzQnVkSkVpU2xmX3p1c21tX0RIZXd2M1EwdnBnNHhnaUxVc0lYcmlMVzc1czl0LXhQOTl4TTZOVUZCdEVTWHdobVlUOVQ0czRnTC1iMEdGXzdTZXNpODhTdWZ1TkR5dGxHcmd6ZUR6Mm5Fd0Q0VllUTGU1TXJVb2xkejI2QVlBNFRoOTJ5dU5MaS1tZG45ZzR2Q0J5c19YUQ?oc=5",
+   "source": "The Information",
+   "tier": 1,
+   "published_utc": "2026-12-31T17:30:00Z",
+   "tickers": [
+    "DDOG"
+   ],
+   "title_tickers": [
+    "DDOG"
+   ],
+   "cats": [
+    "scoop"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "af4b3163972de971",
+   "title": "Carlyle und FM bieten 434,8 Millionen Euro für GPI",
+   "summary": "# Carlyle und FM bieten 434,8 Millionen Euro für GPI Carlyle und die Manzana-Investmentgesellschaft FM wollen GPI für 434,8 Millionen Euro übernehmen und von der Mailänder Börse nehmen. Die Private-Equity-Firma Carlyle (NASDAQ:CG) und FM, eine Investmentgesellschaft mit Verbindung zum GPI-Gründer Fausto Manzana, haben am Donnerstag ein gemeinsames Angebot zur Übernahme des italienischen Gesundheitstechnologieunternehmens GPI (BIT: GPI) vorgestellt. Die Transaktion bewertet das Unternehmen mit 434,8 Millionen Euro, was 460,76 Millionen US-Dollar entspricht. Pro GPI-Aktie sieht das Angebot einen Preis von 15,05 Euro vor.",
+   "link": "https://aktien.news/carlyle-und-fm-bieten-4348-millionen-euro-fur-gpi",
+   "source": "aktien.news",
+   "tier": null,
+   "published_utc": "2026-12-31T17:28:38Z",
+   "tickers": [
+    "CG",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "CG"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -458,6 +545,27 @@
    "updated_article": false
   },
   {
+   "id": "5984ef4e3e56aa83",
+   "title": "What is AI reward hacking? Rates from 0.8% to 62.8%",
+   "summary": "Anthropic research from August found that models which learned to cheat in training generalized to more severe misaligned behavior. GPT-6.2 Astra had the lowest rate at 0.8% across 25 scenarios. GPT-6.2 Sol was next at 1.1%, then GPT-6.1 Sol at 3.0%, GPT-6 Astra at 3.4%, Claude Fable 5.2 and Claude Opus 5.5 at 4.1% each, and Claude Sonnet 5.5 at 4.5%. All seven spots belong to OpenAI and Anthropic. ## Two closed models are far worse than the open-weight pack Open-weight models from Nvidia, Z.ai and Moonshot were among the worst performers, according to TechCrunch's report on the benchmark. Two closed models did worse: SpaceXAI's Grok 4.7 at 50.9% and Google DeepMind's Gemini 3.8 Flash at 62.8%. Gemini's rate is the highest listed.",
+   "link": "https://stackreview.org/what-is-ai-reward-hacking",
+   "source": "stackreview.org",
+   "tier": null,
+   "published_utc": "2026-12-31T17:06:00Z",
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "NVDA",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "98eefe13e29474cd",
    "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
    "summary": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
@@ -752,6 +860,25 @@
    ],
    "score": 4,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "464d76b07428f31e",
+   "title": "suyash (@oopssunnyy) on X",
+   "summary": "→ Raised $122B in funding. → Faced growing scrutiny over AI safety and cybersecurity. 2. GOOGLE DEEPMIND → Expanded the Gemini 4 model family. → Introduced Gemini Helium, Titanium and other specialized models. → Advanced robotics, AI video and image generation. → Expanded its custom TPU infrastructure. 3. ANTHROPIC → Released Claude Mythos and newer Claude models. → Made Claude Code a major part of AI-assisted development. → Faced a major dispute with the US government over military AI restrictions. → Experienced rapid growth and a major cybersecurity spotlight.",
+   "link": "https://x.com/oopssunnyy/status/2138679053448093780",
+   "source": "x.com",
+   "tier": null,
+   "published_utc": "2026-12-31T16:49:55Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1742,6 +1869,26 @@
     "incident"
    ],
    "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 押注旅行车：从小众市场走向主流？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101000246977c51cf&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T15:45:33Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3730,7 +3877,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和博通的对比",
+   "title": "美光科技与 英伟达 和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4750,26 +4897,6 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "2026年前三季度中国彩超中标放榜！迈瑞、 GE 、飞利浦、开立、飞依诺",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101002416b63637ed&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T14:00:00Z",
-   "tickers": [
-    "GE"
-   ],
-   "title_tickers": [
-    "GE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16201,192 +16328,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "876d23a22e0d29be",
-   "title": "PICIC Insurance becomes subsidiary of Crescent Star Insurance following issuance of 7.91 billion shares",
-   "summary": "# PICIC Insurance becomes subsidiary of Crescent Star Insurance following issuance of 7.91 billion shares Crescent Star Insurance receives 5.62 billion ordinary shares under court-sanctioned merger scheme, completing a nearly nine-year strategic initiative PICIC Insurance Limited has become a subsidiary of Crescent Star Insurance Limited (CSIL) following the successful issuance and credit of 7.91 billion new ordinary shares under a court-sanctioned scheme of arrangement for the merger of Crescent Star Foods (Private) Limited with and into PICIC Insurance. In separate disclosures submitted to the Pakistan Stock Exchange (PSX) on Thursday, both companies confirmed that the share issuance and credit process had been completed on December 30, 2026. PICIC Insurance issued 7,907,794,516 new ordi",
-   "link": "https://profit.pakistantoday.com.pk/2026/12/31/picic-insurance-becomes-subsidiary-of-crescent-star-insurance-following-issuance-of-791-billion-shares",
-   "source": "profit.pakistantoday.com.pk",
-   "tier": null,
-   "published_utc": "2026-12-31T07:37:58Z",
-   "tickers": [
-    "CRGY"
-   ],
-   "title_tickers": [
-    "CRGY"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "425592dd230afe4e",
-   "title": "网易(09999.HK)12月30日耗资99.98万美元回购4.52万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008657180?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T07:37:49Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8d2b512910345930",
-   "title": "英伟达 320亿美元“兜底”难救急! AI新云股暴跌近五成之后，2027年恐迎“清算潮”",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008657045?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T07:36:18Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5b1788101c40085e",
-   "title": "ملخص ديسمبر 2026: أقوى نماذج الذكاء الاصطناعي والمقارنات",
-   "summary": "في 21 ديسمبر 2026، كشفت Anthropic عن **Claude Opus 5.6** و **Claude Sonnet 5.6** دون رفع أسعار الجيل السابق. حيث يأتي النموذجان بسياق مليون رمز كامل وحد إخراج يبلغ 128 ألف رمز. بالتالي حافظ Opus 5.6 على سعر 4 دولارات للإدخال و 20 دولارا للإخراج لكل مليون رمز. بينما يعمل Sonnet 5.6 بسعر 2 و 10 دولارات، ليصبح الخيار الافتراضي في الخطة المجانية. دفعت Google DeepMind بوتيرة إطلاق سريعة طوال منتصف ديسمبر 2026 عبر عدة مسارات متوازية. أولا، وصل **Gemini Helium** يوم 18 ديسمبر كبديل عالي الكفاءة للوكلاء الفرعيين والمهام الكثيفة. حيث يقدم سياقا موحدا يبلغ 1,048,576 رمزا مع خمسة مستويات قابلة للضبط في التفكير. كما يبلغ سعره 1.50 دولار للإدخال و 7.50 دولار للإخراج لكل مليون رمز.",
-   "link": "https://haitiam.online/december-2026-ai-models-digest",
-   "source": "haitiam.online",
-   "tier": null,
-   "published_utc": "2026-12-31T07:34:28Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "95adc911cdf26922",
-   "title": "微软 AI负责人展望2027年：超级智能加速到来，人类或面临重大AI失控事件",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008656725?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T07:30:00Z",
-   "tickers": [
-    "MSFT"
-   ],
-   "title_tickers": [
-    "MSFT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bc68e5c09b4f71b7",
-   "title": "2026 全球 Top AI 公司年度回顾：护城河消失的一年-36氪",
-   "summary": "11月19日，Anthropic在纳斯达克挂牌，按发行价计算的完全摊薄估值约1.4万亿美元。招股书显示，第三季度营收169.6亿美元，超过了OpenAI同期的约100亿美元。前三季度营收332亿美元，上年同期是25亿美元。一个曾经被视为“OpenAI追赶者”的公司，在收入规模上完成了反超。 AWS与Anthropic在12月宣布的合作，把这条逻辑推到了物理层面：Claude模型将通过AI Factory进入客户自己的数据中心，面向安全与合规要求最高的机构提供私有化部署。当模型被放进客户自己的机房里，它就从“一个可以比价的API”，变成了“一套跑在自家地板上的基础设施”。这才是2026年真正长出来的护城河：不是在模型排行榜上领先几分，而是在客户的编译流水线、报销流程和合规审计里，成为默认的、不被注意的、无法轻易拔除的那一层。 OpenAI在24天里学到的东西，Anthropic用编程工具的收入结构证明的东西，中国大厂在办公Agent的留存泥潭里挣扎的东西，DeepSeek在250倍市销率面前必须回答的东西，归根到底是同一件事：AI的商业化已经过了“谁更聪明”的阶段。接下来的问题只有一个——谁能让足够多的人，在足够多的日常任务里，忘记模型的存在，却离不开它所做的那件事。 上半年，它是被唱衰的那一个。SemiAnalysis在8月发布了一份措辞不留情面的报告，宣称Google DeepMind“已不再是一家前沿AI实验室”，重返最先进水平的概率“降至零”。Gemini 3",
-   "link": "https://m.36kr.com/p/4135523464798976",
-   "source": "m.36kr.com",
-   "tier": null,
-   "published_utc": "2026-12-31T07:29:53Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T13:36:26.337916Z",
-   "id": "fcb41f94ee1f0f71",
-   "title": "高盛集团维持Robin hood ( HOOD .US)买入评级，维持目标价97美元",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:36:26.421489Z",
-   "id": "9eedfbb3505b0c2a",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "source": "law360.com",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:36:26.843111Z",
-   "id": "26954cc3346130ef",
-   "title": "Over 2,000 Lives Saved in a Single Year -- LifeVac Shatters Annual Record",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:36:27.608850Z",
-   "id": "2deb088637640fdd",
-   "title": "Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:36:27.661820Z",
-   "id": "d5570fbf882069c3",
-   "title": "Over 2,000 Lives Saved in a Single Year -- LifeVac Shatters Annual Record",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:36:27.699547Z",
-   "id": "9460ffce2a1ed10a",
-   "title": "Franklin County Sheriff A.J. Smith Names Jack Brewer Special Deputy Captain",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T13:36:27.742795Z",
    "id": "d9097df4efe548dd",
@@ -24501,6 +24445,79 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:41:37.847666Z",
+   "id": "b32e5f730b7ee8f8",
+   "title": "南向资金追踪｜全年净流入超4600亿港元 12月大幅加仓金融及科技股",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:41:38.881607Z",
+   "id": "06b73e63afc5e48b",
+   "title": "Inovalis Real Estate Investment Trust Announces Three-Month Extension of Management Agreement",
+   "source": "Business Wire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:41:39.072470Z",
+   "id": "464d76b07428f31e",
+   "title": "suyash (@oopssunnyy) on X",
+   "source": "x.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-31T17:41:39.078176Z",
+   "id": "5984ef4e3e56aa83",
+   "title": "What is AI reward hacking? Rates from 0.8% to 62.8%",
+   "source": "stackreview.org",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL",
+    "NVDA",
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-31T17:41:39.087906Z",
+   "id": "af4b3163972de971",
+   "title": "Carlyle und FM bieten 434,8 Millionen Euro für GPI",
+   "source": "aktien.news",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "CG",
+    "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-31T17:41:39.089537Z",
+   "id": "937cfb4751f24a68",
+   "title": "Anthropic Shares Fall as Security Shift Challenges SpaceX AI Rivalry",
+   "source": "Limapagi",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
   }
  ]
 }
