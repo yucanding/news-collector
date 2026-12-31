@@ -1,16 +1,128 @@
 {
- "updated_utc": "2026-12-31T16:51:43.121273Z",
+ "updated_utc": "2026-12-31T17:02:41.664436Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1715,
-  "new": 7,
-  "candidates": 101,
-  "judged": 4,
+  "fetched": 1114,
+  "new": 3,
+  "candidates": 83,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "1ea29c0e4081f9c2",
+   "title": "Big Take: What’s driving US consumer resilience",
+   "summary": "Despite high gas prices, stubborn inflation and a low-hire, low-fire job market, Americans spent this year. Sarah Holder hits the streets to talk to holiday shoppers about how the economic vibes squared with their budgets. And Bloomberg reporters Josyana Joshua and Julia Fanzeres unpack what those trends tell us about the state of the US economy. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-31T17:00:06Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "885907319da2fd5f",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-31T16:59:59Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "be530a45ba859ef0",
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-31T16:59:16Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "645165d1ca3088c5",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-31T16:52:54Z",
+   "tickers": [
+    "NYT"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0adba22e20c48774",
+   "title": "2026 Consumer Spending Holds Firm",
+   "summary": "The US economy appears to be heading into 2027 on solid footing, though volatility in financial markets has underscored the risks it faces in the new year. Recent figures on consumer spending suggest one of the economy’s most important drivers of growth remained resilient to close out 2026Despite high inflation, consumer spending has held firm. The decline in gasoline prices helped free up cash to spend elsewhere during the holiday shopping season, boosting retail sales across a variety of categories in November. Even after adjusting for inflation, consumer spending picked up headed into the final weeks of the year. Dana Telsey, founder and CEO of Telsey Advisory Group, said holiday sales accelerated both online and in stores. (Source: Bloomberg)",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/2026-consumer-spending-holds-firm-video",
+   "source": "Bloomberg",
+   "tier": 1,
+   "published_utc": "2026-12-31T16:52:16Z",
+   "tickers": [
+    "FGL",
+    "SLDB"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "de8f4dbd809ead6d",
    "title": "Trump Announces 15% Tariff on Refined Copper",
@@ -144,6 +256,26 @@
    "title_tickers": [],
    "cats": [
     "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "595d0ad9480c75a9",
+   "title": "High Liner Foods Sale to Japan’s Umios Clears Court Approval",
+   "summary": "# High Liner Foods Sale to Japan’s Umios Clears Court Approval Date: Share post: [High Liner Foods](https://highlinerfoods.com/), which supplies frozen seafood to grocery stores and restaurants across Canada from Vancouver to Halifax, is on track to become 100% Japanese-owned. Shareholders and a court have approved the proposed $1.25-billion acquisition that would turn the publicly traded Canadian company into a wholly owned subsidiary of Japan’s [Umios Corporation](https://www.umios.com/en/). Umios plans to retain High Liner’s Nova Scotia headquarters, employees and operations. The Supreme Court of Nova Scotia [approved the transaction](https://highlinerfoods.com/news/item/122799) on December 17, two days after High Liner’s shareholders voted in favour of the proposed sale. The $1.25-bill",
+   "link": "https://retail-insider.com/bulletin/2026/12/high-liner-foods-sale-to-japans-umios-clears-court-approval",
+   "source": "retail-insider.com",
+   "tier": null,
+   "published_utc": "2026-12-31T16:24:29Z",
+   "tickers": [
+    "TRCK"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
    ],
    "score": 5,
    "link_is_redirect": false,
@@ -364,7 +496,7 @@
   {
    "id": "e8450364b55c75e0",
    "title": "Haveli Investments takes Commerce.com private in $380m AI commerce bet",
-   "summary": "# Haveli Investments takes Commerce.com private in $380m AI commerce bet A tech-focused PE firm acquires the BigCommerce parent at a 28% premium, backing agentic commerce infrastructure as AI rewires online retail. Thu, 31 December 2026 [AI level 2 of 5](https://disrupts.disruptsmedia.com/editorial/ai-policy#levels)AI level Commerce.com (Nasdaq: CMRC), the Austin-based parent of e-commerce platform BigCommerce, data-feed specialist Feedonomics and no-code storefront builder Makeswift, has agreed to be acquired by Haveli Investments in an all-cash deal valuing the company at approximately $380 million. Shareholders will receive $4.15 per share, representing a 28% premium to the closing price on the day of announcement and a 34% premium to the 90-day volume-weighted average. The transaction ",
+   "summary": "# Haveli Investments takes Commerce.com private in $380m AI commerce bet A tech-focused PE firm acquires the BigCommerce parent at a 28% premium, backing agentic commerce infrastructure as AI rewires online retail. Thu, 31 December 2026 [AI level 2 of 5](https://disrupts.disruptsmedia.com/editorial/ai-policy#levels)AI level 2 of 5: drafted by our AI editorial assistant from the company's Commerce.com (Nasdaq: CMRC), the Austin-based parent of e-commerce platform BigCommerce, data-feed specialist Feedonomics and no-code storefront builder Makeswift, has agreed to be acquired by Haveli Investments in an all-cash deal valuing the company at approximately $380 million. Shareholders will receive $4.15 per share, representing a 28% premium to the closing price on the day of announcement and a 34",
    "link": "https://disrupts.disruptsmedia.com/retail-e-commerce/haveli-investments-takes-commercecom-private-380m-ai-commerce-bet",
    "source": "disrupts.disruptsmedia.com",
    "tier": null,
@@ -1489,26 +1621,6 @@
    "updated_article": false
   },
   {
-   "id": "645165d1ca3088c5",
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-31T15:12:39Z",
-   "tickers": [
-    "NYT"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "74c12d0f288b3dd4",
    "title": "研究人员警告黑客正武器化新 iOS 漏洞，最多 3.5 亿部 iPhone 或受影响",
    "summary": "深潮 TechFlow 消息，12 月 31 日，据路透社报道，移动安全公司 iVerify 与浏览器安全公司 Report URI 的研究人员表示，一个身份不明的黑客团伙正快速测试和改进一套恶意代码，将两个近期发现的 iOS 漏洞组合成攻击包，研究人员将其命名为「d0wnp0ur」。 研究人员称，该攻击可通过被入侵的网站感染手机，无需用户点击或下载。若开发成功，攻击者可窃取网络流量数据，从而在无需密码、短信验证码或安全密钥的情况下登录目标账户。 iVerify 估计，全球约三分之一、最多 3.5 亿部 iPhone 尚未升级至最新的 iOS 27.3，可能受该攻击影响。研究人员表示，相关可用的漏洞利用代码于 12 月 27 日在 X 上被公开后不到一天，黑客便已开始实测，截至周三上午已修改代码 433 次，接近形成完整可用的攻击包。苹果未回应置评请求。",
@@ -2422,24 +2534,6 @@
    "updated_article": false
   },
   {
-   "id": "885907319da2fd5f",
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-31T14:38:59Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "a29e431c3c55f580",
    "title": "Warning: These 4 ‘10%+ Yield’ Stocks Are Dividend Traps Waiting to Happen",
    "summary": "",
@@ -2753,7 +2847,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和博通的对比",
+   "title": "美光科技与英伟达和 博通 的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3615,26 +3709,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "2026年前三季度中国彩超中标放榜！迈瑞、 GE 、飞利浦、开立、飞依诺",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101002416b63637ed&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T14:00:00Z",
-   "tickers": [
-    "GE"
-   ],
-   "title_tickers": [
-    "GE"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "27c70e0b4ddf6a60",
    "title": "LightSpeed Studios Debuts LAP 3D Agent for Building and Editing 3D Game Assets",
    "summary": "SHENZHEN, China, Dec. 31, 2026 /PRNewswire/ -- LightSpeed Studios, a global game developer with over 50 games released in more than 200 countries and regions, today showcased how game artists can use LAP 3D Agent to turn reference images or text prompts into 3D assets they can edit part...",
@@ -4387,7 +4461,7 @@
   },
   {
    "id": "d1a30d95f70242a9",
-   "title": "NIL Club在2026年将赛百味、 Meta 和亚马逊引入大学运动员领域，并新增了创收方式",
+   "title": "NIL Club在2026年将赛百味、Meta和 亚马逊 引入大学运动员领域，并新增了创收方式",
    "summary": "",
    "link": "https://news.futunn.com/post/1008691707?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5637,25 +5711,6 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "be530a45ba859ef0",
-   "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-   "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-31T13:11:15Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -12048,6 +12103,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "信利拟 6500 万美元采购 应用材料 设备",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231175921977be4c1&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T09:59:16Z",
+   "tickers": [
+    "AMAT"
+   ],
+   "title_tickers": [
+    "AMAT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4d4190dea123fa7f",
    "title": "洛克希德马丁 获美空军2.93亿美元合同修改 采购6架战斗救援直升机",
    "summary": "",
@@ -15220,7 +15295,7 @@
   },
   {
    "id": "4f83ab8646ee4312",
-   "title": "AI智能体引爆CPU需求！SemiAnalysis分析师预言AMD(AMD.US)新一代EPYC明年将力压英伟达、 英特尔",
+   "title": "AI智能体引爆CPU需求！SemiAnalysis分析师预言 AMD ( AMD .US)新一代EPYC明年将力压英伟达、英特尔",
    "summary": "",
    "link": "https://news.futunn.com/post/1008657995?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16264,189 +16339,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "7778866f5bc02ea5",
-   "title": "‘A new set of eyes’: crypto-asset reporting rules to take effect in Hong Kong",
-   "summary": "A new tax reporting framework taking effect in Hong Kong on Friday is set to give authorities greater visibility into cryptocurrency transactions, as global regulators move to strengthen transparency in digital assets. Under the Crypto-Asset Reporting Framework (CARF), a range of financial institutions and crypto trading platforms must collect and annually report customers’ crypto transaction information to tax authorities. First published by the Organisation for Economic Cooperation and...",
-   "link": "https://www.scmp.com/business/cryptocurrency/article/3379878/new-set-eyes-crypto-asset-reporting-rules-take-effect-hong-kong",
-   "source": "SCMP",
-   "tier": null,
-   "published_utc": "2026-12-31T07:00:37Z",
-   "tickers": [
-    "CRCW",
-    "FISI"
-   ],
-   "title_tickers": [
-    "CRCW"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fe12bd04600986aa",
-   "title": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-   "summary": "Tightening US export controls will not guarantee victory over China in the artificial intelligence race, as domestic substitution efforts continue to make progress, with further breakthroughs expected soon, according to a state media commentary. Chinese AI model developers including Z.ai, also known as Zhipu, were “advancing the adaptation of domestically produced chips” and had “achieved results in model development”, said Yuyuan Tantian, a social media account affiliated with state broadcaster...",
-   "link": "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs",
-   "source": "SCMP",
-   "tier": null,
-   "published_utc": "2026-12-31T07:00:11Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0b37042336ed33e9",
-   "title": "Guardian Metal Resources PLC Announces Total Voting Rights | GMTL Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/GMTL/guardian-metal-resources-plc-announces-total-voting-w9gwlrxqk5lh.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-31T07:00:00Z",
-   "tickers": [
-    "GMTL"
-   ],
-   "title_tickers": [
-    "GMTL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T13:01:31.420185Z",
-   "id": "430e4397d2acad81",
-   "title": "花旗(C.US)下调 美国银行 ( BAC .US)目标价至 57 美元，息差扩张对冲投行承压",
-   "source": "futu",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:31.420958Z",
-   "id": "2c804a35b7b3d594",
-   "title": "ST高发(600807.SH)：控股股东一致行动人金桥高新增持290万股 合计持股比例升至28.04%",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:31.784508Z",
-   "id": "deea59eb613219da",
-   "title": "Sport Clips Haircuts Expands on California's Central Coast With New Paso Robles Lease",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:31.807411Z",
-   "id": "15991762b0b96437",
-   "title": "LG ELECTRONICS TO UNVEIL LG ONSPIRE AT CES 2027, PUTTING AI AT THE HEART OF THE VEHICLE",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.127036Z",
-   "id": "13f77a52d9fc06ab",
-   "title": "Edopi Health Care Clinic Highlights the Use of Ultrasonic Surgical Technology in Breast Augmentation in Vietnam",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.148871Z",
-   "id": "0408a566e1be3fa2",
-   "title": "IMAX to Present at the 29th Annual Needham Growth Conference in 2027 | IMAX Stock News",
-   "source": "StockTitan",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.149963Z",
-   "id": "40f21a9ca187147f",
-   "title": "RenX Buys the Stackers that Automate Stockpiling at Myakka City | RENX Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.162719Z",
-   "id": "f27a2ba58d90d60d",
-   "title": "BLAQclouds Announces ApolloID Phase 2 Launch, Advances Regulation A Initiative and Introduces BGTI.io Project Submissions | BCDS Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.383325Z",
-   "id": "768436a3986f9cc4",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.389992Z",
-   "id": "549ecd95b55a24e4",
-   "title": "OSK.P - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.407977Z",
-   "id": "60d5b2e6e7538f47",
-   "title": "Scores dead after bus accident in northeast Turkey",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.409074Z",
-   "id": "549f452cddbf480d",
-   "title": "Buried under snow: rescuers search for missing in Kashmir avalanche",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T13:01:32.410569Z",
    "id": "88a0c995a0d966a6",
@@ -24515,6 +24410,126 @@
     "CRCW",
     "GRVY"
    ]
+  },
+  {
+   "utc": "2026-12-31T17:02:41.740478Z",
+   "id": "d2190ddc394d3233",
+   "title": "The AI Shift: Our predictions for impact on jobs and work in 2027",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:42.201666Z",
+   "id": "484c27dc60295ea9",
+   "title": "WTI 原油日内涨幅达 3%，现报 79.76 美元/桶",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:42.204084Z",
+   "id": "cc6f8edfd941a9c4",
+   "title": "Asian Stocks Mixed in Final Session of 2026; Oil Rallies on Iran Concerns",
+   "source": "WSJ",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:42.257523Z",
+   "id": "d7ada2ce7c443cb3",
+   "title": "美国总统特朗普签署航空安全法案",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:42.380945Z",
+   "id": "5b6e0b760b91509b",
+   "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
+   "source": "Bloomberg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:42.689646Z",
+   "id": "dd766263c1bfa34a",
+   "title": "CreateAI Announces Results of 2026 Annual Meeting of Stockholders",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:42.692167Z",
+   "id": "1d1892460558a7b6",
+   "title": "HOMES HISTORICALLY UNAFFORDABLE NATIONWIDE",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:42.734386Z",
+   "id": "b95068bf9ea81bbe",
+   "title": "Lupin Launches Vortioxetine Tablets in the United States",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:43.013295Z",
+   "id": "8cb573747b28c596",
+   "title": "Curiosity Expands U.S. FAST Footprint with Launch of Four Channels on Sling Freestream | CURI Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:43.014129Z",
+   "id": "8182248a58913cac",
+   "title": "CreateAI Announces Results of 2026 Annual Meeting of Stockholders | TSPH Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:43.014768Z",
+   "id": "72932d9d225bda7a",
+   "title": "Mortgage Rates Average 7.25% | FMCC Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:02:43.015595Z",
+   "id": "d74ebbf3280e0b43",
+   "title": "HUB Announces Reverse Share Split | HUBC Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
