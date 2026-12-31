@@ -496,6 +496,14 @@ def prune(d, hours, now):
             if isinstance(v, dict) and to_dt(v.get("utc")) and to_dt(v["utc"]) >= keep}
 
 
+def _delay_min(published_utc, at=None):
+    """源站发布时间 -> at（默认现在）的分钟数，复盘算延迟分布用；解析失败返回 None。"""
+    pub = to_dt(published_utc)
+    if not pub:
+        return None
+    return round(((at or now_utc()) - pub).total_seconds() / 60, 1)
+
+
 def append_log(rows):
     if not rows:
         return
@@ -2160,7 +2168,10 @@ def process(candidates, older, now, deadline, status):
         else:
             pending.pop(iid, None)
             pushed[iid] = {**{k: v for k, v in record.items() if k != "text"},
-                           "utc": iso(now_utc()), "delivery": result}
+                           "utc": iso(now_utc()), "delivery": result,
+                           # 2026-12-31 复盘字段：实际推送时刻与源站发布->推送总延迟
+                           "pushed_utc": iso(now_utc()),
+                           "total_delay_min": _delay_min(record.get("published_utc"))}
             n_pushed += 1
         print(f"[推送] {iid} {result}")
         persist()  # 每条立即落盘
@@ -2256,6 +2267,7 @@ def process(candidates, older, now, deadline, status):
         log.append({"utc": iso(now), "model": model, "id": iid, "title": it["title"],
                     # 建议5：记录抓取/判定时刻与发布时间，复盘区分源延迟与判定排队
                     "fetched_utc": iso(now), "published_utc": it["published_utc"],
+                    "src_age_min": _delay_min(it["published_utc"], now),
                     "source": it["source"], "tier": it["tier"], "score": it["score"],
                     "push": refusal is None, "blocked_by": refusal,
                     "importance": dec.get("importance"), "reason": dec.get("reason"),
@@ -2275,6 +2287,9 @@ def process(candidates, older, now, deadline, status):
         if it["link_is_redirect"]:
             it["link"] = resolve_google_url(it["link"])
         record = {"utc": iso(now), "published_utc": it["published_utc"], "title": it["title"],
+                  # 2026-12-31 复盘字段：来源/层级/扫到时刻，供按源算延迟与噪音率
+                  "source": it["source"], "tier": it["tier"], "fetched_utc": iso(now),
+                  "src_age_min": _delay_min(it["published_utc"], now),
                   # link_host 落盘供复盘核查：Google News 跳转链接是否还原成原文域名
                   "link_host": urllib.parse.urlsplit(it["link"]).netloc,
                   "tickers": clean_tickers(dec, it), "event": str(dec["event"])[:200],
