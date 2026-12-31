@@ -1,34 +1,54 @@
 {
- "updated_utc": "2026-12-31T17:02:41.664436Z",
+ "updated_utc": "2026-12-31T17:06:28.174392Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 429: Too Many Requests",
-  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1114,
-  "new": 3,
-  "candidates": 83,
-  "judged": 3,
+  "fetched": 1683,
+  "new": 6,
+  "candidates": 88,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "885907319da2fd5f",
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-31T17:03:21Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "895fd2c6a9ea4e82",
+   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "source": "CNBC",
+   "tier": 2,
+   "published_utc": "2026-12-31T17:02:05Z",
+   "tickers": [
+    "OTLK"
+   ],
+   "title_tickers": [
+    "OTLK"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "1ea29c0e4081f9c2",
    "title": "Big Take: What’s driving US consumer resilience",
@@ -48,19 +68,22 @@
    "updated_article": false
   },
   {
-   "id": "885907319da2fd5f",
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "source": "CNBC",
-   "tier": 2,
-   "published_utc": "2026-12-31T16:59:59Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
+   "id": "5c209acb80614c3b",
+   "title": "Congress Makes History for People with Down syndrome – The DeOndra Dixon INCLUDE Project Act Becomes Law",
+   "summary": "GLOBAL celebrates landmark bipartisan legislation that permanently authorizes the first NIH-wide Down syndrome research program GLOBAL celebrates landmark bipartisan legislation that permanently authorizes the first NIH-wide Down syndrome research program",
+   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428917/0/en/congress-makes-history-for-people-with-down-syndrome-the-deondra-dixon-include-project-act-becomes-law.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T17:00:00Z",
+   "tickers": [
+    "PPLI",
+    "RSSS"
    ],
-   "score": 4,
+   "title_tickers": [
+    "PPLI"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -124,6 +147,48 @@
    "updated_article": false
   },
   {
+   "id": "06e835cf1a5df866",
+   "title": "Burry Warns AI Spending Could Peak as Nvidia Faces Valuation Debate",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zSWgzSm9SY1A2Y1VhZXBqOHdBQXpPLUZoRTNIOEl4dm9MbXA5NnpIeUR4Yk9vQXJlWlR6Yy1hZXdxcFRGTnpzb1dmazZBM2EwQlg0NDN2MzJocVJYeFpGT0EwS0M2ZTZ3?oc=5",
+   "source": "cwibc.co.id",
+   "tier": null,
+   "published_utc": "2026-12-31T16:52:13Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "93b1985b61f3e64b",
+   "title": "SEC pressed Anthropic on compute deals in all six IPO comment letters",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTm9aOUVpNzZldGV2NHFVMEpaZ3BPbWFtMGJ4MTFmc2hwVTZBbWc1R1dUZllDSEdJTGo4TzByYzJPXzJ6cTFnU1U3M3VKTFowbWZGS0tDSU9uVG5iaS1EVU5xamlPNnN2R295UjFQRkpGV0xfN1ktQm9BY25FYVBURUNpa3JpeTJ3Q1dYT1R2NU5MLVZ0?oc=5",
+   "source": "MLQ.ai",
+   "tier": null,
+   "published_utc": "2026-12-31T16:51:18Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "de8f4dbd809ead6d",
    "title": "Trump Announces 15% Tariff on Refined Copper",
    "summary": "The Trump administration announced a 15% tariff on imports of refined copper from Jan. 1, ending more than a year of uncertainty that has upended global metal flows, and raising the prospect of a renewed scramble for copper outside of the US. The announcement caps a turbulent 18 months that have seen huge quantities of copper drawn to the US in anticipation of tariffs, creating squeezes elsewhere. However, the prolonged wait had led some traders to start focusing instead on a global market that would be comfortably supplied if the levies didn’t arrive after all and the stash of copper sitting in the US started flowing out. Robert Friedland, Ivanhoe Electric executive chair, says tariffs could support efforts to rebuild domestic processing capacity, (Source: Bloomberg)",
@@ -141,6 +206,24 @@
    ],
    "score": 7,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "851cb39af9a74152",
+   "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-31T16:41:14Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -455,6 +538,24 @@
    "updated_article": false
   },
   {
+   "id": "a2400e3d6fc35721",
+   "title": "U.S. Natural Gas Inventories Fall Less Than Expected",
+   "summary": "U.S. natural gas futures were down as a milder-than-usual weather outlook keeps a lid on heating demand. Inventories declined less than expected last week, according to EIA data.",
+   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-31T16:05:00Z",
+   "tickers": [
+    "OTLK"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "56c3d92fd57d15f4",
    "title": "汇丰控股（HSBC.US）单日回购约88.74万股，累计4295万股耗资约7.09亿美元",
    "summary": "",
@@ -496,7 +597,7 @@
   {
    "id": "e8450364b55c75e0",
    "title": "Haveli Investments takes Commerce.com private in $380m AI commerce bet",
-   "summary": "# Haveli Investments takes Commerce.com private in $380m AI commerce bet A tech-focused PE firm acquires the BigCommerce parent at a 28% premium, backing agentic commerce infrastructure as AI rewires online retail. Thu, 31 December 2026 [AI level 2 of 5](https://disrupts.disruptsmedia.com/editorial/ai-policy#levels)AI level 2 of 5: drafted by our AI editorial assistant from the company's Commerce.com (Nasdaq: CMRC), the Austin-based parent of e-commerce platform BigCommerce, data-feed specialist Feedonomics and no-code storefront builder Makeswift, has agreed to be acquired by Haveli Investments in an all-cash deal valuing the company at approximately $380 million. Shareholders will receive $4.15 per share, representing a 28% premium to the closing price on the day of announcement and a 34",
+   "summary": "# Haveli Investments takes Commerce.com private in $380m AI commerce bet A tech-focused PE firm acquires the BigCommerce parent at a 28% premium, backing agentic commerce infrastructure as AI rewires online retail. Thu, 31 December 2026 [AI level 2 of 5](https://disrupts.disruptsmedia.com/editorial/ai-policy#levels)AI level Commerce.com (Nasdaq: CMRC), the Austin-based parent of e-commerce platform BigCommerce, data-feed specialist Feedonomics and no-code storefront builder Makeswift, has agreed to be acquired by Haveli Investments in an all-cash deal valuing the company at approximately $380 million. Shareholders will receive $4.15 per share, representing a 28% premium to the closing price on the day of announcement and a 34% premium to the 90-day volume-weighted average. The transaction ",
    "link": "https://disrupts.disruptsmedia.com/retail-e-commerce/haveli-investments-takes-commercecom-private-380m-ai-commerce-bet",
    "source": "disrupts.disruptsmedia.com",
    "tier": null,
@@ -1321,6 +1422,26 @@
    "updated_article": false
   },
   {
+   "id": "4b05141c8ff71c06",
+   "title": "A drone view shows sinkholes exposed near the shore of the Dead Sea, southern Israel",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORk1rVHNaNjA0clNfRFByUkxYSDRjX3QxcXItazdyYlhTbDg3VGMwSFdEVzRRRGpEWEtNbHRXWjNmQ0xmRDA3ejh3MWN0cGVuYk91RGRxcWt2OWtlZFhCUGhUbVBUeVNvWnJ0VDZ4TzdWWlNENGJQVklQdXVoeTJGcVRLV1JnelJxdi03Y0hfVzJnLU1VckxFTGlhYjZsNmpP?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2026-12-31T15:29:00Z",
+   "tickers": [
+    "SO"
+   ],
+   "title_tickers": [
+    "SO"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "b5094d3d3862979a",
    "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
    "summary": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
@@ -1395,6 +1516,26 @@
    "cats": [],
    "score": 0,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f487494dffed58cb",
+   "title": "Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOU0teDNoT2NsRFZiSEZFMWxkZjk1bUdFRHBUcF8zUHYtazFfQTlhRDdVTThEWGVBYkxGSzhxWlVCSExsUF9aNGhLMzlFaWlrR1dxRUI0UVE5T2pBOUR3ckE1ZmN6RlJORWI1V0xXTmhYOGNYeEtsb1JZNGZQVUl6T21uRWJBV1k?oc=5",
+   "source": "TIKR.com",
+   "tier": null,
+   "published_utc": "2026-12-31T15:22:30Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2516,24 +2657,6 @@
    "updated_article": false
   },
   {
-   "id": "a2400e3d6fc35721",
-   "title": "U.S. Natural Gas Futures Fall Ahead of Storage Data",
-   "summary": "U.S. natural gas futures continued their slide as the weather outlook remained warmer than usual for well into January, limiting expected heating demand.",
-   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-ahead-of-storage-data-7a6b61e8?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-31T14:39:00Z",
-   "tickers": [
-    "OTLK"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "a29e431c3c55f580",
    "title": "Warning: These 4 ‘10%+ Yield’ Stocks Are Dividend Traps Waiting to Happen",
    "summary": "",
@@ -2847,7 +2970,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和 博通 的对比",
+   "title": "美光科技与英伟达和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3893,6 +4016,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "2026年前三季度中国彩超中标放榜！迈瑞、 GE 、飞利浦、开立、飞依诺",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101002416b63637ed&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T14:00:00Z",
+   "tickers": [
+    "GE"
+   ],
+   "title_tickers": [
+    "GE"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e7cedc26c0a507c9",
    "title": "Artificial Intelligence: News, Business, Science",
    "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. **Anthropic may have gotten lucky this week, CEO Dario Amodei says.** [Amodei confirmed on X](https://x.com/DarioAmodei/status/2138418069097906601) that attackers failed to break into Anthropic, [unlike at Google](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/). But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anth",
@@ -4461,7 +4604,7 @@
   },
   {
    "id": "d1a30d95f70242a9",
-   "title": "NIL Club在2026年将赛百味、Meta和 亚马逊 引入大学运动员领域，并新增了创收方式",
+   "title": "NIL Club在2026年将赛百味、 Meta 和亚马逊引入大学运动员领域，并新增了创收方式",
    "summary": "",
    "link": "https://news.futunn.com/post/1008691707?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -12103,26 +12246,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "信利拟 6500 万美元采购 应用材料 设备",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231175921977be4c1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:59:16Z",
-   "tickers": [
-    "AMAT"
-   ],
-   "title_tickers": [
-    "AMAT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4d4190dea123fa7f",
    "title": "洛克希德马丁 获美空军2.93亿美元合同修改 采购6架战斗救援直升机",
    "summary": "",
@@ -15295,7 +15418,7 @@
   },
   {
    "id": "4f83ab8646ee4312",
-   "title": "AI智能体引爆CPU需求！SemiAnalysis分析师预言 AMD ( AMD .US)新一代EPYC明年将力压英伟达、英特尔",
+   "title": "AI智能体引爆CPU需求！SemiAnalysis分析师预言AMD(AMD.US)新一代EPYC明年将力压英伟达、 英特尔",
    "summary": "",
    "link": "https://news.futunn.com/post/1008657995?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -16203,494 +16326,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "c82c4270af633452",
-   "title": "AWS announced Amazon Ergo as its first open-weight model in December and brought Claude to customers' data centers",
-   "summary": "# AWS announced Amazon Ergo as its first open-weight model in December and brought Claude to customers' data centers At AWS re:Invent on 1 December 2026, Amazon launched the open-weight model Ergo for code and agent work, and AWS and Anthropic announced that businesses can now run Claude in their own data center. On 1 December 2026, AWS CEO Matt Garman delivered the main keynote at AWS re:Invent in Las Vegas, the annual cloud conference that ran from 30 November to 4 December. AI agents were central to the announcements, with the two most concrete launches being Amazon Ergo, the first open-weight model developed by Amazon itself, and the ability for business customers to run Anthropic's Claude models in their own data center. On Amazon's own software engineering benchmark, Ergo scored 65.4",
-   "link": "https://dutchstartup.ai/en/news/aws-announced-amazon-ergo-as-its-first-open-weight-model-in-december-and",
-   "source": "dutchstartup.ai",
-   "tier": null,
-   "published_utc": "2026-12-31T07:05:06Z",
-   "tickers": [
-    "AMZN",
-    "ANT"
-   ],
-   "title_tickers": [
-    "AMZN"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "71fd1e44549562d9",
-   "title": "绿城服务(02869.HK)12月31日耗资194.52万港元回购436万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008654420?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T07:04:10Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d8d7f31204e58e12",
-   "title": "Kazakhstan posts $9.463 billion trade surplus in third quarter",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9912627/Kazakhstan-posts-9463-billion-trade-surplus-in-third-quarter.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-31T07:03:13Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5a08eef6328492ef",
-   "title": "Kazakhstan posts $1.036 billion current account surplus in final 3Q",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9912626/Kazakhstan-posts-1036-billion-current-account-surplus-in-final-3Q.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-31T07:03:05Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "13b2e6131b22bf4b",
-   "title": "S. Korea FX authorities purchased net $18 billion in market in 3Q",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9912622/S-Korea-FX-authorities-purchased-net-18-billion-in-market-in-3Q.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-31T07:02:23Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2419a8f35ec5fe3f",
-   "title": "Alibaba ships top-ranked Qwen Image 3.5 and Qwen Audio 4 without open weights",
-   "summary": "# Alibaba ships top-ranked Qwen Image 3.5 and Qwen Audio 4 without open weights Alibaba released Qwen Image 3.5 and Qwen Audio 4 with strong Arena and Artificial Analysis results, but without open weights or training details. The same roundup covers Kimi K3.2 Flash, Anthropic's privacy and ZDR changes, local inference benchmarks, and frontier security disputes.",
-   "link": "https://news.lavx.hu/article/alibaba-ships-top-ranked-qwen-image-3-5-and-qwen-audio-4-without-open-weights",
-   "source": "news.lavx.hu",
-   "tier": null,
-   "published_utc": "2026-12-31T07:01:52Z",
-   "tickers": [
-    "ANT",
-    "BABA"
-   ],
-   "title_tickers": [
-    "BABA"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "59438789dd6557d8",
-   "title": "Anthropic thwarts cyber intrusions as Google’s Gemini code breach puts AI security under scrutiny",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmNfdVlsR3BPSy1rNV96RkNLYVRlQzI0bjltelhpOGRoQUI2cnN2dTdfUVFKTVNEZGoza011UVpqREVVdGVWZnZrVVBlWkNzQTJ0ekJZVDNkWEx2ejV3VzR4S1FyY3NNc0VuQnNqY1FidDg3UE9rWU8tSzFmczFjNmRPT1JnWEV3SjgtYVlSRzNPNkJYSHVQYnRzYnBRXzdJaThabUxKSy02SjlEUE8yb24tN0lBRjh1YjNfa25PRHE5UdIBxwFBVV95cUxQdGFJVjhOVVFNVm03YUxIZG1WbmszeklmcWYwdmFyS1EzcXNHbGR0dDJXd2ZiOUl0TnNpTVMxT1lhZW9rb2lOY3NkcGZqMVY5WXRuSGdiWHAySk5ibmVXVUFkNDdRbW1TVktMQ0UzblhRREsyZnhIWnlJaDV4cEpUaTI5X0xFQzFreThDcmptX0lrbl9ZS1dZQTQ4Uml4XzNuU3A2YUtleTVtV3ZyZXVUTlAyOGdqWXZxcUQ2blp3M2tFNHhKeE1Z?oc=5",
-   "source": "Storyboard18",
-   "tier": null,
-   "published_utc": "2026-12-31T07:01:02Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T13:01:32.410569Z",
-   "id": "88a0c995a0d966a6",
-   "title": "Man Utd should not have been awarded penalty against Arsenal, says panel",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.411516Z",
-   "id": "bdf6263ef48a7849",
-   "title": "Large cross-border deals in India's financial sector in last two years",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.457659Z",
-   "id": "b309e4f9889c3e72",
-   "title": "Total Voting Rights – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.461829Z",
-   "id": "6a68114297786d7e",
-   "title": "Total Voting Rights – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.499128Z",
-   "id": "56699e198e0d2867",
-   "title": "Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.513992Z",
-   "id": "c3aa59fa564045e5",
-   "title": "Admission to Trading – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.516548Z",
-   "id": "d12eb14e86898563",
-   "title": "Desjardins announces 2026 final annual reinvested distributions amounts for Desjardins ETFs",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.520559Z",
-   "id": "daa5b6c8b9fad463",
-   "title": "Canadian Investment Regulatory Organization Trade Resumption - JVR.P – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.521455Z",
-   "id": "df77f245b388ecd7",
-   "title": "Form 8.5 (EPT/NON-RI) - INTERTEK GROUP PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.526463Z",
-   "id": "ed8c0d66ea591fb1",
-   "title": "Canadian Investment Regulatory Organization Trade Resumption - CRWN – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.527151Z",
-   "id": "790b435d6da578f8",
-   "title": "Aberforth Smaller Companies Trust Plc - Total Voting Rights",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.528703Z",
-   "id": "b7f1f3e07d542ab2",
-   "title": "Aberforth Geared Value & Income Trust Plc - Total Voting Rights – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.532495Z",
-   "id": "db77631e30a0d042",
-   "title": "Total Voting Rights – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.533157Z",
-   "id": "1315541cb5aaee58",
-   "title": "Directorate change – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.553883Z",
-   "id": "72e1267f9920b7f2",
-   "title": "Desjardins announces final December 2026 cash distributions for Desjardins ETFs",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:01:32.663784Z",
-   "id": "27dd191ffef450d3",
-   "title": "Amped Fitness Denounces \"New Year, New You\" and Launches \"New Year, Same You.\"",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "PPLI"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:01:32.666055Z",
-   "id": "01cefaf2e9483a45",
-   "title": "You may be entitled to benefits from a Settlement if your Private Information may have been impacted in the Data Incident involving Escambia Community Clinics, Inc. d/b/a Community Health Northwest Fl",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "CYH"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:01:32.700212Z",
-   "id": "13c6fae16cf177e9",
-   "title": "Union Pacific Corporation Announces Fourth Quarter 2026 Earnings Release Date | UNP Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "UNP"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:01:32.702124Z",
-   "id": "d3885224d68fd3da",
-   "title": "Silexion Therapeutics Announces Successful Completion of First Cohort Dosing in Phase 2/3 Clinical Trial of SIL204 in Locally Advanced Pancreatic Cancer | SLXN Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "SLXN"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:01:32.703695Z",
-   "id": "4d4a37f392ff9935",
-   "title": "Nuvectis Pharma Highlights Recent Pipeline Progress and Outlines 2027 Development Plans | NVCT Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NVCT"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:01:32.705244Z",
-   "id": "8f8eb9320b3c5dca",
-   "title": "Matinas BioPharma Announces Initial Closing of $5.5 Million Private Placement | MTNB Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "MTNB"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:07:46.966157Z",
-   "id": "987418fa115c8391",
-   "title": "Secured overnight Financing rate 4.20% December 30th vs 4.21% Dec. 29th",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:47.233785Z",
-   "id": "8aee2cdc70a8ee26",
-   "title": "European Stocks Wrap Up Fourth Year of Gains Near Record Highs",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:47.307866Z",
-   "id": "9d7893d2dbd35bee",
-   "title": "China top legislature approves updated banking oversight law, effective April 1 - Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:47.316163Z",
-   "id": "727ff856de7bcfa9",
-   "title": "中国外交部回应美国禁止中国汽车：违反市场经济规则，将坚决维护本国产业",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:47.317428Z",
-   "id": "6c604cc7d268747b",
-   "title": "China foreign ministry: Beijing will firmly protect its own auto sector amid US ban",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:47.324595Z",
-   "id": "6b97ae4f511b8738",
-   "title": "China foreign ministry: US breached market economy rules with Chinese car ban",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:47.439387Z",
-   "id": "a3ab138f6c093e22",
-   "title": "Data centre developers pay up to win support from locals",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:47.989165Z",
-   "id": "5569bc464d21e1f4",
-   "title": "Apolosign Introduces Interactive Virtual Fish Tank to Make Family Routines More Engaging",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:48.546602Z",
-   "id": "a46f7f916719a308",
-   "title": "Holding(s) in Company | EDVMF Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T13:07:48.682245Z",
-   "id": "39b0dec190031da5",
-   "title": "Herzfeld Credit Income Fund, Inc. Announces Distribution Payment",
-   "source": "GlobeNewswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "HERZ",
-    "NDAQ"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:07:48.689706Z",
-   "id": "1e16485732dbb834",
-   "title": "New Book in the New York Times Bestselling YOU Franchise Makes Aging More Golden with Science, Straight Talk and Humor",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NYT"
-   ]
-  },
-  {
-   "utc": "2026-12-31T13:07:48.726017Z",
-   "id": "490a24b1503772e2",
-   "title": "Alaska Silver Announces Grant of RSUs and Engagement of Resource Investment Publication | WAMFF Stock News",
-   "source": "StockTitan",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "WAMFF"
-   ]
-  },
   {
    "utc": "2026-12-31T13:11:28.853446Z",
    "id": "30fd9f2f730b6057",
@@ -24530,6 +24168,343 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:28.229086Z",
+   "id": "2b2ac96a61d5bbec",
+   "title": "US 30-yr fixed rate mortgage averages 7.25% in Dec 31 week vs 7.21% prior week - Freddie Mac",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:28.948236Z",
+   "id": "b6e9bfce567ef411",
+   "title": "Robin hood 12月交易数据显示，第四季度活动水平高于市场共识预期",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:29.443999Z",
+   "id": "fe879bb17a3dae01",
+   "title": "MedVirtual Highlights the Operational Challenges Facing Independent Medical Practices in 2027",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:29.446298Z",
+   "id": "f1dce4ffa95df148",
+   "title": "Wolters Kluwer Sends Legal Scare Letters Intended to Cover Up Coverage of Its Non-Compliance.",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:29.448457Z",
+   "id": "12c76ff5cf63d6db",
+   "title": "Mortgage Rates Average 7.25%",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.090046Z",
+   "id": "0408a566e1be3fa2",
+   "title": "IMAX to Present at the 29th Annual Needham Growth Conference in 2027 | IMAX Stock News",
+   "source": "StockTitan",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.091525Z",
+   "id": "40f21a9ca187147f",
+   "title": "RenX Buys the Stackers that Automate Stockpiling at Myakka City | RENX Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.110772Z",
+   "id": "f27a2ba58d90d60d",
+   "title": "BLAQclouds Announces ApolloID Phase 2 Launch, Advances Regulation A Initiative and Introduces BGTI.io Project Submissions | BCDS Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.282142Z",
+   "id": "58f8dda613731504",
+   "title": "CreateAI Announces Results of 2026 Annual Meeting of Stockholders",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.289797Z",
+   "id": "a64985ad3872d42f",
+   "title": "Indonesia's Impact Sector Continues to Attract Global Capital",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.298727Z",
+   "id": "97c48bdc0b7bd1c4",
+   "title": "Lupin Launches Vortioxetine Tablets in the United States",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.301169Z",
+   "id": "cc12e1c6112e3f33",
+   "title": "HOMES HISTORICALLY UNAFFORDABLE NATIONWIDE",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.301190Z",
+   "id": "a938305a927cc123",
+   "title": "CVRX Investor Alert: CVRx, Inc. Securities Class Action Notice - Contact SueWallSt",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.301284Z",
+   "id": "20be73135ce33d29",
+   "title": "Faruqi & Faruqi, LLP Urges SRX Global Inc. (NYSE American: SRXH) Investors to Seek Counsel Before the February 8, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.301339Z",
+   "id": "df93262bfb91143b",
+   "title": "Faruqi & Faruqi, LLP Urges lululemon athletica inc. (NASDAQ: LULU) Investors to Seek Counsel Before the January 4, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.301386Z",
+   "id": "10b58cf1d5a4c1fd",
+   "title": "Faruqi & Faruqi, LLP Urges FMC Corporation (NYSE: FMC) Investors to Seek Counsel Before the January 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.301434Z",
+   "id": "fe8f55a00cb04a52",
+   "title": "Faruqi & Faruqi, LLP Urges Fervo Energy Company (NASDAQ: FRVO) Investors to Seek Counsel Before the January 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.301482Z",
+   "id": "e547189fa1d476db",
+   "title": "Faruqi & Faruqi, LLP Urges Kinross Gold Corporation (NYSE: KGC) Investors to Seek Counsel Before the January 5, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.321555Z",
+   "id": "bfefcff4b7ed9ab0",
+   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.349561Z",
+   "id": "c7a03bb75ee8c676",
+   "title": "600227.SH - | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.354858Z",
+   "id": "525d8f0725230caa",
+   "title": "Total Voting Rights – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.358516Z",
+   "id": "6d51f25cb20e2d65",
+   "title": "Lupin Launches Vortioxetine Tablets in the United States – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.364818Z",
+   "id": "7c6f5ede42d460e2",
+   "title": "Total Voting Rights – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.373138Z",
+   "id": "8a43e90e55a042c6",
+   "title": "Total Voting Rights – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.376493Z",
+   "id": "ae168e7f6cb81685",
+   "title": "Total Voting Rights – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.379875Z",
+   "id": "2a4cf52c2db6efd0",
+   "title": "HUB Announces Reverse Share Split",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.388204Z",
+   "id": "9d5a13b81ebbcd89",
+   "title": "Aqua Bio Technology ASA: Konsolidering av Jetcarrier – Company Announcement",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.391872Z",
+   "id": "6a6dcacea68fdc86",
+   "title": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
+   "source": "24/7 Wall St.",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.395861Z",
+   "id": "d9fa80ea1a86dbe3",
+   "title": "Why Oracle stock is down today?",
+   "source": "Invezz",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.430971Z",
+   "id": "536c02439df39969",
+   "title": "Bears’ D’Andre Swift, no longer bitter about trade from Lions, is right where he belongs",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T17:06:30.492153Z",
+   "id": "5c209acb80614c3b",
+   "title": "Congress Makes History for People with Down syndrome – The DeOndra Dixon INCLUDE Project Act Becomes Law",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "PPLI",
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-31T17:06:30.500017Z",
+   "id": "895fd2c6a9ea4e82",
+   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "source": "CNBC",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "OTLK"
+   ]
+  },
+  {
+   "utc": "2026-12-31T17:06:30.525019Z",
+   "id": "06e835cf1a5df866",
+   "title": "Burry Warns AI Spending Could Peak as Nvidia Faces Valuation Debate",
+   "source": "cwibc.co.id",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "NVDA"
+   ]
   }
  ]
 }
