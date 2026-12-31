@@ -1,18 +1,54 @@
 {
- "updated_utc": "2026-12-31T20:01:21.869438Z",
+ "updated_utc": "2026-12-31T20:06:27.178166Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-fda": "HTTPError: HTTP Error 429: Too Many Requests"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1601,
-  "new": 6,
-  "candidates": 72,
+  "fetched": 1641,
+  "new": 7,
+  "candidates": 73,
   "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "0cb3105aedbc222c",
+   "title": "Copper Jumps After U.S. Imposes New Tariff",
+   "summary": "Copper prices soared after the U.S. imposed a surprise 15% tariff on imports of the refined metal, triggering record intraday gains on renewed fears of a global supply squeeze.",
+   "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
+   "source": "WSJ",
+   "tier": 1,
+   "published_utc": "2026-12-31T20:02:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4ca3bf537b351321",
+   "title": "Blue Gold Completes Debt-to-Equity Settlements, Increasing Shareholders' Equity by Approximately $26.3 Million | BGL Stock News",
+   "summary": "",
+   "link": "https://www.stocktitan.net/news/BGL/blue-gold-completes-debt-to-equity-settlements-increasing-4m6sqh5s40ne.html",
+   "source": "StockTitan",
+   "tier": 2,
+   "published_utc": "2026-12-31T20:00:00Z",
+   "tickers": [
+    "BGL"
+   ],
+   "title_tickers": [
+    "BGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "b5a3e5f851b2be4e",
    "title": "FCC Gives Approval for Second Space Data Center Constellation",
@@ -30,6 +66,24 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "76c4c33548decb95",
+   "title": "Lakers sale moving forward with final purchase agreements signed, AP source says",
+   "summary": "## Lakers sale moving forward with final purchase agreements signed, AP source says LOS ANGELES (AP) — Josh Kushner and Bob Iger have signed final purchase agreements for the Los Angeles Lakers with departing owner Mark Walter and the Buss Family Trust in a major step toward the finalization of the 17-time NBA champion franchise’s sale, a person with knowledge of the deal told The Associated Press on Thursday. The person spoke on condition of anonymity because the sale process is still ongoing. Kushner and Iger initially agreed [to purchase control of the Lakers from Walter](https://apnews.com/article/lakers-sale-kushner-iger-12-billion-d5058bb845d87873e23e270a6bb9be9f) in August at a valuation of $12.5 billion, but the deal has been complicated by multiple issues for the outgoing owners, ",
+   "link": "https://apnews.com/article/lakers-sale-buss-kushner-c7b41ebb8f1583a7839b35c559c67ffd",
+   "source": "apnews.com",
+   "tier": 2,
+   "published_utc": "2026-12-31T19:41:51Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -106,10 +160,48 @@
    "updated_article": false
   },
   {
+   "id": "f4ab765de7ef1260",
+   "title": "US crude futures rise about 41% in 2026, the most since 2021",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-31T19:36:44Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3001cc4eca832661",
    "title": "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-31T19:35:03Z",
+   "tickers": [
+    "TGT"
+   ],
+   "title_tickers": [
+    "TGT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "493736d7530534e8",
+   "title": "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-31T19:35:03Z",
@@ -162,6 +254,24 @@
    "updated_article": false
   },
   {
+   "id": "3027b0ff9305eae4",
+   "title": "US natural gas futures fall around 27% in 2026, its worst year since 2023",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9913242/US-natural-gas-futures-fall-around-27-in-2026-its-worst-year-since-2023.aspx",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-31T19:33:44Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "007249568d2ff3a2",
    "title": "2026 年加密概念股表现分化，Strategy 跌 60%",
    "summary": "深潮 TechFlow 消息，1 月 1 日，据 The Block 报道，2026 年加密概念股整体表现疲弱，Strategy（MSTR）下跌 60%，Coinbase（COIN）下跌 58%；Riot Platforms 则在 AI 数据中心交易推动下上涨。此外，GEMI 和 XXII 跌幅均超过 90%。",
@@ -189,6 +299,26 @@
    "title": "NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9913224/NYMEX-WTI-crude-futures-settle-at-8087-a-barrel-up-451-591.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-31T19:30:55Z",
+   "tickers": [
+    "BRLL"
+   ],
+   "title_tickers": [
+    "BRLL"
+   ],
+   "cats": [],
+   "score": 0,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bd85aa172b60b893",
+   "title": "NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9913224/NYMEX-WTI-crude-futures-settle-at-8087-a-barrel-up-451-591.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-31T19:30:55Z",
@@ -801,24 +931,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0cb3105aedbc222c",
-   "title": "Copper Jumps After U.S. Imposes New Tariff",
-   "summary": "Copper prices soared after the U.S. imposed a surprise 15% tariff on imports of the refined metal, triggering record intraday gains on renewed fears of a global supply squeeze.",
-   "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-31T18:44:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1556,6 +1668,24 @@
    "title": "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday",
    "summary": "",
    "link": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss",
+   "source": "FinancialJuice",
+   "tier": 3,
+   "published_utc": "2026-12-31T17:57:10Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4162ae1f6cd20c79",
+   "title": "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday",
+   "summary": "",
+   "link": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx",
    "source": "FinancialJuice",
    "tier": 3,
    "published_utc": "2026-12-31T17:57:10Z",
@@ -6322,7 +6452,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和 博通 的对比",
+   "title": "美光科技与英伟达和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7287,6 +7417,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "2026年前三季度中国彩超中标放榜！迈瑞、 GE 、飞利浦、开立、飞依诺",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101002416b63637ed&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T14:00:00Z",
+   "tickers": [
+    "GE"
+   ],
+   "title_tickers": [
+    "GE"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e7cedc26c0a507c9",
    "title": "Artificial Intelligence: News, Business, Science",
    "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. **Anthropic may have gotten lucky this week, CEO Dario Amodei says.** [Amodei confirmed on X](https://x.com/DarioAmodei/status/2138418069097906601) that attackers failed to break into Anthropic, [unlike at Google](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/). But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anth",
@@ -7855,7 +8005,7 @@
   },
   {
    "id": "d1a30d95f70242a9",
-   "title": "NIL Club在2026年将赛百味、Meta和 亚马逊 引入大学运动员领域，并新增了创收方式",
+   "title": "NIL Club在2026年将赛百味、 Meta 和亚马逊引入大学运动员领域，并新增了创收方式",
    "summary": "",
    "link": "https://news.futunn.com/post/1008691707?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -15402,26 +15552,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "信利拟 6500 万美元采购 应用材料 设备",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231175921977be4c1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:59:16Z",
-   "tickers": [
-    "AMAT"
-   ],
-   "title_tickers": [
-    "AMAT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4d4190dea123fa7f",
    "title": "洛克希德马丁 获美空军2.93亿美元合同修改 采购6架战斗救援直升机",
    "summary": "",
@@ -16181,318 +16311,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "b4588a24ca90ff1d",
-   "title": "CCI approves ASK Asset Management's acquisition of SageOne; SEBI clearance remains pending",
-   "summary": "The Competition Commission of India (CCI) has approved ASK Asset Management Private Limited’s proposed acquisition of SageOne Investment Managers, Blackstone-backed ASK Group announced on Thursday. The deal, which moves ASK towards 100 per cent ownership of SageOne, now requires approval from the Securities and Exchange Board of India (SEBI). It is expected to close in the last quarter of the current financial year. The CCI clearance follows ASK’s announcement on September 30 that it had signed definitive agreements to acquire SageOne. According to the company, the combination will unite ASK’s institutional scale and distribution with SageOne’s research-led investment approach, offering clients a broader range of investment solutions. Upon completion, SageOne founder Samit Vartak is expect",
-   "link": "https://thehindubusinessline.com/markets/cci-clears-blackstone-backed-ask-groups-acquisition-of-sageone-investment-managers/article71876137.ece",
-   "source": "thehindubusinessline.com",
-   "tier": null,
-   "published_utc": "2026-12-31T09:27:07Z",
-   "tickers": [
-    "BX",
-    "FGL",
-    "RSSS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7a8e768743fb99ca",
-   "title": "Sharon AI lands US$920 million GPU deal after US export curbs",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41TXp3ZXQ2WTF5a3JkWEVQSnotUGV4MEh6bExWWWpvejRlTkZNVlhaMkQ4ZUNhZHliQVVqaE9DVk9TZ1h2bENnVlNVa1diUUdNMHdoV0FGMFVuT3BHUV9ZWm5GVTJJUEd5bldLbTZTRmwyUl9OSHhhYg?oc=5",
-   "source": "digitimes",
-   "tier": 2,
-   "published_utc": "2026-12-31T09:26:10Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4f11f4779a8cd5c5",
-   "title": "Blueport Shareholders Approve $1.2 Billion SingAuto Merger",
-   "summary": "# Blueport Shareholders Approve $1.2 Billion SingAuto Merger [![](https://www.securities.io/wp-content/mu-plugins/ua-preferred-source/google-g.svg)Add Securities.io to your preferred sources on Google](https://www.google.com/preferences/source?q=securities.io) ![](https://www.securities.io/wp-content/uploads/2026/12/blueport-shareholders-approve-1-2-billion-singauto-merger.webp) Key PointsSingAuto's owners receive $1.2 billion in NeoCryo stock rather than cash for the… View more - SingAuto's owners receive $1.2 billion in NeoCryo stock rather than cash for the combined business. - SingAuto shareholders would own approximately 93.5% of NeoCryo assuming no public-share redemptions occur. - NeoCryo's cash position stays uncertain until Blueport redemptions and transaction payments are settled",
-   "link": "https://securities.io/blueport-shareholders-approve-1-2-billion-singauto-merger",
-   "source": "securities.io",
-   "tier": null,
-   "published_utc": "2026-12-31T09:24:02Z",
-   "tickers": [
-    "GOOGL",
-    "NYO"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a03de350b7205f0c",
-   "title": "泡泡玛特(09992.HK)12月31日耗资1869.78万港元回购13万股",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008671436?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:23:42Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "32f865871a871a97",
-   "title": "银建国际控股集团有限公司（00171.HK）陈永存辞任非执行董事 李立强获委任独立非执行董事",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008671808?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:23:36Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mgmt"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f7a3fcc22584fd57",
-   "title": "Enliven Doses First Patient in Phase III CML Trial",
-   "summary": "# Enliven Doses First Patient in Phase III CML Trial The global ENABLE-2 study is evaluating relcobatinib against second-generation TKI comparators. Enliven Therapeutics has administered the initial dose in the pivotal Phase III ENABLE-2 study, designated as NCT07905183, evaluating relcobatinib, also known as ELVN-001, for chronic myeloid leukaemia. According to details released by the company, the global and randomised trial is focusing on individuals with chronic-phase disease who have undergone prior treatments. - Active control regimen options comprise bosutinib, dasatinib, or nilotinib. - The primary efficacy endpoint is the major molecular response rate at week 24. - Week 24 data could form the basis for a US Food and Drug Administration accelerated approval request. - Week 96 major ",
-   "link": "https://gazewire.com/science-space/biotech/enliven-doses-first-patient-in-phase-iii-cml-trial",
-   "source": "gazewire.com",
-   "tier": null,
-   "published_utc": "2026-12-31T09:23:19Z",
-   "tickers": [
-    "ELVN"
-   ],
-   "title_tickers": [
-    "ELVN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "99bc841add3afac7",
-   "title": "Anthropic to sharply raise security spending in 2027, even if AI model work slows",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1A2RkVqaG8ydFg4d2JjOVJPb3pXeTI0Qk1wNVpreE5iS2p3U3g1NENJc3djV1pqTWtMdUVXTnBoTTNLeDlsRUxmWDgxNVc0YTdFd212N0w0NUtoNGZaT3JWMWpnVEpCRmgwVW90VUNiLV9fYk5fYmtRYW9MaUw0ZEFnN2NNbFdWV2JydXBPVDFpOHJYMngzVVhoM3NOVUM4bDgwZnNadDVuTl9KM1B0Mi03NlY2Ykk?oc=5",
-   "source": "Cyprus Inform",
-   "tier": null,
-   "published_utc": "2026-12-31T09:23:19Z",
-   "tickers": [
-    "ANT"
-   ],
-   "title_tickers": [
-    "ANT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T14:41:31.613878Z",
-   "id": "5cf8c9241cdb8801",
-   "title": "Dollar heads for best year since 2015",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:41:31.627350Z",
-   "id": "73fbb9c618e0258e",
-   "title": "Smartlink Holdings Ltd (SMAT.BO) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:41:31.628426Z",
-   "id": "3026c00a7eb69ac9",
-   "title": "Fujikon Industrial Holdings Ltd (0927.F) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:41:31.629271Z",
-   "id": "d1d49d56c5cb8d8a",
-   "title": "Scores dead after bus accident in northeast Turkey",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:41:31.636435Z",
-   "id": "52db99458558b96a",
-   "title": "Reuters",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:41:31.730255Z",
-   "id": "30ffd79700e83a16",
-   "title": "SpaceX: The Anthropic Fallout Could Get Ugly (NASDAQ:SPCX)",
-   "source": "Seeking Alpha",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:41:31.757819Z",
-   "id": "ade39ace60f6d956",
-   "title": "US Stocks Edge Lower at Open on Final Trading Day of 2026",
-   "source": "Business Upturn",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:41:31.766304Z",
-   "id": "062ddc9dc4e7f52f",
-   "title": "Daniel Farke’s new contract gives him the chance to mould Leeds United his way",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:25.396615Z",
-   "id": "cb069ed1a76c486b",
-   "title": "Fed bids for 4-Week bills total $7.8 bln",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:25.403106Z",
-   "id": "46a771ca8650108e",
-   "title": "荷兰 ASN Bank 因网络犯罪威胁暂停新客户开户，荷兰网安中心警告攻击者利用 AI 冒充开户",
-   "source": "TechFlow",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:25.405105Z",
-   "id": "8cd5d5267ec34aa0",
-   "title": "El Niño “Godzilla”: impacto económico y climático en Sudamérica",
-   "source": "BBG",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:25.896488Z",
-   "id": "637c27e399bd3112",
-   "title": "周四值得关注的四只股票：GOOG、LLY、MU 和 HOOD",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:25.917233Z",
-   "id": "b52baeda1c6432ff",
-   "title": "10年前投资于 泛林集团 的$1,000如今价值几何",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:25.917272Z",
-   "id": "ed74ad7cea4d0c18",
-   "title": "金拱门，黄金交叉：麦当劳发出看涨信号",
-   "source": "futu",
-   "reason": "tier9_blocked_source",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:26.261884Z",
-   "id": "9a20a68e9b850be9",
-   "title": "Faruqi & Faruqi, LLP Urges Alibaba Group Holding Limited (NYSE: BABA) Investors to Seek Counsel Before the January 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:26.261918Z",
-   "id": "9c6bba59d45a0963",
-   "title": "Faruqi & Faruqi, LLP Urges MNTN, Inc. (NYSE: MNTN) Investors to Seek Counsel Before the January 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T14:51:26.261949Z",
-   "id": "f01c4f6532eb1fde",
-   "title": "Faruqi & Faruqi, LLP Urges Caterpillar Inc. (NYSE: CAT) Investors to Seek Counsel Before the February 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T14:51:26.266682Z",
    "id": "a39c9fa3f258aa03",
@@ -24493,6 +24314,178 @@
    "tickers": [
     "ANT",
     "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-31T20:06:27.221539Z",
+   "id": "4866b8f76e51f295",
+   "title": "South Korean President Lee: We will push for the resumption of dialogue with North Korea.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.222896Z",
+   "id": "2e2611da7f8e650b",
+   "title": "South Korea's President Lee: pledges to swiftly regain wartime operational control from the US",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.224142Z",
+   "id": "b50d1ddd4d57d2bf",
+   "title": "South Korean President Lee: We will pursue nuclear fuel talks with us for nuclear-powered submarines.",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.225200Z",
+   "id": "736b7104c6f158d5",
+   "title": "South Korean President Lee: Will tackle economic polarisation, make growth more inclusive",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.227829Z",
+   "id": "6444e175b6e40525",
+   "title": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.228852Z",
+   "id": "59f26dad0daa7aa3",
+   "title": "Brent crude futures settle at $90.33/bbl, up $6.01, 7.13%",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.241975Z",
+   "id": "36c0763e92841fac",
+   "title": "NYMEX Nat Gas Feb. futures settle at $2.6890/MMBtu",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.242845Z",
+   "id": "151b7e6fadb80ca8",
+   "title": "NYMEX Gasoline Jan. futures settle at $2.4996 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.243834Z",
+   "id": "e22be6b7c6c4b2fc",
+   "title": "NYMEX Diesel Jan. futures settle at $3.1286 a gallon",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.302188Z",
+   "id": "a63c0309956a5d90",
+   "title": "Trump: Cuban drones aren't dangerous if known to us - NBC",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.307939Z",
+   "id": "289c341663bf01cf",
+   "title": "Spot Gold is set to fall more than 16% in 2026, its worst year since 2013",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.862221Z",
+   "id": "513c21a8753398e6",
+   "title": "BAE系统获得美国海军价值$2,980万的P-8A波塞冬工作站合同",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:27.922209Z",
+   "id": "2e15e59d50c9b264",
+   "title": "FDA drug approvals hit a record in 2026 despite internal turmoil",
+   "source": "seekingalpha.com",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:28.948197Z",
+   "id": "7108a3f84d0915e8",
+   "title": "Reuters Misinformation Monitor",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:28.966587Z",
+   "id": "5155614c667aa6b5",
+   "title": "State of the Market: What does 2027 hold for CLOs Globally?",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:28.972301Z",
+   "id": "fa6f89993035ffd3",
+   "title": "OpenAI wants a 2027 IPO as compute bills pile up, says The Information’s @validapau",
+   "source": "Digg",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T20:06:29.040035Z",
+   "id": "4ca3bf537b351321",
+   "title": "Blue Gold Completes Debt-to-Equity Settlements, Increasing Shareholders' Equity by Approximately $26.3 Million | BGL Stock News",
+   "source": "StockTitan",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "BGL"
    ]
   }
  ]
