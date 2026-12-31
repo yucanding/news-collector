@@ -111,8 +111,8 @@
   "error": null
  },
  "gn-atm": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-reuters": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-31T15:06:28.441187Z",
-  "candidates": 190,
-  "judged": 6,
+  "last_judged_utc": "2026-12-31T15:11:27.229673Z",
+  "candidates": 185,
+  "judged": 1,
   "stall_alert": false
  },
  "gn-newsfile": {
