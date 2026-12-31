@@ -35,8 +35,8 @@
   "alerted": "2026-11-27T04:10:48.987202Z"
  },
  "gn-kuo-en": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-kuo-zh": {
   "fails": 0,
@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2026-12-31T11:21:23.808372Z",
-  "candidates": 154,
-  "judged": 3,
+  "last_judged_utc": "2026-12-31T11:31:26.263508Z",
+  "candidates": 155,
+  "judged": 2,
   "stall_alert": false
  },
  "gn-newsfile": {
