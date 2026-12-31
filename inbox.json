@@ -1,16 +1,112 @@
 {
- "updated_utc": "2026-12-31T15:41:28.429781Z",
+ "updated_utc": "2026-12-31T15:51:26.729865Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1747,
-  "new": 8,
-  "candidates": 170,
-  "judged": 2,
+  "fetched": 1735,
+  "new": 5,
+  "candidates": 157,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "4e017c386222233d",
+   "title": "Oil rises as Trump considers new strikes on Iran",
+   "summary": "US president is weighing military action but has yet to make a final decision",
+   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-31T15:47:04Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "3f3cac3d2fd62ec1",
+   "title": "Dow's 467-Point Fall Led By Losses For IBM, Home Depot Shares",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008699279?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T15:46:00Z",
+   "tickers": [
+    "HD"
+   ],
+   "title_tickers": [
+    "HD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "81bae2416e042094",
+   "title": "法国暂停身份证件管理网站 France Titres 全部服务，内政部称个人数据疑遭泄露",
+   "summary": "深潮 TechFlow 消息，12 月 31 日，据法新社及《费加罗报》报道，法国内政部发布公告称，负责身份证、护照和驾照办理的 France Titres（ANTS）网站已被临时暂停，原因是检测到个人数据遭到泄露。 内政部表示，网站在线服务中的个人数据似乎已被窃取，出于预防考虑，France Titres 网站的全部服务将暂停访问，直至完成技术加固。内政部长 Laurent Nuñez 此前称，法国和欧洲正面临一波前所未有的网络攻击。 据法媒援引安全网站信息，有黑客声称窃取逾 1.2 亿行数据，包括约 7 万份身份证和护照扫描件。彭博社指出，此次事件是法国近期一系列借助 AI 发起的网络攻击中的最新一起。",
+   "link": "https://www.techflowpost.com/newsletter/151914/france-titres-ants-suspended-data-breach",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-31T15:45:44Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f579f0dc6f1ddcda",
+   "title": "MSTR Price Jumps 7% as Bitcoin Rebounds, Strategy Holds 855,000 BTC",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmxPbkd3amlpZm03RTZYMndoQ3BIaS14c1JQRzhvZnFLYUw4d0dHdWxNeTMwSEJ3U1NFWEZWWTA0U1g1Und6cUE3dFEyNlFVaGJRT0Q2V3BUOWYxNDhJc2c3Xzl1R3JtNjVBNEptZHRldVRNUzNYa0FXTVNfOE0wdzllWE1WbVhEVlF5QTlRS2RsQms4Um5iWklXNzlJVUhQbzRwTTV3?oc=5",
+   "source": "The Crypto Times",
+   "tier": null,
+   "published_utc": "2026-12-31T15:44:15Z",
+   "tickers": [
+    "MSTR"
+   ],
+   "title_tickers": [
+    "MSTR"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "6a222e716425bfaf",
+   "title": "Hexnode reviews a year of expansion into XDR, IdP, and agentic IT orchestration",
+   "summary": "XDR, IdP, Context Layer and Synapse lead a year of launches as Hexnode adds channel leadership across the Americas. SAN FRANCISCO, Dec. 31, 2026 /PRNewswire/ -- Hexnode, the enterprise software division of Mitsogo, today reviewed a year in which it grew from unified endpoint management...",
+   "link": "https://www.prnewswire.com/news-releases/hexnode-reviews-a-year-of-expansion-into-xdr-idp-and-agentic-it-orchestration-302977039.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2026-12-31T15:44:00Z",
+   "tickers": [
+    "CNTX"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "19cee39447d4fde8",
    "title": "Cyngn Announces Name Change to Material Robotics and New Ticker Symbol \"MTRB\"",
@@ -336,7 +432,7 @@
    "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
    "summary": "BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West, where the industry faces some of the stiffest anti-fossil fuel policies in the nation.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
-   "source": "Bloomberg",
+   "source": "BBG",
    "tier": 1,
    "published_utc": "2026-12-31T15:28:03Z",
    "tickers": [
@@ -606,6 +702,28 @@
    "cats": [],
    "score": 2,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d90f2ed73d5b1d31",
+   "title": "EQT portfolio company Cerba HealthCare to change ownership",
+   "summary": "# EQT portfolio company Cerba HealthCare to change ownership Thu, Dec 31, 2026 16:13 CET Cerba HealthCare (\"Cerba\" or \"the Company\"), a European provider of routine, specialty and research medical lab testing, today announced the signing of a lock-up agreement as part of a financial restructuring, resulting in a transition of ownership. Under the agreement, first-lien lenders will become the majority shareholders in Cerba, with EQT IX (“EQT”) retaining a small minority stake in the Company. The Company's biologists and managers will remain shareholders. EQT acquired a majority stake in Cerba in 2021, attracted by the Company’s scientific expertise and integrated medical diagnostics platform. During the period of ownership, EQT supported Cerba's growth strategy, including the expansion of i",
+   "link": "https://news.cision.com/eqt/r/eqt-portfolio-company-cerba-healthcare-to-change-ownership,c4442241",
+   "source": "news.cision.com",
+   "tier": null,
+   "published_utc": "2026-12-31T15:13:14Z",
+   "tickers": [
+    "MSTR",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1408,24 +1526,6 @@
    "updated_article": false
   },
   {
-   "id": "4e017c386222233d",
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "summary": "US president is weighing military action but has yet to make a final decision",
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-31T14:44:10Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "44f1aa1cd767d8f9",
    "title": "Oil rises as Trump considers new strikes on Iran",
    "summary": "US president is weighing military action but has yet to make a final decision Donald Trump",
@@ -1811,7 +1911,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与 英伟达 和博通的对比",
+   "title": "美光科技与英伟达和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2211,7 +2311,7 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
    "source": "Reuters",
    "tier": 1,
-   "published_utc": "2026-12-31T14:17:05Z",
+   "published_utc": "2026-12-31T14:17:10Z",
    "tickers": [
     "XEL"
    ],
@@ -12740,26 +12840,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 在浙江省累计建成一千座充换电站",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026123117102995171062&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T08:58:57Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "15d1cb4b4726d170",
    "title": "Otedola Pumps Fresh N12.63bn into First Holdco, Raises Stake to 26.95% | Business Post Nigeria",
    "summary": "# Otedola Pumps Fresh N12.63bn into First Holdco, Raises Stake to 26.95% ![femi otedola first holdco takeover](https://businesspost.ng/wp-content/uploads/2026/07/femi-otedola-first-holdco-takeover.jpg) **By Aduragbemi Omiyale** Businessman and philanthropist, Mr Femi Otedola, has acquired an additional 114,820,080 shares of First Holdco Plc for about N12.63 billion. Mr Otedola, who chairs the financial institution, bought the fresh equities through Calvados Global Services Limited, raising his stake to 26.95 per cent. A notice from First Holdco filed with the Nigerian Exchange (NGX) Limited on Wednesday, December 30, 2026, disclosed that the stocks were purchased by the business mogul at a unit price of N109.99. Mr Otedola has a link with Calvados Global Services Limited, which bought the ",
@@ -13905,6 +13985,26 @@
     "financing"
    ],
    "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "通用汽车申请制造具有分段条的感应转子专利，提供一种制造用于感应电动机的转子的方法",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231161450a45386bc&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T08:01:34Z",
+   "tickers": [
+    "GM"
+   ],
+   "title_tickers": [
+    "GM"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -16161,212 +16261,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "335df70f630ffcbd",
-   "title": "大摩：预估 台积电 2027年美元营收年增约38％ 资本支出达830亿美元",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1008651356?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T06:17:23Z",
-   "tickers": [
-    "TSM"
-   ],
-   "title_tickers": [
-    "TSM"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f1e906315948547f",
-   "title": "Wedbush： 台积电 800亿支出计划为半导体需求提供“坚实支撑”，英伟达等温和受益",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008651837?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T06:16:00Z",
-   "tickers": [
-    "NVDA",
-    "TSM"
-   ],
-   "title_tickers": [
-    "NVDA",
-    "TSM"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "0c20b857e0ad43e8",
-   "title": "镧铈稀土去库存持续 高端牌号供给缺口已现 | 实探",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008651282?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T06:15:30Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ac07f70c90fb268f",
-   "title": "Copper jumps after Trump imposes new tariff",
-   "summary": "15% levy on refined metal to take effect in January",
-   "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-31T06:15:06Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "macro"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "38c63fe002646b67",
-   "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGxUQVdBVy1NUHFCc05iT2dxTkFiX3h6YVZ0azFsdU1ZQTluQ0dLU0ZvdGxhTmxzRUFqa1NoaEpEMGp0NnFjVmltZFBtbWk3UUxDOWR0Ul9YNG5YdFRXT3FKU2h2OE5aNnJqTEh1YkNvcHp5N211dUh4UUw5ZGY4aG5lczZsVVNVdEZSWUUxVDJfdjBzV090NU90S1BnNzdYdlNGQV84U0ViTVY4Q0VHeFp30gFWQVVfeXFMTmxzekFJcU9GTXY4NktMTjh0bFJFUEpFYTlQRlh5LXkwVGhWR1pwVUE5MFUzR1dtajhpbV9GT0g5N3p5RmJwTFM5cWdod01pZVNzN0FYMXc?oc=5",
-   "source": "Dunya News",
-   "tier": null,
-   "published_utc": "2026-12-31T06:14:14Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T12:01:27.478343Z",
-   "id": "33ae64aef1574108",
-   "title": "Humans are still needed as AI credit analysis accelerates",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:27.493867Z",
-   "id": "357af91ae8137844",
-   "title": "Predictions for the world in 2027",
-   "source": "FT",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:27.513742Z",
-   "id": "adae79ff57e8f381",
-   "title": "30 december 2026 - - -",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:27.519884Z",
-   "id": "8f5c88b4634a1c71",
-   "title": "Reserve Bank of India: RBI to hold overnight variable rate repo auction for 500 billion rupees under LAF on December 31, 2026",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:27.750831Z",
-   "id": "b9cad95e70951f9b",
-   "title": "金太阳(300606.SZ)：已构建涵盖五轴数控抛磨机床、五轴力控抛光机、五轴六工位磨抛机的多品类产品矩阵",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:27.832227Z",
-   "id": "2d49b5f1e703675f",
-   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
-   "source": "law360.com",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:28.117634Z",
-   "id": "d62d68a1b368690b",
-   "title": "fifine Announces New Audio Products With “Own My Zone” at the Center",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:28.120537Z",
-   "id": "4b565326a8d11466",
-   "title": "fifine anuncia novos produtos de áudio com o conceito “Own My Zone” em destaque",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:28.856737Z",
-   "id": "a218f1a4ccd6873c",
-   "title": "India proposes local battery storage equipment rules, would allow imported cells",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:01:28.903068Z",
-   "id": "bfefcff4b7ed9ab0",
-   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T12:01:28.920173Z",
    "id": "812f1f5f637afc90",
@@ -24468,6 +24365,110 @@
    "cats": [],
    "tickers": [
     "ANT"
+   ]
+  },
+  {
+   "utc": "2026-12-31T15:51:26.963288Z",
+   "id": "46b753c2790a6051",
+   "title": "原“死了么”APP 团队完成近 1000 万元融资，估值达 2 亿元",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:27.348649Z",
+   "id": "554f25c4c6ede494",
+   "title": "Best of Banx 2026",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:27.861115Z",
+   "id": "951eee0c0a98820e",
+   "title": "Faruqi & Faruqi, LLP Urges SRX Global Inc. (NYSE American: SRXH) Investors to Seek Counsel Before the February 8, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:27.861167Z",
+   "id": "87d1da39c829fdd0",
+   "title": "Faruqi & Faruqi, LLP Urges Fervo Energy Company (NASDAQ: FRVO) Investors to Seek Counsel Before the January 19, 2027 Lead Plaintiff Deadline in the Securities Class Action",
+   "source": "PR Newswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:28.391361Z",
+   "id": "bf42c3d8628cfed9",
+   "title": "Hexnode reviews a year of expansion into XDR, IdP, and agentic IT orchestration",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:28.395435Z",
+   "id": "62cacd7b43e286d6",
+   "title": "INVESTOR ALERT. Investors advanced their lawsuit against Global Atomic Corp.",
+   "source": "Yahoo Finance",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:28.398517Z",
+   "id": "d65f4573ee9223c5",
+   "title": "Warning: These 4 ‘10%+ Yield’ Stocks Are Dividend Traps Waiting to Happen",
+   "source": "24/7 Wall St.",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:28.416649Z",
+   "id": "f45e9e6218dc1ec1",
+   "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T15:51:28.629598Z",
+   "id": "6a222e716425bfaf",
+   "title": "Hexnode reviews a year of expansion into XDR, IdP, and agentic IT orchestration",
+   "source": "PR Newswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CNTX"
+   ]
+  },
+  {
+   "utc": "2026-12-31T15:51:28.676316Z",
+   "id": "f579f0dc6f1ddcda",
+   "title": "MSTR Price Jumps 7% as Bitcoin Rebounds, Strategy Holds 855,000 BTC",
+   "source": "The Crypto Times",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "MSTR"
    ]
   }
  ]
