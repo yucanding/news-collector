@@ -105,6 +105,11 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 FUTU_SIZE = 5
 FUTU_PER_RUN = 34  # 每轮轮转覆盖 watchlist 的一部分，约 3 轮扫完全部，不硬编码任何票
 
+# 白宫 Presidential Actions RSS（2026-12-31 用户批准）：行政令/公告/备忘录
+# 一手源。铜关税公告 2026-12-30 21:39 ET 首发于此，标题与 description
+# 只有序言、无税率条款，靠 content:encoded 全文摘录（见 whitehouse_excerpt）。
+ENABLE_WHITEHOUSE_FEED = True
+
 # (名称, URL, 来源名)。健康告警会告诉你哪个地址失效。
 RSS_FEEDS = [
     ("bbg-markets", "https://feeds.bloomberg.com/markets/news.rss", "Bloomberg"),
@@ -128,6 +133,10 @@ RSS_FEEDS = [
     # 已删（地址本身没错，但 GitHub Actions 机房 IP 被挡，固定 404/403 拉不到）：
     # fda-press、ftc-press（404）、gnw-mna（403）
 ]
+if ENABLE_WHITEHOUSE_FEED:
+    RSS_FEEDS.append(("whitehouse-actions",
+                      "https://www.whitehouse.gov/presidential-actions/feed/",
+                      "White House"))
 
 _T1_SITES = "(site:reuters.com OR site:bloomberg.com OR site:wsj.com OR site:ft.com OR site:nytimes.com OR site:theinformation.com OR site:axios.com OR site:semafor.com OR site:asia.nikkei.com)"
 GOOGLE_NEWS_QUERIES = [
@@ -165,7 +174,8 @@ GOOGLE_NEWS_QUERIES = [
 # ---------------- 信源分级：0 一手  1 顶级媒体  2 专业媒体  3 聚合/转述  9 屏蔽
 # 域名优先于来源名。跑几天后看日志里的“未分级信源”补充。
 TIER_DOMAINS = {
-    0: ["sec.gov", "fda.gov", "ftc.gov", "justice.gov", "federalregister.gov",
+    0: ["whitehouse.gov", "sec.gov", "fda.gov", "ftc.gov", "justice.gov",
+        "federalregister.gov",
         "cms.gov", "bis.gov", "defense.gov", "war.gov", "businesswire.com",
         "prnewswire.com", "globenewswire.com", "hindenburgresearch.com",
         "hntrbrk.com", "muddywatersresearch.com", "citronresearch.com",
@@ -232,7 +242,11 @@ BUCKETS = {
     "supply": (3, r"(cuts?|boosts?|raises?|slashes?) orders|order (cut|increase)|price (hike|increase)|"
                   r"raises? prices|shortage|allocation|supply constraint|shipment (forecast|cut)", "",
                r"砍单|加单|涨价|缺货|配货|出货下修|转单"),
+    # import duty/ad valorem/duty-free（2026-12-31 白宫源回放）：关税公告
+    # operative 条款常用 duty 而非 tariff 一词（无烟煤 100% 公告摘录含
+    # duty/percent 仍被预筛丢弃），与铜关税公告同一失效模式。
     "reg": (3, r"proposed rule|final rule|executive order|export control|chip (ban|export)|tariff|"
+               r"import duty|ad valorem|duty-free|"
                r"antitrust|subpoena|lawsuit against|complete response letter|"
                r"recall|clinical hold|(sec|doj|ftc|fda) (investigat|probe|charges?|sues?)|"
                r"entity list|sanctions? (on|against)|1260h|"
@@ -528,6 +542,64 @@ def make_item(title, summary, link, source, published, **extra):
             "published": to_dt(published), **extra}
 
 
+def whitehouse_excerpt(encoded, fallback):
+    """白宫条目摘要增强（2026-12-31）：description 只有序言前两句，
+    operative 条款（税率/生效日期/制裁范围）在 content:encoded 全文后段。
+    铜关税公告标题+description 无 tariff 词、无代码，预筛直接
+    no_ticker_no_bucket 丢弃。按句打分摘含税率/金额/生效日期的关键句
+    （上限 590 字，判定 prompt 摘要截 600 字），无关键句（节日/纪念
+    宣告类）回落 description，照常被预筛拦下。"""
+    text = clean(encoded)
+    if not text:
+        return fallback
+    text = re.sub(r"\s*The post .*? appeared first on The White House\s*\.?\s*$",
+                  "", text)
+    for marker in ("BY THE PRESIDENT OF THE UNITED STATES", "MEMORANDUM FOR",
+                   "By the authority vested in me",
+                   "NOMINATIONS SENT TO THE SENATE"):
+        i = text.find(marker)
+        if i > 0:  # 去掉 encoded 开头的站内导航文字
+            text = text[i:]
+            break
+    scored = []
+    for idx, s in enumerate(re.split(r"(?<=[.!?])\s+(?=[A-Z0-9(])", text)):
+        low, score = s.lower(), 0
+        if re.search(r"\d+(?:\.\d+)?\s*(?:percent|%)", low):
+            score += 3
+        if re.search(r"\b(tariffs?|duties|duty|sanctions?|export controls?|"
+                     r"entity list)\b", low):
+            score += 2
+        if re.search(r"shall be subject|hereby (?:proclaim|order|direct)|"
+                     r"effective|starting on|on or after", low):
+            score += 2
+        if re.search(r"\$[\d.,]+\s*(?:billion|million|trillion)", low):
+            score += 2
+        if re.search(r"\b(?:january|february|march|april|may|june|july|"
+                     r"august|september|october|november|december)\s+\d{1,2},"
+                     r"\s+20\d{2}\b", low):
+            score += 1
+        if "recommend" in low:  # 建议句不是 operative 条款，降权
+            score -= 2
+        if score >= 4:
+            scored.append((score, idx, s.strip()))
+    if not scored:
+        return fallback
+    scored.sort(key=lambda x: (-x[0], x[1]))
+    picked, total = [], 0
+    for _score, _idx, s in scored:
+        if any(similarity(s, p) > 0.6 for p in picked):
+            continue
+        if total + len(s) + 1 > 590:
+            if not picked:
+                picked.append(s[:590])
+            continue
+        picked.append(s)
+        total += len(s) + 1
+        if len(picked) >= 3:
+            break
+    return " ".join(picked) if picked else fallback
+
+
 def parse_feed(xml_text, default_source):
     """同时支持 RSS 和 Atom。"""
     root = ET.fromstring(xml_text.lstrip("\ufeff \r\n\t"))
@@ -552,8 +624,12 @@ def parse_feed(xml_text, default_source):
             if _orig and _upd and (_upd - _orig).total_seconds() > 2 * 3600:
                 _extra["updated_article"] = True
                 _extra["orig_published_utc"] = iso(_orig)
+            _summary = f.get("description") or f.get("summary") or ""
+            if "whitehouse.gov" in link and f.get("encoded"):
+                # content:encoded 全文摘 operative 条款（见 whitehouse_excerpt）
+                _summary = whitehouse_excerpt(f["encoded"], _summary)
             out.append(make_item(
-                f["title"], f.get("description") or f.get("summary") or "", link,
+                f["title"], _summary, link,
                 f.get("source") or default_source,
                 f.get("pubDate") or f.get("published") or f.get("updated") or f.get("date"),
                 **_extra))
