@@ -1,16 +1,52 @@
 {
- "updated_utc": "2026-12-31T16:31:27.509217Z",
+ "updated_utc": "2026-12-31T16:37:30.452596Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1723,
-  "new": 6,
-  "candidates": 119,
-  "judged": 5,
+  "fetched": 1120,
+  "new": 1,
+  "candidates": 111,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "4e017c386222233d",
+   "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+   "summary": "US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets",
+   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2026-12-31T16:30:17Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "a2fa45f744a38226",
    "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
@@ -526,24 +562,6 @@
    "updated_article": false
   },
   {
-   "id": "4e017c386222233d",
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "summary": "US president is weighing military action but has yet to make a final decision",
-   "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2026-12-31T15:47:04Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "44f1aa1cd767d8f9",
    "title": "Oil rises as Trump considers new strikes on Iran",
    "summary": "US president is weighing military action but has yet to make a final decision Donald Trump",
@@ -597,6 +615,29 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "664ef62b3c69fe1c",
+   "title": "US critical materials to go public on Nasdaq with $750 million SPAC deal",
+   "summary": "# US critical materials to go public on Nasdaq with $750 million SPAC deal 1 Rare-earths developer US Critical Materials Corp has agreed to go public in a $750 million business combination with blank-check company Siddhi Acquisition Corp (Nasdaq: SDHI) under a merger agreement dated December 30, 2026, and disclosed in a regulatory filing on Thursday, December 31, 2026. The deal assigns US Critical Materials a $750 million equity valuation through 75 million shares at $10 each, alongside up to 27 million contingent earnout shares tied to share-price targets within three years and operating milestones—including at least $25 million in qualifying arm’s-length commercial or offtake contracts—within five years after closing. The combined business is expected to list on the Nasdaq following Sidd",
+   "link": "https://10bmnews.com/us-critical-materials-to-go-public-on-nasdaq-with-750-million-spac-deal",
+   "source": "10bmnews.com",
+   "tier": null,
+   "published_utc": "2026-12-31T15:46:00Z",
+   "tickers": [
+    "NDAQ",
+    "SDHI"
+   ],
+   "title_tickers": [
+    "NDAQ"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -2548,7 +2589,7 @@
   },
   {
    "id": "21e0dca83080fc13",
-   "title": "美光科技与英伟达和 博通 的对比",
+   "title": "美光科技与英伟达和博通的对比",
    "summary": "",
    "link": "https://news.futunn.com/post/1008694205?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3594,6 +3635,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "2026年前三季度中国彩超中标放榜！迈瑞、 GE 、飞利浦、开立、飞依诺",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101002416b63637ed&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T14:00:00Z",
+   "tickers": [
+    "GE"
+   ],
+   "title_tickers": [
+    "GE"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "e7cedc26c0a507c9",
    "title": "Artificial Intelligence: News, Business, Science",
    "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. **Anthropic may have gotten lucky this week, CEO Dario Amodei says.** [Amodei confirmed on X](https://x.com/DarioAmodei/status/2138418069097906601) that attackers failed to break into Anthropic, [unlike at Google](https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/). But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\" Anth",
@@ -4162,7 +4223,7 @@
   },
   {
    "id": "d1a30d95f70242a9",
-   "title": "NIL Club在2026年将赛百味、Meta和 亚马逊 引入大学运动员领域，并新增了创收方式",
+   "title": "NIL Club在2026年将赛百味、 Meta 和亚马逊引入大学运动员领域，并新增了创收方式",
    "summary": "",
    "link": "https://news.futunn.com/post/1008691707?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -11862,26 +11923,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "信利拟 6500 万美元采购 应用材料 设备",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231175921977be4c1&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T09:59:16Z",
-   "tickers": [
-    "AMAT"
-   ],
-   "title_tickers": [
-    "AMAT"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "4d4190dea123fa7f",
    "title": "洛克希德马丁 获美空军2.93亿美元合同修改 采购6架战斗救援直升机",
    "summary": "",
@@ -16295,81 +16336,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "6d4932e3cff685b0",
-   "title": "Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch",
-   "summary": "# Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch Source: Digital Trends By Keval Shukla · Thu, December 31, 2026 at 6:53 AM UTC ![Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch](https://s.yimg.com/lo/mysterio/api/7a4fbc7086299b5588d706aac97afc609b2944d59f9875f6c75520d05e550b62/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdigital_trends_973%2F591ad2655d3a11408a64f60883f6aa65.jpg) Google joins OpenAI and Anthropic in banning AI from cracking encryption—with a policy catch It's easy to think of AI as the thing that tidies up your emails. But it has become good enough at math and [code analysis](https://tech.yahoo.com/ai/copilot/articles/devin-cod",
-   "link": "https://tech.yahoo.com/ai/gemini/articles/google-joins-openai-anthropic-banning-065333720.html",
-   "source": "tech.yahoo.com",
-   "tier": 3,
-   "published_utc": "2026-12-31T06:53:33Z",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "title_tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T12:41:26.541438Z",
-   "id": "336329127e1aac79",
-   "title": "Form 38.5a - DCC ENERGY PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.583727Z",
-   "id": "e5e6896f314b3ea0",
-   "title": "Form 8.5 (EPT/NON-RI) - SEGRO PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.592064Z",
-   "id": "10b046beb6719d2b",
-   "title": "Aberforth Partners LLP - Form 8.3 - Vesuvius plc – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.601174Z",
-   "id": "ba50932790037437",
-   "title": "The Biotech Growth Trust PLC - Net Asset Value(s) – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T12:41:26.604056Z",
-   "id": "52bb8dddbef26166",
-   "title": "Form 8.5 (EPT/NON-RI) - IMPERIAL BRANDS PLC – Company Announcement",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T12:41:26.607229Z",
    "id": "2bd5cd3d1b15b981",
@@ -24501,6 +24470,56 @@
    "id": "8fc029acab241733",
    "title": "Obituaries",
    "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:37:30.676190Z",
+   "id": "3be21502731d7e45",
+   "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:37:30.955457Z",
+   "id": "b9149ebca7d8b814",
+   "title": "中兰环保：实际控制人由葛芳、孔熊君变更为葛芳",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:37:30.969078Z",
+   "id": "bda0fb0f733378f0",
+   "title": "花旗维持 财捷 ( INTU .US)买入评级，维持目标价320美元",
+   "source": "futu",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:37:31.278432Z",
+   "id": "0e1368c28cc77cef",
+   "title": "NVDA 9-DAY DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T16:37:31.533605Z",
+   "id": "1e20cb1bd52ecbcf",
+   "title": "Dr. Rod J. Rohrich Selected for 2026 Texas Super Doctors® List in Plastic Surgery for 22nd Consecutive Year",
+   "source": "PR Newswire",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
