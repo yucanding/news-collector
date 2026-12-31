@@ -1,13 +1,31 @@
 {
- "updated_utc": "2026-12-31T00:31:27.849082Z",
+ "updated_utc": "2026-12-31T00:37:43.517863Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1672,
-  "new": 12,
-  "candidates": 118,
-  "judged": 5,
+  "fetched": 1121,
+  "new": 3,
+  "candidates": 117,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
@@ -69,6 +87,28 @@
    "updated_article": false
   },
   {
+   "id": "e598f80fd90476a9",
+   "title": "美联邦法官驳回谷歌、 Meta 等禁令请求，加州青少年社媒新法将如期生效",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008626204?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T00:24:03Z",
+   "tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "title_tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "f2b95225beb2858b",
    "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
    "summary": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
@@ -111,7 +151,7 @@
    "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
    "summary": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy have fueled an extraordinary reversal for precious metals.",
    "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-   "source": "Bloomberg",
+   "source": "BBG",
    "tier": 1,
    "published_utc": "2026-12-31T00:22:11Z",
    "tickers": [],
@@ -414,6 +454,26 @@
    "updated_article": false
   },
   {
+   "id": "3de84abe255e7218",
+   "title": "微软 ( MSFT .US)AI负责人：2027年或现严重AI失控事件 但医疗领域也将迎来突破",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008626210?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T00:02:27Z",
+   "tickers": [
+    "MSFT"
+   ],
+   "title_tickers": [
+    "MSFT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "af675c9bb23d121d",
    "title": "The Carlyle Group stock: Carlyle agrees to acquire CLEVR",
    "summary": "# The Carlyle Group stock: Carlyle agrees to acquire CLEVR The Carlyle Group stock is linked to a European industrial automation deal. Financial terms were not disclosed, and closing is expected in early 2027. Published on 12/31/2026 at 01:02 | Editorial responsibility: Rafael Müller, [Editor-in-Chief AD HOC NEWS](https://ad-hoc-news.de/redaktion) ## Carlyle expands European automation exposure - Carlyle announced the acquisition of CLEVR on December 17, 2026. - The transaction is expected to close in early 2027, subject to approvals and closing conditions. - Financial terms were not disclosed. Carlyle announced on December 17, 2026, that it had agreed to acquire CLEVR from Volpi Capital. The transaction gives the investment firm exposure to a European industrial automation and digital tra",
@@ -550,6 +610,45 @@
    "cats": [],
    "score": 0,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "靠奶茶“砸出来”的淘宝闪购，为啥能稳住淘宝43.5%，美团52.2%，京东4.3%？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN202612310811389866a3c9&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T00:00:00Z",
+   "tickers": [
+    "JD"
+   ],
+   "title_tickers": [
+    "JD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9a6719e5ba8cd9df",
+   "title": "Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record",
+   "summary": "# Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record ![Image for Japan's SMBC to acquire 62% stake in Yes Bank with ₹53,180-crore investment, set FDI record](https://img.etimg.com/thumb/width-300,height-225,imgsize-158960,resizemode-75,msid-137181035/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/yes-bank-shares-in-focus-as-board-considers-fundraising-amid-japans-smfg-controlling-stake-plan.jpg)ETMarkets.com Mumbai: [Yes Bank](https://economictimes.indiatimes.com/yes-bank-ltd/stocks/companyid-16552.cms)’s board approved a fresh equity investment of ₹53,180 crore by Japan’s Sumitomo Mitsui Banking Corp (SMBC), paving the way for the Japanese lender to raise its stake from 24.9% ",
+   "link": "https://m.economictimes.com/industry/banking/finance/banking/japans-smbc-to-acquire-62-stake-in-yes-bank-with-53180-crore-investment-set-fdi-record/articleshow/137180882.cms",
+   "source": "m.economictimes.com",
+   "tier": null,
+   "published_utc": "2026-12-31T00:00:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2130,26 +2229,6 @@
    "cats": [],
    "score": 4,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "逐明科技联合 AMD 发布PiiMini全系新品，加速端侧智能体规模化落地",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231064638977b0beb&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T22:46:16Z",
-   "tickers": [
-    "AMD"
-   ],
-   "title_tickers": [
-    "AMD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -16542,118 +16621,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "11ecd1f5d1b868a4",
-   "title": "Palantir Technologies on Track for Record High Close -- Data Talk",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008601464?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-30T15:00:00Z",
-   "tickers": [
-    "PLTR",
-    "TRCK"
-   ],
-   "title_tickers": [
-    "PLTR",
-    "TRCK"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "203c9ba3f72245fc",
-   "title": "Form 8.3 - Prologis, Inc. – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlo1RlppWXdLRFVGQ1pHUGM1emFBSDgyWmZUUmM0U1VEamtRTEpBVlFES0lCdkwxQkVoUGtQMmdldFQ5WE5HM0FZRmdDYVFNVmV0eTVCckJsUnFQT05HQjR1RENjT3FWSWtteUJpZ3huMEJ1VFpheTFzeFpjRk1FRHFTaUxFMkdrWGhuVEI4aHg1Sm5w?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2026-12-30T15:00:00Z",
-   "tickers": [
-    "PLD"
-   ],
-   "title_tickers": [
-    "PLD"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5b7ecd7b685ff3dd",
-   "title": "Niesen Properties Launches New Website for Residential and Commercial Rentals Near Madison, WI",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNVF6QVM2NE45Y0l1aS1lS3NiNVVXaFFFNVBmQ28yeEVnTmQtUEY4UjlwZzY2UGliY1Z0QjQ5Q0pwWS1fQ0xLOUJMdVJDbjA1dVg4eUJZeW45WlRaNW1hdDBnNmR2Nm9oa2g4WnhVSjB1WWZ5dUpMNG01c1ViQTdrYWkwb3ZsUjhOXzhBX3VWLWo5RGJpOUNnU2FNNURMV3IzU3pTWmQ5NWNQTTNJZXVEb1dqTlc5UlIwbUtwc25zR28zQ3ZDRmtMeml4Q1FhOTNmR1o2QjlENklwdHhWYVdMbTVOVQ?oc=5",
-   "source": "PR Newswire",
-   "tier": 0,
-   "published_utc": "2026-12-30T15:00:00Z",
-   "tickers": [
-    "MDEX"
-   ],
-   "title_tickers": [
-    "MDEX"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-30T18:51:29.069028Z",
-   "id": "43870371ae811c7c",
-   "title": "Did Hims & Hers Health, Inc. Insiders Breach their Fiduciary Duties to Shareholders?",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "HIMS"
-   ]
-  },
-  {
-   "utc": "2026-12-30T18:51:29.094100Z",
-   "id": "e235291f3c7d13e8",
-   "title": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
-   "source": "The Globe and Mail",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "utc": "2026-12-30T18:51:29.105743Z",
-   "id": "0c04650cb6c709db",
-   "title": "Musk Slams NYT Report, Says Tesla Signed Long-Term Anthropic Deal",
-   "source": "eletric-vehicles.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "TSLA"
-   ]
-  },
-  {
-   "utc": "2026-12-30T19:01:37.216310Z",
-   "id": "ee31036037a38460",
-   "title": "Fed Minutes: Almost all participants at December 8-9 meeting judged further rate hikes would likely be appropriate under their baseline outlooks",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-30T19:01:37.218648Z",
    "id": "a7af7e5e17eea24d",
@@ -24860,6 +24830,46 @@
    "tickers": [
     "ANT"
    ]
+  },
+  {
+   "utc": "2026-12-31T00:37:43.565253Z",
+   "id": "7eea2b05c63b1df7",
+   "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T00:37:44.182539Z",
+   "id": "d40f5fa5cc7e2233",
+   "title": "美光科技股价延续跌势，将迎来连续第八个交易日下跌",
+   "source": "futu",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T00:37:44.528038Z",
+   "id": "b16a5fe2d0ea7095",
+   "title": "Dallas Private Jeweler Hartley Vandar Emerges as a Global Social Media Sensation",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T00:37:45.122418Z",
+   "id": "952eae474e75e38e",
+   "title": "Micropolis Robotics and Orbital Gridworks Partner to Develop Advanced Nuclear Power Systems for Autonomous Robotics | MCRP Stock News",
+   "source": "StockTitan",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
   }
  ]
 }
