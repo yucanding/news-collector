@@ -1,16 +1,94 @@
 {
- "updated_utc": "2026-12-31T10:06:25.564215Z",
+ "updated_utc": "2026-12-31T10:11:22.465900Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1728,
-  "new": 11,
-  "candidates": 132,
-  "judged": 5,
+  "fetched": 1762,
+  "new": 13,
+  "candidates": 142,
+  "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "8dd1d91053d54b35",
+   "title": "研究员称 Claude 桌面版向反欺诈公司 Sift 发送明文聊天标题",
+   "summary": "深潮 TechFlow 消息，12 月 31 日，AI 研究员 David Bellamy 在 X 上发文称，他在自己 Mac 上的 Claude 桌面版本地缓存中发现，该应用内置了第三方反欺诈公司 Sift Science 的追踪脚本，且请求通过一个看似属于 Anthropic 的子域名发出。 Bellamy 表示，在数百次后台请求中，Sift 收到了他的 Claude 账户 ID、详细的 Mac 硬件指纹、具体聊天链接，以及涉及个人健康咨询等敏感话题的私人对话明文标题。他已在 GitHub 公开相关原始缓存文件作为证据。 据披露，请求中不包含聊天消息正文。Sift 被列在 Anthropic 公开的数据处理供应商名单中，用于欺诈检测。该帖子发布后引发广泛关注，多名用户表示在自己设备上复现了类似情况。",
+   "link": "https://www.techflowpost.com/newsletter/151877/claude-desktop-sends-plaintext-chat-titles-to-sift",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2026-12-31T10:09:30Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "d7628da2b8208368",
+   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-31T10:07:19Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "title_tickers": [
+    "NVDA"
+   ],
+   "cats": [],
+   "score": 4,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ea77e53f973aadf4",
+   "title": "蔚来 多家主体持有NOMI注册商标",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008676171?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T10:05:30Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "0444e5e523c1b7db",
+   "title": "蔚来 法务部公布NOMI维权进展：两家企业分别被罚、判赔",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008676170?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T10:03:47Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "75fe15f2cbbcccf2",
    "title": "MDLN Investors Have Opportunity to Lead Medline Inc. Securities Fraud Lawsuit",
@@ -69,6 +147,26 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "87fbb0083c16a091",
+   "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYXRhY3gxcDAxRzNRS2cyVTRGZUxnaWNPaGlFTGpEY0dqVjg1Tk1xSlRudG1xdDBaRjRSTm90SWNQWWxIZ19ydjFhTlpQa0dlNEdIdmljcWJlVTM4Z3g2RmVZSWtJdUkxaGFqb191eDkwQkFOcGlvVG0yOHJsVEI3cGprMFpwZw?oc=5",
+   "source": "The New York Times",
+   "tier": 1,
+   "published_utc": "2026-12-31T10:00:54Z",
+   "tickers": [
+    "RACE"
+   ],
+   "title_tickers": [
+    "RACE"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -343,6 +441,46 @@
    "updated_article": false
   },
   {
+   "id": "17dade5354610402",
+   "title": "Netflix Lost Its Halo in 2026. Why 2027 Could Be Its Comeback Year. -- Barrons.com",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008675328?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T10:00:00Z",
+   "tickers": [
+    "NFLX"
+   ],
+   "title_tickers": [
+    "NFLX"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ea8b2a041271d1bb",
+   "title": "Ocumension reports that acoltremon eye drops met the primary endpoint in a Phase III dry eye trial in China",
+   "summary": "# Ocumension reports that acoltremon eye drops met the primary endpoint in a Phase III dry eye trial in China **1. Ocumension Therapeutics reported that acoltremon eye drops met the prespecified primary endpoint in a Phase III dry eye trial in China.** **2. The company said a higher proportion of patients receiving acoltremon **2MM Brief:** Ocumension Therapeutics reported on 30 December 2026 that its Phase III trial of acoltremon eye drops in China met the prespecified primary endpoint in patients with dry eye disease. The company said the multicenter, randomized, double-masked trial enrolled 398 patients and used a parallel-group design to compare acoltremon, designated OT-211, with its vehicle. The primary endpoint was the proportion of patients whose unanesthetized Schirmer test score ",
+   "link": "https://2minutemedicine.com/ocumension-reports-that-acoltremon-eye-drops-met-the-primary-endpoint-in-a-phase-iii-dry-eye-trial-in-china",
+   "source": "2minutemedicine.com",
+   "tier": null,
+   "published_utc": "2026-12-31T10:00:00Z",
+   "tickers": [
+    "DSGN"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "4d4190dea123fa7f",
    "title": "洛克希德马丁 获美空军2.93亿美元合同修改 采购6架战斗救援直升机",
    "summary": "",
@@ -360,6 +498,26 @@
     "deal"
    ],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9921bd2209f16505",
+   "title": "Artificial Intelligence: News, Business, Science",
+   "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities. Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+   "link": "https://the-decoder.com/openai-and-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography",
+   "source": "the-decoder.com",
+   "tier": null,
+   "published_utc": "2026-12-31T09:55:57Z",
+   "tickers": [
+    "ANT",
+    "QMCO",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -442,6 +600,26 @@
    "updated_article": false
   },
   {
+   "id": "756888d5c77207a1",
+   "title": "今日股市：美联储会议纪要暗示可能进一步加息，道琼斯指数和标普500指数期货下跌——FCX、 NET 、CAI成焦点",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008674848?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T09:53:39Z",
+   "tickers": [
+    "NET"
+   ],
+   "title_tickers": [
+    "NET"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "bba574e90f4155e5",
    "title": "Copper surges after Trump imposes new tariff",
    "summary": "15% levy on refined metal to take effect in January",
@@ -456,6 +634,27 @@
     "macro"
    ],
    "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8b3197cffe3d4257",
+   "title": "Anthropic puts security ahead of model speed, Amodei says",
+   "summary": "# Anthropic puts security ahead of model speed, Amodei says Dario Amodei said Dec. 30 that Anthropic is making security its top priority in 2027 and will invest in it \"even if it slows down model development,\" after Google disclosed stolen Gemini code. A lab saying slower out loud is new, and it is a cost Claude builders will feel. - **BY** [TopFive Desk](https://topfive.ai/about/) Anthropic's CEO just told you its next models may arrive later. He says that is the point. In a post on X on Dec. 30, Dario Amodei said Anthropic is \"making security its top priority in the new year\" and will spend on it \"even if it slows down model development.\" ## Some of the best researchers now guard the models The post came a day after Google disclosed that an attacker [copied code from two Gemini 4 models]",
+   "link": "https://topfive.ai/2026/12/31/anthropic-security-ahead-of-model-speed-amodei",
+   "source": "topfive.ai",
+   "tier": null,
+   "published_utc": "2026-12-31T09:49:09Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -601,6 +800,26 @@
    "updated_article": false
   },
   {
+   "id": "4f68f1b6e0da0936",
+   "title": "特斯拉 北美推送FSD监督版v15.2.1更新，优化车速和泊车不顺畅问题",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008673384?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T09:43:10Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "title_tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "42085322c823c7f9",
    "title": "TCS, Wipro, Infosys: How IT shares performed in 2026 and what lies ahead?",
    "summary": "",
@@ -637,6 +856,26 @@
    ],
    "score": -1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "ca2aef9f44844b7f",
+   "title": "From green advocacy to stargazing: Delta founder Bruce Cheng's legacy of giving back",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFB4cXUwcl9zM1dxaThyUGR5V0FwTFpPRjFUUHRoNmJTVjBLV1VULTJUN3ZYNWxvWmNKSjZEV0xFRHZCWjhDTnNEZHY4UkNCZDJqV2NyVS0wVU1Gc1laWUJCR2NjS3ZqVmVZOGpHVHBKM0stUFdtcjZhNGlqaGhwdWRlLUM4Q3dOWkpiYzBPd3A3elFXQzNZMkNVNzE?oc=5",
+   "source": "digitimes",
+   "tier": 2,
+   "published_utc": "2026-12-31T09:34:45Z",
+   "tickers": [
+    "FGL"
+   ],
+   "title_tickers": [
+    "FGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -737,6 +976,25 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7a8e768743fb99ca",
+   "title": "Sharon AI lands US$920 million GPU deal after US export curbs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41TXp3ZXQ2WTF5a3JkWEVQSnotUGV4MEh6bExWWWpvejRlTkZNVlhaMkQ4ZUNhZHliQVVqaE9DVk9TZ1h2bENnVlNVa1diUUdNMHdoV0FGMFVuT3BHUV9ZWm5GVTJJUEd5bldLbTZTRmwyUl9OSHhhYg?oc=5",
+   "source": "digitimes",
+   "tier": 2,
+   "published_utc": "2026-12-31T09:26:10Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal",
+    "macro"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1524,6 +1782,31 @@
    "updated_article": false
   },
   {
+   "id": "7fcaa9f66f4be673",
+   "title": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
+   "summary": "# Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination *Combined company named NeoCryo Inc is expected to trade on Nasdaq under the ticker symbol \"NYO\" upon closing, subject to Nasdaq listing approval* NEW YORK and SINGAPORE, Dec. 31, 2026 /PRNewswire/ -- Blueport Acquisition Ltd (Nasdaq: BPAC) (\"Blueport\"), a special purpose acquisition company, and SINGAUTO Inc. (\"SingAuto\"), a Singapore-headquartered green intelligent cold-chain technology company focused on developing refrigerated commercial electric vehicles and related solutions, today announced that the previously announced business combination of Blueport and SingAuto and related transactions (the \"Proposed Transactions\") were approved by Blueport's shareholders at its extraordinary gener",
+   "link": "https://primepublishers.com/blueport-acquisition-ltd-and-singauto-inc-announce-shareholder-approval-of-business-combination/article_4032370b-0b06-52db-ab4e-abfe68e9938b.html",
+   "source": "primepublishers.com",
+   "tier": null,
+   "published_utc": "2026-12-31T09:00:00Z",
+   "tickers": [
+    "BPAC",
+    "INTJ",
+    "NDAQ",
+    "NYO"
+   ],
+   "title_tickers": [
+    "BPAC"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "2ad626f1b820ed53",
    "title": "Irish Takeover Panel - Form 8.3 - DCC Energy PLC – Company Announcement",
    "summary": "",
@@ -1538,6 +1821,26 @@
    ],
    "score": 6,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 在浙江省累计建成一千座充换电站",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2026123117102995171062&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T08:58:57Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1977,26 +2280,6 @@
    ],
    "cats": [],
    "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d7628da2b8208368",
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
-   "source": "The New York Times",
-   "tier": 1,
-   "published_utc": "2026-12-31T08:37:19Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [
-    "NVDA"
-   ],
-   "cats": [],
-   "score": 4,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -2780,26 +3063,6 @@
     "financing"
    ],
    "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "通用汽车申请制造具有分段条的感应转子专利，提供一种制造用于感应电动机的转子的方法",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20261231161450a45386bc&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T08:01:34Z",
-   "tickers": [
-    "GM"
-   ],
-   "title_tickers": [
-    "GM"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -15573,280 +15836,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "3cc76aeeac3d22e2",
-   "title": "'Undiscovered' small cap A10 Networks among market expert's AI picks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUmVZdVI0aERCcS01UlB3b3V0ZXphN1ZYN1RteGtoN2o0M0oyVXlVMW4yaWd3UVVVeHBSdGtCa1lQVGVtSVlHQXNkTXVnOUpuOWZaUFZ4Y2hPNjhncDBVdnJFWGR3djg?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T22:10:56Z",
-   "tickers": [
-    "ATEN"
-   ],
-   "title_tickers": [
-    "ATEN"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e9adb28f83514c2d",
-   "title": "S&P revises Lancaster City school district, Ohio outlook to negative",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9912181/SP-revises-Lancaster-City-school-district-Ohio-outlook-to-negative.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-30T22:09:27Z",
-   "tickers": [
-    "OTLK"
-   ],
-   "title_tickers": [
-    "OTLK"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e47be6ede05831da",
-   "title": "S&P revises Lancaster City school district, Ohio outlook to negative",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9912181/SP-revises-Lancaster-City-school-district-Ohio-outlook-to-negative.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2026-12-30T22:09:27Z",
-   "tickers": [
-    "OTLK"
-   ],
-   "title_tickers": [
-    "OTLK"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "7904b35184dae0e0",
-   "title": "Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
-   "summary": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-30T22:08:45Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident",
-    "scoop"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T02:01:29.317439Z",
-   "id": "ca88fda5eb72fdb2",
-   "title": "Artificial Analysis (@ArtificialAnlys) on X",
-   "source": "x.com",
-   "reason": "below_min_score",
-   "score": 0,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "INTJ"
-   ]
-  },
-  {
-   "utc": "2026-12-31T02:06:26.600419Z",
-   "id": "972f305f839c12d1",
-   "title": "China's Xi, Putin swap new year wishes: Xinhua",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:06:27.549194Z",
-   "id": "81b30e88cb87910c",
-   "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
-   "source": "Bloomberg",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:06:27.686209Z",
-   "id": "03f585976ac4581d",
-   "title": "Alibaba Group Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alibaba Group Holding Limited - BABA",
-   "source": "GlobeNewswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:06:28.289094Z",
-   "id": "e0708268a3dfcd02",
-   "title": "Corteva, Inc. (CTVA) Class Action Lawsuit Seeks Recovery for Investors; February 22, 2027 Deadline- Contact Kessler Topaz Meltzer & Check, LLP",
-   "source": "PR Newswire",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:06:28.307703Z",
-   "id": "8e52dccb38fa1511",
-   "title": "Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:06:28.311468Z",
-   "id": "df2ef587afe7d2f1",
-   "title": "3x Bitcoin ETF (BITH.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:06:28.343770Z",
-   "id": "78c887f622ad2d9c",
-   "title": "Barney Jopson",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:06:28.450462Z",
-   "id": "4e4bc3ce5ea8cab3",
-   "title": "Commentary: Taiwan's IC design industry slips to third globally; can ASICs win back second place by 2030?",
-   "source": "digitimes",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "DSGN"
-   ]
-  },
-  {
-   "utc": "2026-12-31T02:06:28.477132Z",
-   "id": "b7312671803e951e",
-   "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
-   "source": "The Economic Times",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "utc": "2026-12-31T02:06:28.478129Z",
-   "id": "a34aa0f513ef185e",
-   "title": "木头姐旗下 ARK 昨天买入约 8.17 万股 Rocket Lab，卖出约 51.64 万股 Intuitive Machines",
-   "source": "TechFlow",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "LUNR",
-    "RCKT",
-    "RKLB"
-   ]
-  },
-  {
-   "utc": "2026-12-31T02:11:33.385024Z",
-   "id": "535b85001a8343da",
-   "title": "Piper Sandler示警重演1990年代“重复下单”，台积恐面临库存修正",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:11:34.598223Z",
-   "id": "b33fb73d2335df83",
-   "title": "Airlines suspend flights to Cuba following US military strikes",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:11:34.641584Z",
-   "id": "ee96dddd1f51ea69",
-   "title": "RLNDF.PK",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:11:34.646936Z",
-   "id": "daf8903a539a33b7",
-   "title": "3x Bitcoin ETF (BITH.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:11:34.653536Z",
-   "id": "d2d76f983a5e1d99",
-   "title": "Reuters Misinformation Monitor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:11:34.671755Z",
-   "id": "2ea7a2ceefd1712f",
-   "title": "Reuters",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T02:11:34.686052Z",
-   "id": "a32a40003b7ad477",
-   "title": "Leslie Hook",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T02:11:34.719813Z",
    "id": "de19e1115addda83",
@@ -23872,6 +23864,197 @@
    "tickers": [
     "MDLN",
     "NDAQ"
+   ]
+  },
+  {
+   "utc": "2026-12-31T10:11:22.980953Z",
+   "id": "6ac0196ad8894470",
+   "title": "北水动向|北水成交净买入117.94亿 北水资金年末连续加仓内银股 近三天抢筹农行(01288)超29亿港元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:22.981515Z",
+   "id": "90846a3c1d7339db",
+   "title": "12月31日盛邦安全（688651）龙虎榜数据：机构净买入2976.83万元",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:22.982275Z",
+   "id": "88962bb64af88dbd",
+   "title": "亿纬锂能(300014.SZ)发预增，预计2026年度归母净利润60.36亿元-64.50亿元，同比增长46%-56%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:22.982808Z",
+   "id": "a533582486780cd6",
+   "title": "亿纬锂能：预计2026年净利润同比增长46%—56%",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.398031Z",
+   "id": "a078eb75ceeb55b0",
+   "title": "Medline Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Medline Inc. - MDLN",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.398040Z",
+   "id": "da48257c982b35d7",
+   "title": "Trip.com Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Trip.com Group Limited - TCOM",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.398051Z",
+   "id": "7557dec1046cf68b",
+   "title": "Alignment Healthcare Shareholder Alert: ClaimsFiler Reminds Investors With Losses In Excess Of $100,000 Of Lead Plaintiff Deadline In Class Action Lawsuit Against Alignment Healthcare, Inc. - ALHC",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.830230Z",
+   "id": "3770755595d32523",
+   "title": "Vanguard ESG Global Corporate Bond UCITS EUR Hedged - Dist ETF (V3GE.DE) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.842429Z",
+   "id": "7bc1ee34093ea5f5",
+   "title": "Uruguay offers migrants path to residency as neighbors tighten borders",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.898947Z",
+   "id": "f467d462e437cbad",
+   "title": "AI billionaire apologizes after controversial statement.",
+   "source": "Vietnam.vn",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.905366Z",
+   "id": "9d677e88d5a6d2f1",
+   "title": "Homes for Sale in New York and Connecticut",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.906910Z",
+   "id": "3c8e925df1a89569",
+   "title": "Which 10 NHL teams could be a good fit for a Nikita Kucherov trade?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.907613Z",
+   "id": "bb781195ab26374c",
+   "title": "36 Hours in Manhattan: Things to Do and See",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.908227Z",
+   "id": "30672b37724ee945",
+   "title": "9 Memorable Marriage Proposals from the Couples We Featured",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2026-12-31T10:11:23.980505Z",
+   "id": "ca2aef9f44844b7f",
+   "title": "From green advocacy to stargazing: Delta founder Bruce Cheng's legacy of giving back",
+   "source": "digitimes",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "FGL"
+   ]
+  },
+  {
+   "utc": "2026-12-31T10:11:23.998254Z",
+   "id": "8b3197cffe3d4257",
+   "title": "Anthropic puts security ahead of model speed, Amodei says",
+   "source": "topfive.ai",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2026-12-31T10:11:23.999769Z",
+   "id": "9921bd2209f16505",
+   "title": "Artificial Intelligence: News, Business, Science",
+   "source": "the-decoder.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "QMCO",
+    "RSSS"
+   ]
+  },
+  {
+   "utc": "2026-12-31T10:11:24.004316Z",
+   "id": "8dd1d91053d54b35",
+   "title": "研究员称 Claude 桌面版向反欺诈公司 Sift 发送明文聊天标题",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
    ]
   }
  ]
