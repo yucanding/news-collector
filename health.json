@@ -59,8 +59,8 @@
   "error": null
  },
  "gn-supply": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gemini": {
   "fails": 0,
@@ -171,7 +171,7 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2027-01-01T14:51:24.428972Z",
+  "last_judged_utc": "2027-01-01T15:01:26.290333Z",
   "candidates": 53,
   "judged": 2,
   "stall_alert": false

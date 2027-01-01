@@ -1,16 +1,101 @@
 {
- "updated_utc": "2027-01-01T14:51:24.428972Z",
+ "updated_utc": "2027-01-01T15:01:26.290333Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1574,
+  "fetched": 1569,
   "new": 6,
   "candidates": 53,
   "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "04fb4889d4dfcf8e",
+   "title": "Cerebras Slides 71% From May Peak as OpenAI Reliance Clouds $380 Comeback",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92LWF1bmRMOWJnUmoteDR5R1AybWx6bkZEWWVVMm9KUmtYYlkzcm1QckZIN3NwcHZSMlJWTFRGY2FjV3hQNVFycUlvV2NqRldRazRkUUx3T1ktbXU2RjAzNkpvVEhFU19vUVJEOFZReERJNVpRQkE?oc=5",
+   "source": "BigGo Finance",
+   "tier": null,
+   "published_utc": "2027-01-01T14:55:00Z",
+   "tickers": [
+    "CBRS",
+    "RS"
+   ],
+   "title_tickers": [
+    "CBRS",
+    "RS"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "1ccbb2b6707e8012",
+   "title": "Transactions UK : Law360 : Legal News & Analysis",
+   "summary": "### [A&O Shearman-Led SAP To Buy Latham-Guided Pigment](https://law360.com/transactions-uk/articles/2570300/a-o-shearman-led-sap-to-buy-latham-guided-pigment) German software giant SAP has said it is in talks to buy French planning and performance management software company Pigment as it seeks to strengthen its position in the rapidly growing market for AI-powered business software. ### [Payments Processor Shift4 To Buy Swedish Rival For $19M](https://law360.com/transactions-uk/articles/2570219/payments-processor-shift4-to-buy-swedish-rival-for-19m) A unit of U.S.-based payments processor Shift4 said Tuesday it has offered to acquire Swedish rival Westpay AB for 203.2 million Swedish kronor ($19.3 million) in cash to expand its operations in the Nordic region. - December 21, 2026 ### [Dar",
+   "link": "https://law360.com/transactions-uk/news?nl_pk=b1b8bef1-3c0c-4cb8-902f-cdc73d67ef55&page=16",
+   "source": "law360.com",
+   "tier": null,
+   "published_utc": "2027-01-01T14:49:57Z",
+   "tickers": [
+    "EXE",
+    "GTHP",
+    "SWIM"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9d85604091be1061",
+   "title": "SD Worx, a European provider of #HR, #pay, and time solutions, has acquired peopleIX, a Cologne-based AI-nativ",
+   "summary": "Developing SD Worx, a European provider of #HR, #pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people #intelligence company. 🇧🇪🇩🇪 💬📊 SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx confirmed that peopleIX, which had raised €2.3 million…",
+   "link": "https://eventmonitor.social/@ai/sd-worx-a-european-provider-of-hr-pay-and-time-solutions-has-acquired-peopleix-a-cologne-b-myd3x9d21fqfn5ag2",
+   "source": "eventmonitor.social",
+   "tier": null,
+   "published_utc": "2027-01-01T14:47:40Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5293608ec35ed9d3",
+   "title": "What Happens to Unvested RSUs in a Private Equity Buyout?",
+   "summary": "The news lands on a Monday morning. A private equity firm has agreed to buy your company for cash, and the stock will soon stop trading. If part of your pay comes as restricted stock units, the first thing you want to know is what happens to unvested RSUs when the shares behind them disappear. In most deals, you keep their value but not the shares. Your unvested units are swapped for a cash award worth the deal price times your number of units, and that cash is paid on the same dates your RSUs would have vested, as long as you still work there. We read the merger documents for 15 buyouts signed in 2025 and 2026, and 14 of them worked this way. ## What 15 recent buyouts did with unvested RSUs Before shareholders vote on a buyout, the company files a merger proxy with the SEC (Form DEFM14A).",
+   "link": "https://financemax.net/unvested-rsus-private-equity",
+   "source": "financemax.net",
+   "tier": null,
+   "published_utc": "2027-01-01T14:40:00Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "9cebf6e55e4ba9f6",
    "title": "US chip curbs on China set to become law, risking renewed trade tensions",
@@ -67,6 +152,26 @@
     "clinical"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "81aa27a6bfe473ea",
+   "title": "River AI lancia River-1-Base: modello open-weight sviluppato da 4 persone in 60 giorni",
+   "summary": "# River AI lancia River-1-Base: modello open-weight sviluppato da 4 persone in 60 giorni ![Al CES 2027, dSPACE mostrerà come l’intelligenza artificiale stia trasformando e accelerando profondamente lo sviluppo e il test di sistemi complessi definiti dal software.](https://images.euronews.com/articles/stories/10/05/50/40/1536x864_cmsv2_f44d3253-1cc4-55f9-88b6-4d108ee27b7a-10055040.jpg) Diritti d'autore © Copyright 2013 dSPACE GmbH/ Copyright 2013 dSPACE GmbH via AP Il 31 dicembre, River AI, società con sede in California, ha presentato River-1-Base, un modello linguistico di grandi dimensioni (LLM) sviluppato da un team di appena quattro persone in circa 60 giorni, secondo l'azienda. Il cofondatore e amministratore delegato, Igor Babuschkin, in precedenza ha cofondato la società di AI di El",
+   "link": "https://it.euronews.com/2027/01/01/river-ai-lancia-river-1-base-modello-open-weight-sviluppato-da-4-persone-in-60-giorni",
+   "source": "it.euronews.com",
+   "tier": null,
+   "published_utc": "2027-01-01T14:29:09Z",
+   "tickers": [
+    "RVRF"
+   ],
+   "title_tickers": [
+    "RVRF"
+   ],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -557,6 +662,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "f7cd02c18e6ba2d9",
+   "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUzM0WmhWNGY1bTF4X1pmUTktVE5DZF9mRFh5Vl9CV3FYSGdJc0pYUTExLWxSc3JaWFBLdVM0Y3RLU3piR3p0VFVCUjRmYXdlcnVCYVhCWGtLcVRWekMycVRoV0pPZzlOc3Jqb0k4eHpxSjdiVmN1Um9lU2wzQzZTWm9CSXVLQzl4ZmFBeGlXRVpnMEVvenlHX3V3SGxaUkREakxDMjNhR0FtbnI1T29TR2VuelVzMVN1NWJyV3VFbWYxQkNoN09yaXVfSGtJTHRNdG02TEhQa3o4MmNGbHpwOF9zVE5pVnBU?oc=5",
+   "source": "The Globe and Mail",
+   "tier": null,
+   "published_utc": "2027-01-01T13:38:04Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3079,7 +3204,7 @@
   },
   {
    "id": "131b17789d12e5a1",
-   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持亚马逊(AMZN.US)与 Palantir",
+   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持 亚马逊 ( AMZN .US)与 Palantir",
    "summary": "",
    "link": "https://news.futunn.com/post/1008726916?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4245,6 +4370,24 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "市场速递｜苏美达：船舶长订单锁定业绩，分红比例不低于40%",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101155505a454e1ef&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T07:47:40Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": -1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "149e7a432ee537b0",
    "title": "Dollar Thrifty seeks best bids from Avis, Hertz",
    "summary": "# Dollar Thrifty seeks best bids from Avis, Hertz - NEW YORK: Dollar Thrifty Automotive Group, the object of a takeover battle between rivals Hertz Global Holdings and Avis Budget Group, said on Sunday it wants best and final offers from the suitors by early October. The battle for Dollar Thrifty has dragged on for 16 months. In May, Hertz offered close to $2.1 billion for Dollar Thrifty, taking advantage of Avis’ problems getting regulatory clearance for a rival bid.",
@@ -4712,7 +4855,7 @@
   },
   {
    "id": "24e10009e81c8ccc",
-   "title": "Dan Niles将苹果（AAPL）、谷歌（ GOOGL ）、亚马逊（AMZN）和Meta（META）列为其2027年首选股票，但警告第一季度将面临波折",
+   "title": "Dan Niles将 苹果 （ AAPL ）、谷歌（GOOGL）、亚马逊（AMZN）和Meta（META）列为其2027年首选股票，但警告第一季度将面临波折",
    "summary": "",
    "link": "https://news.futunn.com/post/1008724296?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5411,7 +5554,7 @@
   },
   {
    "id": "0361ef424fa20e80",
-   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持亚马逊（AMZN）和帕拉代姆（ PLTR ）的持仓",
+   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持 亚马逊 （ AMZN ）和帕拉代姆（PLTR）的持仓",
    "summary": "",
    "link": "https://news.futunn.com/post/1008722963?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7124,26 +7267,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "多家新势力车企公布2026年全年销量：小米交付超43万台；理想交付超40万台；零跑交付超100万台；小鹏交付超45万台；广汽丰田交付超66万台",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101112638951820ce&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T03:19:00Z",
-   "tickers": [
-    "XPEV"
-   ],
-   "title_tickers": [
-    "XPEV"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5e23befd0f4a8350",
    "title": "美股2026收官：三大股指均创2022年来最差年度表现",
    "summary": "深潮 TechFlow 消息，1 月 01 日，截至2026年12月31日收盘，标普500指数连续第四年上涨，全年涨幅为6.14%，此前三年均录得两位数涨幅。纳斯达克综合指数全年上涨5.38%，道琼斯工业平均指数上涨3.03%。三大股指均录得2022年以来最差年度表现。从9月到12月，标普500指数连续四个月收跌，创下2011年以来最长的月度连跌纪录。 汇丰首席多资产策略师马克斯·凯特纳（Max Kettner）表示：“我从业这么多年，从没见过大家如此迫切地盼着一年赶快结束。”全年涨幅最大的标普500指数成份股是生物技术公司莫德纳（MRNA）。该公司与默沙东合作的实验性癌症疫苗联合免疫疗法在一项针对黑色素瘤的后期临床试验中取得积极结果，推动莫德纳股价全年飙升765%。尽管年末接连下跌，华尔街主要投行仍看好2027年美股走势。《金融时报》调查显示，这些投行预计标普500指数到2027年底将升至略高于8500点的水平，较2026年收盘点位高约17%。",
@@ -7386,174 +7509,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "17c84b89f411fabb",
-   "title": "Josh Kushner, Bob Iger sign purchase agreement to buy Lakers",
-   "summary": "Back in August, billionaire businessman Josh Kushner and former Walt Disney Company CEO Bob Iger agreed to purchase a majority share of the [Los Angeles Lakers](https://sportsdata.usatoday.com/basketball/nba/teams/los-angeles-lakers/13/) from Mark Walter, who had just purchased that same share from the Buss family in 2025. The sale has not become official yet, but on Thursday, it took a major step toward becoming official. Both Kushner and Iger [signed a definitive purchase statement](https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers) on Thursday, per ESPN, and now the transaction is on the verge of becoming official. > \"Businessmen Josh Kushner and Bob Iger signed a definitive purchase agreement of the Los Angeles Lakers with outgoing owner Mark Walt",
-   "link": "https://sports.yahoo.com/sports-business/articles/josh-kushner-bob-iger-sign-025854213.html",
-   "source": "sports.yahoo.com",
-   "tier": 3,
-   "published_utc": "2027-01-01T02:58:54Z",
-   "tickers": [
-    "DIS"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fc32fd93c3826c90",
-   "title": "利率期货押注美联储上半年加息三次，1 月和 3 月加息预期升温",
-   "summary": "深潮 TechFlow 消息，1 月 1 日，据路透社报道，交易员押注美联储将加快抗通胀步伐，预计新年上半年将加息三次、每次 25 个基点。 报道称，在特朗普高级安全顾问商讨对伊朗下一步行动后，油价在 2026 年最后一个交易日大涨 7%，推动美联储利率期货走低。交易员目前预计美联储将在 1 月和 3 月加息，6 月第三次加息的可能性也在上升。 美联储本月已完成 2026 年第二次加息，将联邦基金利率目标区间上调至 4.00%-4.25%，且几乎所有官员预计 2027 年至少还需加息两次。美国 12 月失业率降至 4%，初请失业金人数创 50 多年新低。",
-   "link": "https://www.techflowpost.com/newsletter/151968/traders-expect-three-fed-rate-hikes-by-june",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2027-01-01T02:58:07Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro_data"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f4ba0c4a43698e6f",
-   "title": "Trump says ‘nothing imminent’ on Iran",
-   "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
-   "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2027-01-01T02:55:23Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "f8ce1bb09ad015dc",
-   "title": "Donald Trump says ‘nothing imminent’ on Iran",
-   "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes Donald Trump",
-   "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800?segmentId=776b81d7-dd92-c731-e669-99cdd37d3a96#myft:my-news:rss",
-   "source": "FT",
-   "tier": 1,
-   "published_utc": "2027-01-01T02:55:23Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "77eb526356ae689f",
-   "title": "Perion shareholders approve merger with Affle 3iL for early 2027 close",
-   "summary": "# Perion shareholders approve merger with Affle 3iL for early 2027 close 1 min read | Published on 01 Jan 2027, 08:23 AM |Updated on 01 Jan 2027, 08:23 AM [ Affle 3i Limited ](https://scanx.trade/company/affle-india-ltd) announced that shareholders of Perion Network Ltd approved the merger agreement on December 31, 2026. This approval facilitates the acquisition of Perion by Affle 3iL Ltd, a wholly owned step-down subsidiary of Affle 3i. The shareholder vote took place at Perion's Annual General Meeting. The transaction is expected to be completed in early 2027, subject to remaining customary closing conditions. ## Merger approval and timeline The approval marks a significant milestone in the acquisition process. Perion is expected to become a wholly owned subsidiary of Affle 3iL Ltd follo",
-   "link": "https://scanx.trade/stock-market-news/companies/perion-shareholders-approve-merger-affle-3il-early-2027-close/60317581",
-   "source": "scanx.trade",
-   "tier": null,
-   "published_utc": "2027-01-01T02:53:12Z",
-   "tickers": [
-    "MIST",
-    "PERI"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1bcac3cf60d14f08",
-   "title": "知情人士：唐华寅已离职理想汽车，将投身运动健康领域创业",
-   "summary": "",
-   "link": "https://news.futunn.com/flash/1008719636?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T02:52:59Z",
-   "tickers": [
-    "LI"
-   ],
-   "title_tickers": [
-    "LI"
-   ],
-   "cats": [
-    "scoop"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2027-01-01T01:11:41.138632Z",
-   "id": "87a13cf51d9530c2",
-   "title": "Chalio's Celebrates National Restaurant Association's 2027 What's Hot Culinary Forecast Highlighting Birria as a Dish Focused on \"Comfort, Reimagined\"",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T01:21:32.343578Z",
-   "id": "65662ce4c210b776",
-   "title": "Chalio's Celebrates National Restaurant Association's 2027 What's Hot Culinary Forecast Highlighting Birria as a Dish Focused on \"Comfort, Reimagined\"",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T01:21:32.363078Z",
-   "id": "67e28684983c80e8",
-   "title": "037330stat.KQ - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T01:21:32.363651Z",
-   "id": "22ae18c04bdbddb4",
-   "title": "MORGS.OL",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T01:21:32.375198Z",
-   "id": "db3b555588feb68e",
-   "title": "Washington (St. Louis) coach Lisa Stone suffers potentially life-threatening injuries",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2027-01-01T01:21:32.390588Z",
    "id": "d9a6bb7d93cc5713",
@@ -15873,6 +15831,63 @@
     "GOOGL",
     "PPLI",
     "RVRF"
+   ]
+  },
+  {
+   "utc": "2027-01-01T15:01:26.677634Z",
+   "id": "4cf2304ca9982e3a",
+   "title": "美国纽约州通过AI法案 要求发现重大安全事件后72小时内上报",
+   "source": "futu",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T15:01:27.227150Z",
+   "id": "3964fb22751378ac",
+   "title": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest",
+   "source": "The Motley Fool",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T15:01:27.265070Z",
+   "id": "f7cd02c18e6ba2d9",
+   "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+   "source": "The Globe and Mail",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
+  },
+  {
+   "utc": "2027-01-01T15:01:27.275495Z",
+   "id": "81aa27a6bfe473ea",
+   "title": "River AI lancia River-1-Base: modello open-weight sviluppato da 4 persone in 60 giorni",
+   "source": "it.euronews.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "RVRF"
+   ]
+  },
+  {
+   "utc": "2027-01-01T15:01:27.279481Z",
+   "id": "04fb4889d4dfcf8e",
+   "title": "Cerebras Slides 71% From May Peak as OpenAI Reliance Clouds $380 Comeback",
+   "source": "BigGo Finance",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "CBRS",
+    "RS"
    ]
   }
  ]
