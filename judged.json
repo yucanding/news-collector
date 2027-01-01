@@ -1,114 +1,5 @@
 {
  "judged": {
-  "96de78663026e75c": {
-   "utc": "2026-12-31T10:51:25.188914Z",
-   "rank": 3,
-   "title": "FDA approves Dupixent for prurigo nodularis",
-   "tickers": [
-    "REGN"
-   ],
-   "event_type": "clinical",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "regn|clinical|dupixent"
-  },
-  "0312352ca87635a7": {
-   "utc": "2026-12-31T10:51:25.188914Z",
-   "rank": 1,
-   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "tickers": [
-    "FCX",
-    "SCCO"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "copper|macro|tariffs"
-  },
-  "6de1f080778ca33b": {
-   "utc": "2026-12-31T10:51:25.188914Z",
-   "rank": 3,
-   "title": "Carlyle, FM Launch €435M Offer to Take Italy's GPI Private",
-   "tickers": [
-    "CG"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "cg|mna|gpi"
-  },
-  "3d05c3bf7b8c196f": {
-   "utc": "2026-12-31T10:51:25.188914Z",
-   "rank": 3,
-   "title": "Carlyle, FM Launch €435M Offer to Take Italy's GPI Private",
-   "tickers": [
-    "CG"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "cg|mna|gpi"
-  },
-  "8d0d770203ad4df9": {
-   "utc": "2026-12-31T10:51:25.188914Z",
-   "rank": 3,
-   "title": "Anthropic says it thwarted cyberattack as Google reports AI-code theft",
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ],
-   "event_type": "recall_incident",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "ant|recall_incident|cyberattack"
-  },
-  "d6f650283e35de69": {
-   "utc": "2026-12-31T10:51:25.188914Z",
-   "rank": 1,
-   "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks",
-   "tickers": [],
-   "event_type": "recall_incident",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "bmw|recall_incident|china_vehicles"
-  },
-  "3c51e4f253c57b40": {
-   "utc": "2026-12-31T10:51:25.188914Z",
-   "rank": 3,
-   "title": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers",
-   "tickers": [
-    "BX"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "bx|mna|sageone"
-  },
-  "0da13984d24505b1": {
-   "utc": "2026-12-31T11:01:21.007904Z",
-   "rank": 1,
-   "title": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "event_type": "commentary",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "oil|commentary|markets"
-  },
-  "0d7a10535fcccb39": {
-   "utc": "2026-12-31T11:01:21.007904Z",
-   "rank": 1,
-   "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
-   "tickers": [
-    "EMRH"
-   ],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "emrh|commentary|stocks"
-  },
   "5073515958dc93c2": {
    "utc": "2026-12-31T11:06:24.914240Z",
    "rank": 2,
@@ -8630,6 +8521,22 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "other|other|satire"
+  },
+  "2296dd89bde72b39": {
+   "utc": "2027-01-01T23:01:22.667617Z",
+   "rank": 1,
+   "id": "2296dd89bde72b39",
+   "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "macro",
+   "importance": 5,
+   "pushed": false,
+   "blocked_by": "影响有限",
+   "event_key": "spy|macro|iran"
   }
  }
 }
