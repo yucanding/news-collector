@@ -171,14 +171,14 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2027-01-01T21:51:21.167756Z",
-  "candidates": 40,
+  "last_judged_utc": "2027-01-01T22:01:31.698951Z",
+  "candidates": 35,
   "judged": 2,
   "stall_alert": false
  },
  "gn-newsfile": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-ai-lab-fin": {
   "fails": 0,

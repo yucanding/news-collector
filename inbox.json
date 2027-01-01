@@ -1,16 +1,36 @@
 {
- "updated_utc": "2027-01-01T21:51:21.167756Z",
+ "updated_utc": "2027-01-01T22:01:31.698951Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-newsfile": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1447,
-  "new": 4,
-  "candidates": 40,
+  "fetched": 1444,
+  "new": 1,
+  "candidates": 35,
   "judged": 2,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "5ba42b55466afcaf",
+   "title": "‘Can’t take impeachment off the table,’ says House Democrat after Trump’s Cuba strikes",
+   "summary": "Rep. Debbie Dingell (D-Mich.) joins Meet the Press NOW to discuss Democrats’ plans to address key issues in the new Congress.",
+   "link": "https://www.nbcnews.com/meet-the-press/video/-can-t-take-impeachment-off-the-table-says-house-democrat-after-trump-s-cuba-strikes-276177989633",
+   "source": "NBC News",
+   "tier": 2,
+   "published_utc": "2027-01-01T21:46:41Z",
+   "tickers": [
+    "NOW"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "f8b181d1819ecf82",
    "title": "Microsoft AI Chief Mustafa Suleyman Predicts Surge In Cyberattacks in 2027",
@@ -91,25 +111,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8ac17ea0376fa5e5",
-   "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2027-01-01T21:39:48Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "scoop",
-    "macro"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -260,6 +261,29 @@
    "updated_article": false
   },
   {
+   "id": "2e866d2ad43d1c50",
+   "title": "SELLAS REGAL Phase 3 Results: What the SLS Leukemia Trial Showed",
+   "summary": "# SELLAS REGAL Phase 3 Results: What the SLS Leukemia Trial Showed By: WEEX| Reading time: 6 min 0 Share ![copy](https://weex.com/pages_static/_next/static/media/link_icon.3hlloqd76eolr.svg) [![Prefer us on Google](https://weex.com/pages_static/_next/static/media/google.134eih_hqj9nb.svg)Prefer us on Google](https://google.com/preferences/source?q=weex.com) SELLAS Life Sciences reported on November 17, 2026, that its Phase 3 REGAL trial of galinpepimut-S (GPS) met its primary endpoint of overall survival in acute myeloid leukemia (AML), with a median of 24.0 months versus 14.7 months for best available treatment. SELLAS announced positive topline results from REGAL, a pivotal Phase 3 trial of galinpepimut-S, which it describes as an immunotherapeutic cancer vaccine, in patients with acute ",
+   "link": "https://weex.com/learn/articles/sellas-regal-phase-3-results-what-the-sls-leukemia-trial-showed-dad9fotiur42sktwv8jx7msl",
+   "source": "weex.com",
+   "tier": null,
+   "published_utc": "2027-01-01T21:09:58Z",
+   "tickers": [
+    "GOOGL",
+    "RDI",
+    "SLS",
+    "VS"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "clinical"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "00a8defa6520e814",
    "title": "FDA expands use of first sickle cell disease gene therapy for children as young as 2 years",
    "summary": "FDA expands use of first sickle cell disease gene therapy for children as young as 2 years July 9 2026, by Lori Solomon The U.S. Food and Drug Administration has issued a supplemental approval for Casgevy (exagamglogene autotemcel) for patients ages 2 and older with either sickle cell disease (SCD) with recurrent vaso- 1/3 occlusive crises (VOCs) or transfusion-dependent β thalassemia (TDT). Supplemental approval was granted to Vertex Pharmaceuticals. Casgevy was previously approved for the treatment of patients 12 and older with SCD with recurrent VOCs or TDT and is now the first gene therapy approved for patients ages 2 and older. The therapy consists of autologous hematopoietic stem cells, administered as a one-time dose via intravenous infusion. Cells are edited using CRISPR/Cas9 genom",
@@ -333,6 +357,25 @@
    ],
    "cats": [],
    "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8ac17ea0376fa5e5",
+   "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaXpHdWtrYms2eVlnV0pnMnVpS25FQWdIV2xCd2pDa0lkM0lacHFHY1VjQ0RWOWxXMkZSNTQzbFdvWW1ldEg2bk9FZGUwQ0hKWUdhMFg5TklFd0JRdVZmZGFIQl9qbmotWDZiUENSaGw1dDA?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2027-01-01T20:59:54Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop",
+    "macro"
+   ],
+   "score": 5,
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
@@ -711,7 +754,7 @@
   },
   {
    "id": "51229195ff1e4d0b",
-   "title": "优步股票出现“死亡交叉”，Bill Ackman的重注面临考验",
+   "title": "优步股票出现“死亡交叉”， Bill Ackman的重注面临考验",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732626?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1259,6 +1302,25 @@
    "updated_article": false
   },
   {
+   "id": "c59ec646b0b6e88f",
+   "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
+   "source": "Axios",
+   "tier": 2,
+   "published_utc": "2027-01-01T18:57:49Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "scoop"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3e39e18c07fb3e8b",
    "title": "McCormick eyes first right to buy Unilever’s India foods business - The Economic Times",
    "summary": "# McCormick eyes first right to buy Unilever’s India foods business McCormick and Unilever discussed potential first-refusal rights over India's foods business during global transaction negotiations. India, Nepal and Portugal were excluded from the deal combining Unilever foods with McCormick brands. The companies also discussed food-brand ownership and use rules in India, according to McCormick's filing. Hindustan Unilever retained the portfolio, which generated ₹14,061 crore in FY26, about 22% of company revenue. Mumbai: [McCormick](https://economictimes.indiatimes.com/topic/mccormick) discussed securing a right of first refusal to acquire Unilever's Indian foods business if the consumer goods multinational decides to sell it, potentially giving the US spice and seasoning maker an openin",
@@ -1338,25 +1400,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c59ec646b0b6e88f",
-   "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
-   "source": "Axios",
-   "tier": 2,
-   "published_utc": "2027-01-01T18:48:28Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "scoop"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1442,7 +1485,7 @@
   },
   {
    "id": "324c756bfdcbf994",
-   "title": "独家：OpenAI将于2027年底IPO？顶级分析师预计ChatGPT制造商估值达$9,000亿，称 甲骨文 和AMD或成最大赢家",
+   "title": "独家：OpenAI将于2027年底IPO？顶级分析师预计ChatGPT制造商估值达$9,000亿，称甲骨文和 AMD 或成最大赢家",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732517?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -2865,6 +2908,28 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "福特汽车 （中国）有限公司召回部分林肯领航员汽车",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270102001154b6376154&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T16:11:48Z",
+   "tickers": [
+    "F"
+   ],
+   "title_tickers": [
+    "F"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4779,26 +4844,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "蔚来 李斌发布新年全员信：自研大圆柱电池电芯已小规模生产，计划2027年量产上车",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101213111977d621e&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T13:31:09Z",
-   "tickers": [
-    "NIO"
-   ],
-   "title_tickers": [
-    "NIO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -7056,134 +7101,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "c96019603295e8da",
-   "title": "Everybody’s Business Presents the Year in Internet Culture",
-   "summary": "From privacy-challenged AI to “pervert” glasses and mixed martial arts on the White House lawn, 2026 was a lot.",
-   "link": "https://www.bloomberg.com/news/articles/2027-01-01/everybody-s-business-presents-the-year-in-internet-culture",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2027-01-01T10:00:17Z",
-   "tickers": [
-    "MMA"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "3f14aa0b2d8daa98",
-   "title": "FDA approves Cogent’s bezuclastinib (Ekitna) with sunitinib for adults with advanced gastrointestinal stromal tumors previously treated with imatinib",
-   "summary": "# FDA approves Cogent’s bezuclastinib (Ekitna) with sunitinib for adults with advanced gastrointestinal stromal tumors previously treated with imatinib **1. Cogent reported that the Food and Drug Administration (FDA) approved bezuclastinib (Ekitna) with sunitinib for adults with advanced gastrointestinal stromal tumors (GIST) who previously received imatinib.** **2. In non-peer-reviewed results from the PEAK trial, Cogent reported median progression-free survival of 16.5 months with the combination versus 9.2 months with sunitinib alone.** **2MM Brief:** Cogent Biosciences announced on November 24, 2026 that the FDA approved its kinase inhibitor bezuclastinib (Ekitna) in combination with sunitinib for adults with advanced GIST previously treated with imatinib. Cogent said this was the firs",
-   "link": "https://2minutemedicine.com/fda-approves-cogents-bezuclastinib-ekitna-with-sunitinib-for-adults-with-advanced-gastrointestinal-stromal-tumors-previously-treated-with-imatinib",
-   "source": "2minutemedicine.com",
-   "tier": null,
-   "published_utc": "2027-01-01T10:00:00Z",
-   "tickers": [
-    "COGT",
-    "INTI",
-    "VS"
-   ],
-   "title_tickers": [
-    "COGT"
-   ],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8c55b7af29785ef7",
-   "title": "Proposed Japan Tobacco deal for ITG may bring Triad job cuts",
-   "summary": "# What Japan Tobacco’s proposed takeover of ITG could mean for Triad jobs - Jan 1, 2027 - 2027-01-01 10:00 UTC - [ 0 ](https://greensboro.com/news/local/business/development/article_56915e94-0463-4c6c-a860-a358e8edc6a7.html?mode=comments) ![ITG Brands](https://bloximages.newyork1.vip.townnews.com/greensboro.com/content/tncms/assets/v3/editorial/3/33/33356e27-13f6-5569-9a61-e6104ff15a12/6b05b5c914af8.image.jpg?resize=1200%2C675) ITG Brands' manufacturing plant at 2525 E. Market St. in Greensboro, N.C., on Tuesday, November 24, 2026. The proposed $38.2 billion acquisition of ITG Brands LLC by Japan Tobacco International represents a potential full-circle outcome for the Greensboro tobacco manufacturing sector. It also may contribute to the latest in a long series of tobacco production job cu",
-   "link": "https://greensboro.com/news/local/business/development/article_56915e94-0463-4c6c-a860-a358e8edc6a7.html",
-   "source": "greensboro.com",
-   "tier": null,
-   "published_utc": "2027-01-01T10:00:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a34d17d4df6fa0e5",
-   "title": "FDA approves first self-balancing, personal exoskeleton",
-   "summary": "FDA approves first self-balancing, personal exoskeleton August 15 2026, by Lori Solomon The U.S. Food and Drug Administration has cleared Eve (Wandercraft), the first self-balancing personal exoskeleton for eligible adult wheelchair users living with spinal cord injury. A trial at three clinical sites showed that participants and companions could learn to operate Eve and met key functional and usability endpoints, including measures of walking performance and activities of daily living. Participants reported daily life improvements, including health status, psychological well-being, endurance during daily activities, lower-limb spasticity and sitting balance. Improvements in sleep quality and bladder and bowel function were also reported by some participants.",
-   "link": "https://medicalxpress.com/news/2026-08-fda-personal-exoskeleton.pdf",
-   "source": "medicalxpress.com",
-   "tier": null,
-   "published_utc": "2027-01-01T09:59:48Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5d47209317e7ff71",
-   "title": "Adani Eyes AI, Compute Services to Expand Beyond Data Centers",
-   "summary": "Billionaire Gautam Adani outlined plans to offer artificial intelligence models and computing power as services, moving beyond data centers as part of five “generational bets” that will shape his conglomerate’s expansion.",
-   "link": "https://www.bloomberg.com/news/articles/2027-01-01/adani-eyes-ai-compute-services-to-expand-beyond-data-centers",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2027-01-01T09:59:13Z",
-   "tickers": [
-    "EXE"
-   ],
-   "title_tickers": [
-    "EXE"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2027-01-01T05:06:27.233375Z",
-   "id": "5806db543a00aeff",
-   "title": "Did we misread the youth mental health crisis?",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T05:06:27.309857Z",
-   "id": "41fda9e0448a5e7b",
-   "title": "AI Stocks 2026: Nvidia, Broadcom, Micron Gains and Losses",
-   "source": "Univest",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "AVGO",
-    "MU",
-    "NVDA"
-   ]
-  },
   {
    "utc": "2027-01-01T05:11:43.249625Z",
    "id": "4d9280968e383965",
@@ -15487,6 +15407,26 @@
    "id": "e4d0a7c9400a47e4",
    "title": "AI Worldwide Supply Chain: Speeding Environmental Decline In Age of Diminishing Returns",
    "source": "newpol.org",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T22:01:32.439249Z",
+   "id": "7938d1b320dda7d0",
+   "title": "Gabelli Financial Services Opportunities ETF (GABF.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T22:01:32.453978Z",
+   "id": "9affe2c818061209",
+   "title": "Hakeem Jeffries calls for pause on advanced AI development days before Democrats take control of Congress",
+   "source": "New York Post",
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
