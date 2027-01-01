@@ -1,16 +1,139 @@
 {
- "updated_utc": "2027-01-01T11:51:24.702067Z",
+ "updated_utc": "2027-01-01T12:01:22.697054Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-wires": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1639,
-  "new": 2,
-  "candidates": 51,
-  "judged": 0,
+  "fetched": 1631,
+  "new": 5,
+  "candidates": 53,
+  "judged": 7,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "dd952fe3faaa70ea",
+   "title": "Binance Wallet suspends crypto relay services after security incident",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2027-01-01T11:54:25Z",
+   "tickers": [
+    "CRCW",
+    "RLAY"
+   ],
+   "title_tickers": [
+    "CRCW",
+    "RLAY"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "b103412db7c12313",
+   "title": "OpenAI Faces a $90 Billion Compute Bill in 2027: Can Its IPO Cover the Cost?",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNy1TVHdDYUtMcVc1OERIZjliVzNQRXBuRmxScV91RWlscUZvNE95LUNqempCUHVZOXY2VjlTVHJIU05sY01nSlc5YmRUU29LMXlTblpYemVYZWlKZUNsZGVaTTJQZTRFbUpEUDRNd3drQWNBRDV6S29SSEg4dGdwR3BkVjl0ZW12X0tDb1l0S2VPVG5DNUMzc0gtOVZRZG55blNZZQ?oc=5",
+   "source": "Coinpaper",
+   "tier": null,
+   "published_utc": "2027-01-01T11:52:28Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "dfea0cacc6df9c3e",
+   "title": "Anti-Money Laundering and Trade Sanctions Rules for Financial Institutions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYXRBNkR6dElXXzhyVkFGNTEtamhxS0UyZ1JVYllUNjNnUVpUdHVrbWNDZU1TNjB1MmNVVF9UbEtmUmZDU1hJZEh5V3ZwSk83V1B1ZUVzdEczMEN4NldpM3piOTRWY3RRRUxJc2pjaHJaMUhuSEJpS1JOblJfaUc3U0ZkazdKX1pKZVBrdENPSVBPX25wWFZXc1h1UFdlWGJMUFlVNlFBVW5INnNjejNCbThZa01rb1djazc2V2Y1MTdaWG9HY3JZdjk4UW8tTTJuRVFHVnV3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2027-01-01T11:48:45Z",
+   "tickers": [
+    "FISI"
+   ],
+   "title_tickers": [
+    "FISI"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "539bbec8e47a8e1b",
+   "title": "GenAI in Bankruptcy and Restructuring Practice",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbllSU1ZJQzU0WHMtMkVNVkFrOU5mTFZWVS1uY1hsdTZ2NlFXRE5DSEdBdEZIRUlwRk9DZTFjZ2xiQ21mOXNseFdkUl9lRFJmdmV1cEFqbGtQMC1UX1pPNWtpWXVHZFdFVUZfZGFpekZRZTBsT0VVMWhLUG94QWpReTBNZGlVSGN6U08zRU9qMTdaLTRPd1R2aG5OSE5NN3BJbEJFZjdHR3gzQkZ3VVF1U0k4Wmh4QQ?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2027-01-01T11:48:45Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7af1afdc2640510a",
+   "title": "Echo IQ targets A$23.2m HeartLab acquisition to expand AI-powered cardiac",
+   "summary": "# Echo IQ targets A$23.2m HeartLab acquisition to expand AI-powered cardiac diagnostics Australian medical technology company Echo IQ has proposed acquiring New Zealand’s HeartLab for up to A$23.2 million, creating a potential direct distribution channel for its artificial intelligence-powered cardiac diagnostic software. Echo IQ Limited (ASX: EIQ) has executed a conditional binding term sheet to acquire New Zealand-based cardiac imaging software company HeartLab Limited for consideration of up to A$23.2 million, equivalent to approximately NZ$28 million. The proposed acquisition, announced on 24 December 2026, could give Echo IQ Limited direct access to a growing international network of cardiology software users across Australia, New Zealand, the United States and the United Kingdom. The",
+   "link": "https://business-news-today.com/echo-iq-targets-a23-2m-heartlab-acquisition-to-expand-ai-powered-cardiac-diagnostics",
+   "source": "business-news-today.com",
+   "tier": null,
+   "published_utc": "2027-01-01T11:45:34Z",
+   "tickers": [
+    "EXE",
+    "NZERF"
+   ],
+   "title_tickers": [
+    "EXE"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bef4cd5d0f29653b",
+   "title": "FDA expands use of asthma med Xolair to treat food allergies",
+   "summary": "FDA expands use of asthma med Xolair to treat food allergies February 19 2024, by Ernie Mundell People threatened by accidental exposure to foods they're allergic to may 1/4 have a new weapon of defense: On Feb. 16, the U.S. Food and Drug Administration expanded the use of the asthma drug Xolair to help prevent anaphylactic reactions.",
+   "link": "https://medicalxpress.com/news/2024-02-fda-asthma-med-xolair-food.pdf",
+   "source": "medicalxpress.com",
+   "tier": null,
+   "published_utc": "2027-01-01T11:40:59Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "f5e942ab8328f9c6",
    "title": "BIRK Securities Alert: Birkenstock Customer Demand Issues and Corresponding 23% Stock Drop Trigger Securities Investigation – Contact BFA Law if You Lost Money",
@@ -92,9 +215,9 @@
   {
    "id": "664012c07d37b3a7",
    "title": "IVA Securities Alert: Inventiva S.A. NATiV3 Trial Issues and Corresponding 83% Stock Drop Trigger Securities Investigation – Contact BFA Law if You Lost Money",
-   "summary": "Inventiva S.A. NATiV3 Trial Issues and Corresponding 83% Stock Drop Trigger Securities Investigation – Contact BFA Law if You Lost Money",
-   "link": "https://www.globenewswire.com/news-release/2027/01/01/3428985/0/en/iva-securities-alert-inventiva-s-a-nativ3-trial-issues-and-corresponding-83-stock-drop-trigger-securities-investigation-contact-bfa-law-if-you-lost-money.html",
-   "source": "GlobeNewswire",
+   "summary": "On December 8, 2026, Inventiva provided an update for its Phase 3 NATiV3 clinical trial of lanifibranor in MASH. The company revealed that the liver histology reads from the trial “cannot be reliably interpreted” and that the company was “not in a position to report topline results” as previously communicated. Inventiva also revealed that the methodology used to interpret the liver biopsies was “flawed” and that the company would be discussing “next steps” with the FDA.",
+   "link": "https://globenewswire.com/news-release/2027/01/01/3428985/0/en/iva-securities-alert-inventiva-s-a-nativ3-trial-issues-and-corresponding-83-stock-drop-trigger-securities-investigation-contact-bfa-law-if-you-lost-money.html",
+   "source": "globenewswire.com",
    "tier": 0,
    "published_utc": "2027-01-01T11:18:00Z",
    "tickers": [
@@ -103,8 +226,11 @@
    "title_tickers": [
     "IVA"
    ],
-   "cats": [],
-   "score": 2,
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 7,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -412,6 +538,28 @@
    "updated_article": false
   },
   {
+   "id": "88e54d9a4f48ae58",
+   "title": "Live stock news feed - SEC filings, ratings, FDA",
+   "summary": "### GoPro Postpones Stockholders' Meeting to February 18, 2027, Sets New Record Date and Will Supplement Proxy Statement GoPro, Inc. (NASDAQ:GPRO) today announced that it has postponed its special meeting of stockholders (the \"Stockholders' Meeting\") to approve the proposals related to the proposed merger with Starman Optical, Inc. (\"Starman\"). The meeting, originally set for January 4, 2027, is now scheduled for Thursday, February 18, 2027, at 11:30 a.m. Pacific Standard Time. At the meeting, stockholders will vote on proposals related to the Agreement and Plan of Merger dated September 1, 2026, as amended by the First Amendment dated November 6, 2026 (the \"Merger Agreement\"), among GoPro, Action",
+   "link": "https://quantisnow.com/news?ticker=RS",
+   "source": "quantisnow.com",
+   "tier": null,
+   "published_utc": "2027-01-01T11:00:00Z",
+   "tickers": [
+    "GPRO",
+    "NDAQ"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "reg"
+   ],
+   "score": 6,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "61b3ca8b284e2473",
    "title": "SD Worx buys peopleIX: Cologne AI analytics deal 2026",
    "summary": "# SD Worx buys peopleIX: Cologne AI analytics deal 2026 SD Worx (Belgium) acquired peopleIX, a Cologne AI workforce-analytics startup that had raised €2M. SD Worx has agreed to acquire Cologne-based peopleIX, an AI workforce-analytics startup that raised €2.3M, to add natural-language HR analytics to its platforms. **Key Takeaways** - SD Worx agreed in late December 2026 to acquire peopleIX; the price is undisclosed. - peopleIX raised a €2.3M pre-seed in March 2025, led by Earlybird-X. - Founders Nick Stodt and Georg Schaal stay involved, and the team remains in Cologne. ## Lead **SD Worx**, the Belgian payroll and HR services group, agreed in late December 2026 to buy **peopleIX**, a Cologne startup that lets HR staff query payroll, time and HR data in plain language. Financial terms were",
@@ -595,7 +743,7 @@
   {
    "id": "d0d871430d1fbc8f",
    "title": "Fuji Offset Plates Manufacturing EGM on Jan 22 for RTO of Marco Polo Marine yard; ex-Seatrium SVP to lead new entity",
-   "summary": "# Fuji Offset Plates Manufacturing EGM on Jan 22 for RTO of Marco Polo Marine yard; ex-Seatrium SVP to lead new entity Catalist-board Fuji Offset Plates Manufacturing (FOPM) has made a formal proposal to its shareholders for the reverse takeover (RTO) of the shipyard business of Mainboard-listed Marco Polo Marine (MPM). In a circular and other documents dated Dec 31, 2026, FOPM has proposed to hold an EGM on Jan 22, 2027, to vote on matters related to the transaction. Among the items up for vote is a 1:3 share split, a compliance placement of 23.7 million new shares and the issuance of over 594 million new shares as payment consideration for the acquisition, among others. Under terms of the RTO, FOPM will pay up to $139 million in equity for the acquisition, with the issue price per share ",
+   "summary": "# Fuji Offset Plates Manufacturing EGM on Jan 22 for RTO of Marco Polo Marine yard; ex-Seatrium SVP to lead new entity Catalist-board Fuji Offset Plates Manufacturing (FOPM) has made a formal proposal to its shareholders for the reverse takeover (RTO) of the shipyard business of Mainboard-listed Marco Polo Marine (MPM). In a circular and other documents dated Dec 31, 2026, FOPM has proposed to hold an EGM on Jan 22, 2027, to vote on matters related to the transaction. Among the items up for vote is a 1:3 share split, a compliance placement of 23.7 million new shares and the issuance of over 594 million new shares as payment consideration for the acquisition, among others. SAC Capital will be appointed by the FOPM as the placement agent for the compliance placement. The final terms of this ",
    "link": "https://theedgesingapore.com/news/ma/fuji-offset-plates-manufacturing-egm-jan-22-rto-marco-polo-marine-yard-ex-seatrium-svp-lead",
    "source": "theedgesingapore.com",
    "tier": null,
@@ -1235,7 +1383,7 @@
   },
   {
    "id": "131b17789d12e5a1",
-   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持亚马逊(AMZN.US)与 Palantir",
+   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持 亚马逊 ( AMZN .US)与 Palantir",
    "summary": "",
    "link": "https://news.futunn.com/post/1008726916?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -1561,26 +1709,6 @@
    ],
    "score": 5,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "dfea0cacc6df9c3e",
-   "title": "Anti-Money Laundering and Trade Sanctions Rules for Financial Institutions",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYXRBNkR6dElXXzhyVkFGNTEtamhxS0UyZ1JVYllUNjNnUVpUdHVrbWNDZU1TNjB1MmNVVF9UbEtmUmZDU1hJZEh5V3ZwSk83V1B1ZUVzdEczMEN4NldpM3piOTRWY3RRRUxJc2pjaHJaMUhuSEJpS1JOblJfaUc3U0ZkazdKX1pKZVBrdENPSVBPX25wWFZXc1h1UFdlWGJMUFlVNlFBVW5INnNjejNCbThZa01rb1djazc2V2Y1MTdaWG9HY3JZdjk4UW8tTTJuRVFHVnV3?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2027-01-01T08:55:47Z",
-   "tickers": [
-    "FISI"
-   ],
-   "title_tickers": [
-    "FISI"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2793,24 +2921,6 @@
    "updated_article": false
   },
   {
-   "id": "539bbec8e47a8e1b",
-   "title": "GenAI in Bankruptcy and Restructuring Practice",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbllSU1ZJQzU0WHMtMkVNVkFrOU5mTFZWVS1uY1hsdTZ2NlFXRE5DSEdBdEZIRUlwRk9DZTFjZ2xiQ21mOXNseFdkUl9lRFJmdmV1cEFqbGtQMC1UX1pPNWtpWXVHZFdFVUZfZGFpekZRZTBsT0VVMWhLUG94QWpReTBNZGlVSGN6U08zRU9qMTdaLTRPd1R2aG5OSE5NN3BJbEJFZjdHR3gzQkZ3VVF1U0k4Wmh4QQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2027-01-01T07:01:22Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "d1cf0655fd6fdeea",
    "title": "4140億創天價 湖人收購案簽約 珍妮巴斯撤告家族訴訟",
    "summary": "# 4140億創天價 湖人收購案簽約 珍妮巴斯撤告家族訴訟 Source: 愛傳媒 發布： 2027/01/01 15:01 （台灣時間） 資料更新： 2027/01/01 15:08 （台灣時間） 湖人125億美元收購案終於簽約，原執行董事珍妮巴斯也撤回對兄弟姊妹的訴訟。消息人士稱，該購買協議沿用雙方8月口頭達成的125億美元總交易金額，且未受到球隊與轉播合作方Spectrum SportsNet持續糾紛的影響。 據《ESPN》記者謝爾本（Ramona Shelburne）報導，Thrive Capital創辦人庫許納（Josh Kushner）與前迪士尼執行長艾格（Bob Iger）已與現任老闆沃特（Mark Walter）正式簽署最終收購協議，今年8月擬定的125億美元（約4,140億元新台幣）天價，刷新職業運動球隊史上的最高成交紀錄。",
@@ -2906,7 +3016,7 @@
   },
   {
    "id": "24e10009e81c8ccc",
-   "title": "Dan Niles将苹果（AAPL）、谷歌（ GOOGL ）、亚马逊（AMZN）和Meta（META）列为其2027年首选股票，但警告第一季度将面临波折",
+   "title": "Dan Niles将 苹果 （ AAPL ）、谷歌（GOOGL）、亚马逊（AMZN）和Meta（META）列为其2027年首选股票，但警告第一季度将面临波折",
    "summary": "",
    "link": "https://news.futunn.com/post/1008724296?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3605,7 +3715,7 @@
   },
   {
    "id": "0361ef424fa20e80",
-   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持亚马逊（AMZN）和帕拉代姆（ PLTR ）的持仓",
+   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持 亚马逊 （ AMZN ）和帕拉代姆（PLTR）的持仓",
    "summary": "",
    "link": "https://news.futunn.com/post/1008722963?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6797,26 +6907,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量产",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101101749a6a9f9f3&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T01:40:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5321de08fea88acd",
    "title": "ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum",
    "summary": "# ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum ![](https://sg-imgs.dealroom.co/9eca85805f2da65d755e9fa2f236476a.jpeg?auto=compress&cs=origin) **What's the deal?** ITPartners+, a Grand Rapids, Michigan-based managed services provider, has acquired IT3Tek, a managed IT and cybersecurity provider. The deal terms were undisclosed. Law firm Miller Johnson advised ITPartners+, with a team led by Neil Williams. **What each side brings:** IT3Tek built its business on high-touch IT support, later adding managed security services into a combined offering. ITPartners+ is a fast-growing managed services provider operating a POD-based support model, which pairs each client with a dedicated group of specialists. **What changes for customers?** IT3Tek clients gain access to a larger p",
@@ -6950,6 +7040,30 @@
    ],
    "title_tickers": [
     "SLXN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "科技巨头年度成绩单：苹果与 亚马逊 表现强劲 英伟达垫底",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101093733977ccf37&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T01:36:34Z",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "AAPL",
+    "AMZN",
+    "NVDA"
    ],
    "cats": [],
    "score": 1,
@@ -8943,233 +9057,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "cb4375f66592b3b7",
-   "title": "Korea Dec trade surplus at provisional $61.58 billion vs $48.65 billion in Nov",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9913419/Korea-Dec-trade-surplus-at-provisional-6158-billion-vs-4865-billion-in-Nov.aspx?xy=rss",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2027-01-01T00:00:04Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4fa2995247b08d9c",
-   "title": "Korea Dec trade surplus at provisional $61.58 billion vs $48.65 billion in Nov",
-   "summary": "",
-   "link": "https://www.financialjuice.com/News/9913419/Korea-Dec-trade-surplus-at-provisional-6158-billion-vs-4865-billion-in-Nov.aspx",
-   "source": "FinancialJuice",
-   "tier": 3,
-   "published_utc": "2027-01-01T00:00:04Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "fdacef0068de9774",
-   "title": "Safety, tolerability, and efficacy of bepranemab in people living with prodromal-to-mild Alzheimer's disease: a randomised, double-blind, placebo-controlled, phase 2 trial",
-   "summary": "([NCT04867616](https://clinicaltrials.gov/show/NCT04867616)) and is complete. Treatment with bepranemab was associated with an acceptable safety profile. However, the primary endpoint was not met. Hypothesis-generating differences favouring bepranemab in tau PET and 14-item Alzheimer's Disease Assessment Scale–Cognitive Subscale should be tested prospectively in trials powered for tau PET outcomes and",
-   "link": "https://thelancet.com/journals/laneur/article/PIIS1474-4422(26)00357-1/fulltext?rss=yes",
-   "source": "thelancet.com",
-   "tier": null,
-   "published_utc": "2027-01-01T00:00:00Z",
-   "tickers": [
-    "PPLI"
-   ],
-   "title_tickers": [
-    "PPLI"
-   ],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "68caed8f58c6774e",
-   "title": "AI 日报 2027-01-01 · SpaceXSI 发布 Grok 5 测试版，综合智能指数从 34 升到 60 | AGIDaily",
-   "summary": "# SpaceXSI 发布 Grok 5 测试版，综合智能指数从 34 升到 60 2027-01-01 ## SpaceXSI 发布 Grok 5 测试版，综合智能指数从 34 升到 60 12 月 31 日，SpaceXSI 发布旗舰模型 Grok 5 的测试版，面向编程、工程和知识工作。官方页面写明，测试版目前开放给封闭测试用户和 Ultra 订阅用户。测试期间 API 价格打五折，用量上限也明显提高。 官方介绍，Grok 5 是 1.8 万亿参数的循环 Transformer 模型，训练用了 100 万亿个词元和 22 万张英伟达 GPU，历时 11 天。",
-   "link": "https://agidaily.cc/daily/2027-01-01",
-   "source": "agidaily.cc",
-   "tier": null,
-   "published_utc": "2027-01-01T00:00:00Z",
-   "tickers": [
-    "NVDA"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "d249eb59996dce66",
-   "title": "Blue Gold Equity Warrants Exp 26th June 2030 (BGLWW.O) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KcmZGQ0swN3JLcG1HV2c4WDkwUS1XVlVNZGtWYXZ6blNFb1JJR1UtZkpvOEtFbUZYWEhydV9ueUQ0VGFiUVd6MmthSGo4VFl3N1ZCV252T1FOdw?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-31T23:59:28Z",
-   "tickers": [
-    "BGL"
-   ],
-   "title_tickers": [
-    "BGL"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4b2d6341c112bcb1",
-   "title": "TG Therapeutics, Inc. (NKB2.SG) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBleGVzOEZ2cHVyTEp5X3o5bnZKSmtteHY2emlsbE1aRWdwQk00Y09HY2VVLWVjb3pnSjNsd25kcklJeTNCVGNoR0ZqdHA1N3A0S2VVMHduTU9FaFUzb2NV?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-31T23:55:28Z",
-   "tickers": [
-    "TGTX"
-   ],
-   "title_tickers": [
-    "TGTX"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "53745fb862c400e1",
-   "title": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTGRtMzg4c0RlemRXSkZEWUxMYlN3UGc2cm8yQ21PenpmRmk5Mll5VUJfRThXS3JOS0h4Q0ZUdU5ab3NweFpIZVBoYzUxMUR3SFVDNk84cjhQRk4zYk5EaHZDbHJRZGMzSC1qbDFqallDQkM5NnhHX29uVEFmMWhuZkdqeUlMMG5Ta3Z3SlEtSzNzMk9wY095QnphTFVEcFJyV0gxTmE5S1pIekp5bG5kMVd1SjVPWEhPSlctRVoxTQ?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-31T23:52:57Z",
-   "tickers": [
-    "NSC",
-    "SO"
-   ],
-   "title_tickers": [
-    "NSC",
-    "SO"
-   ],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T22:51:23.550207Z",
-   "id": "b177132ed9491503",
-   "title": "Traders boost ECB rate bets, favour two more 25bps hikes in 2027",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T22:51:23.671635Z",
-   "id": "e527de113d398bf6",
-   "title": "Grok 5 bat GPT-6.3 Astra au travail de bureau pour un tiers du prix - MACCUS",
-   "source": "maccus.fr",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T22:51:25.597351Z",
-   "id": "16712043446d0f99",
-   "title": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T22:51:25.744296Z",
-   "id": "2d5dad5789b04429",
-   "title": "Technology: Video",
-   "source": "CNBC",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T22:51:25.760372Z",
-   "id": "6e73986c15e9bc4f",
-   "title": "Lawyer Suspected of Spying for China Asserts Innocence",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T22:51:25.762386Z",
-   "id": "4e44510f364697f6",
-   "title": "John Chayka takes responsibility in letter to Maple Leafs season-ticket holders",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T22:51:25.956403Z",
-   "id": "23fe9dbfe9423ed6",
-   "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
-   "source": "siliconangle.com",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "TSLA"
-   ]
-  },
-  {
-   "utc": "2026-12-31T22:51:25.956428Z",
-   "id": "9e3cf4b3bae0a7ec",
-   "title": "Musk Confirms Long Term Tesla Deal With Anthropic",
-   "source": "cwibc.co.id",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "TSLA"
-   ]
-  },
   {
    "utc": "2026-12-31T23:01:26.996186Z",
    "id": "2c44e66c999060bb",
@@ -17417,6 +17307,86 @@
    "utc": "2027-01-01T11:51:25.787392Z",
    "id": "6eb59fbbb54714d9",
    "title": "ADR Biomedical Holdings Inc (3750.T) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:22.725347Z",
+   "id": "d706408cdbe27bb4",
+   "title": "马斯克： Grok 5以BF16精度训练，推理采用MXFP8",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:23.196847Z",
+   "id": "d36f659da0a493cb",
+   "title": "ROSEN, A RANKED AND LEADING LAW FIRM, Encourages ServiceNow, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - NOW",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:23.385252Z",
+   "id": "17a399e29456fc50",
+   "title": "England to host Ireland, France and Italy in pre-World Cup matches",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:23.387353Z",
+   "id": "82f73a6927a61814",
+   "title": "PGIM S&P 500 Buffer 12 ETF - July (JULP.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:23.390919Z",
+   "id": "566f72c48e99d69a",
+   "title": "Polish MMA fighter Marcin Rozalski found dead at 48",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:23.391840Z",
+   "id": "fa92123888d2ea4a",
+   "title": "Horse racing-Cheltenham abandons New Year's Day meeting after heavy rain and snow",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:23.396662Z",
+   "id": "b7b771dabc9f89c3",
+   "title": "Reuters",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T12:01:23.400432Z",
+   "id": "0674526a112caed5",
+   "title": "Top Mistakes Litigators Make in US Commercial Arbitration",
    "source": "Reuters",
    "reason": "no_ticker_no_bucket",
    "score": null,
