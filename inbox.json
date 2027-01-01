@@ -1,16 +1,56 @@
 {
- "updated_utc": "2027-01-01T18:36:21.765460Z",
+ "updated_utc": "2027-01-01T18:42:48.909786Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1572,
-  "new": 4,
-  "candidates": 51,
+  "fetched": 1097,
+  "new": 3,
+  "candidates": 52,
   "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "b1756177854992f5",
+   "title": "Kaplan Fox Reminds Investors of an Ongoing Investigation into Freedom Holding Corp. (NASDAQ: FRHC) for Possible Securities Law Violations",
+   "summary": "Kaplan Fox is investigating potential securities law violations by Freedom Holding (NASDAQ: FRHC) after its stock fell on Dec. 4, 2026.",
+   "link": "https://www.globenewswire.com/news-release/2027/01/01/3429029/1020/en/kaplan-fox-reminds-investors-of-an-ongoing-investigation-into-freedom-holding-corp-nasdaq-frhc-for-possible-securities-law-violations.html",
+   "source": "GlobeNewswire",
+   "tier": 0,
+   "published_utc": "2027-01-01T18:40:00Z",
+   "tickers": [
+    "FRHC",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "FRHC",
+    "NDAQ"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "1867bc6ac369d849",
    "title": "Anthropic's Privacy Problem Just Hit Wall Street",
@@ -53,7 +93,7 @@
   },
   {
    "id": "c405a919956a9ca2",
-   "title": "Meta 租用谷歌TPU，替掉了多少英伟达订单？",
+   "title": "Meta租用谷歌TPU，替掉了多少 英伟达 订单？",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732483?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -654,6 +694,28 @@
    "updated_article": false
   },
   {
+   "id": "405a18be1d4a76c5",
+   "title": "Regeneron-Aktie: FDA prüft mögliches Arcalyst-Leberrisiko",
+   "summary": "# Regeneron-Aktie: FDA prüft mögliches Arcalyst-Leberrisiko Die Regeneron-Aktie steht nach einem FDA-Sicherheitshinweis zu Arcalyst im Fokus. Die Behörde prüft mögliche regulatorische Schritte. Die **Regeneron-Aktie** steht nach einer neuen Sicherheitsinformation der US-Arzneimittelbehörde FDA zu Arcalyst im Fokus. Die FDA veröffentlichte die Liste am 31. Dezember 2026 und prüft, ob wegen möglicher arzneimittelbedingter Leberschäden regulatorische Maßnahmen erforderlich sind.",
+   "link": "https://ad-hoc-news.de/boerse/news/corporate-news/regeneron-aktie-fda-prueft-moegliches-arcalyst-leberrisiko/70717050",
+   "source": "ad-hoc-news.de",
+   "tier": null,
+   "published_utc": "2027-01-01T17:18:00Z",
+   "tickers": [
+    "REGN"
+   ],
+   "title_tickers": [
+    "REGN"
+   ],
+   "cats": [
+    "reg"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "898f4e2d2efdd6c2",
    "title": "What does 2027 hold for the Anthropic share price?",
    "summary": "",
@@ -676,18 +738,20 @@
   {
    "id": "6db01a7b43197022",
    "title": "Cornerstone-Backed Insur Completes Acquisition of 30.53% Stake in AIICO Insurance",
-   "summary": "# Cornerstone-Backed Insur Completes Acquisition of 30.53% Stake in AIICO Insurance **Insur Investments Limited, an investment vehicle sponsored by Cornerstone Plc, has completed the acquisition of a 30.53 percent stake in AIICO Insurance Plc from LeapFrog III Nigeria Insurance Holdings Limited, marking a significant development in the consolidation of Nigeria’s insurance industry.** Karima Ola, Partner at LeapFrog Investments, acknowledged AIICO’s progress in expanding insurance coverage and strengthening its operations since the investment firm became a shareholder in 2020. Wole Adeleke, Managing Director of Cornerstone Plc, said the acquisition reflects confidence in AIICO’s established insurance business, management and the long-term growth potential of Nigeria’s insurance industry. Th",
+   "summary": "# Cornerstone-Backed Insur Completes Acquisition of 30.53% Stake in AIICO Insurance **Insur Investments Limited, an investment vehicle sponsored by Cornerstone Plc, has completed the acquisition of a 30.53 percent stake in AIICO Insurance Plc from LeapFrog III Nigeria Insurance Holdings Limited, marking a significant development in the consolidation of Nigeria’s insurance industry.** The transaction involved the transfer of 11,173,946,135 ordinary shares on the Nigerian Exchange Limited (NGX) on December 30, 2026. The completion marks the exit of LeapFrog from its investment in AIICO after approximately six years of partnership with the insurer. The transaction represents an important milestone in the proposed merger between Cornerstone and AIICO, which was announced on November 23, 2026. ",
    "link": "https://naijaonpoint.com/cornerstone-backed-insur-completes-acquisition-of-30-53-stake-in-aiico-insurance",
    "source": "naijaonpoint.com",
    "tier": null,
    "published_utc": "2027-01-01T17:15:05Z",
-   "tickers": [],
+   "tickers": [
+    "MIST"
+   ],
    "title_tickers": [],
    "cats": [
     "mna",
     "activist"
    ],
-   "score": 5,
+   "score": 6,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -722,6 +786,29 @@
     "ANT",
     "FGL",
     "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9326c3fae33f73c1",
+   "title": "Artificial Intelligence: News, Business, Science",
+   "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. Just four people trained the model from scratch, rewriting the training software in Rust for 2,304 Nvidia GB300 chips, [according to River AI](https://x.com/river_ai_inc/status/2138699333369495631). CEO Igor Babuschkin said the project began about 60 days before the announcement. \"Our model was trained in a few weeks on hardware that costs less than $8 million, and there's still plenty of room to optimize,\" [Babuschkin wrote on X](https://x.com/ibab/status/2138700042487873969). The xAI co-founder and former OpenAI and Google DeepMind researcher sees fast, inexpensive training as ke",
+   "link": "https://the-decoder.com/anthropic-launches-claude-for-healthcare",
+   "source": "the-decoder.com",
+   "tier": null,
+   "published_utc": "2027-01-01T17:12:50Z",
+   "tickers": [
+    "ANT",
+    "FGL",
+    "GOOGL",
+    "NVDA",
+    "PPLI",
+    "RVRF"
    ],
    "title_tickers": [],
    "cats": [],
@@ -2925,7 +3012,7 @@
   },
   {
    "id": "4d46f6aaced731d9",
-   "title": "Anthropic、美光科技、Palo Alto Networks等：本周投资者热议的5只股票",
+   "title": "Anthropic、美光科技、 Palo Alto Networks 等：本周投资者热议的5只股票",
    "summary": "",
    "link": "https://news.futunn.com/post/1008730360?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3065,6 +3152,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 李斌发布新年全员信：自研大圆柱电池电芯已小规模生产，计划2027年量产上车",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101213111977d621e&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T13:31:09Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4038,7 +4145,7 @@
   },
   {
    "id": "809fee90c2804fef",
-   "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
+   "title": "蔚来 李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
    "summary": "",
    "link": "https://news.futunn.com/post/1008729374?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5603,7 +5710,7 @@
   },
   {
    "id": "131b17789d12e5a1",
-   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持 亚马逊 ( AMZN .US)与 Palantir",
+   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持亚马逊(AMZN.US)与 Palantir",
    "summary": "",
    "link": "https://news.futunn.com/post/1008726916?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6769,24 +6876,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "市场速递｜苏美达：船舶长订单锁定业绩，分红比例不低于40%",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101155505a454e1ef&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T07:47:40Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "149e7a432ee537b0",
    "title": "Dollar Thrifty seeks best bids from Avis, Hertz",
    "summary": "# Dollar Thrifty seeks best bids from Avis, Hertz - NEW YORK: Dollar Thrifty Automotive Group, the object of a takeover battle between rivals Hertz Global Holdings and Avis Budget Group, said on Sunday it wants best and final offers from the suitors by early October. The battle for Dollar Thrifty has dragged on for 16 months. In May, Hertz offered close to $2.1 billion for Dollar Thrifty, taking advantage of Avis’ problems getting regulatory clearance for a rival bid.",
@@ -7434,118 +7523,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "51769667fb22c3aa",
-   "title": "英特尔 任命新任首席会计官，提供价值600万美元的入职激励",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008724267?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T06:41:00Z",
-   "tickers": [
-    "INTC"
-   ],
-   "title_tickers": [
-    "INTC"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "00eae6c6c4303d37",
-   "title": "HANCOCK WHITNEY CORP",
-   "summary": "MERGER PROPOSED — YOUR VOTE IS VERY IMPORTANT On behalf of the board of directors of Hancock Whitney Corporation (“Hancock Whitney”) and Trustmark Corporation (“Trustmark”), we are pleased to enclose the accompanying joint proxy statement/prospectus relating to the merger of Trustmark with and into Hancock Whitney. We are requesting that you take certain actions as a holder of shares of common stock of Trustmark, no par value (“Trustmark common stock”), or a holder of shares of common stock of Hancock Whitney, par value $3.33 per share (“Hancock Whitney common stock”). The boards of directors of Trustmark and Hancock Whitney have each approved, by the unanimous vote of the directors, an Agreement and Plan of Merger, dated as of November 11, 2026, by and between Hancock Whitney and Trustmar",
-   "link": "https://otcmarkets.com/filing/conv_pdf?guid=Sk2Xk61MkzSmQth&id=20006817",
-   "source": "otcmarkets.com",
-   "tier": null,
-   "published_utc": "2027-01-01T06:37:37Z",
-   "tickers": [
-    "HWC",
-    "JYNT",
-    "TRMK"
-   ],
-   "title_tickers": [
-    "HWC"
-   ],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2027-01-01T03:36:25.294890Z",
-   "id": "9b1531b48ce574f6",
-   "title": "Anthropic’s engineering chief apologizes for privacy mistakes—and slow communication",
-   "source": "Digg",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "utc": "2027-01-01T03:41:22.608149Z",
-   "id": "c82871f66550ae7b",
-   "title": "Bank of Africa SA (US06427C1053=TRE) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T03:41:22.608586Z",
-   "id": "d849d0b0891212ba",
-   "title": "SBMJF.PK",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T03:41:22.609238Z",
-   "id": "bdaccff1252c1c11",
-   "title": "Tan Dai Hung Plastic JSC (TPC.HM) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T03:41:22.650727Z",
-   "id": "3e6747cd2032b116",
-   "title": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T03:41:22.688095Z",
-   "id": "573243447bd695af",
-   "title": "Liv.在硅谷 (@SVGreenberry) on X",
-   "source": "x.com",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "RSSS"
-   ]
-  },
   {
    "utc": "2027-01-01T03:51:22.390683Z",
    "id": "45608ebd6f2934d1",
@@ -15824,6 +15804,69 @@
    "cats": [],
    "tickers": [
     "ANT"
+   ]
+  },
+  {
+   "utc": "2027-01-01T18:42:48.943778Z",
+   "id": "6158b301496c2d9a",
+   "title": "Ukmto: all crew reported safe, vessel undamaged",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T18:42:48.944712Z",
+   "id": "06f9d4393ffade1c",
+   "title": "UKMTO: unidentified projectile reaches sea near tanker",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T18:42:48.945804Z",
+   "id": "401b223f59ab8a4d",
+   "title": "UKMTO: report of incident 10 nm north of Sohar, Oman received",
+   "source": "FinancialJuice",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T18:42:49.535126Z",
+   "id": "e77585a75ee16a0a",
+   "title": "Kaplan Fox Notifies Stryker Corporation (NYSE: SYK) Investors of a Securities Class Action Deadline on February 22, 2027",
+   "source": "GlobeNewswire",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T18:42:49.536237Z",
+   "id": "a714955510a10d88",
+   "title": "End of Day Message",
+   "source": "GlobeNewswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T18:42:49.793544Z",
+   "id": "b1756177854992f5",
+   "title": "Kaplan Fox Reminds Investors of an Ongoing Investigation into Freedom Holding Corp. (NASDAQ: FRHC) for Possible Securities Law Violations",
+   "source": "GlobeNewswire",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "FRHC",
+    "NDAQ"
    ]
   }
  ]
