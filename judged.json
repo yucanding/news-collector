@@ -1,19 +1,5 @@
 {
  "judged": {
-  "4ce07690ff2951ae": {
-   "utc": "2026-12-31T08:11:28.080890Z",
-   "rank": 1,
-   "title": "Oil Prices Rise Over 4% as Trump Weighs Iran Strikes",
-   "tickers": [
-    "SPY",
-    "QQQ",
-    "XOM"
-   ],
-   "event_type": "commentary",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "spy|commentary|iran_oil_prices"
-  },
   "0d7e5a57fa8cd70e": {
    "utc": "2026-12-31T08:21:26.651614Z",
    "rank": 1,
@@ -9141,6 +9127,35 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "veea|mna|novagen"
+  },
+  "30a11a6e9a9901c2": {
+   "utc": "2027-01-01T20:21:21.513945Z",
+   "rank": 3,
+   "id": "30a11a6e9a9901c2",
+   "title": "How research paved the way for progress in a rare form of ALS",
+   "tickers": [
+    "IONS",
+    "RSSS"
+   ],
+   "event_type": "clinical",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "ions|clinical|ulefnersen"
+  },
+  "f9a33d408fe234a4": {
+   "utc": "2027-01-01T20:21:21.513945Z",
+   "rank": 1,
+   "id": "f9a33d408fe234a4",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "tickers": [
+    "ANT"
+   ],
+   "event_type": "regulatory",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "ant|regulatory|privacy"
   }
  }
 }
