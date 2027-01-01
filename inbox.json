@@ -1,18 +1,89 @@
 {
- "updated_utc": "2027-01-01T10:01:25.986445Z",
+ "updated_utc": "2027-01-01T10:07:50.208386Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 429: Too Many Requests"
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "counts": {
-  "fetched": 1611,
-  "new": 1,
-  "candidates": 43,
-  "judged": 0,
+  "fetched": 1116,
+  "new": 4,
+  "candidates": 44,
+  "judged": 3,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "f73166a01622196c",
+   "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+   "summary": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+   "link": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+   "source": "NYT",
+   "tier": 1,
+   "published_utc": "2027-01-01T10:01:46Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "c96019603295e8da",
+   "title": "Everybody’s Business Presents the Year in Internet Culture",
+   "summary": "From privacy-challenged AI to “pervert” glasses and mixed martial arts on the White House lawn, 2026 was a lot.",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/everybody-s-business-presents-the-year-in-internet-culture",
+   "source": "BBG",
+   "tier": 1,
+   "published_utc": "2027-01-01T10:00:17Z",
+   "tickers": [
+    "MMA"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "a34d17d4df6fa0e5",
+   "title": "FDA approves first self-balancing, personal exoskeleton",
+   "summary": "FDA approves first self-balancing, personal exoskeleton August 15 2026, by Lori Solomon The U.S. Food and Drug Administration has cleared Eve (Wandercraft), the first self-balancing personal exoskeleton for eligible adult wheelchair users living with spinal cord injury. A trial at three clinical sites showed that participants and companions could learn to operate Eve and met key functional and usability endpoints, including measures of walking performance and activities of daily living. Participants reported daily life improvements, including health status, psychological well-being, endurance during daily activities, lower-limb spasticity and sitting balance. Improvements in sleep quality and bladder and bowel function were also reported by some participants.",
+   "link": "https://medicalxpress.com/news/2026-08-fda-personal-exoskeleton.pdf",
+   "source": "medicalxpress.com",
+   "tier": null,
+   "published_utc": "2027-01-01T09:59:48Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg",
+    "clinical"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "d88a8ae3dd432855",
    "title": "US raises tariff on Canadian autos, intensifying trade war",
@@ -294,6 +365,26 @@
    ],
    "cats": [],
    "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "970534cf3eb232de",
+   "title": "Artificial Intelligence: News, Business, Science",
+   "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities.",
+   "link": "https://the-decoder.com/deepmind-lets-ai-agents-control-part-of-its-compute-for-next-gemini-experiments",
+   "source": "the-decoder.com",
+   "tier": null,
+   "published_utc": "2027-01-01T09:01:47Z",
+   "tickers": [
+    "ANT",
+    "QMCO",
+    "RSSS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -1723,7 +1814,7 @@
   },
   {
    "id": "24e10009e81c8ccc",
-   "title": "Dan Niles将 苹果 （ AAPL ）、谷歌（GOOGL）、亚马逊（AMZN）和Meta（META）列为其2027年首选股票，但警告第一季度将面临波折",
+   "title": "Dan Niles将苹果（AAPL）、谷歌（ GOOGL ）、亚马逊（AMZN）和Meta（META）列为其2027年首选股票，但警告第一季度将面临波折",
    "summary": "",
    "link": "https://news.futunn.com/post/1008724296?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5634,6 +5725,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量产",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101101749a6a9f9f3&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T01:40:00Z",
+   "tickers": [
+    "JD"
+   ],
+   "title_tickers": [
+    "JD"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "5321de08fea88acd",
    "title": "ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum",
    "summary": "# ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum ![](https://sg-imgs.dealroom.co/9eca85805f2da65d755e9fa2f236476a.jpeg?auto=compress&cs=origin) **What's the deal?** ITPartners+, a Grand Rapids, Michigan-based managed services provider, has acquired IT3Tek, a managed IT and cybersecurity provider. The deal terms were undisclosed. Law firm Miller Johnson advised ITPartners+, with a team led by Neil Williams. **What each side brings:** IT3Tek built its business on high-touch IT support, later adding managed security services into a combined offering. ITPartners+ is a fast-growing managed services provider operating a POD-based support model, which pairs each client with a dedicated group of specialists. **What changes for customers?** IT3Tek clients gain access to a larger p",
@@ -5767,30 +5878,6 @@
    ],
    "title_tickers": [
     "SLXN"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "科技巨头年度成绩单：苹果与 亚马逊 表现强劲 英伟达垫底",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101093733977ccf37&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T01:36:34Z",
-   "tickers": [
-    "AAPL",
-    "AMZN",
-    "NVDA"
-   ],
-   "title_tickers": [
-    "AAPL",
-    "AMZN",
-    "NVDA"
    ],
    "cats": [],
    "score": 1,
@@ -9522,131 +9609,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "ecb3d64403746e8f",
-   "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-31T22:05:40Z",
-   "tickers": [
-    "TGT"
-   ],
-   "title_tickers": [
-    "TGT"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "02480ce860d03179",
-   "title": "Gran Tierra Energy Inc. Announces Appointment of New Director | GTE Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/GTE/gran-tierra-energy-inc-announces-appointment-of-new-4rglhhysya3w.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-31T22:05:00Z",
-   "tickers": [
-    "GTE"
-   ],
-   "title_tickers": [
-    "GTE"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "b7e9abcf00471431",
-   "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
-   "summary": "Oil’s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% lower than its October high.",
-   "link": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-31T22:04:00Z",
-   "tickers": [
-    "NDAQ"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "8a7fa4957c524a20",
-   "title": "NCLA to FDA: Don’t Sugarcoat Delay. Change Labeling Rule for Healthy Sugar Alternative",
-   "summary": "Bonumose, Inc. v. Secretary of Health and Human Services Robert F. Kennedy, Jr., in an official capacity, U.S. Department of Health and Human Services, Food and Drug Administration, et al. Bonumose, Inc. v. Secretary of Health and Human Services Robert F. Kennedy, Jr., in an official capacity, U.S. Department of Health and Human Services, Food and Drug Administration, et al.",
-   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428954/0/en/ncla-to-fda-don-t-sugarcoat-delay-change-labeling-rule-for-healthy-sugar-alternative.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-31T22:03:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "11e81ea6287814cf",
-   "title": "Quantum X Labs Opens $30M ATM Offering via A.G.P.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3g1Tk02bUxaMU9zQ1RnaXhWSnN5OWpRVXlFekxQcG1oV3R1OUdQWlVRV2dXd0ZzWE8yai1TTTRkRGV1azNGQURHS3czUnNfM1YyT1V5Q00xU0w5Tk9nVVJkZ2hMSGNKWnRfYU1rSGxqQzllYnlLYmhuU0Q5UEw2c0hBQjZEMy1KNkNsaw?oc=5",
-   "source": "kalkine.com",
-   "tier": null,
-   "published_utc": "2026-12-31T22:02:47Z",
-   "tickers": [
-    "QMCO",
-    "QUTX",
-    "QXL"
-   ],
-   "title_tickers": [
-    "QMCO",
-    "QUTX",
-    "QXL"
-   ],
-   "cats": [
-    "financing"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T21:31:29.758636Z",
-   "id": "3fdf043c9d4aa7f8",
-   "title": "Simplify Announces Three ETF Closures",
-   "source": "GlobeNewswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:30.424201Z",
-   "id": "73beeb2d9cbfcc39",
-   "title": "NEUBERGER ENERGY INFRASTRUCTURE AND INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION | NML Stock News",
-   "source": "StockTitan",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T21:31:30.849317Z",
    "id": "0336dda8e71aa949",
@@ -17972,6 +17937,26 @@
    "title": "Is Anthropic Stock a Buy Below 170?",
    "source": "The Globe and Mail",
    "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:07:50.243367Z",
+   "id": "3bcfd7e9cf216149",
+   "title": "Trump’s Ban on Payments to Somalia May Backfire",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:07:50.252435Z",
+   "id": "763e46df8efb0919",
+   "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+   "source": "NYT",
+   "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
    "tickers": []
