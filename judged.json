@@ -1,29 +1,5 @@
 {
  "judged": {
-  "ede412f9ff5715b5": {
-   "utc": "2026-12-30T17:41:34.665101Z",
-   "rank": 1,
-   "title": "Fidelity Emerging Markets Limited - Transaction in Own Shares – Company Announcement",
-   "tickers": [
-    "EMRH"
-   ],
-   "event_type": "other",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "emrh|other|share_buyback"
-  },
-  "3dc23cfdc633458b": {
-   "utc": "2026-12-30T17:41:34.665101Z",
-   "rank": 1,
-   "title": "BlackRock Energy and Resources Income Trust Plc - Transaction in Own Shares – Company Announcement",
-   "tickers": [
-    "BLK"
-   ],
-   "event_type": "other",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "blk|other|share_buyback"
-  },
   "a29e478da8af4568": {
    "utc": "2026-12-30T17:51:29.046952Z",
    "rank": 3,
@@ -11674,6 +11650,64 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "wt|other|wisdomtree"
+  },
+  "f5a15d9014d7e0c3": {
+   "utc": "2027-01-01T05:51:20.566522Z",
+   "rank": 1,
+   "id": "f5a15d9014d7e0c3",
+   "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
+   "tickers": [
+    "WSM",
+    "HD",
+    "LOW"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "furniture|macro|tariffs"
+  },
+  "acb7400232c45b8d": {
+   "utc": "2027-01-01T05:51:20.566522Z",
+   "rank": 3,
+   "id": "acb7400232c45b8d",
+   "title": "GoPro Stock Soared 40%: What the $1.14 Merger Actually Pays",
+   "tickers": [
+    "GPRO"
+   ],
+   "event_type": "mna",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "gpro|mna|starman_optical"
+  },
+  "b75a475853272e75": {
+   "utc": "2027-01-01T05:51:20.566522Z",
+   "rank": 3,
+   "id": "b75a475853272e75",
+   "title": "大摩最新预测：2027年AI领域芯片融资规模将突破3500亿美元，同比暴涨135%",
+   "tickers": [
+    "MS",
+    "GS",
+    "JPM"
+   ],
+   "event_type": "commentary",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "ms|commentary|ai_chip_financing"
+  },
+  "3ae103aeaa394abb": {
+   "utc": "2027-01-01T05:51:20.566522Z",
+   "rank": 1,
+   "id": "3ae103aeaa394abb",
+   "title": "RBI Ramps Up Cybersecurity Measures to Shield Indian Banks",
+   "tickers": [],
+   "event_type": "regulatory",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "rbi|regulatory|cybersecurity"
   }
  }
 }
