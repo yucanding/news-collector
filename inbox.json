@@ -1,16 +1,52 @@
 {
- "updated_utc": "2027-01-01T13:06:21.597794Z",
+ "updated_utc": "2027-01-01T13:12:40.307993Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
+ },
  "counts": {
-  "fetched": 1614,
-  "new": 5,
-  "candidates": 44,
-  "judged": 3,
+  "fetched": 1110,
+  "new": 1,
+  "candidates": 45,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "6e27369624d6621c",
+   "title": "New Everton owners fast-tracked?! The Friedkin Group set summer 2027 deadline for full takeover as 'high-calibre' bidders emerge",
+   "summary": "# New Everton owners fast-tracked?! The Friedkin Group set summer 2027 deadline for full takeover as 'high-calibre' bidders emerge ### Friedkin Group eye June completion for £1bn sale [After announcing in October that they were exploring fresh investment options](https://www.goal.com/en/lists/everton-sale-friedkin-group/blt8a07d9a87ab6c85b), The Friedkin Group (TFG) now consider an outright sale the likeliest outcome. Investment bank Moelis is managing negotiations for the American-based consortium, who value Everton at between £800m and £1bn. December offers sparked encouraging talks, prompting TFG to narrow their focus toward a shortlist of high-calibre contenders. Although no deadline was initially set, the current owners want a deal completed before the transfer window reopens in June,",
+   "link": "https://goal.com/en-us/news/everton-new-owners-friedkin-group-takeover/blt3c4dec5f98347e6d",
+   "source": "goal.com",
+   "tier": null,
+   "published_utc": "2027-01-01T13:02:50Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "f31323f8132c547c",
    "title": "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year",
@@ -464,8 +500,28 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 李斌：乐道全新中大型SUV将二季度发布，全新设计+内饰座舱，不会卷价格",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101200612a6aa7357&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T11:59:30Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "809fee90c2804fef",
-   "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
+   "title": "蔚来 李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
    "summary": "",
    "link": "https://news.futunn.com/post/1008729374?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -4346,7 +4402,7 @@
   },
   {
    "id": "0361ef424fa20e80",
-   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、 COIN 和BLSH，同时减持亚马逊（AMZN）和帕拉代姆（PLTR）的持仓",
+   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持亚马逊（AMZN）和帕拉代姆（ PLTR ）的持仓",
    "summary": "",
    "link": "https://news.futunn.com/post/1008722963?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7538,26 +7594,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量产",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101101749a6a9f9f3&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T01:40:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5321de08fea88acd",
    "title": "ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum",
    "summary": "# ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum ![](https://sg-imgs.dealroom.co/9eca85805f2da65d755e9fa2f236476a.jpeg?auto=compress&cs=origin) **What's the deal?** ITPartners+, a Grand Rapids, Michigan-based managed services provider, has acquired IT3Tek, a managed IT and cybersecurity provider. The deal terms were undisclosed. Law firm Miller Johnson advised ITPartners+, with a team led by Neil Williams. **What each side brings:** IT3Tek built its business on high-touch IT support, later adding managed security services into a combined offering. ITPartners+ is a fast-growing managed services provider operating a POD-based support model, which pairs each client with a dedicated group of specialists. **What changes for customers?** IT3Tek clients gain access to a larger p",
@@ -7935,142 +7971,6 @@
    "cats": [],
    "score": -1,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "6750804fa91c156f",
-   "title": "Yes Bank stock: SMBC plans INR 53,180 crore capital infusion",
-   "summary": "# Yes Bank stock: SMBC plans INR 53,180 crore capital infusion Yes Bank stock is set for a major ownership change as SMBC seeks control through a merger and fresh equity. Shareholders vote on January 23, 2027. Published on 01/01/2027 at 02:12 | Editorial responsibility: Rafael Müller, [Editor-in-Chief AD HOC NEWS](https://ad-hoc-news.de/redaktion) ## SMBC transaction reshapes Yes Bank - SMBC would become Yes Bank's promoter after the proposed amalgamation and open offer. - Shareholders are scheduled to vote on the transaction on January 23, 2027. Yes Bank's board approved a proposed transaction with Sumitomo Mitsui Banking Corporation on December 30, 2026, according to the bank's [disclosure to the stock exchanges](https://nsearchives.nseindia.com/corporate/YESBANK_30122026151815_YBLSEInti",
-   "link": "https://ad-hoc-news.de/boerse/news/nebenwerte/yes-bank-stock-smbc-plans-inr-53-180-crore-capital-infusion/70715543",
-   "source": "ad-hoc-news.de",
-   "tier": null,
-   "published_utc": "2027-01-01T01:12:24Z",
-   "tickers": [
-    "RFL"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "mna"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "bec95aae608d21ed",
-   "title": "Glenbrook Capital Submits 13D Amendment 5 Highlighting 34.3% Stake and ATM Dilution Proposal for SenesTech",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZTE4TTZRM1gyMzJlNUVvcDh5cThVRFRSdnVUd3dWZjBpQUZDNjh5OGw0SkRTYUdFR3ZOUC1RX0tOdTBhUHM5MU5DbHhrdk1VTlFpY2VDRGh1SkhvSnJKMC1EWnlTMlFTaTZiMXVldjBqaXBEbkxQNGxHS09kR1ZXWmY2dFhLTlBITnMtLV9KZTA4YlE3ZllxQVFtUFhCc3hnWkQ1cFZxU3JiV2lqb0VxZGE2S244U1JLV0NFUTNPc0xsQWNXaDF0TDhQaFMweWl3MHNfTzVjcy1jT1J3eFkteEk2dHVLQQ?oc=5",
-   "source": "Kalkine Media",
-   "tier": null,
-   "published_utc": "2027-01-01T01:11:57Z",
-   "tickers": [
-    "SNES"
-   ],
-   "title_tickers": [
-    "SNES"
-   ],
-   "cats": [
-    "activist"
-   ],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "be43dc4cfabc3a21",
-   "title": "Glenbrook Capital Submits 13D Amendment 5 Highlighting 34.3% Stake and ATM Dilution Proposal for SenesTech",
-   "summary": "# Glenbrook Capital Submits 13D Amendment 5 Highlighting 34.3% Stake and ATM Dilution Proposal for SenesTech On December 31, 2026, Glenbrook [Capital](https://kalkinemedia.com/definition/c/capital) Management filed Amendment No. 5 to its Schedule 13D with the SEC, revealing updated beneficial ownership and a [shareholder](https://kalkinemedia.com/definition/s/shareholder) proposal addressing at-the-market (ATM) offering dilution at SenesTech, Inc. [NASDAQ:SNES](https://kalkinemedia.com/us/companies/nasdaq-snes) ( 0.71 USD ) [Basic Materials](https://kalkinemedia.com/us/companies/basic-materials) [ SenesTech Inc (NASDAQ:SNES) ](https://kalkinemedia.com/us/companies/nasdaq-snes) 0.71 USD Price as at 29 Dec 2026, 7:06 am PST , citing a triggering event date of December 23, 2026. ### Key Highl",
-   "link": "https://kalkinemedia.com/us/news/announcements/glenbrook-capital-submits-13d-amendment-5-highlighting-343-stake-and-atm-dilution-proposal-for-senestech",
-   "source": "kalkinemedia.com",
-   "tier": null,
-   "published_utc": "2027-01-01T01:11:57Z",
-   "tickers": [
-    "NDAQ",
-    "SNES"
-   ],
-   "title_tickers": [
-    "SNES"
-   ],
-   "cats": [
-    "reg",
-    "financing",
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a36bb56f2c76a558",
-   "title": "Glenbrook Capital Files 13D Amendment 5 on SenesTech",
-   "summary": "# Glenbrook Capital Files 13D Amendment 5 on SenesTech Glenbrook Capital Management filed Amendment No. 5 to its Schedule 13D with the SEC on December 31, 2026, disclosing updated beneficial ownership and a stockholder proposal targeting at-the-market offering dilution at SenesTech, Inc. [(NASDAQ:SNES)](https://kalkine.com/company/nasdaq-snes/), with a triggering event date of December 23, 2026. ### Key Highlights - **Beneficial ownership:** Glenbrook Capital Management reported beneficial ownership of 2,340,147 shares of SenesTech common stock, representing 34.3% of the class. - **Total acquisition cost:** Approximately $4.53 million (excluding brokerage commissions) was paid to acquire shares during the reporting period, according to the filing. - **Stockholder proposal submitted:** On D",
-   "link": "https://kalkine.com/news/announcements/glenbrook-capital-files-13d-amendment-5-on-senestech",
-   "source": "kalkine.com",
-   "tier": null,
-   "published_utc": "2027-01-01T01:11:57Z",
-   "tickers": [
-    "NDAQ",
-    "SNES"
-   ],
-   "title_tickers": [
-    "SNES"
-   ],
-   "cats": [
-    "mna",
-    "reg",
-    "financing",
-    "activist"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2807655836228ab7",
-   "title": "Li Auto Inc. December 2026 Delivery Update – Company Announcement",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlZsSU1Qdm1JcjRENVdhU3kyQXBva1VuS0N1REZkM1FHanpxb3kwWDVqTzVGMFEzTlNJN21FREowRmQyMFNXZGZRODloN2FXN284b1A0ajZaTzllb3RkSWQtSkhDblM1Q2l6RTIwSm1wUWtWaFBhSHFNV25xdDE1WUdodk5ZQXp2dGRyWGdHU3FCRTQ5ZmJv?oc=5",
-   "source": "Financial Times",
-   "tier": 1,
-   "published_utc": "2027-01-01T01:10:49Z",
-   "tickers": [
-    "LI"
-   ],
-   "title_tickers": [
-    "LI"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "95729c621c78851a",
-   "title": "Glenbrook Reports 34.3% Beneficial Ownership in SenesTech | SNES SEC Filing - Form SCHEDULE 13D/A",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUGg2dUJyR3pMdHEybFVmdVV3QmNPUEJRU3llRVB4OFAyLTBUU3lHQnByc0V5UGVPSzRnS0pIUEZnZkhTRHJhZkxKYVlxYk5FNVNxcDNqVWx0VTc4dGkwcXdvTmdNVnNvaTFtODdSRjdrUTgzSVV5bjRULUZYd3J4ZjZKcTZfNUhYSFBtSUZYZ3ByS0ZDMzg1dmtPODMySTdiM3BSM1I0WlFzVG5TM0ZqWGhIY3pRdzlFYnpPVjh6di10dw?oc=5",
-   "source": "StockTitan",
-   "tier": null,
-   "published_utc": "2027-01-01T01:10:00Z",
-   "tickers": [
-    "SNES"
-   ],
-   "title_tickers": [
-    "SNES"
-   ],
-   "cats": [
-    "reg",
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   }
