@@ -1,100 +1,5 @@
 {
  "judged": {
-  "7904b35184dae0e0": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 1,
-   "title": "Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
-   "tickers": [
-    "OKTA",
-    "CRWD",
-    "PANW"
-   ],
-   "event_type": "recall_incident",
-   "importance": 4,
-   "pushed": true,
-   "event_key": "okta|recall_incident|italy_cyber"
-  },
-  "3d0ae694af988f7f": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 3,
-   "title": "Bezuclastinib: PDUFA Slips to March 30, 2027",
-   "tickers": [
-    "SMMT"
-   ],
-   "event_type": "clinical",
-   "importance": 4,
-   "pushed": false,
-   "event_key": "smmt|clinical|bezuclastinib"
-  },
-  "5fd492b8dd6af242": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 1,
-   "title": "Airbus Set to Come in at Low End of Annual Jet Delivery Target",
-   "tickers": [
-    "EADSY",
-    "TGT"
-   ],
-   "event_type": "guidance",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "eadsy|guidance|delivery"
-  },
-  "231a6b35514d5b83": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 3,
-   "title": "Capital City Mall owner PREIT reportedly in talks to sell its business for nearly $2 billion",
-   "tickers": [
-    "PREIT"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "preit|mna|sale"
-  },
-  "48ab76e70741f1e6": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 3,
-   "title": "Axon Enterprise closes $914.9M Skydio tranche toward expected 37% stake",
-   "tickers": [
-    "AXON"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "axon|mna|skydio"
-  },
-  "09e066515cd99793": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 1,
-   "title": "Hughes Satellite sends out competing bankruptcy plans to creditors",
-   "tickers": [],
-   "event_type": "other",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "hughes|other|bankruptcy"
-  },
-  "41b6dec31c6565e0": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 2,
-   "title": "Neptune Continues Share Buybacks at a Discount to Net Asset Value | NPPTF Stock News",
-   "tickers": [],
-   "event_type": "other",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "npptf|other|buyback"
-  },
-  "966317eed90cff87": {
-   "utc": "2026-12-30T18:31:25.600230Z",
-   "rank": 1,
-   "title": "New Ebola health facility inaugurated in eastern Congo",
-   "tickers": [
-    "EML"
-   ],
-   "event_type": "other",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "ebola|other|congo"
-  },
   "9b779d2b7e4207f0": {
    "utc": "2026-12-30T18:36:31.808294Z",
    "rank": 3,
@@ -11566,6 +11471,21 @@
    "pushed": false,
    "blocked_by": "未分级源 imp5 无分级源佐证",
    "event_key": "nvo|clinical|weight_loss_drug"
+  },
+  "9d2127dec2222167": {
+   "utc": "2027-01-01T06:36:21.261807Z",
+   "rank": 3,
+   "id": "9d2127dec2222167",
+   "title": "Mergers and Acquisitions",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "event_type": "commentary",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "tsla|commentary|spacex"
   }
  }
 }
