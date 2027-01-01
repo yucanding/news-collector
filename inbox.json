@@ -1,16 +1,100 @@
 {
- "updated_utc": "2027-01-01T06:51:26.808336Z",
+ "updated_utc": "2027-01-01T07:01:38.277251Z",
  "window_hours": 12,
  "stale": false,
- "errors": {},
+ "errors": {
+  "gn-supply": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "counts": {
-  "fetched": 1650,
-  "new": 4,
-  "candidates": 43,
-  "judged": 3,
+  "fetched": 1618,
+  "new": 7,
+  "candidates": 37,
+  "judged": 1,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "37b58c9d5c391078",
+   "title": "知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大",
+   "summary": "深潮 TechFlow 消息，1 月 01 日，据界面报道，从知情人士处获悉，元戎启行新一轮研发架构调整的消息属实。据知情人士透露，内部信中，元戎启行管理层认为，随着自动驾驶模型逐步走向统一，数据和算力需求不断增长，维持多条相对独立的研发路线将造成重复投入，影响模型迭代和量产交付效率。合并后的两个团队将共同承担现有产品的量产交付和下一代模型研发，后续工作分工不再以原有团队为界，员工贡献也将按照统一标准进行评价。",
+   "link": "https://www.techflowpost.com/newsletter/151987/deeproute-adjusts-rd-structure-expands-ex-deepseek-researcher-ruan-chong-role",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2027-01-01T06:59:21Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "scoop"
+   ],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "9b6d835a2450e32a",
+   "title": "亚马逊 卫星互联网商业化遇阻，新年首次发射仍需借助竞争对手SpaceX",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008724307?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T06:58:24Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "title_tickers": [
+    "AMZN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "24e10009e81c8ccc",
+   "title": "Dan Niles将 苹果 （ AAPL ）、谷歌（GOOGL）、亚马逊（AMZN）和Meta（META）列为其2027年首选股票，但警告第一季度将面临波折",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008724296?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T06:57:50Z",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "META"
+   ],
+   "title_tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "META"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4cca5747be8e7609",
+   "title": "经济学家调查：主要经济体预计2027年将经受住AI就业冲击",
+   "summary": "深潮 TechFlow 消息，1 月 01 日，英国《金融时报》对经济学家进行的一项年度调查显示，尽管人工智能（AI）技术快速发展，但主要经济体预计今年能够经受住AI带来的就业冲击，不会出现大规模失业。在接受调查的美国、亚太地区、欧元区和英国经济学家中，约55%预计，AI对主要经济体就业的净影响很小，甚至不会产生影响。原因是，AI取代的岗位将被该技术创造的新岗位所抵消。另有193名受访经济学家中的36%预计，AI只会造成适度的净就业岗位减少。这些预测表明，经济学家认为，AI的影响可能与此前几轮技术变革类似：高度暴露于技术冲击的职业从业者可能面临岗位被取代的风险，但随着经济规模扩大，其他领域也将出现新的就业机会。",
+   "link": "https://www.techflowpost.com/newsletter/151985/economists-survey-major-economies-to-weather-ai-job-shock-in-2027",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2027-01-01T06:55:59Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "reg"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "11a0dfb54f02bc43",
    "title": "Private Equity : Law360 : Legal News & Analysis",
@@ -207,6 +291,28 @@
    "updated_article": false
   },
   {
+   "id": "e991a3d39b5acdc6",
+   "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "summary": "# Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. Shortly before CONSOB suspended the review, Avio’s largest shareholder, Leonardo, announced plans to increase its stake in the company, reversing a strategy it had announced just over a year earlier. On 10 December, [Leonardo announced](https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/) that its board had authorised an increase in its stake in Avio from 18.04% to as much as 29.9%. According to [disclosures submitted to CONSOB](https://www.consob.it/web/consob-and-it",
+   "link": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid",
+   "source": "europeanspaceflight.com",
+   "tier": null,
+   "published_utc": "2027-01-01T06:00:51Z",
+   "tickers": [
+    "MSTR",
+    "RCKT"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna",
+    "activist"
+   ],
+   "score": 7,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "11737766446af13c",
    "title": "BUSINESS BRIEFS: Jan. 2, 2027",
    "summary": "### Thor Industries signals intent to acquire European RV manufacturer ELKHART — THOR Industries, Inc. announced it has signed a nonbinding letter of intent to acquire Carthago Reisemobilbau GmbH, a European manufacturer of motorhome and campervan products with production operations in Germany and Slovenia. \"Since entering the European market in 2019, we have continuously evaluated opportunities to grow our European segment by seeking quality companies with talented teams,\" said Bob Martin, president and CEO of THOR Industries. \"Carthago is a natural fit within our European portfolio, providing premium products, advanced manufacturing facilities and a strong company culture that aligns with the values and goals of THOR.\" \"We have consistently stated that our long-term thesis regarding our ",
@@ -390,7 +496,7 @@
   },
   {
    "id": "0361ef424fa20e80",
-   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持亚马逊（AMZN）和帕拉代姆（ PLTR ）的持仓",
+   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持 亚马逊 （ AMZN ）和帕拉代姆（PLTR）的持仓",
    "summary": "",
    "link": "https://news.futunn.com/post/1008722963?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -726,6 +832,42 @@
    "title_tickers": [],
    "cats": [],
    "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "4f4485a6c2bfe858",
+   "title": "This is the year to celebrate our humanity",
+   "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
+   "link": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2027-01-01T05:00:19Z",
+   "tickers": [
+    "PPLI"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "04e88ed41e7ec716",
+   "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+   "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+   "source": "FT",
+   "tier": 1,
+   "published_utc": "2027-01-01T05:00:19Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -3560,26 +3702,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量产",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101101749a6a9f9f3&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T01:40:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "5321de08fea88acd",
    "title": "ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum",
    "summary": "# ITPartners+ acquires Virginia IT firm IT3Tek for undisclosed sum ![](https://sg-imgs.dealroom.co/9eca85805f2da65d755e9fa2f236476a.jpeg?auto=compress&cs=origin) **What's the deal?** ITPartners+, a Grand Rapids, Michigan-based managed services provider, has acquired IT3Tek, a managed IT and cybersecurity provider. The deal terms were undisclosed. Law firm Miller Johnson advised ITPartners+, with a team led by Neil Williams. **What each side brings:** IT3Tek built its business on high-touch IT support, later adding managed security services into a combined offering. ITPartners+ is a fast-growing managed services provider operating a POD-based support model, which pairs each client with a dedicated group of specialists. **What changes for customers?** IT3Tek clients gain access to a larger p",
@@ -3713,6 +3835,30 @@
    ],
    "title_tickers": [
     "SLXN"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "科技巨头年度成绩单：苹果与 亚马逊 表现强劲 英伟达垫底",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101093733977ccf37&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T01:36:34Z",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "NVDA"
+   ],
+   "title_tickers": [
+    "AAPL",
+    "AMZN",
+    "NVDA"
    ],
    "cats": [],
    "score": 1,
@@ -13068,281 +13214,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "a5e8ebd9f0dbe6f6",
-   "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMzNiUUlQLXg2YkhFTEJ5U2FQV3VHOE1HWTBSNi14Mkc3NWxzbmJUQno5b2R5dWtXTjF0anc1cGNmUGZGeDZjTUtDX0wyZ1p3VmZ4RzNuZmVKWFBxblVPMzhoaXhveUFWeEs2SWozNFFVaU4yeGRXaGl6UnVUdFRkX0NlU3pJQnM1X0phSmxoSVR3Nm1URk54bW8yX1RGLWFZdVlFUlFZandPeG45cGxBRGp1YUVMVmVyeUtOejFVeWtpUDRESjBQMEduTWNNM0xPWVR6d21qYjVHbnN2amt6NTkzaFpQdw?oc=5",
-   "source": "The Block",
-   "tier": null,
-   "published_utc": "2026-12-31T19:01:38Z",
-   "tickers": [
-    "QMCO"
-   ],
-   "title_tickers": [
-    "QMCO"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2c666f87931db483",
-   "title": "Honey Badger Silver Announces Closing of Flow-Through Share Offering for Aggregate Gross Proceeds of $5 Million | HBEIF Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/HBEIF/honey-badger-silver-announces-closing-of-flow-through-share-offering-hbhv1e4ixd5n.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-31T19:01:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "financing"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a0f4e4e63a02bef8",
-   "title": "FAA Inks Deal for Stake in AI Technology Contractor",
-   "summary": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
-   "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
-   "source": "WSJ",
-   "tier": 1,
-   "published_utc": "2026-12-31T19:00:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "activist"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "02698ea43ce6c29f",
-   "title": "IBI354: PROC NDA Gets Priority Review",
-   "summary": "# IBI354: PROC NDA Gets Priority Review Thursday, December 31, 2026 3 min read Updated Dec 31, 2026 ![trastuzumab bultecan drug — IBI354: PROC NDA Gets Priority Review](https://novapharmanews.com/uploads/articles/ibi354-proc-nda-priority-review.webp) Innovent Biologics said on 31 December 2026 that China’s CDE has accepted a new-drug application for trastuzumab bultecan (IBI354) in HER2-expressing platinum-resistant ovarian, fallopian-tube, and primary peritoneal cancer, and granted priority review. Phase 3 HeriCare-Ovarian01 met its primary versus investigator chemotherapy. The notice prints no PFS or OS figure. This is not an approval. - The registry lists a Phase 3, 2:1 randomization to 12 mg/kg IBI354 every three weeks versus paclitaxel, gemcitabine, liposomal doxorubicin, or topotecan",
-   "link": "https://novapharmanews.com/apac/news/ibi354-proc-nda-priority-review",
-   "source": "novapharmanews.com",
-   "tier": null,
-   "published_utc": "2026-12-31T18:57:40Z",
-   "tickers": [
-    "VS"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2309ac3a7751cb7a",
-   "title": "HRS-8427: NMPA Takes cUTI File, n=579",
-   "summary": "# HRS-8427: NMPA Takes cUTI File, n=579 Thursday, December 31, 2026 3 min read Updated Dec 31, 2026 ![HRS-8427 drug — HRS-8427: NMPA Takes cUTI File, n=579](https://novapharmanews.com/uploads/articles/hrs-8427-nmpa-nda-n-579.webp) Hengrui Pharmaceuticals said on 31 December 2026 that China’s NMPA has accepted a marketing application for injectable HRS-8427 in adult complicated urinary tract infection, including pyelonephritis. Phase 3 HRS-8427-302 enrolled 579 people against imipenem-cilastatin at 91 China sites. The notice prints no composite-response percentage. This is not an approval. - HRS-8427-302 enrolled 579 adults at 91 China sites, 1:1 versus intravenous imipenem-cilastatin for 7–14 days. The composite clinical-plus-microbiological response at test-of-cure was higher than control",
-   "link": "https://novapharmanews.com/apac/news/hrs-8427-nmpa-nda-n-579",
-   "source": "novapharmanews.com",
-   "tier": null,
-   "published_utc": "2026-12-31T18:57:36Z",
-   "tickers": [
-    "PPLI",
-    "VS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "ed98ebe74375b026",
-   "title": "VC005: NDA In; EASI-75 Hit 79% at Week 16",
-   "summary": "# VC005: NDA In; EASI-75 Hit 79% at Week 16 Thursday, December 31, 2026 3 min read Updated Dec 31, 2026 ![VC005 drug — VC005: NDA In; EASI-75 Hit 79% at Week 16](https://novapharmanews.com/uploads/articles/vc005-nda-easi75-79-week-16.webp) Jiangsu Vcare PharmaTech said on 31 December 2026 that China’s CDE has accepted a new-drug application for VC005 tablets in moderate-to-severe atopic dermatitis. A China Phase 3 reported Week-16 EASI-75 of 66% on the low dose and 79% on the high dose versus placebo (P<0.0001). This is not an approval. The 31 December note says the NDA rests on a multicenter, randomized, double-blind, placebo-controlled Phase 3 in China. After the primary endpoint, the study kept measuring long-term efficacy and safety. At Week 16, EASI-75 was 66% on the low dose and 79% ",
-   "link": "https://novapharmanews.com/apac/news/vc005-nda-easi75-79-week-16",
-   "source": "novapharmanews.com",
-   "tier": null,
-   "published_utc": "2026-12-31T18:57:28Z",
-   "tickers": [
-    "VS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a79877e1d68a83a8",
-   "title": "NXP200: IND Live; 40% ORR in BRAF Glioma",
-   "summary": "# NXP200: IND Live; 40% ORR in BRAF Glioma Thursday, December 31, 2026 3 min read Updated Dec 31, 2026 Nuvectis Pharma said on 31 December 2026 that its U.S. IND for NXP200, an oral BRAF inhibitor, became effective in December. A Haisco Phase 1b glioma cohort reported a 40.0% objective response rate in 20 high-grade BRAF V600 patients. Ciprocopan (NXP100) has a CAD IND on file. Neither drug has FDA approval. A U.S. PNH Phase 3 protocol still needs FDA alignment. As of a May cutoff, 27 efficacy-evaluable patients with recurrent or progressive BRAF V600 glioma received NXP200 monotherapy: 20 high-grade and 7 low-grade. High-grade ORR: 40.0%, including 3 complete responses (2 confirmed, 1 preliminary). Low-grade ORR: 42.9%, including 1 confirmed complete response.",
-   "link": "https://novapharmanews.com/us/news/nxp200-ind-40-percent-glioma-orr",
-   "source": "novapharmanews.com",
-   "tier": null,
-   "published_utc": "2026-12-31T18:57:15Z",
-   "tickers": [
-    "INTI",
-    "NVCT",
-    "PGR"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "reg",
-    "clinical"
-   ],
-   "score": 6,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "e552f5de15f188f3",
-   "title": "ACM Research, Inc. (813.MU) | Stock Price & Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nWS1oUnJXYU5xZjFIOS1PNnpXekdlVXpnVHNUZXIyS3F6Rm9tVG9pNUFrSF9ab0RDVTI3a2lVOUlwZEV4UkJzZHhnYU5tX2FHSmxtM1g2d29ZR1dPY2c?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2026-12-31T18:57:13Z",
-   "tickers": [
-    "ACMR",
-    "MU",
-    "RSSS"
-   ],
-   "title_tickers": [
-    "ACMR",
-    "MU",
-    "RSSS"
-   ],
-   "cats": [],
-   "score": 4,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "81ce75efd656754e",
-   "title": "Relcobatinib: First Patient in 450-Person P3",
-   "summary": "# Relcobatinib: First Patient in 450-Person P3 Thursday, December 31, 2026 3 min read Updated Dec 31, 2026 Answer first · skim in under a minute Enliven dosed ENABLE-2 (NCT07905183): ~450 CP-CML adults, 80 mg QD vs 2G TKI, MMR at Week 24. Topline 1H 2029. Not an approval. Enliven Therapeutics said on 30 December 2026 that it dosed the first patient in ENABLE-2, a pivotal Phase 3 trial of relcobatinib (ELVN-001) in previously treated chronic-phase CML. The study plans about 450 adults. Dose: 80 mg once daily versus dasatinib, nilotinib, or bosutinib. Primary endpoint: MMR at Week 24. Topline: first half of 2029.",
-   "link": "https://novapharmanews.com/us/news/relcobatinib-enable-2-450-patient",
-   "source": "novapharmanews.com",
-   "tier": null,
-   "published_utc": "2026-12-31T18:57:04Z",
-   "tickers": [
-    "ELVN",
-    "VS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "clinical"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "1e03f4000029bf6f",
-   "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQnJFZWc0QzVpMzRfWThSQnUtWmM0NmJ1cEdVSDZZeXlQTk02Nk5tWkREcEZFN0dXOGhXOENjRGtuR3N0ZmFtaEVDUF91X2pieEloWGMtUjhMM0pBOVBUemFFNVdBam8zOFlKVl9IRlRodTNaY0QxZ29DRXBrOTJRZVdPTFdfM0dTYWxDRXNOeW5JZzJkOW9nYmNFcThVT2NBSENHdEZkblVSU01rdmxRMUtEYUtKcmRkWF94cFRNWmMyck1XQTBLd2xRV2p3QkE0Qm54eFplX3ZtNGNwWnhTazMteU5fRHNLbnpMYk5pRENOV2dZYnFTaWpTcDB6RmVCbEoxY2ZCNWNPWjZyVmc?oc=5",
-   "source": "TIKR.com",
-   "tier": null,
-   "published_utc": "2026-12-31T18:56:15Z",
-   "tickers": [
-    "AVGO",
-    "CBRS",
-    "ORCL"
-   ],
-   "title_tickers": [
-    "AVGO",
-    "CBRS",
-    "ORCL"
-   ],
-   "cats": [
-    "deal"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T19:51:26.234564Z",
-   "id": "5075cb9217342b40",
-   "title": "AI in 2026: The year the race for artificial intelligence reached its boiling point",
-   "source": "Ynetnews",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T19:51:26.373722Z",
-   "id": "c776e711e82a44e8",
-   "title": "Claude Opus 5.6 vs Gemini 4 Neon and Gemini Helium: Price, Benchmarks and Which Fits Your Work",
-   "source": "digitalmatters.me",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL"
-   ]
-  },
-  {
-   "utc": "2026-12-31T20:01:22.025905Z",
-   "id": "f0bbb5a9119548ff",
-   "title": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-   "source": "WSJ",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T20:01:22.354174Z",
-   "id": "c639df9b742fd113",
-   "title": "Qatar and Oman foreign ministers discuss diplomatic efforts to de-escalate tensions in the region - Qatari statement",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T20:01:22.355281Z",
-   "id": "cb32293bd696a3e6",
-   "title": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T20:01:22.389320Z",
-   "id": "e20d52cb537befc1",
-   "title": "阿里云：ClickHouse旧管控架构实例停止续费及迭代更新支持",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T20:01:22.451956Z",
    "id": "1b63e588e147c34f",
@@ -21609,6 +21483,68 @@
    "reason": "no_ticker_no_bucket",
    "score": null,
    "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T07:01:38.315549Z",
+   "id": "fbd0cc8814b9dc62",
+   "title": "2026年A股主动权益基金无一“翻倍基”，年度冠军收益达96.93%",
+   "source": "TechFlow",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T07:01:38.362588Z",
+   "id": "30b8e43dbd38abdc",
+   "title": "UN tax chief pushes for global deal on digital services",
+   "source": "FT",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T07:01:38.954343Z",
+   "id": "550b4ab1dafb57d9",
+   "title": "Mergers & Acquisitions : Law360 : Legal News & Analysis",
+   "source": "law360.com",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T07:01:38.979879Z",
+   "id": "6aa24bb7003e6f63",
+   "title": "PGEN Q3 Earnings Call Highlights Launch Momentum and Competition",
+   "source": "zacks.com",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T07:01:39.699587Z",
+   "id": "b5c5bbb7531443a4",
+   "title": "Kavalan Lights Up TAIPEI 101 to Welcome 2027",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T07:01:39.769415Z",
+   "id": "37b58c9d5c391078",
+   "title": "知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [
+    "scoop"
+   ],
    "tickers": []
   }
  ]
