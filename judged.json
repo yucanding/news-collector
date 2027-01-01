@@ -1,27 +1,5 @@
 {
  "judged": {
-  "a9aa98cd4771194a": {
-   "utc": "2026-12-31T11:31:26.263508Z",
-   "rank": 2,
-   "title": "Blueport Holders Approve $1.2B SINGAUTO Merger",
-   "tickers": [
-    "BPAC"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "bpac|mna|singauto"
-  },
-  "3c6875f658b82c24": {
-   "utc": "2026-12-31T11:31:26.263508Z",
-   "rank": 3,
-   "title": "Happenings in rare eye diseases: a review of 2026",
-   "tickers": [],
-   "event_type": "other",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "ophthalmologytimes|other|rare_eye_diseases"
-  },
   "1e2af799968a9645": {
    "utc": "2026-12-31T11:36:32.507253Z",
    "rank": 2,
@@ -8424,6 +8402,55 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "fda|regulatory|migraine"
+  },
+  "10c4746225c0ed12": {
+   "utc": "2027-01-01T23:36:22.833630Z",
+   "rank": 2,
+   "id": "10c4746225c0ed12",
+   "title": "Trump threatens Iran obliteration as war reignites",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "iran|macro|missile_attack"
+  },
+  "f2a4ceb604b95bb9": {
+   "utc": "2027-01-01T23:36:22.833630Z",
+   "rank": 1,
+   "id": "f2a4ceb604b95bb9",
+   "title": "US launches new strikes on Iran",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "iran|macro|new_strikes"
+  },
+  "eaab4a959ee0a664": {
+   "utc": "2027-01-01T23:36:22.833630Z",
+   "rank": 3,
+   "id": "eaab4a959ee0a664",
+   "title": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICAThis evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military ",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM",
+    "EQH"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "iran|macro|trump_statement"
   }
  }
 }
