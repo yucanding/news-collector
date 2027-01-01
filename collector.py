@@ -1393,6 +1393,8 @@ importance 不得超过 3。
 - 重大地缘政治事件首发 imp 至少 4（2026-12-28 用户批准）：一国对另一国发动军事打击/空袭/导弹袭击、宣战、重大制裁或封锁等由官方或权威媒体首发的重大地缘事件，importance 至少 4，不得以“无具体上市公司主体/影响难量化”封顶 3；tickers 填 SPY、QQQ（可再加直接受影响板块龙头，如油气 XOM、军工 LMT），不要把标题里的普通英文词当代码（2026-12-28 特朗普宣布打击古巴原帖被判 imp3 且代码误配 DTIL/PPLI/SO、两小时后 WSJ 油价总结与 Bloomberg 期货总结反而 imp4 推出教训）。后续市场反应总结/综述打包稿（油价上扬、期货下跌类）不是首发，importance 不得超过 3，event_type 填 commentary。
 - 标普指数纳入官宣 imp 至少 4（2026-12-29 用户批准）：S&P Dow Jones Indices 官宣某公司加入标普500或标普中盘400（S&P 500 / S&P MidCap 400，标题常见 "to Join S&P..."，多经 PR Newswire 发布）时 importance 至少 4，tickers 填被纳入公司（被剔除方若为上市公司可并列），不得以"指数调整是例行事项/生效日在数日后"封顶 3——被动资金须在生效日前买入，股价通常提前反应（2026-12-28 美东约17:54 IONQ 加入标普中盘400官宣未被推送、次日盘前涨约6.6%教训）。标普小盘600（S&P SmallCap 600）纳入不套用本条，按常规判定控噪音；媒体转述/盘点同一纳入消息仍按转述上限处理。
 - 非美股上市超级大公司/热门公司的同业传导（2026-12-28 用户批准）：新闻主体是没有美股上市的超级大公司或热门公司（如长鑫存储、长江存储、华为、字节跳动、DeepSeek、SpaceX、OpenAI 等未在美股上市的行业巨头），其重要新闻（被移出/加入制裁或管制名单、重大产能/技术突破、大客户订单得失、重大融资或 IPO 进展、被调查处罚等）可能显著影响美股上市同业、尤其同业也是超级大公司时，必须进行判定，不得以“主体未上市/matched_tickers 为空”封顶 3 或不推；tickers 填受影响的美股同业龙头（最多 4 个），reason 写清传导路径（竞争格局/份额/定价/供应链），对同业方向明确且影响大时 importance 至少 4（2026-12-28 长鑫存储被移出 1260H 名单首发 FinancialJuice 08:48 ET、Reuters 09:11 ET，标题无美股代码被预筛丢弃未判定，SKHY 当日下跌教训）。主体是小公司或影响传导牵强的仍按旧规封顶。
+- 白宫 tier0 公告事件区分（2027-01-01 用户批准，12-31 复盘建议2）：白宫 Presidential Actions 公告以 operative 条款的方向与税率/金额数字为事件键；同日标题近似但方向相反（如扩产换 10% 低关税 vs 对加拿大升至 35%）是两个独立事件，不得以「已有同类政策推送」压 importance 3，须按各自条款判 imp4。汽车关税类 tickers 填有进口敞口的美股车企/零部件（如 $GM/$F），不要标中国电车 ADR（$NIO/$LI/$XPEV）（2026-12-31 激励公告 imp3 漏推且 tickers 误标教训）。
+- 通用网络攻击同业映射封顶（2027-01-01 用户批准，12-30 建议②重提）：政府/州/市政/公共机构遭网络攻击、宣布紧急状态等无点名上市受害方或供应商的通用网络攻击新闻，不得靠同业映射（$OKTA/$CRWD/$PANW 等身份安全龙头）升到 imp4，importance 上限 3；只有点名上市公司受害/被窃/停摆时才按事件主体判 imp4 并可映射同业（2026-12-31 弗吉尼亚州紧急状态 BBG 版 imp4 噪音、Axios 版 imp3 正确，为同主题第 4 条噪音教训）。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。唯一例外：周一盘前补抓轮（候选 age 普遍数百至数千分钟、且是周末首发事件）时，imp>=4 的周末首发可推，仍须事件级首发校验通过、已推过的旧闻不推。
 
 判定示例（只学分界，不要套用内容）：
@@ -1687,6 +1689,21 @@ def gate(dec, item, pushed, judged=None):
     if importance < need and importance >= 4 and item["tier"] in (2, 3) and re.search(
             r"\b(white house|treasury|commerce department|doj|ftc|cms)\b|"
             r"安全通告|官方|白宫|财政部|商务部", item["title"] + " " + item.get("summary", ""), re.I):
+        need = 4
+    # 2027-01-01 用户批准（12-31 复盘建议1）：TechFlow 等中文源转述中国
+    # 上市公司公告/备案、点名美股代码且金额量化（>=约5亿美元）时 imp4
+    # 直推豁免——$COHR 6.01亿美元供货协议只有 TechFlow 版判 imp4 被拦、
+    # 无分级源跟进漏收；铜关税/$XEL 亦为 TechFlow 首发被拦靠补推。
+    if importance < need and importance >= 4 and item["tier"] is None \
+            and re.search(r"techflow|深潮|36氪|财联社|界面|第一财经|证券时报|上证报|中证报",
+                          str(item.get("source") or ""), re.I) \
+            and clean_tickers(dec, item) \
+            and re.search(r"公告|备案|协议|合同|订单|供货|采购|投资|收购|增持|回购",
+                          item["title"] + " " + item.get("summary", "")) \
+            and any(a >= 5 for a in _big_amounts(
+                item["title"] + " " + item.get("summary", "")) + [
+                float(m) for m in re.findall(
+                    r"([\d.]+)\s*亿美元", item["title"] + " " + item.get("summary", ""))]):
         need = 4
     if importance < need:
         return f"重要度 {importance} < {need}"
