@@ -1,30 +1,12 @@
 {
- "updated_utc": "2027-01-01T19:07:52.018635Z",
+ "updated_utc": "2027-01-01T19:11:24.460968Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1093,
-  "new": 2,
-  "candidates": 52,
+  "fetched": 1575,
+  "new": 1,
+  "candidates": 53,
   "judged": 0,
   "pushed": 0
  },
@@ -140,7 +122,7 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vV2RlNTB6UHJyTEpPOFRQOXNQalE0aXBfWU8yTi16dUJsc0NRdHNmZXJCVERpcmFjM0FjTWEwb045QlpGUjc5LUhBM1hXWEM1Uk1KcjZnNWxuNThhNFdwU2pTWTVoaW5CTWhQbzNycXctTXh6?oc=5",
    "source": "Axios",
    "tier": 2,
-   "published_utc": "2027-01-01T18:46:00Z",
+   "published_utc": "2027-01-01T18:45:54Z",
    "tickers": [],
    "title_tickers": [],
    "cats": [
@@ -192,7 +174,7 @@
   },
   {
    "id": "324c756bfdcbf994",
-   "title": "独家：OpenAI将于2027年底IPO？顶级分析师预计ChatGPT制造商估值达$9,000亿，称甲骨文和 AMD 或成最大赢家",
+   "title": "独家：OpenAI将于2027年底IPO？顶级分析师预计ChatGPT制造商估值达$9,000亿，称 甲骨文 和AMD或成最大赢家",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732517?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -338,7 +320,7 @@
   },
   {
    "id": "c405a919956a9ca2",
-   "title": "Meta 租用谷歌TPU，替掉了多少英伟达订单？",
+   "title": "Meta租用谷歌TPU，替掉了多少 英伟达 订单？",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732483?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -655,6 +637,28 @@
    ],
    "score": 5,
    "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "55300d9adde18cfb",
+   "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here’s What’s Left of His $40,000 Gain",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMnNET2V3QXUxU2NWSDZwd1dXN2Vxc0lSRG1YdWs3NWxPQ3NhVjJ6RjYzcE80NXZLZU1saTc4NUlnbVd3eTRnbnlqRkc5WWFGYnNwbTA1LVVadzFiaUd1ZkpOTzNhV1daQWp6dVpiT1B6UTlJU0FoQlAySS1LM2QtdlVMRVI1emQ1eEh2SFFJRmRrdnlhUEdrVkF3S0NUT01tcTZHbjZyeFNBdFdQOW9WVGlWb0trTlFKWVVPSmgySmxsdjhxc3VpSDFXMDFWZVBHendpVnhGdGFPT0YtQmNjeWlORzlsbElrYVFIRXZDWGxsWmpEaDB5ZGJRLUhxdm9McURzTW81THh2MUhPcjBNV21EZjJibVoyaUtrQWoxenBHalZXMTRfRS1NVjFDRVlYZlNPMA?oc=5",
+   "source": "The Globe and Mail",
+   "tier": null,
+   "published_utc": "2027-01-01T17:47:07Z",
+   "tickers": [
+    "RCKT",
+    "RKLB"
+   ],
+   "title_tickers": [
+    "RCKT",
+    "RKLB"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -3297,7 +3301,7 @@
   },
   {
    "id": "4d46f6aaced731d9",
-   "title": "Anthropic、美光科技、Palo Alto Networks等：本周投资者热议的5只股票",
+   "title": "Anthropic、美光科技、 Palo Alto Networks 等：本周投资者热议的5只股票",
    "summary": "",
    "link": "https://news.futunn.com/post/1008730360?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3437,6 +3441,26 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 李斌发布新年全员信：自研大圆柱电池电芯已小规模生产，计划2027年量产上车",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101213111977d621e&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T13:31:09Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -4410,7 +4434,7 @@
   },
   {
    "id": "809fee90c2804fef",
-   "title": "蔚来李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
+   "title": "蔚来 李斌全员信：2027年将至少建设1000座换电站，第四季度纯电新车渗透率有望突破三分之二",
    "summary": "",
    "link": "https://news.futunn.com/post/1008729374?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5975,7 +5999,7 @@
   },
   {
    "id": "131b17789d12e5a1",
-   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持 亚马逊 ( AMZN .US)与 Palantir",
+   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持亚马逊(AMZN.US)与 Palantir",
    "summary": "",
    "link": "https://news.futunn.com/post/1008726916?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -7141,24 +7165,6 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "市场速递｜苏美达：船舶长订单锁定业绩，分红比例不低于40%",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101155505a454e1ef&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T07:47:40Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": -1,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
    "id": "149e7a432ee537b0",
    "title": "Dollar Thrifty seeks best bids from Avis, Hertz",
    "summary": "# Dollar Thrifty seeks best bids from Avis, Hertz - NEW YORK: Dollar Thrifty Automotive Group, the object of a takeover battle between rivals Hertz Global Holdings and Avis Budget Group, said on Sunday it wants best and final offers from the suitors by early October. The battle for Dollar Thrifty has dragged on for 16 months. In May, Hertz offered close to $2.1 billion for Dollar Thrifty, taking advantage of Avis’ problems getting regulatory clearance for a rival bid.",
@@ -7514,70 +7520,6 @@
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2027-01-01T04:01:25.579066Z",
-   "id": "9baa58bf0b41defc",
-   "title": "Andrew Morriss",
-   "source": "The Information",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T04:01:25.585052Z",
-   "id": "7a9c41bfcfd9e505",
-   "title": "Japan opens door to robotaxis, but can they save aging communities?",
-   "source": "Nikkei Asia",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T04:01:25.615988Z",
-   "id": "a382dfe5f165d016",
-   "title": "TopFive: AI news today, the five stories that matter",
-   "source": "topfive.ai",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "ANT",
-    "GOOGL",
-    "NYT"
-   ]
-  },
-  {
-   "utc": "2027-01-01T04:06:27.211055Z",
-   "id": "df3fe41a3ca5ef60",
-   "title": "4629.ODX - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T04:11:42.447302Z",
-   "id": "2b6fb676edd9454a",
-   "title": "原油与铜价携手狂飙，美联储加息预期火速升温! 市场开始定价上半年加息三次",
-   "source": "futu",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T04:11:42.767940Z",
-   "id": "57b01b503cd825cd",
-   "title": "Stretnutia so životom pozdĺž rieky Jang-c'-ťiang. Beličky vyskakujú z priezračných vĺn: Srbský majster sveta v basketbale objavuje premenu jazera Taihu",
-   "source": "PR Newswire",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2027-01-01T04:11:43.384217Z",
    "id": "63f4c49e38fca432",
@@ -15854,6 +15796,69 @@
    "cats": [],
    "tickers": [
     "ASST"
+   ]
+  },
+  {
+   "utc": "2027-01-01T19:11:25.197227Z",
+   "id": "6963f6c2ee048026",
+   "title": "Vanguard Wellington Dividend Growth Active ETF (VDIG.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T19:11:25.198905Z",
+   "id": "97ae0519177efd53",
+   "title": "Hungarians hold candlelit vigil for slain Roma girl",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T19:11:25.203603Z",
+   "id": "211910c64ae4d7fb",
+   "title": "Cowboys do not expect to have WR CeeDee Lamb vs. Giants",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T19:11:25.206231Z",
+   "id": "87d80a9d0a33b86b",
+   "title": "العالم في أسبوع",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T19:11:25.228969Z",
+   "id": "f322f5afb3987fb9",
+   "title": "Miguel Diaz-Canel Bermudez",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T19:11:25.252277Z",
+   "id": "55300d9adde18cfb",
+   "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here’s What’s Left of His $40,000 Gain",
+   "source": "The Globe and Mail",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "RCKT",
+    "RKLB"
    ]
   }
  ]
