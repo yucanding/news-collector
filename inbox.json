@@ -1,16 +1,78 @@
 {
- "updated_utc": "2027-01-01T03:06:21.958193Z",
+ "updated_utc": "2027-01-01T03:11:22.786570Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
-  "fetched": 1626,
-  "new": 1,
-  "candidates": 67,
+  "fetched": 1627,
+  "new": 6,
+  "candidates": 70,
   "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "bd9093080b198fc7",
+   "title": "Anthropic：Claude 自 2024 年 6 月起误将聊天标题共享给反欺诈服务商 Sift",
+   "summary": "深潮 TechFlow 消息，1 月 1 日，Anthropic 在 Claude 帮助中心披露，公司此前无意中将聊天、项目及 Artifact 标题发送给用于识别虚假账户和欺诈的服务商 Sift，部分情况下还共享了移动端位置数据。 受影响范围包括：Claude 网页版和桌面版全部套餐（2024 年 6 月至 2026 年 12 月）、Claude Code 网页版（2026 年 1 月至 5 月）、桌面版 Claude Code（2026 年 1 月至 12 月）等。聊天标题多为自动生成的摘要，但也可能逐字引用用户提示词。若用户授权 Claude 移动端位置权限，2025 年 9 月至 2026 年 7 月发布的 App 版本可能让 Sift 收集到设备位置。 Anthropic 称完整对话未被共享，Claude API、Amazon Bedrock、Google Vertex AI 等渠道不受影响。Sift 表示不会用这些数据训练模型，并将配合删除相关数据；Anthropic 正在审计与其他所有供应商共享的数据。",
+   "link": "https://www.techflowpost.com/newsletter/151969/anthropic-claude-chat-titles-shared-with-sift",
+   "source": "TechFlow",
+   "tier": null,
+   "published_utc": "2027-01-01T03:08:27Z",
+   "tickers": [
+    "AMZN",
+    "ANT",
+    "GOOGL",
+    "VERX"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "24c93c1a6bba738c",
+   "title": "Private Equity : Law360 : Legal News & Analysis",
+   "summary": "### [AI Content Platform Lumina To Go Public In $500M SPAC Deal](https://law360.com/privateequity/articles/2570324/ai-content-platform-lumina-to-go-public-in-500m-spac-deal) Artificial intelligence platform Lumina AI Group Inc., led by Torres & Zheng at Law PC, has unveiled plans to go public by merging with Womble Bond Dickinson US LLP-advised special-purpose acquisition company Future Money Acquisition Corp. in a deal that provides for a company net value of $500 million. ### [Churchill Downs To Sell 2 Casinos For $940M](https://law360.com/privateequity/articles/2570839/churchill-downs-to-sell-2-casinos-for-940m) Churchill Downs Inc. announced Wednesday that it has entered into definitive agreements to sell two casino resorts to private equity funds managed by Clairvest Group Inc. for $9",
+   "link": "https://law360.com/privateequity",
+   "source": "law360.com",
+   "tier": null,
+   "published_utc": "2027-01-01T03:02:00Z",
+   "tickers": [
+    "CHDN",
+    "FMAC"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "17c84b89f411fabb",
+   "title": "Josh Kushner, Bob Iger sign purchase agreement to buy Lakers",
+   "summary": "Back in August, billionaire businessman Josh Kushner and former Walt Disney Company CEO Bob Iger agreed to purchase a majority share of the [Los Angeles Lakers](https://sportsdata.usatoday.com/basketball/nba/teams/los-angeles-lakers/13/) from Mark Walter, who had just purchased that same share from the Buss family in 2025. The sale has not become official yet, but on Thursday, it took a major step toward becoming official. Both Kushner and Iger [signed a definitive purchase statement](https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers) on Thursday, per ESPN, and now the transaction is on the verge of becoming official. > \"Businessmen Josh Kushner and Bob Iger signed a definitive purchase agreement of the Los Angeles Lakers with outgoing owner Mark Walt",
+   "link": "https://sports.yahoo.com/sports-business/articles/josh-kushner-bob-iger-sign-025854213.html",
+   "source": "sports.yahoo.com",
+   "tier": 3,
+   "published_utc": "2027-01-01T02:58:54Z",
+   "tickers": [
+    "DIS"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "fc32fd93c3826c90",
    "title": "利率期货押注美联储上半年加息三次，1 月和 3 月加息预期升温",
@@ -36,7 +98,7 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PY2NfQjlFX0xzZUMtUS1tal96U05MUDRjN2pub2xFMTF3SXJZcnRpZ2JZZ0w5QWc5el9jeDRNVWcwQXpGUm0zdUhnemNSOW9TdmtmbUF6cGJtYXJ6aWloeUttdF9kMFVubHVVeG9lem0?oc=5",
    "source": "Financial Times",
    "tier": 1,
-   "published_utc": "2027-01-01T02:55:23Z",
+   "published_utc": "2027-01-01T02:56:25Z",
    "tickers": [],
    "title_tickers": [],
    "cats": [
@@ -86,6 +148,26 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "46976e2b676dc9d9",
+   "title": "特斯拉 亮出第三代“擎天柱”，全自主踢球、抬沙发，网友：“真实得像在骗人”",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008719322?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T02:41:49Z",
+   "tickers": [
+    "TSLA"
+   ],
+   "title_tickers": [
+    "TSLA"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -144,6 +226,25 @@
     "mna"
    ],
    "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "7c4ccf7c7f41a21a",
+   "title": "하세브 쿠레시, 앤트로픽 기업가치 5320조원 전망",
+   "summary": "# 하세브 쿠레시, 앤트로픽 기업가치 5320조원 전망 쿠레시는 오픈AI가 2027년 IPO 뒤 연말 주가가 공모가를 밑돌 것으로 내다봤다. 모델 이용료 하락과 AI 보안 사고, 재귀적 자기개선 규제도 전망에 담았다. 하세브 쿠레시(Haseeb Qureshi) 드래곤플라이(Dragonfly) 매니징 파트너는 앤트로픽(Anthropic)의 2027년 말 기업가치가 4조달러(약 5320조원)에 이를 것으로 전망했다. 쿠레시는 같은 전망에서 오픈AI, 구글 딥마인드(Google DeepMind), 앤트로픽의 경쟁으로 AI 토큰 사용 단가가 하락할 것으로 내다봤다. 사용량이 늘어도 기업의 지출이 함께 증가하지는 않을 수 있으며, 중간 수준 기업의 AI 토큰 지출은 정체할 것으로 봤다.",
+   "link": "https://tokenpost.kr/news/ai/463456",
+   "source": "tokenpost.kr",
+   "tier": null,
+   "published_utc": "2027-01-01T02:38:44Z",
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -574,6 +675,24 @@
    "updated_article": false
   },
   {
+   "id": "663d2b5de563fbcb",
+   "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+   "summary": "Google DeepMind 研究人员 Jingjing Xie 对 2027 年的设想，有一个场景颇为讨上班族喜欢。",
+   "link": "https://163.com/dy/article/LFI49F0D0511D3QS.html",
+   "source": "163.com",
+   "tier": null,
+   "published_utc": "2027-01-01T02:05:17Z",
+   "tickers": [
+    "GOOGL"
+   ],
+   "title_tickers": [],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "ade6d212f0847112",
    "title": "OpenAI GPT-6 Series: Four Models for Reasoning and Multimodal Tasks | Gate News",
    "summary": "# OpenAI GPT-6 Series: Four Models for Reasoning and Multimodal Tasks 2027-01-01 02:01:59 ## Key Takeaways - OpenAI released four GPT-6 models in December 2026: GPT-6.3 Astra, GPT-6.2 Sol, GPT-6.1 Terra, and GPT-6 Luna for different organizational workloads. - All GPT-6 models feature 1.05 million token context windows, 128,000 token maximum output, and support text/image input with multilingual and vision capabilities. - GPT-6.3 Astra serves demanding reasoning tasks while GPT-6 Luna prioritizes efficiency and throughput for high-volume applications. OpenAI's model portfolio as of December 2026 includes four main GPT-6 models designed for different workloads, ranging from flagship reasoning systems to efficient options for high-volume applications. The models—GPT-6.3 Astra, GPT-6.2 Sol, G",
@@ -862,26 +981,6 @@
     "reg"
    ],
    "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量产",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101101749a6a9f9f3&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T01:40:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -14109,6 +14208,26 @@
    "updated_article": false
   },
   {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 押注旅行车：从小众市场走向主流？",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101000246977c51cf&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2026-12-31T15:45:33Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "3ce123cbf6ebe1d3",
    "title": "博通 和Marvell难以满足关键AI芯片的需求，导致部分买家等待时间长达2年",
    "summary": "",
@@ -14960,183 +15079,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "9b87aeec7c0d753f",
-   "title": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit with SBS Law",
-   "summary": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit with SBS Law",
-   "link": "https://www.globenewswire.com/news-release/2026/12/31/3428869/0/en/frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-with-sbs-law.html",
-   "source": "GlobeNewswire",
-   "tier": 0,
-   "published_utc": "2026-12-31T15:11:00Z",
-   "tickers": [
-    "FRVO"
-   ],
-   "title_tickers": [
-    "FRVO"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a6252ac22fee2dd4",
-   "title": "US Private School Borrowing Hits Near-Record $620 Million in 2026",
-   "summary": "US private schools are on a borrowing spree to upgrade campuses with perks such as innovation labs, classrooms for subjects like fashion and design, and even golf simulators, all part of a race to win over a dwindling pool of wealthy students.",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
-   "source": "BBG",
-   "tier": 1,
-   "published_utc": "2026-12-31T15:09:46Z",
-   "tickers": [
-    "DSGN"
-   ],
-   "title_tickers": [],
-   "cats": [],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T17:21:25.743408Z",
-   "id": "b62b29f9ef187bbf",
-   "title": "Corgi Bloomberg U.S. Mid Cap ETF (MCA.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.744253Z",
-   "id": "399170edf77ea471",
-   "title": "Overlay Shares Large Cap Equity ETF (OVL.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.745039Z",
-   "id": "5142d38ad9f5a7a1",
-   "title": "Corgi EM Mkts Eqtys 15% Strctrd Bffr ETF - Sep S (EMSE.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.746628Z",
-   "id": "a11e74f9fdcbc1aa",
-   "title": "O2440O.T - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.758102Z",
-   "id": "d6cf7210789c73c3",
-   "title": "Sydney welcomes in 2027 with fireworks display",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.786992Z",
-   "id": "4cd9e1c244eb5d6c",
-   "title": "America's CAR-MART Inc, CRMTQ:PKL summary",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.792217Z",
-   "id": "2ee3a5cf6ecb81d6",
-   "title": "Why Oracle stock is down today?",
-   "source": "Invezz",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.820603Z",
-   "id": "77410e3e4a908bdb",
-   "title": "The dealmakers' calendar: 19 dates to watch in 2027",
-   "source": "Axios",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.828345Z",
-   "id": "fc80e286b7e02193",
-   "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
-   "source": "The New York Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T17:21:25.872928Z",
-   "id": "480b8e35b8e70337",
-   "title": "The Inner Circle acknowledges Therkel Rosseland as a Pinnacle Professional Member Inner Circle of Excellence.",
-   "source": "PR Newswire",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "FGL"
-   ]
-  },
-  {
-   "utc": "2026-12-31T17:21:25.899392Z",
-   "id": "a3d59a31d721a816",
-   "title": "Justin Sun Says He Once Missed the Chance to Own About 13% of Anthropic, Plans to Step Up AI Investment in 2027",
-   "source": "WEEX",
-   "reason": "below_min_score",
-   "score": 1,
-   "cats": [],
-   "tickers": [
-    "ANT"
-   ]
-  },
-  {
-   "utc": "2026-12-31T17:21:25.900652Z",
-   "id": "cd2f2a1c1173fb4b",
-   "title": "DeepSeek trains AI model using Huawei, Nvidia chips",
-   "source": "New Age BD",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NVDA"
-   ]
-  },
-  {
-   "utc": "2026-12-31T17:31:43.985583Z",
-   "id": "a0543f7a12a3a4fc",
-   "title": "China to hold 2027 annual parliamentary meeting on March 5th - State Media",
-   "source": "FinancialJuice",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T17:31:43.986461Z",
    "id": "559650a8c897d468",
@@ -23288,6 +23233,146 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:23.533369Z",
+   "id": "7b570379b7d43d11",
+   "title": "NYC Olive Garden’s $1,099 New Year’s Eve Celebration Sells Out",
+   "source": "BBG",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:24.987349Z",
+   "id": "71064ee19177c23f",
+   "title": "Sales Reports",
+   "source": "PR Newswire",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.008285Z",
+   "id": "bf732e9ba9fe5a0f",
+   "title": "DOUn.F",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.009532Z",
+   "id": "caa8e19c5eb45e01",
+   "title": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.021588Z",
+   "id": "fe59e0dbadc3cb60",
+   "title": "Report: Kristaps Porzingis to give up nearly $20M in Wizards buyout",
+   "source": "Reuters",
+   "reason": "hard_noise",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.024193Z",
+   "id": "0a87384aa99f4cf6",
+   "title": "Palestinians in Gaza hope for better living conditions in 2027",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.025467Z",
+   "id": "f414345b4c3da2e5",
+   "title": "Na’jai Hines powers No. 21 UConn past Butler",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.029975Z",
+   "id": "bbb0fcf1ff8b3446",
+   "title": "Capitals use 4-goal period to rout Blue Jackets, extend streak",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.032313Z",
+   "id": "833aa3f998059589",
+   "title": "Balanced effort helps Magic roll past Pacers",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.038266Z",
+   "id": "634b50ff821de54f",
+   "title": "FirstFT",
+   "source": "Financial Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T03:11:25.139500Z",
+   "id": "663d2b5de563fbcb",
+   "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+   "source": "163.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2027-01-01T03:11:25.155403Z",
+   "id": "7c4ccf7c7f41a21a",
+   "title": "하세브 쿠레시, 앤트로픽 기업가치 5320조원 전망",
+   "source": "tokenpost.kr",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
+   ]
+  },
+  {
+   "utc": "2027-01-01T03:11:25.157795Z",
+   "id": "bd9093080b198fc7",
+   "title": "Anthropic：Claude 自 2024 年 6 月起误将聊天标题共享给反欺诈服务商 Sift",
+   "source": "TechFlow",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "AMZN",
+    "ANT",
+    "GOOGL",
+    "VERX"
+   ]
   }
  ]
 }
