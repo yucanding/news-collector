@@ -1,34 +1,59 @@
 {
- "updated_utc": "2027-01-01T10:07:50.208386Z",
+ "updated_utc": "2027-01-01T10:11:39.958210Z",
  "window_hours": 12,
  "stale": false,
- "errors": {
-  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
-  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
- },
+ "errors": {},
  "counts": {
-  "fetched": 1116,
-  "new": 4,
-  "candidates": 44,
-  "judged": 3,
+  "fetched": 1629,
+  "new": 3,
+  "candidates": 47,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "a273f556831f87ed",
+   "title": "新势力收官2026：零跑全年交付首破百万，小鹏“逆袭”至榜眼、 蔚来 进入“蓄力期”",
+   "summary": "",
+   "link": "https://news.futunn.com/post/1008724815?futusource=news_search_searchnews&src=39",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T10:10:45Z",
+   "tickers": [
+    "NIO",
+    "XPEV"
+   ],
+   "title_tickers": [
+    "NIO",
+    "XPEV"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "8320a0991a7de5ec",
+   "title": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit",
+   "summary": "NEW YORK, Jan. 1, 2027 /PRNewswire/ -- Why: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of lululemon athletica inc. (NASDAQ: LULU) between March 18, 2026 and September 3, 2026 inclusive (the \"Class Period\"), of the important January 4, 2027 lead...",
+   "link": "https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302976408.html",
+   "source": "PR Newswire",
+   "tier": 0,
+   "published_utc": "2027-01-01T10:08:00Z",
+   "tickers": [
+    "LULU",
+    "NDAQ"
+   ],
+   "title_tickers": [
+    "LULU"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "f73166a01622196c",
    "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
@@ -140,6 +165,26 @@
    "updated_article": false
   },
   {
+   "id": "d0e91eb6c485f186",
+   "title": "SpaceX shut off Anthropic AI access over Grok training use",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42Mmd3cjZrcFFBb3NTZFlOcktFX3hVZ2dwMWFfV2M3TVpEOS1mMGJXVGZmaHhreVFQbmlrT0hHVU9XYk9OQkFlek5aRmpQZlJyWEg5NzVZckVqU1ZXSFZHdmVWV1dlQXZ3N3VCQ18xdw?oc=5",
+   "source": "qz.com",
+   "tier": null,
+   "published_utc": "2027-01-01T09:33:45Z",
+   "tickers": [
+    "ANT"
+   ],
+   "title_tickers": [
+    "ANT"
+   ],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "ac0d308f26b59f74",
    "title": "Четыре человека за 60 дней обучили ИИ-модель на 2,66 трлн параметров, которая обходит DeepSeek V4 Pro",
    "summary": "# Четыре человека за 60 дней обучили ИИ-модель на 2,66 трлн параметров, которая обходит DeepSeek V4 Pro ## Открытая ИИ-модель от бывшего соучредителя xAI Игоря Бабушкина River AI представила открытую базовую модель River-1-Base, которую команда из четырёх человек разработала и обучила примерно за 60 дней. В отдельных тестах новинка превзошла DeepSeek V4 Pro Base, хотя для её обучения потребовалось примерно вдвое меньше вычислительных ресурсов и обучающих данных. River AI основал бывший соучредитель xAI Игорь Бабушкин. Модель построена на архитектуре Mixture of Experts (MoE) и насчитывает 2,66 трлн параметров, однако при обработке каждого токена активируются только 52,8 млрд. В её составе 1536 экспертов, из которых одновременно задействуются 16. Модель поддерживает контекстное окно на милли",
@@ -159,7 +204,7 @@
   },
   {
    "id": "131b17789d12e5a1",
-   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持 亚马逊 ( AMZN .US)与 Palantir",
+   "title": "方舟投资 2026 年末调仓：大举增持加密股，减持亚马逊(AMZN.US)与 Palantir",
    "summary": "",
    "link": "https://news.futunn.com/post/1008726916?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -471,6 +516,26 @@
    "updated_article": false
   },
   {
+   "id": "dfea0cacc6df9c3e",
+   "title": "Anti-Money Laundering and Trade Sanctions Rules for Financial Institutions",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYXRBNkR6dElXXzhyVkFGNTEtamhxS0UyZ1JVYllUNjNnUVpUdHVrbWNDZU1TNjB1MmNVVF9UbEtmUmZDU1hJZEh5V3ZwSk83V1B1ZUVzdEczMEN4NldpM3piOTRWY3RRRUxJc2pjaHJaMUhuSEJpS1JOblJfaUc3U0ZkazdKX1pKZVBrdENPSVBPX25wWFZXc1h1UFdlWGJMUFlVNlFBVW5INnNjejNCbThZa01rb1djazc2V2Y1MTdaWG9HY3JZdjk4UW8tTTJuRVFHVnV3?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2027-01-01T08:55:47Z",
+   "tickers": [
+    "FISI"
+   ],
+   "title_tickers": [
+    "FISI"
+   ],
+   "cats": [],
+   "score": 3,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "a1b445b2befac691",
    "title": "Puca bomba u NBA! Lejkersi menjaju vlasnika za 12,5 milijardi dolara",
    "summary": "# Puca bomba u NBA! Lejkersi menjaju vlasnika za 12,5 milijardi dolara ![](https://sportal365images.com/process/smp-images-production/sportal.blic.rs/17122026/5404f0b5-2afe-426f-9014-b222085462e2.jpg?operations=autocrop(700:467)) Luka Dončić Foto: David Berding / Getty images / Profimedia Los Anđeles Lejkersi zvanično su saopštili da su potpisali konačan kupoprodajni ugovor sa investicionom grupom koju predvode Džoš Kušner i Bob Ajger, u poslu vrednom 12,5 milijardi dolara – čime je potvrđen usmeni dogovor postignut još prošlog avgusta. Ukoliko NBA liga odobri ovu transakciju, reč je o novom rekordu kada je reč o proceni vrednosti jednog NBA tima i o formalnom kraju višedecenijske dominacije porodice Bas, započete još u eri Džerija Basa. ### Ko će voditi Lejkerse? Po završetku transakcije,",
@@ -692,6 +757,24 @@
    "updated_article": false
   },
   {
+   "id": "4f8edf50bbb43fb2",
+   "title": "'Devastating' cyber attack may cause recession in 2027, investor says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5bHJXZFVxOUc2bWNNdEprM1A3WG5xYUlmVmIyQlhHa2QwSWt0QlJvTXdfcXlYY1pXT0U0UmVxNWxtbk14TXBLaF9GSjJHcnVFY1YyZkNuYm04RU5PNy1MMUViR3NZS1E?oc=5",
+   "source": "Reuters",
+   "tier": 1,
+   "published_utc": "2027-01-01T08:26:15Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "incident"
+   ],
+   "score": 5,
+   "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
    "id": "42c2ea3a3055ea2e",
    "title": "American Water, Essential Utilities Merger Receives North Carolina Regulatory Approval",
    "summary": "# American Water, Essential Utilities Merger Receives North Carolina Regulatory Approval Water utility companies American Water Works Co., Inc. ([AWK](https://www.rttnews.com/companies/29138/american-water-works-company-inc-awk)) and Essential Utilities, Inc. ([WTRG](https://www.rttnews.com/companies/43957/essential-utilities-inc-wtrg)) said on Thursday their proposed merger received approval from the North Carolina Utilities Commission, marking the sixth favorable regulatory action toward completing the transaction. The all-stock merger, announced in October 2025, will create a combined company serving more than 4.7 million water and wastewater customer connections and over 740,000 natural gas customer connections. The companies expect the merger to close by the end of the first quarter o",
@@ -906,6 +989,26 @@
     "ANT"
    ],
    "title_tickers": [],
+   "cats": [],
+   "score": 1,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "蔚来 乐道推出油转电政策：现金补贴 1 万元，可叠加国补 2 万元",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2027010116082695185a7f&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-01T08:07:02Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
+   ],
    "cats": [],
    "score": 1,
    "link_is_redirect": false,
@@ -1144,24 +1247,6 @@
    ],
    "score": 4,
    "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "4f8edf50bbb43fb2",
-   "title": "'Devastating' cyber attack may cause recession in 2027, investor says",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5bHJXZFVxOUc2bWNNdEprM1A3WG5xYUlmVmIyQlhHa2QwSWt0QlJvTXdfcXlYY1pXT0U0UmVxNWxtbk14TXBLaF9GSjJHcnVFY1YyZkNuYm04RU5PNy1MMUViR3NZS1E?oc=5",
-   "source": "Reuters",
-   "tier": 1,
-   "published_utc": "2027-01-01T07:55:52Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "incident"
-   ],
-   "score": 5,
-   "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
   },
@@ -1510,28 +1595,6 @@
    "cats": [],
    "score": 1,
    "link_is_redirect": true,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "a273f556831f87ed",
-   "title": "新势力收官2026：零跑全年交付首破百万 小鹏“逆袭”至榜眼、 蔚来 进入“蓄力期”",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008724815?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T07:23:14Z",
-   "tickers": [
-    "NIO",
-    "XPEV"
-   ],
-   "title_tickers": [
-    "NIO",
-    "XPEV"
-   ],
-   "cats": [],
-   "score": 1,
-   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2513,7 +2576,7 @@
   },
   {
    "id": "0361ef424fa20e80",
-   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持 亚马逊 （ AMZN ）和帕拉代姆（PLTR）的持仓",
+   "title": "凯西·伍德旗下的方舟投资增持加密货币相关股票CRCL、COIN和BLSH，同时减持亚马逊（AMZN）和帕拉代姆（ PLTR ）的持仓",
    "summary": "",
    "link": "https://news.futunn.com/post/1008722963?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -5720,26 +5783,6 @@
     "reg"
    ],
    "score": 7,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5c29f81d47fe557c",
-   "title": "面向AGV应用场景 京东24V30Ah标准化电池锂电三号正式量产",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270101101749a6a9f9f3&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-01T01:40:00Z",
-   "tickers": [
-    "JD"
-   ],
-   "title_tickers": [
-    "JD"
-   ],
-   "cats": [],
-   "score": 1,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
@@ -9505,203 +9548,9 @@
    "link_is_redirect": true,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "7d2c2d5be0bdb1f2",
-   "title": "Adicet Bio Reports Inducement Grant under Nasdaq Listing Rule 5635(c)(4) | ACET Stock News",
-   "summary": "",
-   "link": "https://www.stocktitan.net/news/ACET/adicet-bio-reports-inducement-grant-under-nasdaq-listing-rule-5635-c-t6o281d0k00z.html",
-   "source": "StockTitan",
-   "tier": 2,
-   "published_utc": "2026-12-31T22:10:00Z",
-   "tickers": [
-    "ACET",
-    "NDAQ"
-   ],
-   "title_tickers": [
-    "ACET",
-    "NDAQ"
-   ],
-   "cats": [],
-   "score": 2,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "27f46b5ad1b3da85",
-   "title": "News On Finward Bancorp (FNWD) Now Under FFBC",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008711792?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T22:08:00Z",
-   "tickers": [
-    "FNWD",
-    "TBBK"
-   ],
-   "title_tickers": [
-    "FNWD",
-    "TBBK"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "88a97f7d5f388c97",
-   "title": "News On Blue Ridge Bankshares Inc. (BRBS) Now Under HTB",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008711785?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T22:08:00Z",
-   "tickers": [
-    "BRBS"
-   ],
-   "title_tickers": [
-    "BRBS"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "75cc81e79d903486",
-   "title": "News On Huntsman Corp. (HUN) Now Under OLN",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008711781?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T22:08:00Z",
-   "tickers": [
-    "HUN"
-   ],
-   "title_tickers": [
-    "HUN"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "18e4b42704c9f9f0",
-   "title": "News On NCR Atleos Corp. (NATL) Now Under BCO",
-   "summary": "",
-   "link": "https://news.futunn.com/post/1008711780?futusource=news_search_searchnews&src=39",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2026-12-31T22:08:00Z",
-   "tickers": [
-    "NATL"
-   ],
-   "title_tickers": [
-    "NATL"
-   ],
-   "cats": [],
-   "score": 0,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2026-12-31T21:31:30.849317Z",
-   "id": "0336dda8e71aa949",
-   "title": "Armed military vehicles and soldiers posted in Cuba's capital days after US attack",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:30.943609Z",
-   "id": "a1f816a05efd614e",
-   "title": "Flood, avalanche warnings posted as California braces for year-end storms",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:30.975381Z",
-   "id": "6d9396a2539c9a62",
-   "title": "Trump announces Lee Zeldin as acting US ambassador to the UN",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:30.984579Z",
-   "id": "4b72973a964cd022",
-   "title": "FXPOl.TQ",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:30.985439Z",
-   "id": "53599ae031d9629f",
-   "title": "9470.JSFx - | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:30.987188Z",
-   "id": "d083272705c08236",
-   "title": "England ponder changes for series-deciding third test against South Africa",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:30.991993Z",
-   "id": "72a5ff2a5ccc8cd9",
-   "title": "Associated Banc-Corp to Announce Fourth Quarter 2026 Earnings and Hold Conference Call on January 21, 2027",
-   "source": "Financial Times",
-   "reason": "hard_noise",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:31.015552Z",
-   "id": "bec4a9e1fe8221a9",
-   "title": "GLOBAL X ANNOUNCES FINAL 2026 ANNUAL REINVESTED DISTRIBUTIONS FOR ITS SUITE OF ETFs",
-   "source": "Financial Times",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2026-12-31T21:31:31.047782Z",
-   "id": "6d5501949cd53de7",
-   "title": "Top Movers: Metals Surge as Miners Lead Thursday's Gainers",
-   "source": "Business Upturn",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
   {
    "utc": "2026-12-31T21:31:31.161439Z",
    "id": "4f2bd5cff5d32d41",
@@ -17960,6 +17809,98 @@
    "score": null,
    "cats": [],
    "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.579325Z",
+   "id": "a392043a882c89b9",
+   "title": "Pool Corp完成收购Team Horner，预计2027年新增营收2亿美元",
+   "source": "decodenewsai.us",
+   "reason": "tier9_blocked_source",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.883117Z",
+   "id": "cd55a24336d93105",
+   "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.908028Z",
+   "id": "cbfe30effcdf7fc2",
+   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.910994Z",
+   "id": "551d8d6e13c4e065",
+   "title": "IP and IT Due Diligence Issues in M&A Transactions",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.922373Z",
+   "id": "17a0f13622a7c358",
+   "title": "M&G PLC (MNG.L) | Stock Price & Latest News",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.925051Z",
+   "id": "c8b11e086a2ce320",
+   "title": "Directed Trusts in Pennsylvania",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.948385Z",
+   "id": "667370f49df4fdd5",
+   "title": "USMNT and the January transfer window: What’s in store for top American stars?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.951323Z",
+   "id": "cd4bfb2119188cf0",
+   "title": "Is It OK to Put Milk in the Fridge Door?",
+   "source": "The New York Times",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-01T10:11:40.992128Z",
+   "id": "d0e91eb6c485f186",
+   "title": "SpaceX shut off Anthropic AI access over Grok training use",
+   "source": "qz.com",
+   "reason": "below_min_score",
+   "score": 1,
+   "cats": [],
+   "tickers": [
+    "ANT"
+   ]
   }
  ]
 }
