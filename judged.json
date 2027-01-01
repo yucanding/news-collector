@@ -1,75 +1,5 @@
 {
  "judged": {
-  "12fb051740fe2b14": {
-   "utc": "2026-12-31T08:51:26.438447Z",
-   "rank": 1,
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "tickers": [
-    "SPY",
-    "QQQ",
-    "XOM"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "iran|macro|us_strike"
-  },
-  "645165d1ca3088c5": {
-   "utc": "2026-12-31T08:51:26.438447Z",
-   "rank": 2,
-   "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "tickers": [
-    "SPY",
-    "QQQ",
-    "XOM"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "iran|macro|nyt_strike_report"
-  },
-  "bb8bb42100eb91b0": {
-   "utc": "2026-12-31T08:51:26.438447Z",
-   "rank": 3,
-   "title": "First patient dosed in Enliven’s Phase III trial for CML",
-   "tickers": [
-    "ELVN"
-   ],
-   "event_type": "clinical",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "elvn|clinical|enable_2_first_patient"
-  },
-  "38f3d6b35a70c5da": {
-   "utc": "2026-12-31T08:51:26.438447Z",
-   "rank": 1,
-   "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
-   "tickers": [],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "eugas|commentary|year_end_review"
-  },
-  "8aee2cdc70a8ee26": {
-   "utc": "2026-12-31T08:51:26.438447Z",
-   "rank": 1,
-   "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
-   "tickers": [],
-   "event_type": "commentary",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "europe|commentary|market_wrap"
-  },
-  "2c3e372de5116841": {
-   "utc": "2026-12-31T08:51:26.438447Z",
-   "rank": 0,
-   "title": "Zhengzhou Opens Its Doors to the World: A City of Opportunity Rises in China's Heartland",
-   "tickers": [],
-   "event_type": "other",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "zhengzhou|other|pr_promo"
-  },
   "3a2f3dad5046f49e": {
    "utc": "2026-12-31T09:01:27.734356Z",
    "rank": 3,
@@ -9046,6 +8976,52 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "openai|scoop_other|ipo_rumor"
+  },
+  "51c2777aec09727e": {
+   "utc": "2027-01-01T21:01:22.208280Z",
+   "rank": 3,
+   "id": "51c2777aec09727e",
+   "title": "Billionaire Josh Kushner signs $12.5bn deal to buy Lakers",
+   "tickers": [
+    "DIS"
+   ],
+   "event_type": "mna",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "dis|mna|lakers"
+  },
+  "0ae2d7f5583a62fa": {
+   "utc": "2027-01-01T21:01:22.208280Z",
+   "rank": 2,
+   "id": "0ae2d7f5583a62fa",
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "oil|macro|iran"
+  },
+  "d2761dfa7830dfc9": {
+   "utc": "2027-01-01T21:01:22.208280Z",
+   "rank": 3,
+   "id": "d2761dfa7830dfc9",
+   "title": "“People are Declauding”: TeraWulf Has $19 Billion Riding on Anthropic After Anthropic’s 6% Drop",
+   "tickers": [
+    "ANT",
+    "WULF",
+    "PPLI"
+   ],
+   "event_type": "commentary",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "wulf|commentary|anthropic"
   }
  }
 }
