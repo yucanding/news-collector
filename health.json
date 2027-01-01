@@ -107,8 +107,8 @@
   "error": null
  },
  "gn-clinical": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "gn-atm": {
   "fails": 0,
@@ -171,8 +171,8 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2027-01-01T18:51:20.962038Z",
-  "candidates": 54,
+  "last_judged_utc": "2027-01-01T19:01:21.801147Z",
+  "candidates": 51,
   "judged": 2,
   "stall_alert": false
  },
