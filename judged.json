@@ -1,41 +1,5 @@
 {
  "judged": {
-  "cc6f8edfd941a9c4": {
-   "utc": "2026-12-31T04:11:32.798653Z",
-   "rank": 1,
-   "title": "Asian Stocks Fall, Oil Gains as Trump Weighs Iran Strikes",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "spy|macro|iran"
-  },
-  "c07133d115992972": {
-   "utc": "2026-12-31T04:11:32.798653Z",
-   "rank": 3,
-   "title": "Japan's SMFG group to infuse ₹53,180 crore in Yes Bank, take control | Business News",
-   "tickers": [],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "yes_bank|mna|smfg"
-  },
-  "2557b8d0a445fed1": {
-   "utc": "2026-12-31T04:11:32.798653Z",
-   "rank": 2,
-   "title": "US chip curbs threaten to disrupt China's fab operations",
-   "tickers": [
-    "NVDA",
-    "AMD"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "semiconductor|macro|china"
-  },
   "4294e52d213a3cc9": {
    "utc": "2026-12-31T04:21:26.616006Z",
    "rank": 3,
@@ -9757,6 +9721,58 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "cuba|macro|us_drone_intelligence"
+  },
+  "25b9388867b1cb49": {
+   "utc": "2027-01-01T16:21:21.633111Z",
+   "rank": 3,
+   "id": "25b9388867b1cb49",
+   "title": "Transactions UK : Law360 : Legal News & Analysis",
+   "tickers": [
+    "RIO"
+   ],
+   "event_type": "mna",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "rio|mna|cba"
+  },
+  "ffacb3595fc4fa6d": {
+   "utc": "2027-01-01T16:21:21.633111Z",
+   "rank": 1,
+   "id": "ffacb3595fc4fa6d",
+   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "tickers": [],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "saudi|macro|borrowing"
+  },
+  "bd7e9c031c242ea5": {
+   "utc": "2027-01-01T16:21:21.633111Z",
+   "rank": 1,
+   "id": "bd7e9c031c242ea5",
+   "title": "Romain Miginiac, Fund Manager, Head of Research | Financial Times | 23-Feb-24-23-Feb-24",
+   "tickers": [
+    "RSSS"
+   ],
+   "event_type": "commentary",
+   "importance": 1,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "rsss|commentary|miginiac"
+  },
+  "bddcc734e8884f0d": {
+   "utc": "2027-01-01T16:21:21.633111Z",
+   "rank": 1,
+   "id": "bddcc734e8884f0d",
+   "title": "Tornado Threat Sweeps Los Angeles With El Niño Storms Raging",
+   "tickers": [],
+   "event_type": "other",
+   "importance": 1,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "other|other|los_angeles"
   }
  }
 }
