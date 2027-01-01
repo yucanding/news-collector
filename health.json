@@ -171,9 +171,9 @@
   "error": null
  },
  "_judge": {
-  "last_judged_utc": "2027-01-01T17:41:22.757469Z",
-  "candidates": 41,
-  "judged": 0,
+  "last_judged_utc": "2027-01-01T18:01:24.411625Z",
+  "candidates": 46,
+  "judged": 5,
   "stall_alert": false
  },
  "gn-newsfile": {
@@ -181,8 +181,8 @@
   "error": null
  },
  "gn-ai-lab-fin": {
-  "fails": 0,
-  "error": null
+  "fails": 1,
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "whitehouse-actions": {
   "fails": 0,
