@@ -1,61 +1,5 @@
 {
  "judged": {
-  "783746735cc8c0b1": {
-   "utc": "2026-12-31T01:42:35.182437Z",
-   "rank": 3,
-   "title": "DuPont stock: $1.625 billion Nelipak deal agreed on December 21, 2026",
-   "tickers": [
-    "DD"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "dd|mna|nelipak"
-  },
-  "384c676256e48d9b": {
-   "utc": "2026-12-31T01:42:35.182437Z",
-   "rank": 3,
-   "title": "Jerold Winograd Acquires Nearly 10% Stake in Eos SENOLYTIX Post December 24 Merger",
-   "tickers": [],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "eos|mna|jerold_winograd"
-  },
-  "e9ddcb5f80a1e0af": {
-   "utc": "2026-12-31T01:42:35.182437Z",
-   "rank": 0,
-   "title": "Ameren Missouri proposes fuel cell projects to support growing energy needs",
-   "tickers": [
-    "AEE"
-   ],
-   "event_type": "capex",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "aee|capex|fuel_cell"
-  },
-  "9c6bbaf5a46a55de": {
-   "utc": "2026-12-31T01:42:35.182437Z",
-   "rank": 0,
-   "title": "Ameren Missouri proposes fuel cell projects to support growing energy needs",
-   "tickers": [
-    "AEE"
-   ],
-   "event_type": "capex",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "aee|capex|fuel_cell"
-  },
-  "e2b96f10e9f69313": {
-   "utc": "2026-12-31T01:42:35.182437Z",
-   "rank": 3,
-   "title": "FDA Cleared 61 Novel Drugs in Record 2026, Total 70 Therapies - Memesita",
-   "tickers": [],
-   "event_type": "regulatory",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "fda|regulatory|annual_record"
-  },
   "e18ca9b8e16341b1": {
    "utc": "2026-12-31T01:51:43.507137Z",
    "rank": 1,
@@ -10050,6 +9994,37 @@
    "pushed": false,
    "blocked_by": "未分级源 imp5 无分级源佐证",
    "event_key": "hwc|mna|trmk"
+  },
+  "8c3d5eb8e3dbef14": {
+   "utc": "2027-01-01T13:51:23.467756Z",
+   "rank": 3,
+   "id": "8c3d5eb8e3dbef14",
+   "title": "Moderna Soared 765% in 2026. Its CEO Thinks It Will “Work in More Cancers Than Melanoma.” Too Late to Buy?",
+   "tickers": [
+    "MRNA",
+    "MRK"
+   ],
+   "event_type": "commentary",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "mrna|commentary|ceo"
+  },
+  "c20e5d84e31620e8": {
+   "utc": "2027-01-01T13:51:23.467756Z",
+   "rank": 3,
+   "id": "c20e5d84e31620e8",
+   "title": "特朗普暗示伊朗问题将有新消息",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "commentary",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "spy|commentary|iran"
   }
  }
 }
