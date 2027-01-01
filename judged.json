@@ -1,17 +1,5 @@
 {
  "judged": {
-  "755407e2aa2cb206": {
-   "utc": "2026-12-31T05:12:09.643187Z",
-   "rank": 3,
-   "title": "YES BANK Approves ₹53,180 Crore Investment by SMBC",
-   "tickers": [
-    "SMFG"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "smfg|mna|yes_bank"
-  },
   "fe225224820d9fc5": {
    "utc": "2026-12-31T05:21:27.292664Z",
    "rank": 1,
@@ -9528,6 +9516,49 @@
    "pushed": false,
    "blocked_by": "重要度 4 < 5",
    "event_key": "mrk|clinical|intismeran"
+  },
+  "088b4d2b8bc7b6f0": {
+   "utc": "2027-01-01T17:21:24.668085Z",
+   "rank": 3,
+   "id": "088b4d2b8bc7b6f0",
+   "title": "Amgen-Aktie: Bemarituzumab zeigt nachlassenden Nutzen in Phase 3",
+   "tickers": [
+    "AMGN"
+   ],
+   "event_type": "clinical",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "amgn|clinical|bemarituzumab"
+  },
+  "be04b11290990585": {
+   "utc": "2027-01-01T17:21:24.668085Z",
+   "rank": 3,
+   "id": "be04b11290990585",
+   "title": "FDA Orders Vision-Loss Warnings for GLP-1 Drugs Amid Ongoing Risk Review - World Today Journal",
+   "tickers": [
+    "NVO",
+    "LLY"
+   ],
+   "event_type": "regulatory",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "glp1|regulatory|fda"
+  },
+  "120aa2f5f3f1a285": {
+   "utc": "2027-01-01T17:21:24.668085Z",
+   "rank": 3,
+   "id": "120aa2f5f3f1a285",
+   "title": "Blackstone-Aktie: CCI genehmigt ASK-Kauf von SageOne",
+   "tickers": [
+    "BX"
+   ],
+   "event_type": "regulatory",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "bx|regulatory|sageone"
   }
  }
 }
