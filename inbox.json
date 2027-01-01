@@ -1,18 +1,52 @@
 {
- "updated_utc": "2027-01-01T19:01:21.801147Z",
+ "updated_utc": "2027-01-01T19:07:52.018635Z",
  "window_hours": 12,
  "stale": false,
  "errors": {
-  "gn-clinical": "HTTPError: HTTP Error 429: Too Many Requests"
+  "gn-kuo-en": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-kuo-zh": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-exclusive": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-mna": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-wires": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-short": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-clinical": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-fda": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-atm": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-reuters": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ft": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-ai-lab-fin": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-t1-scoop2": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-nyt-deals": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-supply": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-newsfile": "HTTPError: HTTP Error 503: Service Unavailable",
+  "gn-crypto-event": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "counts": {
-  "fetched": 1472,
-  "new": 4,
-  "candidates": 51,
-  "judged": 2,
+  "fetched": 1093,
+  "new": 2,
+  "candidates": 52,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
+  {
+   "id": "d24a70b531fc1530",
+   "title": "Transactions UK : Law360 : Legal News & Analysis",
+   "summary": "- [Italian Investor Buys 10% Stake In LNEnergy For €1.4M](https://law360.com/transactions-uk/articles/2495283/italian-investor-buys-10-stake-in-lnenergy-for-1-4m)",
+   "link": "https://law360.com/transactions-uk/archive/2026/06",
+   "source": "law360.com",
+   "tier": null,
+   "published_utc": "2027-01-01T18:59:25Z",
+   "tickers": [],
+   "title_tickers": [],
+   "cats": [
+    "activist"
+   ],
+   "score": 3,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
   {
    "id": "f8b181d1819ecf82",
    "title": "Microsoft AI Chief Mustafa Suleyman Predicts Surge In Cyberattacks in 2027",
@@ -41,6 +75,28 @@
    "summary": "# McCormick eyes first right to buy Unilever’s India foods business McCormick and Unilever discussed potential first-refusal rights over India's foods business during global transaction negotiations. India, Nepal and Portugal were excluded from the deal combining Unilever foods with McCormick brands. The companies also discussed food-brand ownership and use rules in India, according to McCormick's filing. Hindustan Unilever retained the portfolio, which generated ₹14,061 crore in FY26, about 22% of company revenue. Mumbai: [McCormick](https://economictimes.indiatimes.com/topic/mccormick) discussed securing a right of first refusal to acquire Unilever's Indian foods business if the consumer goods multinational decides to sell it, potentially giving the US spice and seasoning maker an openin",
    "link": "https://economictimes.indiatimes.com/industry/cons-products/food/mccormick-eyes-first-right-to-buy-unilevers-india-foods-business/articleshow/137232890.cms",
    "source": "economictimes.indiatimes.com",
+   "tier": null,
+   "published_utc": "2027-01-01T18:54:11Z",
+   "tickers": [
+    "UL"
+   ],
+   "title_tickers": [
+    "UL"
+   ],
+   "cats": [
+    "mna"
+   ],
+   "score": 5,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "eb516d744bc93f02",
+   "title": "McCormick eyes first right to buy Unilever’s India foods business",
+   "summary": "# McCormick eyes first right to buy Unilever’s India foods business ![Image for McCormick eyes first right to buy Unilever’s India foods business](https://img.etimg.com/thumb/width-300,height-225,imgsize-153174,resizemode-75,msid-137232981/industry/cons-products/food/mccormick-eyes-first-right-to-buy-unilevers-india-foods-business/unilever.jpg)Agencies Mumbai: [McCormick](https://economictimes.indiatimes.com/topic/mccormick) discussed securing a right of first refusal to acquire Unilever's Indian foods business if the consumer goods multinational decides to sell it, potentially giving the US spice and seasoning maker an opening to enter one of the world's largest packaged food markets. The India-specific discussions, which have not been publicly reported earlier, were disclosed in a regula",
+   "link": "https://m.economictimes.com/industry/cons-products/food/mccormick-eyes-first-right-to-buy-unilevers-india-foods-business/articleshow/137232890.cms",
+   "source": "m.economictimes.com",
    "tier": null,
    "published_utc": "2027-01-01T18:54:11Z",
    "tickers": [
@@ -7452,24 +7508,6 @@
     "deal"
    ],
    "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "c462565c33ce8941",
-   "title": "AI网络安全威胁催生高薪岗位，顶尖CISO年薪突破270万美元",
-   "summary": "深潮 TechFlow 消息，1 月 01 日，随着企业亟需能够抵御人工智能相关网络安全威胁的高管，过去三年，顶尖首席信息安全官（CISO）的薪酬最高上涨了 50%。市场调查、猎头及网络安全高管表示，薪酬最高的 CISO 年薪已达数百万美元，企业难以找到顶尖人才来胜任这一要求日益提高的岗位。专注科技领域的高管猎头公司 Heller 负责人玛莎·海勒表示：“过去三年，CISO 层级的薪酬包上涨了 30% 至 50%。”猎头公司 Artico Search 本月发布的报告显示，薪酬排名前 1% 的 CISO 年收入约为 270 万美元或更高；负责 AI 安全的高管通常获得更大幅度的加薪。",
-   "link": "https://www.techflowpost.com/newsletter/151988/ai-cybersecurity-threats-drive-top-ciso-annual-pay-above-2-7-million",
-   "source": "TechFlow",
-   "tier": null,
-   "published_utc": "2027-01-01T07:04:12Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 3,
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
