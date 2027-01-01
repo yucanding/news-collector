@@ -1,32 +1,5 @@
 {
  "judged": {
-  "9bcb1d5bd79e81ee": {
-   "utc": "2026-12-31T02:36:24.833260Z",
-   "rank": 1,
-   "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-   "tickers": [
-    "XOM",
-    "CVX",
-    "COP",
-    "SLB"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "lng|macro|china"
-  },
-  "56af2b55c75571f6": {
-   "utc": "2026-12-31T02:36:24.833260Z",
-   "rank": 3,
-   "title": "Northern Star knocked back Gold Fields' takeover. In 2027 management has to prove it was right",
-   "tickers": [
-    "GFI"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "nst|mna|gfi"
-  },
   "b56d14b0f0c19d3e": {
    "utc": "2026-12-31T02:41:26.026970Z",
    "rank": 3,
@@ -9914,6 +9887,46 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "fmac|mna|lumina"
+  },
+  "9cebf6e55e4ba9f6": {
+   "utc": "2027-01-01T14:41:21.553785Z",
+   "rank": 1,
+   "id": "9cebf6e55e4ba9f6",
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "oil|macro|china"
+  },
+  "625c77fb10964440": {
+   "utc": "2027-01-01T14:41:21.553785Z",
+   "rank": 3,
+   "id": "625c77fb10964440",
+   "title": "New Psoriasis Pill Outperforms Apremilast in Two Major Trials",
+   "tickers": [],
+   "event_type": "clinical",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "envudeucitinib|clinical|psoriasis"
+  },
+  "3e673e9fd0193766": {
+   "utc": "2027-01-01T14:41:21.553785Z",
+   "rank": 3,
+   "id": "3e673e9fd0193766",
+   "title": "AkzoNobel-Aktie: Fusion mit Axalta führt zu geplantem Börsenrückzug",
+   "tickers": [],
+   "event_type": "mna",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "akzonobel|mna|axalta"
   }
  }
 }
