@@ -1395,6 +1395,7 @@ importance 不得超过 3。
 - 非美股上市超级大公司/热门公司的同业传导（2026-12-28 用户批准）：新闻主体是没有美股上市的超级大公司或热门公司（如长鑫存储、长江存储、华为、字节跳动、DeepSeek、SpaceX、OpenAI 等未在美股上市的行业巨头），其重要新闻（被移出/加入制裁或管制名单、重大产能/技术突破、大客户订单得失、重大融资或 IPO 进展、被调查处罚等）可能显著影响美股上市同业、尤其同业也是超级大公司时，必须进行判定，不得以“主体未上市/matched_tickers 为空”封顶 3 或不推；tickers 填受影响的美股同业龙头（最多 4 个），reason 写清传导路径（竞争格局/份额/定价/供应链），对同业方向明确且影响大时 importance 至少 4（2026-12-28 长鑫存储被移出 1260H 名单首发 FinancialJuice 08:48 ET、Reuters 09:11 ET，标题无美股代码被预筛丢弃未判定，SKHY 当日下跌教训）。主体是小公司或影响传导牵强的仍按旧规封顶。
 - 白宫 tier0 公告事件区分（2027-01-01 用户批准，12-31 复盘建议2）：白宫 Presidential Actions 公告以 operative 条款的方向与税率/金额数字为事件键；同日标题近似但方向相反（如扩产换 10% 低关税 vs 对加拿大升至 35%）是两个独立事件，不得以「已有同类政策推送」压 importance 3，须按各自条款判 imp4。汽车关税类 tickers 填有进口敞口的美股车企/零部件（如 $GM/$F），不要标中国电车 ADR（$NIO/$LI/$XPEV）（2026-12-31 激励公告 imp3 漏推且 tickers 误标教训）。
 - 通用网络攻击同业映射封顶（2027-01-01 用户批准，12-30 建议②重提）：政府/州/市政/公共机构遭网络攻击、宣布紧急状态等无点名上市受害方或供应商的通用网络攻击新闻，不得靠同业映射（$OKTA/$CRWD/$PANW 等身份安全龙头）升到 imp4，importance 上限 3；只有点名上市公司受害/被窃/停摆时才按事件主体判 imp4 并可映射同业（2026-12-31 弗吉尼亚州紧急状态 BBG 版 imp4 噪音、Axios 版 imp3 正确，为同主题第 4 条噪音教训）。
+- 专栏/特稿/分析稿封顶（2027-01-01 用户批准，周复盘建议4）：专栏、特稿、人物侧写、深度分析类稿件（标题/摘要呈 profile/feature/inside story/专访叙事形态）无当日新量化事实（新金额/新裁决/新官宣/新数据）时 importance 上限 3，event_type 填 commentary；有当日新事实的按事实本身判（2026-12-30 NYT Musk/Anthropic 特稿判 imp4 噪音教训，FirstFT 类简报栏目已进预筛硬噪音）。
 - age_minutes 超过 60 的条目一律不推（无 importance=5 例外）：数小时前的新闻价格早已反应，推了就是噪音。唯一例外：周一盘前补抓轮（候选 age 普遍数百至数千分钟、且是周末首发事件）时，imp>=4 的周末首发可推，仍须事件级首发校验通过、已推过的旧闻不推。
 
 判定示例（只学分界，不要套用内容）：
@@ -1790,8 +1791,15 @@ def gate(dec, item, pushed, judged=None):
                 continue  # 本条信源更好，允许重新判定推送
             # 2026-12-26：原条目未推（imp<=3）且本条为分级源 imp>=4，
             # 放行重判（未分级转述仍拦，保 $CMRC 规则）
-            if (j.get("importance") or 9) <= 3 and not j.get("pushed") \
-                    and item["tier"] is not None and importance >= 4:
+            # 2027-01-01 用户批准(周复盘建议1): 此前版本未推送时,首个
+            # 分级源 imp>=4 版本不得以转述为由拦截($SNAP 和解三版 imp4
+            # 全被首发校验拦、日志无此前版本教训)。此前被首发校验拦下
+            # 的也算未推送,避免连环拦截;已被其他硬闸(市值/评级等)拦
+            # 的不放行,防借道。
+            if not j.get("pushed") and item["tier"] is not None \
+                    and importance >= 4 and (
+                        (j.get("importance") or 9) <= 3
+                        or "首发校验" in str(j.get("blocked_by") or "")):
                 continue
             # 2026-12-28 用户批准：event_key 关键词段相同也算同事件，
             # 不要求共同代码（古巴打击原帖代码误配、油价总结换 XOM 等
@@ -1812,7 +1820,9 @@ def gate(dec, item, pushed, judged=None):
                          and _amounts_close(item["title"] + " " + str(dec.get("event") or ""),
                                             j["title"] + " " + str(j.get("event") or "")))))
             if same_event:
-                return "事件级首发校验未过（同事件此前已判定，本条为转述）"
+                return ("事件级首发校验未过（同事件此前已判定，本条为转述；"
+                        f"匹配此前条目 id={j.get('id', '?')} "
+                        f"标题={str(j.get('title', ''))[:60]}）")
     # imp5 并购/私有化与 FDA/临床豁免市值门槛（2026-12-19 用户批准，
     # $BMBL 私有化、$BYND CEO 被免被拦教训；高管变动不豁免防小票噪音）
     _imp5_exempt = importance >= 5 and dec.get("event_type") in ("mna", "regulatory", "clinical")
@@ -2016,6 +2026,16 @@ _SECTOR_LEADERS = [
 ]
 
 
+# 2027-01-01 用户批准(周复盘建议3): 普通词/新上市公司名->代码映射,
+# 模型与标题提取都漏时回退($SHAZ 官宣版 tickers 为空、$SNAP 普通词
+# snap 漏配教训)。只收确有歧义风险的大/热门名,避免泛化误配。
+_NAME_TICKER_FALLBACK = [
+    (r"\bsnap(?:chat)?\b|snap inc", "SNAP"),
+    (r"sharon ?ai", "SHAZ"),
+    (r"\bcoherent\b", "COHR"),
+]
+
+
 def clean_tickers(dec, item):
     out = []
     # 模型填的代码优先，其后补标题点名主体（建议2：$XE 漏标教训），上限 4
@@ -2026,6 +2046,12 @@ def clean_tickers(dec, item):
             out.append(t)
         if len(out) >= 4:
             break
+    if not out:
+        _t = (item.get("title", "") + " " + str(dec.get("event") or "")).lower()
+        for pat, tk in _NAME_TICKER_FALLBACK:
+            if re.search(pat, _t):
+                out.append(tk)
+                break
     if not out and dec.get("event_type") in ("macro", "regulatory"):
         try:
             imp = int(dec.get("importance"))
@@ -2293,10 +2319,12 @@ def process(candidates, older, now, deadline, status):
                     "matched_tickers": it.get("tickers")})
         for member in it["members"]:
             judged[member] = {"utc": iso(now), "rank": tier_rank(it),
+                              "id": member,
                               "title": it["title"], "tickers": clean_tickers(dec, it),
                               "event_type": dec.get("event_type"),
                               "importance": dec.get("importance"),
                               "pushed": refusal is None,
+                              "blocked_by": refusal,
                               "event_key": str(dec.get("event_key", "")).lower()}
         if refusal:
             print(f"[不推] {it['title'][:60]} <- {refusal}")
