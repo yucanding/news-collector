@@ -1,29 +1,5 @@
 {
  "judged": {
-  "6b9527eec17e28af": {
-   "utc": "2026-12-30T17:21:46.498286Z",
-   "rank": 1,
-   "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
-   "tickers": [],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "macro|macro|russia_ukraine"
-  },
-  "4a4549eb63af1d41": {
-   "utc": "2026-12-30T17:21:46.498286Z",
-   "rank": 2,
-   "title": "President Trump reportedly briefed on Israeli intelligence indicating Iran delivered drones to Cuba",
-   "tickers": [
-    "SPY",
-    "QQQ",
-    "XOM"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "macro|macro|cuba_iran"
-  },
   "3e6a198e2edb7644": {
    "utc": "2026-12-30T17:31:31.102630Z",
    "rank": 2,
@@ -11779,6 +11755,32 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "switzerland|macro|banking"
+  },
+  "cdac9586de1661e2": {
+   "utc": "2027-01-01T05:31:25.030051Z",
+   "rank": 3,
+   "id": "cdac9586de1661e2",
+   "title": "Saudi Binladin to buy stake in India's Maytas Infra",
+   "tickers": [],
+   "event_type": "mna",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "maytas|mna|saudi_binladin"
+  },
+  "528498a88ac05cd9": {
+   "utc": "2027-01-01T05:31:25.030051Z",
+   "rank": 1,
+   "id": "528498a88ac05cd9",
+   "title": "Apollomics Equity Warrants Exp 01 Apr 2028 (APLMW.O) | Stock Price & Latest News",
+   "tickers": [
+    "APLM"
+   ],
+   "event_type": "other",
+   "importance": 1,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "aplm|other|warrants"
   }
  }
 }
