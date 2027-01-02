@@ -1,98 +1,5 @@
 {
  "judged": {
-  "133d028e4690edd6": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 3,
-   "title": "PayPal Stock Jumps 17% on Stripe and Advent's $53 Billion Takeover Bid: What Investors Should Know",
-   "tickers": [
-    "PYPL"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "pypl|mna|stripe"
-  },
-  "36e438e2d8029f27": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 1,
-   "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "macro|macro|inflation"
-  },
-  "9601cd3420f43c48": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 0,
-   "title": "BLAQclouds Announces ApolloID Phase 2 Launch, Advances Regulation A Initiative and Introduces BGTI.io Project Submissions",
-   "tickers": [],
-   "event_type": "other",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "blaqclouds|other|apolloid"
-  },
-  "362a99f820d88541": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 1,
-   "title": "Californians Turn to Disaster Apps to Navigate El Niño Flooding",
-   "tickers": [],
-   "event_type": "other",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "other|other|california"
-  },
-  "7caf9d0d4f523007": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 0,
-   "title": "Matinas BioPharma Announces Initial Closing of $5.5 Million Private Placement",
-   "tickers": [
-    "MTNB"
-   ],
-   "event_type": "contract_financing",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "mtnb|contract_financing|private_placement"
-  },
-  "8f8eb9320b3c5dca": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 0,
-   "title": "Matinas BioPharma Announces Initial Closing of $5.5 Million Private Placement",
-   "tickers": [
-    "MTNB"
-   ],
-   "event_type": "contract_financing",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "mtnb|contract_financing|private_placement"
-  },
-  "3e30d3bd13db40eb": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 0,
-   "title": "Nuvectis Pharma Highlights Recent Pipeline Progress and Outlines 2027 Development Plans",
-   "tickers": [
-    "NVCT"
-   ],
-   "event_type": "guidance",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "nvct|guidance|pipeline"
-  },
-  "4d4a37f392ff9935": {
-   "utc": "2026-12-31T13:07:46.921094Z",
-   "rank": 0,
-   "title": "Nuvectis Pharma Highlights Recent Pipeline Progress and Outlines 2027 Development Plans",
-   "tickers": [
-    "NVCT"
-   ],
-   "event_type": "guidance",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "nvct|guidance|pipeline"
-  },
   "74f13370951ef13a": {
    "utc": "2026-12-31T13:11:28.321484Z",
    "rank": 0,
@@ -8075,6 +7982,22 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "cg|mna|gpi"
+  },
+  "2993e550196e655e": {
+   "utc": "2027-01-02T01:11:24.849855Z",
+   "rank": 1,
+   "id": "2993e550196e655e",
+   "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "spyyy|macro|iran"
   }
  }
 }
