@@ -1,30 +1,5 @@
 {
  "judged": {
-  "84448a96cd770141": {
-   "utc": "2026-12-31T13:41:35.284153Z",
-   "rank": 3,
-   "title": "FDA approves hepatitis B shot that may let some patients stop all treatment",
-   "tickers": [
-    "GSK"
-   ],
-   "event_type": "clinical",
-   "importance": 5,
-   "pushed": false,
-   "event_key": "gsk|clinical|hibsago_fda_approval"
-  },
-  "4c7cbbfb6ba81587": {
-   "utc": "2026-12-31T13:41:35.284153Z",
-   "rank": 1,
-   "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "event_type": "macro",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "us|macro|jobless_claims"
-  },
   "905f03680aaa1ad7": {
    "utc": "2026-12-31T13:51:28.021689Z",
    "rank": 3,
@@ -7648,6 +7623,18 @@
    "pushed": true,
    "blocked_by": null,
    "event_key": "iran|macro|moab"
+  },
+  "4d1733ed25707871": {
+   "utc": "2027-01-02T01:51:21.218184Z",
+   "rank": 3,
+   "id": "4d1733ed25707871",
+   "title": "Federal Trade Commission et al v. PlayPower, Inc. et al",
+   "tickers": [],
+   "event_type": "mna",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "playpower|mna|bci_burke"
   }
  }
 }
