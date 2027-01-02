@@ -1,27 +1,5 @@
 {
  "judged": {
-  "836bf8e15f8ea3cd": {
-   "utc": "2026-12-31T12:41:24.836041Z",
-   "rank": 1,
-   "title": "Tesla Is Expected to Snap a Two-Year Slump in Vehicle Sales",
-   "tickers": [
-    "TSLA"
-   ],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "tsla|commentary|sales"
-  },
-  "aa61e95703f721c1": {
-   "utc": "2026-12-31T12:41:24.836041Z",
-   "rank": 1,
-   "title": "India’s Kashmir Faces Mounting Toll From Deadly Snowstorms",
-   "tickers": [],
-   "event_type": "macro",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "india|macro|weather"
-  },
   "f09a4c65b84c0946": {
    "utc": "2026-12-31T12:51:22.254135Z",
    "rank": 3,
@@ -8216,6 +8194,20 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "hadco|mna|almarai"
+  },
+  "3fe58f0c1d65ae33": {
+   "utc": "2027-01-02T00:51:21.195034Z",
+   "rank": 1,
+   "id": "3fe58f0c1d65ae33",
+   "title": "Britain advises against travel to Middle Eastern countries",
+   "tickers": [
+    "EML"
+   ],
+   "event_type": "macro",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "middle_east|macro|travel"
   }
  }
 }
