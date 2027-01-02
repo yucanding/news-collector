@@ -1391,6 +1391,8 @@ importance 不得超过 3。
   无变化”封顶（$MO 收购帝国品牌董事会转态 BBG imp5 被拦、
   13 小时后聚合站迟推教训）；无态度变化的例行跟进仍封顶 3。
 - 重大地缘政治事件首发 imp 至少 4（2026-12-28 用户批准）：一国对另一国发动军事打击/空袭/导弹袭击、宣战、重大制裁或封锁等由官方或权威媒体首发的重大地缘事件，importance 至少 4，不得以“无具体上市公司主体/影响难量化”封顶 3；tickers 填 SPY、QQQ（可再加直接受影响板块龙头，如油气 XOM、军工 LMT），不要把标题里的普通英文词当代码（2026-12-28 特朗普宣布打击古巴原帖被判 imp3 且代码误配 DTIL/PPLI/SO、两小时后 WSJ 油价总结与 Bloomberg 期货总结反而 imp4 推出教训）。后续市场反应总结/综述打包稿（油价上扬、期货下跌类）不是首发，importance 不得超过 3，event_type 填 commentary。
+- 地缘事件状态区分（2027-01-02 用户批准，01-01 复盘建议1）：event_key 必须带状态段——weighing/considering/nothing imminent/threatens（考虑/非迫在眉睫/威胁）与 strikes launched/attacked/bombed（已实际打击）是不同事件，event_key 分别写 …|macro|<对象>-considering 与 …|macro|<对象>-strikes-launched，不得共用粗键（如 spy|macro|iran）。实际军事行动首报（分级源 imp≥4）不得以「影响有限」或「此前已有同主题报道」封顶/拦下；已推打击事件的后续版本只有带新 operative 事实（报复打击、霍尔木兹/海峡封锁、打击规模跃迁/第二波/地面入侵）才可再推，无新事实的换源版按 duplicate 封顶 3（2027-01-01 伊朗打击首版 imp5 被「影响有限」拦、FT/BBG 版被首发校验拦、迟推 33 分钟后 Reuters 无新事实版又重复推教训）。
+- 同事件 imp3 后升级须新事实（2027-01-02 用户批准，01-01 复盘建议2）：同一公司同一事件 24 小时内已有分级源版本判 imp3 时，后续版本判 imp≥4 必须在 reason 里点名新量化事实（新金额/损失/用户数/处罚金额）或新监管动作（调查/起诉/处罚/禁令），点名不了的 importance 上限 3；前沿 AI 实验室独家/scoop 不豁免（$ANT 隐私事件两版分级源 imp3 后 The Information 无新事实 imp4 推出教训）。
 - 标普指数纳入官宣 imp 至少 4（2026-12-29 用户批准）：S&P Dow Jones Indices 官宣某公司加入标普500或标普中盘400（S&P 500 / S&P MidCap 400，标题常见 "to Join S&P..."，多经 PR Newswire 发布）时 importance 至少 4，tickers 填被纳入公司（被剔除方若为上市公司可并列），不得以"指数调整是例行事项/生效日在数日后"封顶 3——被动资金须在生效日前买入，股价通常提前反应（2026-12-28 美东约17:54 IONQ 加入标普中盘400官宣未被推送、次日盘前涨约6.6%教训）。标普小盘600（S&P SmallCap 600）纳入不套用本条，按常规判定控噪音；媒体转述/盘点同一纳入消息仍按转述上限处理。
 - 非美股上市超级大公司/热门公司的同业传导（2026-12-28 用户批准）：新闻主体是没有美股上市的超级大公司或热门公司（如长鑫存储、长江存储、华为、字节跳动、DeepSeek、SpaceX、OpenAI 等未在美股上市的行业巨头），其重要新闻（被移出/加入制裁或管制名单、重大产能/技术突破、大客户订单得失、重大融资或 IPO 进展、被调查处罚等）可能显著影响美股上市同业、尤其同业也是超级大公司时，必须进行判定，不得以“主体未上市/matched_tickers 为空”封顶 3 或不推；tickers 填受影响的美股同业龙头（最多 4 个），reason 写清传导路径（竞争格局/份额/定价/供应链），对同业方向明确且影响大时 importance 至少 4（2026-12-28 长鑫存储被移出 1260H 名单首发 FinancialJuice 08:48 ET、Reuters 09:11 ET，标题无美股代码被预筛丢弃未判定，SKHY 当日下跌教训）。主体是小公司或影响传导牵强的仍按旧规封顶。
 - 白宫 tier0 公告事件区分（2027-01-01 用户批准，12-31 复盘建议2）：白宫 Presidential Actions 公告以 operative 条款的方向与税率/金额数字为事件键；同日标题近似但方向相反（如扩产换 10% 低关税 vs 对加拿大升至 35%）是两个独立事件，不得以「已有同类政策推送」压 importance 3，须按各自条款判 imp4。汽车关税类 tickers 填有进口敞口的美股车企/零部件（如 $GM/$F），不要标中国电车 ADR（$NIO/$LI/$XPEV）（2026-12-31 激励公告 imp3 漏推且 tickers 误标教训）。
@@ -1660,6 +1662,48 @@ def _amounts_close(text_a, text_b, tol=0.25):
     return False
 
 
+
+# 2027-01-02 用户批准(01-01复盘建议1): 地缘状态识别。considering 与
+# strikes launched 是不同事件;实际打击首报豁免「影响有限」/首发转述拦截,
+# 已推打击后续版须新 operative 事实才再推(伊朗迟推33分钟+重复推教训)。
+_GEO_CONSIDERING = re.compile(
+    r"weighing|considering|nothing imminent|not imminent|threaten|may strike|"
+    r"could strike|plans? to (strike|attack)|考虑|非迫在眉睫|威胁|或将打击", re.I)
+_GEO_LAUNCHED = re.compile(
+    r"\b(launched|carried out|conducted|ordered)\b.{0,40}\b(strikes?|attacks?|airstrikes?)\b|"
+    r"\b(strikes?|airstrikes?|missile strikes?) (on|against|hit|targeted)\b|"
+    r"\b(bombed|attacked|struck)\b|发动(了)?(军事)?打击|实施空袭|空袭了|导弹袭击|"
+    r"打击了|袭击了|开战|宣战", re.I)
+_GEO_NEW_FACT = re.compile(
+    r"retaliat|报复|hormuz.{0,30}(clos|block|封锁)|封锁.{0,20}(海峡|霍尔木兹)|"
+    r"second wave|第二波|expand(s|ed|ing)? (the )?(strikes?|attacks?|campaign)|"
+    r"扩大打击|规模(跃迁|扩大)|ground (invasion|offensive)|地面入侵|地面进攻|"
+    r"nuclear (strike|attack|weapon)|核打击", re.I)
+
+
+def _geo_launched(text):
+    """实际军事行动(非考虑/威胁)。considering 措辞优先否决。"""
+    t = str(text or "")
+    if _GEO_CONSIDERING.search(t):
+        return False
+    return bool(_GEO_LAUNCHED.search(t))
+
+
+def _geo_new_fact(text):
+    return bool(_GEO_NEW_FACT.search(str(text or "")))
+
+
+def _reason_new_quant_or_regulatory(reason):
+    """2027-01-02 建议2: reason 是否点名新量化事实或新监管动作。"""
+    r = str(reason or "")
+    if re.search(r"(新|新增|追加).{0,20}(金额|损失|处罚|罚款|用户|记录|数据|赔偿|成本)|"
+                 r"(罚款|处罚|赔偿|损失).{0,20}[\d.,]+\s*(亿|万|million|billion|%)|"
+                 r"[\d.,]+\s*(亿美元|million|billion).{0,20}(罚款|处罚|赔偿|损失)", r, re.I):
+        return True
+    return bool(re.search(
+        r"(监管|SEC|FTC|DOJ|司法部|证监会).{0,20}(调查|起诉|处罚|罚款|禁令|立案|执法)|"
+        r"(新|新增).{0,10}(调查|起诉|处罚|禁令|诉讼)", r, re.I))
+
 def gate(dec, item, pushed, judged=None):
     """模型说推之后的确定性复核。返回拒绝原因；None 表示放行。"""
     if dec.get("push") is not True:  # 防止字符串 "false" 被当成真
@@ -1750,6 +1794,10 @@ def gate(dec, item, pushed, judged=None):
                      r"(判付|赔偿).{0,30}(美元|million|billion)", _txt, re.I) and \
                 re.search(r"\$[\d.,]+\s*(million|billion)|[\d.,]+\s*(亿|万)美元", _txt, re.I):
             dec["direction"] = "利空"
+        elif importance >= 4 and item["tier"] is not None and _geo_launched(
+                _txt + " " + item.get("summary", "")):
+            # 2027-01-02 建议1: 实际军事行动首报豁免「影响有限」
+            dec["direction"] = "利空"
         else:
             return "影响有限"
     pub = to_dt(item.get("published_utc"))
@@ -1769,6 +1817,53 @@ def gate(dec, item, pushed, judged=None):
         return f"排除类型 {dec.get('event_type')}"
     if dec.get("event_type") == "other" and importance > 3:
         return "other 类型重要度超过 3（临床/capex 须强制归类）"
+    # 2027-01-02 建议1 硬闸: 已推实际打击事件的后续版无新 operative
+    # 事实一律拦(含 is_update 标记,macro 原不走进展硬闸);有报复/封锁/
+    # 规模跃迁才放行。considering 已推不拦 strikes 首报(状态不同)。
+    _geo_txt = item["title"] + " " + str(dec.get("event") or "")
+    if importance >= 4 and item["tier"] is not None and _geo_launched(_geo_txt) \
+            and not _geo_new_fact(_geo_txt + " " + item.get("summary", "")):
+        for p in pushed:
+            _p_txt = str(p.get("title", "")) + " " + str(p.get("event", ""))
+            if not _geo_launched(_p_txt):
+                continue
+            try:
+                _pa = datetime.fromisoformat(str(p.get("utc", "")).replace("Z", "+00:00"))
+                if (now_utc() - _pa).total_seconds() >= 24 * 3600:
+                    continue
+            except Exception:
+                continue
+            _kw = squash(str(dec.get("event_key", "")).split("|")[-1])
+            _pkw = squash(str(p.get("event_key", "")).split("|")[-1])
+            if (_same_event_key(p.get("event_key"), dec.get("event_key"))
+                    or (_kw and _kw == _pkw)
+                    or similarity(item["title"], p.get("title", "")) >= 0.3
+                    or similarity(str(dec.get("event")), p.get("event", "")) >= 0.3):
+                return f"地缘打击重复版无新 operative 事实 {p.get('ref', '')}"
+    # 2027-01-02 建议2 硬闸: 同公司同事件24h内已有分级源 imp3 版本,
+    # 后续 imp>=4 须 reason 点名新量化事实/监管动作,否则封顶3
+    # ($ANT 两版 imp3 后无新事实 imp4 推出;AI实验室独家不豁免)。
+    if judged and importance >= 4 and not _reason_new_quant_or_regulatory(dec.get("reason")):
+        _tick = set(clean_tickers(dec, item))
+        for j in judged.values():
+            if not isinstance(j, dict) or not j.get("title"):
+                continue
+            if (j.get("importance") or 9) != 3 or j.get("rank", 9) > 2:
+                continue
+            try:
+                _ja = datetime.fromisoformat(str(j.get("utc", "")).replace("Z", "+00:00"))
+                if (now_utc() - _ja).total_seconds() >= 24 * 3600:
+                    continue
+            except Exception:
+                continue
+            if not (_tick & set(j.get("tickers") or [])):
+                continue
+            if (_same_event_key(j.get("event_key"), dec.get("event_key"))
+                    or similarity(item["title"], j["title"]) >= 0.35
+                    or (j.get("event_type") == dec.get("event_type")
+                        and similarity(str(dec.get("event")), j.get("event", "")) >= 0.35)):
+                return ("同事件此前分级源 imp3,后续 imp4 未在 reason 点名"
+                        "新量化事实/监管动作,封顶3")
     # 事件级首发硬校验：同事件 2 小时前已被判定过（无论推没推），
     # 本条不是首发，非实质进展不推（黑名单晚推约 6 小时教训）。
     # 2026-12-24 $CMRC 教训：昨晚 GNW 原稿判 imp3 未推，今早小站转述
@@ -1789,6 +1884,15 @@ def gate(dec, item, pushed, judged=None):
                 continue
             if tier_rank(item) < j.get("rank", 9):
                 continue  # 本条信源更好，允许重新判定推送
+            # 2027-01-02 建议1: 本条实际打击、此前只是 considering/
+            # nothing imminent 或无新事实重复已由上方硬闸处理——状态
+            # 跃迁是新事件,不被首发转述校验拦;带新 operative 事实的
+            # 后续版同样放行。
+            if importance >= 4 and item["tier"] is not None \
+                    and _geo_launched(item["title"] + " " + str(dec.get("event") or "")) \
+                    and (not _geo_launched(str(j.get("title", "")) + " " + str(j.get("event", "")))
+                         or _geo_new_fact(item["title"] + " " + str(dec.get("event") or ""))):
+                continue
             # 2026-12-26：原条目未推（imp<=3）且本条为分级源 imp>=4，
             # 放行重判（未分级转述仍拦，保 $CMRC 规则）
             # 2027-01-01 用户批准(周复盘建议1): 此前版本未推送时,首个
