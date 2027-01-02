@@ -1,40 +1,5 @@
 {
  "judged": {
-  "a7102c04dfa93706": {
-   "utc": "2026-12-31T12:01:26.989263Z",
-   "rank": 0,
-   "title": "CMS Increases Medicare Payment Rate for Lucid Diagnostics' EsoGuard® to $2,089 per Test",
-   "tickers": [
-    "LUCD",
-    "LCID"
-   ],
-   "event_type": "regulatory",
-   "importance": 4,
-   "pushed": false,
-   "event_key": "lucd|regulatory|cms"
-  },
-  "90214ed52176a098": {
-   "utc": "2026-12-31T12:01:26.989263Z",
-   "rank": 3,
-   "title": "Blueport Acquisition Shareholders Approve SingAuto Business Combination",
-   "tickers": [
-    "BPAC"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "bpac|mna|singauto"
-  },
-  "c02d80515a5b06af": {
-   "utc": "2026-12-31T12:01:26.989263Z",
-   "rank": 1,
-   "title": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III",
-   "tickers": [],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "reuters|commentary|podcast"
-  },
   "c8d2fbfe9ef58001": {
    "utc": "2026-12-31T12:06:23.776783Z",
    "rank": 2,
@@ -8371,6 +8336,88 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "zydus|mna|sintetica"
+  },
+  "7de2ce56ef4578a2": {
+   "utc": "2027-01-02T00:06:22.625053Z",
+   "rank": 1,
+   "id": "7de2ce56ef4578a2",
+   "title": "Anthropic Says It Mistakenly Shared User Data with Vendor",
+   "tickers": [
+    "ANT"
+   ],
+   "event_type": "scoop_other",
+   "importance": 4,
+   "pushed": true,
+   "blocked_by": null,
+   "event_key": "ant|scoop_other|data_leak"
+  },
+  "ec3c9b46034d32e2": {
+   "utc": "2027-01-02T00:06:22.625053Z",
+   "rank": 2,
+   "id": "ec3c9b46034d32e2",
+   "title": "Trump strikes Iran before Democratic takeover",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "spy|macro|iran"
+  },
+  "360dec3cda1d1ef3": {
+   "utc": "2027-01-02T00:06:22.625053Z",
+   "rank": 1,
+   "id": "360dec3cda1d1ef3",
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "tickers": [
+    "SPY",
+    "QQQ",
+    "XOM"
+   ],
+   "event_type": "macro",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "spy|macro|iran"
+  },
+  "ecc8f4d3aca04bf5": {
+   "utc": "2027-01-02T00:06:22.625053Z",
+   "rank": 0,
+   "id": "ecc8f4d3aca04bf5",
+   "title": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+   "tickers": [],
+   "event_type": "recall_incident",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "core_nutritionals|recall_incident|gda"
+  },
+  "aee619c47b917afc": {
+   "utc": "2027-01-02T00:06:22.625053Z",
+   "rank": 0,
+   "id": "aee619c47b917afc",
+   "title": "Core Nutritionals, LLC Recalls Core Glucose Disposal Agent Dietary Supplement Due to Undeclared Caffeine",
+   "tickers": [],
+   "event_type": "recall_incident",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "core_nutritionals|recall_incident|gda"
+  },
+  "7b0dd3f33f61429b": {
+   "utc": "2027-01-02T00:06:22.625053Z",
+   "rank": 3,
+   "id": "7b0dd3f33f61429b",
+   "title": "Tessera Defense Gives Back 60 Percent Stake in Israeli Firm Frucht Systems After Settlement",
+   "tickers": [],
+   "event_type": "mna",
+   "importance": 2,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "tessera_defense|mna|frucht_systems"
   }
  }
 }
