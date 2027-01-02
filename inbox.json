@@ -1,13 +1,13 @@
 {
- "updated_utc": "2027-01-02T02:36:21.408920Z",
+ "updated_utc": "2027-01-02T02:41:42.029989Z",
  "window_hours": 12,
  "stale": false,
  "errors": {},
  "counts": {
   "fetched": 1450,
-  "new": 2,
-  "candidates": 36,
-  "judged": 1,
+  "new": 3,
+  "candidates": 38,
+  "judged": 0,
   "pushed": 0
  },
  "items": [
@@ -125,18 +125,40 @@
    "updated_article": false
   },
   {
-   "id": "5c29f81d47fe557c",
-   "title": "电池热失控气体传感器：盛思锐、英飞凌和 霍尼韦尔 主导，四方光电适配GB 38031",
-   "summary": "",
-   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN20270102101514a6ab0e7d&s=b",
-   "source": "futu",
-   "tier": 3,
-   "published_utc": "2027-01-02T02:09:05Z",
+   "id": "0a62ed46905f1e7c",
+   "title": "Gemini 3.8/3.6 Flash API 元旦起价格翻倍，附 2027 年 1 月 OpenAI/Anthropic/Google 停用与迁移清单",
+   "summary": "# Gemini 3.8/3.6 Flash API 元旦起价格翻倍，附 2027 年 1 月 OpenAI/Anthropic/Google 停用与迁移清单 2027 年 1 月 1 日起，Google Gemini 3.8/3.6 Flash 标准 API 单价由 \\$0.75/\\$3.75 翻倍至 \\$1.50/\\$7.50（每百万 token）；同月还将迎来 GPT-4o/4.1 停服（1 月 14 日）与 Claude Opus 4.5 退役（1 月 22 日）。 2027 年元旦当天，不少依赖 **Google Gemini API** 的团队账单直接翻倍。根据 Google 官方定价页的既定公告（AI Weekly 与 Veloare 在 12 月 31 日至 1 月 1 日交叉确认）[1][2]，**2027 年 1 月 1 日起，`Gemini 3.8 Flash` 与 `Gemini 3.6 Flash` 促销期结束，标准档、Batch 档与 TTS 音频档费率全线翻倍**，仅 `Flash-Lite` 维持原价 [1]。更关键的是，本月还是 **OpenAI 与 Anthropic 的密集停服月**——不做排查，业务机器人很可能直接报错停摆 [2]。",
+   "link": "https://jieagi.com/aizixun/gemini-flash-price-double-jan-2027.html",
+   "source": "jieagi.com",
+   "tier": null,
+   "published_utc": "2027-01-02T02:10:33Z",
    "tickers": [
-    "HON"
+    "ANT",
+    "GOOGL"
    ],
    "title_tickers": [
-    "HON"
+    "ANT",
+    "GOOGL"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "5c29f81d47fe557c",
+   "title": "李斌称2027年是 蔚来 扩大并巩固优势的关键之年",
+   "summary": "",
+   "link": "https://gu.qq.com/resources/shy/news/detail-v2/index.html?futusource=news_search_searchnews&src=39#/index?id=nesSN2027010210154195192606&s=b",
+   "source": "futu",
+   "tier": 3,
+   "published_utc": "2027-01-02T02:10:07Z",
+   "tickers": [
+    "NIO"
+   ],
+   "title_tickers": [
+    "NIO"
    ],
    "cats": [],
    "score": 1,
@@ -416,6 +438,51 @@
    "cats": [],
    "score": 3,
    "link_is_redirect": true,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "cac86ccf68e09d63",
+   "title": "Qatari group swoops on Belgian, Luxembourg private banks",
+   "summary": "# Qatari group swoops on Belgian, Luxembourg private banks - BRUSSELS: Qatar's royal family is stepping up its investment in the euro zone's troubled banking sector with plans to buy private banking businesses from Franco-Belgium financial group Dexia and its Belgian rival KBC. A Qatari investment group looking to take over Dexia's Banque Internationale Luxembourg (BIL) belongs to members of the Al-Thani royal family, who are also buying KBC's private bank, Luxembourg's Finance Minister Luc Frieden said on Monday. KBC had earlier said Precision Capital, a Qatari-backed firm based in Luxembourg, had agreed to buy KBL, KBC's private banking unit, for 1.05 billion euros ($1.42 billion). It said the Qatari investor had requested anonymity. The Al-Thani royal family, whose members also run key ",
+   "link": "https://arabnews.com/archive/394156",
+   "source": "arabnews.com",
+   "tier": null,
+   "published_utc": "2027-01-02T01:28:30Z",
+   "tickers": [
+    "DTIL"
+   ],
+   "title_tickers": [],
+   "cats": [
+    "deal"
+   ],
+   "score": 4,
+   "link_is_redirect": false,
+   "sec_filing": false,
+   "updated_article": false
+  },
+  {
+   "id": "bff00d17b4a05dea",
+   "title": "River AI Debuts River-1, Betting Smaller Teams Can Make Training More Efficient",
+   "summary": "# River AI Debuts River-1, Betting Smaller Teams Can Make Training More Efficient River AI released River-1, a 2.66-trillion-parameter open-weight model trained by four people, highlighting a lower-cost path to frontier AI. River AI has released River-1-Base, an open-weight language model with 2.66 trillion total parameters and a million-token context window. The company says four people trained it from scratch in a few weeks using 2,304 Nvidia GB300 chips and hardware costing less than $8 million. The launch is the first public test of River AI’s strategy: compete with closed AI labs not by matching their spending, but by improving the efficiency of training systems and making capable models available for others to inspect and use. River AI CEO Igor Babuschkin, an xAI co-founder and forme",
+   "link": "https://creati.ai/ai-news/2027-01-02/river-ai-debuts-river-1-betting-smaller-teams-can-make-training-more-efficient",
+   "source": "creati.ai",
+   "tier": null,
+   "published_utc": "2027-01-02T01:27:05Z",
+   "tickers": [
+    "CNTX",
+    "FGL",
+    "MSTR",
+    "NVDA",
+    "PPLI",
+    "RVRF"
+   ],
+   "title_tickers": [
+    "RVRF"
+   ],
+   "cats": [],
+   "score": 2,
+   "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
   },
@@ -2863,7 +2930,7 @@
   },
   {
    "id": "51229195ff1e4d0b",
-   "title": "优步股票出现“死亡交叉”， Bill Ackman的重注面临考验",
+   "title": "优步股票出现“死亡交叉”，Bill Ackman的重注面临考验",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732626?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3574,7 +3641,7 @@
   },
   {
    "id": "324c756bfdcbf994",
-   "title": "独家：OpenAI将于2027年底IPO？顶级分析师预计ChatGPT制造商估值达$9,000亿，称甲骨文和 AMD 或成最大赢家",
+   "title": "独家：OpenAI将于2027年底IPO？顶级分析师预计ChatGPT制造商估值达$9,000亿，称 甲骨文 和AMD或成最大赢家",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732517?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -3802,7 +3869,7 @@
   },
   {
    "id": "c405a919956a9ca2",
-   "title": "Meta 租用谷歌TPU，替掉了多少英伟达订单？",
+   "title": "Meta租用谷歌TPU，替掉了多少 英伟达 订单？",
    "summary": "",
    "link": "https://news.futunn.com/post/1008732483?futusource=news_search_searchnews&src=39",
    "source": "futu",
@@ -6059,128 +6126,9 @@
    "link_is_redirect": false,
    "sec_filing": false,
    "updated_article": false
-  },
-  {
-   "id": "94c647e77d9a9a7d",
-   "title": "FDA's Drug Center Closes 2026 With a Record 61 Novel Drug Approvals, Including Three New Obesity and Cardiometabolic Options",
-   "summary": "# FDA's Drug Center Closes 2026 With a Record 61 Novel Drug Approvals, Including Three New Obesity and Cardiometabolic Options _The final CDER tally, capped by lorundrostat on December 18 and the semaglutide and cagrilintide combination Glemway on December 17, tops the center's previous single-year high of 59 set in 2018._ ## TL;DR The FDA's Center for Drug Evaluation and Research (CDER) finished 2026 with 61 novel drug approvals, according to its official Novel Drug Approvals for 2026 list, surpassing the center's prior single-year record of 59 in 2018.",
-   "link": "https://longevitymednews.com/enforcement/fda-cder-record-61-novel-drug-approvals-2026-glemway-orforglipron-baxdrostat",
-   "source": "longevitymednews.com",
-   "tier": null,
-   "published_utc": "2027-01-01T14:40:20Z",
-   "tickers": [
-    "RSSS"
-   ],
-   "title_tickers": [],
-   "cats": [
-    "reg"
-   ],
-   "score": 4,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "5293608ec35ed9d3",
-   "title": "What Happens to Unvested RSUs in a Private Equity Buyout?",
-   "summary": "The news lands on a Monday morning. A private equity firm has agreed to buy your company for cash, and the stock will soon stop trading. If part of your pay comes as restricted stock units, the first thing you want to know is what happens to unvested RSUs when the shares behind them disappear. In most deals, you keep their value but not the shares. Your unvested units are swapped for a cash award worth the deal price times your number of units, and that cash is paid on the same dates your RSUs would have vested, as long as you still work there. We read the merger documents for 15 buyouts signed in 2025 and 2026, and 14 of them worked this way. ## What 15 recent buyouts did with unvested RSUs Before shareholders vote on a buyout, the company files a merger proxy with the SEC (Form DEFM14A).",
-   "link": "https://financemax.net/unvested-rsus-private-equity",
-   "source": "financemax.net",
-   "tier": null,
-   "published_utc": "2027-01-01T14:40:00Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "mna",
-    "reg"
-   ],
-   "score": 5,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
-  },
-  {
-   "id": "2980fa179e9f0af9",
-   "title": "Mark Walter Moves Closer To Officially Selling Lakers",
-   "summary": "[# Mark Walter Moves Closer To Officially Selling Lakers](https://dodgerblue.com/dodgers-mark-walter-moves-closer-to-officially-selling-lakers-purchase-agreement/2027/01/01/) Months after reaching an agreement to sell the Los Angeles Lakers, Mark Walter moved one step closer to officially passing off the storied NBA franchise to Bob Iger and Josh Kushner. “A final purchase agreement has been reached today for the sale of the Los Angeles Lakers to a group of investors led by Josh Kusher and Bob Iger,” the Lakers said in a statement on Thursday. “We look forward to the NBA’s review process in the new year.” Multiple reports indicate the purchase agreement is for the [full $12.5 billion](https://dodgerblue.com/mark-walter-finalizes-lakers-sale-terms-to-josh-kushner-bob-iger/2026/10/31/) that ",
-   "link": "https://yardbarker.com/general_sports/articles/mark_walter_moves_closer_to_officially_selling_lakers/s1_17075_44785914",
-   "source": "yardbarker.com",
-   "tier": null,
-   "published_utc": "2027-01-01T14:37:49Z",
-   "tickers": [],
-   "title_tickers": [],
-   "cats": [
-    "deal"
-   ],
-   "score": 3,
-   "link_is_redirect": false,
-   "sec_filing": false,
-   "updated_article": false
   }
  ],
  "prescreen_sample": [
-  {
-   "utc": "2027-01-01T08:11:26.339007Z",
-   "id": "99e32a8ecb8a38ec",
-   "title": "Fireworks explode over the Marina Bay ahead of New Year’s Day celebrations in Singapore",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T08:11:26.340974Z",
-   "id": "7525fd62a63396ee",
-   "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T08:11:26.344702Z",
-   "id": "b4bb8a71bfc6a4a2",
-   "title": "GraniteShares YieldBoost QBTS ETF (QBY.O) | Stock Price & Latest News",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T08:11:26.346236Z",
-   "id": "76605034c40af514",
-   "title": "GC Agenda: January 2027 | Practical Law The Journal",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T08:11:26.355538Z",
-   "id": "cf8cebc5cac2ce45",
-   "title": "Faculty Advisor",
-   "source": "Reuters",
-   "reason": "no_ticker_no_bucket",
-   "score": null,
-   "cats": [],
-   "tickers": []
-  },
-  {
-   "utc": "2027-01-01T08:11:26.428451Z",
-   "id": "888ee02b4639d5fe",
-   "title": "Michael Burry warnt vor teurer Übernahme: Netflix sucht Wachstum",
-   "source": "aktien.news",
-   "reason": "below_min_score",
-   "score": 2,
-   "cats": [],
-   "tickers": [
-    "NFLX"
-   ]
-  },
   {
    "utc": "2027-01-01T08:21:22.070371Z",
    "id": "d9889c0610d7a8e3",
@@ -14410,6 +14358,76 @@
    "cats": [],
    "tickers": [
     "CHTR"
+   ]
+  },
+  {
+   "utc": "2027-01-02T02:41:42.698131Z",
+   "id": "53679ff6020d8c12",
+   "title": "Sandur buys 0.18 per cent more of its steel subsidiary",
+   "source": "wolfofdalalstreet.com",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-02T02:41:42.947721Z",
+   "id": "b251e993167d5fa7",
+   "title": "Israel says Iran assault will take time",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-02T02:41:42.953245Z",
+   "id": "c5c35d430354be0c",
+   "title": "Heat, Pelicans battle to snap losing streaks",
+   "source": "Reuters",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-02T02:41:42.958581Z",
+   "id": "2268279f5bf262a5",
+   "title": "Cybersecurity Stocks Rise After Gemini Code Theft — Can Corporate AI Security Budgets Really Keep Up?",
+   "source": "BigGo Finance",
+   "reason": "no_ticker_no_bucket",
+   "score": null,
+   "cats": [],
+   "tickers": []
+  },
+  {
+   "utc": "2027-01-02T02:41:42.988889Z",
+   "id": "bff00d17b4a05dea",
+   "title": "River AI Debuts River-1, Betting Smaller Teams Can Make Training More Efficient",
+   "source": "creati.ai",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "CNTX",
+    "FGL",
+    "MSTR",
+    "NVDA",
+    "PPLI",
+    "RVRF"
+   ]
+  },
+  {
+   "utc": "2027-01-02T02:41:42.993085Z",
+   "id": "0a62ed46905f1e7c",
+   "title": "Gemini 3.8/3.6 Flash API 元旦起价格翻倍，附 2027 年 1 月 OpenAI/Anthropic/Google 停用与迁移清单",
+   "source": "jieagi.com",
+   "reason": "below_min_score",
+   "score": 2,
+   "cats": [],
+   "tickers": [
+    "ANT",
+    "GOOGL"
    ]
   }
  ]
