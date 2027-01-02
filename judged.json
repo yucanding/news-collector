@@ -1,29 +1,5 @@
 {
  "judged": {
-  "bd3a999af4bfc422": {
-   "utc": "2026-12-31T13:21:30.873487Z",
-   "rank": 3,
-   "title": "Elicio’s Camupepimut Misses Phase 2 Endpoint Despite Adjusted HR of 0.47",
-   "tickers": [
-    "ELTX"
-   ],
-   "event_type": "clinical",
-   "importance": 4,
-   "pushed": false,
-   "event_key": "eltx|clinical|camupepimut"
-  },
-  "fc070059e509aab3": {
-   "utc": "2026-12-31T13:21:30.873487Z",
-   "rank": 1,
-   "title": "Former Australia boss Popovic named Ulsan HD coach",
-   "tickers": [
-    "HD"
-   ],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "hd|commentary|popovic"
-  },
   "fcf884348621503c": {
    "utc": "2026-12-31T13:31:30.559888Z",
    "rank": 0,
@@ -7890,6 +7866,18 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "spyyy|macro|iran"
+  },
+  "a2c4f57202aad15a": {
+   "utc": "2027-01-02T01:31:21.357282Z",
+   "rank": 1,
+   "id": "a2c4f57202aad15a",
+   "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
+   "tickers": [],
+   "event_type": "recall_incident",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "jetblue|recall_incident|emergency_landing"
   }
  }
 }
