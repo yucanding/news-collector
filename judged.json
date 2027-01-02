@@ -1,62 +1,5 @@
 {
  "judged": {
-  "4d6a953055a2c418": {
-   "utc": "2026-12-31T14:51:25.370702Z",
-   "rank": 1,
-   "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "event_type": "macro",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "spy|macro|year_end"
-  },
-  "8b59947386ad4ba9": {
-   "utc": "2026-12-31T14:51:25.370702Z",
-   "rank": 3,
-   "title": "ABB-Aktie: Marokko veröffentlicht Details zur Ziehl-Abegg-Übernahme",
-   "tickers": [
-    "ABBNY"
-   ],
-   "event_type": "mna",
-   "importance": 3,
-   "pushed": false,
-   "event_key": "abbny|mna|ziehl_abegg"
-  },
-  "9239551898f0ae63": {
-   "utc": "2026-12-31T14:51:25.370702Z",
-   "rank": 3,
-   "title": "Weekly Buzz: EOLS Gets FDA Nod; APYX Wins CE Mark; DERM Expands Deal; MRNA Posts Positive Data",
-   "tickers": [],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "healthcare|commentary|roundup"
-  },
-  "4ec95cf57ce54ba0": {
-   "utc": "2026-12-31T14:51:25.370702Z",
-   "rank": 1,
-   "title": "'Still in Early Innings for AI,' Says Maria Llerena",
-   "tickers": [],
-   "event_type": "commentary",
-   "importance": 2,
-   "pushed": false,
-   "event_key": "ai|commentary|outlook"
-  },
-  "2e97973eba28267c": {
-   "utc": "2026-12-31T14:51:25.370702Z",
-   "rank": 1,
-   "title": "BlackRock Energy and Resources Income Trust Plc - Mandatory Closed Period Compliance with MAR",
-   "tickers": [
-    "BLK"
-   ],
-   "event_type": "other",
-   "importance": 1,
-   "pushed": false,
-   "event_key": "blk|other|compliance"
-  },
   "7a7ea7b01ab48cb1": {
    "utc": "2026-12-31T15:01:25.541517Z",
    "rank": 3,
@@ -7191,6 +7134,18 @@
    "pushed": false,
    "blocked_by": "模型判定不推",
    "event_key": "spy|macro|iran"
+  },
+  "227271e1d4bd21de": {
+   "utc": "2027-01-02T02:51:37.961745Z",
+   "rank": 3,
+   "id": "227271e1d4bd21de",
+   "title": "New Blood Test Improves Alzheimer's Diagnosis Accuracy in Memory Symptom Patients - World Today News",
+   "tickers": [],
+   "event_type": "clinical",
+   "importance": 3,
+   "pushed": false,
+   "blocked_by": "模型判定不推",
+   "event_key": "precivityad2|clinical|alzheimer"
   }
  }
 }
